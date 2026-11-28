@@ -42793,3 +42793,16 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-11-28 20:15,ETH,15m,FVG_FILLED,bear,,1646.82,1648.3,,,1h,WEAK_BEAR,,smc-1.0,Binance
 2026-11-28 20:15,SOL,15m,FVG_FILLED,bear,,70.57,70.64,,,1h,WEAK_BEAR,,smc-1.0,Binance
 2026-11-28 20:45,XRP,15m,BOS,bear,0.9364,,,0.219,,1h,WEAK_BEAR,no displacement,smc-1.0,Binance
+2026-11-28 22:00,BTC,30m,SWEEP,bull,59230.94,,,0.359,,1h,WEAK_BEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-11-28 21:45,BTC,15m,WEAK_BREAK,bear,59237.31,,,0.566,,1h,WEAK_BEAR,no displacement,smc-1.0,Binance
+2026-11-28 21:45,BTC,15m,FVG_FILLED,bull,,59178.86,59269.76,,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-11-28 22:00,ETH,30m,SWEEP,bull,1642.79,,,0.768,,1h,TRANSITION,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-11-28 21:45,ETH,15m,BOS,bear,1643.29,,,1.251,,1h,TRANSITION,with displacement,smc-1.0,Binance
+2026-11-28 21:45,ETH,15m,ORDER_BLOCK,bear,,1643.7,1646.83,,,1h,TRANSITION,last bullish candle before the displacement,smc-1.0,Binance
+2026-11-28 22:00,ETH,15m,OB_RETEST,bear,,1643.7,1646.83,,,1h,TRANSITION,first return into the order block,smc-1.0,Binance
+2026-11-28 22:00,SOL,30m,FVG,bear,,70.32,70.4,0.259,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-11-28 21:15,SOL,15m,BOS,bear,70.33,,,0.054,,1h,WEAK_BEAR,no displacement,smc-1.0,Binance
+2026-11-28 21:30,SOL,15m,FVG,bear,,70.32,70.42,0.565,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-11-28 22:00,SOL,15m,FVG_RETRACE,bear,,70.32,70.42,,,1h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-11-28 22:00,XRP,30m,SWEEP,bull,0.9348,,,0.405,,1h,WEAK_BEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-11-28 21:45,XRP,15m,SWEEP,bull,0.9348,,,0.677,,1h,WEAK_BEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
