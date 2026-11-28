@@ -42806,3 +42806,17 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-11-28 22:00,SOL,15m,FVG_RETRACE,bear,,70.32,70.42,,,1h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
 2026-11-28 22:00,XRP,30m,SWEEP,bull,0.9348,,,0.405,,1h,WEAK_BEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
 2026-11-28 21:45,XRP,15m,SWEEP,bull,0.9348,,,0.677,,1h,WEAK_BEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-11-28 22:45,BTC,15m,SWEEP,bear,59381.96,,,0.618,,1h,WEAK_BEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-11-28 23:00,BTC,15m,BOS,bull,59381.96,,,0.317,,1h,WEAK_BEAR,no displacement,smc-1.0,Binance
+2026-11-28 23:00,ETH,15m,OB_INVALID,bear,,1643.7,1646.83,,,1h,TRANSITION,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-11-28 22:30,SOL,30m,FVG_RETRACE,bear,,70.32,70.4,,,1h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-11-28 22:30,SOL,30m,FVG_FILLED,bear,,70.32,70.4,,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-11-28 23:00,SOL,30m,FVG,bull,,70.32,70.48,0.534,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-11-28 22:15,SOL,15m,FVG_FILLED,bear,,70.32,70.42,,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-11-28 22:45,SOL,15m,SWEEP,bear,70.64,,,0.157,,1h,WEAK_BEAR,buy-side liquidity swept (equal highs),smc-1.0,Binance
+2026-11-28 23:00,XRP,30m,FVG,bull,,0.938,0.9395,0.398,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-11-28 22:15,XRP,15m,SWEEP,bear,0.9402,,,0.303,,1h,WEAK_BEAR,buy-side liquidity swept (equal highs),smc-1.0,Binance
+2026-11-28 22:15,XRP,15m,FVG,bull,,0.9366,0.9381,0.638,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-11-28 22:30,XRP,15m,WEAK_BREAK,bull,0.9398,,,0.638,,1h,WEAK_BEAR,no displacement,smc-1.0,Binance
+2026-11-28 22:30,XRP,15m,FVG_RETRACE,bull,,0.9366,0.9381,,,1h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-11-28 22:45,XRP,15m,SWEEP,bear,0.9422,,,0.622,,1h,WEAK_BEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
