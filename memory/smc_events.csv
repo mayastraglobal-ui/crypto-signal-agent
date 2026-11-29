@@ -43019,3 +43019,18 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-11-29 10:00,ZEC,1h,FVG,bear,,707.62,715.92,0.736,London,4h,UNCLEAR,,smc-1.0,Binance
 2026-11-29 10:00,ZEC,30m,OB_INVALID,bull,,701.25,708.61,,London,1h,UNCLEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
 2026-11-29 09:45,ZEC,15m,OB_INVALID,bull,,703.39,708.53,,London,1h,COMPRESSION,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-11-29 10:30,BTC,30m,SWEEP,bull,58440.28,,,0.871,,1h,WEAK_BEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-11-29 10:30,BTC,15m,SWEEP,bull,58440.28,,,1.197,,1h,WEAK_BEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-11-29 10:45,BTC,15m,WEAK_BREAK,bear,58440.28,,,0.266,,1h,WEAK_BEAR,no displacement,smc-1.0,Binance
+2026-11-29 11:15,BTC,15m,FVG_FILLED,bear,,58644.56,58725.33,,,1h,TRANSITION,,smc-1.0,Binance
+2026-11-29 11:00,ETH,1h,SWEEP,bull,1608.86,,,0.511,,4h,UNCLEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-11-29 10:30,ETH,30m,SWEEP,bull,1608.86,,,0.713,,1h,WEAK_BEAR,sell-side liquidity swept (equal lows),smc-1.0,Binance
+2026-11-29 10:30,ETH,15m,SWEEP,bull,1608.86,,,0.895,,1h,WEAK_BEAR,sell-side liquidity swept (equal lows),smc-1.0,Binance
+2026-11-29 11:00,SOL,1h,FVG_RETRACE,bull,,68.42,69.23,,,4h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-11-29 10:30,SOL,30m,SWEEP,bull,69.3,,,0.424,,1h,TRANSITION,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-11-29 10:30,SOL,15m,SWEEP,bull,69.3,,,0.577,,1h,TRANSITION,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-11-29 11:15,SOL,15m,FVG_FILLED,bear,,69.65,69.77,,,1h,TRANSITION,,smc-1.0,Binance
+2026-11-29 10:30,XRP,30m,SWEEP,bull,0.9155,,,0.165,,1h,TRANSITION,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-11-29 10:30,XRP,15m,SWEEP,bull,0.9155,,,0.219,,1h,TRANSITION,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-11-29 10:30,XRP,15m,FVG_RETRACE,bull,,0.9076,0.9148,,,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-11-29 11:15,ZEC,15m,BREAKER_RETEST,bear,,703.39,708.53,,,1h,UNCLEAR,failed order block retested from the other side,smc-1.0,Binance
