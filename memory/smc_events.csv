@@ -43184,3 +43184,16 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-11-29 13:30,ZEC,15m,FVG_FILLED,bear,,724.14,725.83,,NY AM,1h,RANGE,,smc-1.0,Binance
 2026-11-29 13:45,ZEC,15m,FVG,bull,,721.58,727.54,0.74,NY AM,1h,RANGE,,smc-1.0,Binance
 2026-11-29 14:00,ZEC,15m,FVG_RETRACE,bull,,721.58,727.54,,NY AM,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-11-29 15:00,BTC,1h,BREAKER_RETEST,bull,,59313.95,59626.56,,NY AM,4h,RANGE,failed order block retested from the other side,smc-1.0,Binance
+2026-11-29 15:00,BTC,1h,FVG,bull,,59173.64,59560.87,0.884,NY AM,4h,RANGE,,smc-1.0,Binance
+2026-11-29 15:00,BTC,30m,FVG_FILLED,bear,,60023.83,60135.7,,NY AM,1h,TRANSITION,,smc-1.0,Binance
+2026-11-29 14:45,BTC,15m,SWEEP,bear,60102.51,,,0.313,NY AM,1h,TRANSITION,buy-side liquidity swept (equal highs),smc-1.0,Binance
+2026-11-29 14:45,BTC,15m,FVG_FILLED,bear,,59993.52,60140.0,,NY AM,1h,TRANSITION,,smc-1.0,Binance
+2026-11-29 15:00,BTC,15m,FVG,bull,,59700.0,59883.9,0.634,NY AM,1h,TRANSITION,,smc-1.0,Binance
+2026-11-29 15:00,ETH,1h,WEAK_BREAK,bull,1656.09,,,0.119,NY AM,4h,UNCLEAR,no displacement,smc-1.0,Binance
+2026-11-29 15:00,ETH,1h,FVG,bull,,1641.35,1650.55,0.635,NY AM,4h,UNCLEAR,,smc-1.0,Binance
+2026-11-29 15:00,ETH,15m,FVG,bull,,1654.51,1657.35,0.316,NY AM,1h,TRANSITION,,smc-1.0,Binance
+2026-11-29 15:00,SOL,1h,FVG,bull,,70.72,71.5,1.143,NY AM,4h,COMPRESSION,,smc-1.0,Binance
+2026-11-29 14:45,SOL,15m,SWEEP,bear,72.11,,,0.488,NY AM,1h,TRANSITION,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-11-29 15:00,SOL,15m,FVG,bull,,71.74,71.86,0.288,NY AM,1h,TRANSITION,,smc-1.0,Binance
+2026-11-29 15:00,XRP,1h,FVG,bull,,0.9272,0.939,1.551,NY AM,4h,RANGE,,smc-1.0,Binance
