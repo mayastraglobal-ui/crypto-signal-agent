@@ -1,11 +1,11 @@
 {
- "last_entry_utc": "2026-11-28 21:00",
+ "last_entry_utc": "2026-11-29 00:00",
  "days": 30,
  "all": {
-  "alerts": 64,
+  "alerts": 65,
   "took": 59,
   "skipped": 0,
-  "no_answer": 5,
+  "no_answer": 6,
   "plan_took": {
    "n": 54,
    "total_r": 52.849,
@@ -60,10 +60,10 @@
   "missing_result": 2
  },
  "recent": {
-  "alerts": 59,
+  "alerts": 60,
   "took": 55,
   "skipped": 0,
-  "no_answer": 4,
+  "no_answer": 5,
   "plan_took": {
    "n": 50,
    "total_r": 56.849,
@@ -150,7 +150,7 @@
   },
   {
    "cell": "P03-FIB-PULLBACK-V5 1h",
-   "alerts": 3,
+   "alerts": 4,
    "took": 2,
    "skipped": 0,
    "plan_avg_r": 2.5,
