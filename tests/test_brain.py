@@ -421,9 +421,13 @@ class Approval(unittest.TestCase):
         self.assertIn("(yes/no)", text)
         self.assertIn("approval not applied", text)
 
-    def test_config_has_no_approval_by_default(self):
+    def test_operator_approvals_match_the_authorized_cells(self):
         cfg = yaml.safe_load(read(os.path.join(ROOT, "config.yaml")))
-        self.assertEqual(cfg["approvals"], [])
+        entries, problems = AP.parse_approvals(cfg["approvals"])
+        self.assertEqual(problems, [])
+        expected = {"donchian_breakout@1.0|4h", "donchian_breakout-VEXIT@1.0|4h",
+                    "donchian_breakout-VEXIT-FDISP@1.0|4h"}
+        self.assertEqual(set(entries), expected)
         self.assertEqual(AP.settings(cfg["approval"]), self.S)
 
 

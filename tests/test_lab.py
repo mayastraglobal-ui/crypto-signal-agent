@@ -544,6 +544,14 @@ class Tasks(unittest.TestCase):
         self.assertFalse([k for k in problems if k.startswith("lab") or k == SS.LAB_FILE], problems)
         cards = B._cards(LAB_TEXT)
         self.assertEqual(len({f"{c['id']}@{c['version']}" for c in cards}), len(cards), "no card twice")
+        # A promoted card is loaded once from the main library, with the lab flag cleared.
+        main_keys = {SS.key(c) for c in LIB}
+        for c in cards:
+            if SS.key(c) in main_keys:
+                matches = [item for item in ok + idle if SS.key(item) == SS.key(c)]
+                self.assertEqual(len(matches), 1)
+                self.assertFalse(matches[0].get("lab"))
+        cards = [c for c in cards if SS.key(c) not in main_keys]
         self.assertEqual(sorted(f"{c['id']}@{c['version']}" for c in cards),       # RETIRED by the operator = idle
                          sorted(SS.key(c) for c in ok + idle if c.get("lab") and not c.get("_program")),
                          "every lab card is loaded")                         # (program cards: tests/test_program.py)

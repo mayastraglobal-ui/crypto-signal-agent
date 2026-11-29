@@ -72,6 +72,7 @@ class Wiring(unittest.TestCase):
         lib = dict(cells=SCX.library_rows(research(), [KEY]))
         files = {"reports/program.json": dict(cells={}), "reports/library_tests.json": lib}
         with tempfile.TemporaryDirectory() as d, mock.patch.object(LW, "STATE", os.path.join(d, "s.json")), \
+                mock.patch.object(sc, "REGISTRY", os.path.join(d, "registry.csv")), \
                 mock.patch.object(LW, "log"), mock.patch.object(LW.Watcher, "_json", side_effect=lambda rel: files.get(rel)):
             w = LW.Watcher(LW.SyntheticSwap(), send=False, git=False)
         self.assertIn(("TRD-H4-BREAKOUT-S3", "1h", "TEST"), [(s["id"], tf, lab) for s, tf, lab in w.watch])

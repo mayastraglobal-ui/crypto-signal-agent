@@ -328,6 +328,7 @@ class Reload(unittest.TestCase):
     def test_program_file_adds_test_cells_not_already_alerting(self):
         prog = program(**{"P01-BREAKOUT-V1@1.0|4h": dict(BTC=coin()), "P07-SQUEEZE-RETEST-V2@1.0|1h": dict(ETH=coin())})
         with tempfile.TemporaryDirectory() as d, mock.patch.object(LW, "STATE", os.path.join(d, "s.json")), \
+                mock.patch.object(sc, "REGISTRY", os.path.join(d, "registry.csv")), \
                 mock.patch.object(LW, "log"), \
                 mock.patch.object(LW.Watcher, "_json", side_effect=lambda rel: prog if rel.endswith("program.json") else None):
             w = LW.Watcher(LW.SyntheticSwap(), send=False, git=False)

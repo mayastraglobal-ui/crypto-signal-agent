@@ -180,6 +180,9 @@ class RuleLanguage(unittest.TestCase):
         df = scanner.add_htf(synthetic(n=1500), synthetic(tf="4h", n=600))
         feats = F.compute(df, H1)
         plain, rich = scanner.make_namespace(df), scanner.make_namespace(df, feats)
+        # The promoted displacement variant reads these two feature columns in its entry rules.
+        for name in ("displacement_up", "displacement_down"):
+            plain[name] = feats[name]
         for s in strategies:
             for side in ("long", "short", "exit_long", "exit_short"):
                 if s.get(side):

@@ -349,7 +349,10 @@ approval:                    # PAPER_TRADING -> APPROVED (AGENT_PROMPT.md sectio
 # reports/approval/ show the approval pack of every eligible one, with the exact line to copy. The next daily
 # research run moves it to APPROVED; delete the line to take it back to paper. Example:
 #   - {strategy: S6-OB-FVG, version: "1.0", tf: 15m, date: 2026-10-04}
-approvals: []
+approvals:
+  - {strategy: donchian_breakout, version: "1.0", tf: 4h, date: 2026-11-29}
+  - {strategy: donchian_breakout-VEXIT, version: "1.0", tf: 4h, date: 2026-11-29}
+  - {strategy: donchian_breakout-VEXIT-FDISP, version: "1.0", tf: 4h, date: 2026-11-29}
 
 memory:                      # memory files (AGENT_PROMPT.md section 22): days until a record should be reviewed
   review_days: {lessons: 30, coin_notes: 30, research_sources: 90, failure_journal: 7, missed_trades: 7,

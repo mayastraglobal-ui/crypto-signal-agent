@@ -43,6 +43,7 @@ FROZEN = {
     "S6-OB-FVG@1.0": "7cd5cecc6e32325b", "S6-OB-FVG-noSMC@1.0": "3625bec421c0fc06",
     "S7-SILVER-BULLET@1.0": "898cf8575314471e", "S7-SILVER-BULLET-noSMC@1.0": "afa15a7a4ae803d4",
     "S8-PDH-PDL-SWEEP@1.0": "742b8bd48603d659", "S8-PDH-PDL-SWEEP-noSMC@1.0": "651c1e2ec3e0594c",
+    "donchian_breakout-VEXIT@1.0": "e6be66a6c86af65c", "donchian_breakout-VEXIT-FDISP@1.0": "1b38d4f66dce8f93",
     # Phase 10: the 5-minute confirmation versions
     "S5-SWEEP-MSS-FVG-5M@1.0": "f9d1c2e50f046b7d", "S6-OB-FVG-5M@1.0": "a9e6bcfa6fe62d0c",
     "S7-SILVER-BULLET-5M@1.0": "40a897f8c1b3aed2", "S8-PDH-PDL-SWEEP-5M@1.0": "f0aeec94c99360d9",
