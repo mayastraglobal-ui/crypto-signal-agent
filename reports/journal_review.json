@@ -1,11 +1,11 @@
 {
- "last_entry_utc": "2026-11-29 00:00",
+ "last_entry_utc": "2026-11-29 01:25",
  "days": 30,
  "all": {
   "alerts": 65,
-  "took": 59,
+  "took": 61,
   "skipped": 0,
-  "no_answer": 6,
+  "no_answer": 4,
   "plan_took": {
    "n": 54,
    "total_r": 52.849,
@@ -57,13 +57,13 @@
     "wins": 0
    }
   },
-  "missing_result": 2
+  "missing_result": 4
  },
  "recent": {
   "alerts": 60,
-  "took": 55,
+  "took": 57,
   "skipped": 0,
-  "no_answer": 5,
+  "no_answer": 3,
   "plan_took": {
    "n": 50,
    "total_r": 56.849,
@@ -115,7 +115,7 @@
     "wins": 0
    }
   },
-  "missing_result": 2
+  "missing_result": 4
  },
  "per_strategy": [
   {
@@ -151,7 +151,7 @@
   {
    "cell": "P03-FIB-PULLBACK-V5 1h",
    "alerts": 4,
-   "took": 2,
+   "took": 4,
    "skipped": 0,
    "plan_avg_r": 2.5,
    "plan_n": 1,
