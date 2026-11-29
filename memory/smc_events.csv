@@ -43008,3 +43008,14 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-11-29 09:00,ZEC,1h,FVG,bear,,717.59,720.67,0.273,London,4h,UNCLEAR,,smc-1.0,Binance
 2026-11-29 09:00,ZEC,30m,FVG,bear,,708.71,716.68,0.991,London,1h,COMPRESSION,,smc-1.0,Binance
 2026-11-29 08:45,ZEC,15m,FVG,bear,,708.71,714.22,0.913,London,1h,COMPRESSION,,smc-1.0,Binance
+2026-11-29 10:00,BTC,1h,FVG,bear,,58910.91,59339.17,1.352,London,4h,RANGE,,smc-1.0,Binance
+2026-11-29 10:00,BTC,15m,FVG,bear,,58644.56,58725.33,0.47,London,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-11-29 10:15,BTC,15m,FVG_RETRACE,bear,,58644.56,58725.33,,,1h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-11-29 10:00,ETH,1h,FVG,bear,,1629.99,1647.19,1.562,London,4h,UNCLEAR,,smc-1.0,Binance
+2026-11-29 10:00,SOL,1h,FVG,bear,,70.08,70.61,0.953,London,4h,COMPRESSION,,smc-1.0,Binance
+2026-11-29 10:00,SOL,15m,FVG,bear,,69.65,69.77,0.387,London,1h,TRANSITION,,smc-1.0,Binance
+2026-11-29 10:15,SOL,15m,FVG_RETRACE,bear,,69.65,69.77,,,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-11-29 10:00,XRP,1h,FVG,bear,,0.9228,0.9302,1.261,London,4h,COMPRESSION,,smc-1.0,Binance
+2026-11-29 10:00,ZEC,1h,FVG,bear,,707.62,715.92,0.736,London,4h,UNCLEAR,,smc-1.0,Binance
+2026-11-29 10:00,ZEC,30m,OB_INVALID,bull,,701.25,708.61,,London,1h,UNCLEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-11-29 09:45,ZEC,15m,OB_INVALID,bull,,703.39,708.53,,London,1h,COMPRESSION,closed through the order block - it becomes a breaker,smc-1.0,Binance
