@@ -1,5 +1,15 @@
 {
- "issues": {},
- "since": {},
+ "issues": {
+  "data|BTC|5m": "BTC 5m data: DEGRADED: volume 82x normal on candle 11-29 08:20 UTC (possible bad data)",
+  "data|ETH|5m": "ETH 5m data: DEGRADED: volume 75x normal on candle 11-29 08:20 UTC (possible bad data)",
+  "data|ZEC|5m": "ZEC 5m data: DEGRADED: volume 62x normal on candle 11-29 08:20 UTC (possible bad data)",
+  "data|SUI|5m": "SUI 5m data: DEGRADED: volume 52x normal on candle 11-29 08:20 UTC (possible bad data)"
+ },
+ "since": {
+  "data|BTC|5m": "2026-11-29 08:38 UTC",
+  "data|ETH|5m": "2026-11-29 08:38 UTC",
+  "data|ZEC|5m": "2026-11-29 08:38 UTC",
+  "data|SUI|5m": "2026-11-29 08:38 UTC"
+ },
  "fees": "{\"long\": {\"funding_pct_per_8h\": 0.01, \"funding_real_x\": 1.0, \"maker_fee_pct\": 0.02, \"market\": \"futures\", \"slippage_pct\": 0.05, \"taker_fee_pct\": 0.05}, \"short\": {\"funding_pct_per_8h\": 0.01, \"funding_real_x\": 1.0, \"maker_fee_pct\": 0.02, \"slippage_pct\": 0.05, \"taker_fee_pct\": 0.05}}"
 }

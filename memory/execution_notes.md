@@ -286,3 +286,19 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
 ### END PORTAL 1d data: DEGRADED: volume 115x normal on candle 11-27 00:00 UTC (possible bad data)
 - timestamp: 2026-11-28 23:11 UTC · source: engine: hourly scan (data check) · evidence: FACT: the data passes the checks again · confidence: measured · strategy: - · asset: PORTAL · timeframe: - · regime: - · review: 2026-12-28
   - problem first seen 2026-11-28 00:12 UTC UTC
+
+### START BTC 5m data: DEGRADED: volume 82x normal on candle 11-29 08:20 UTC (possible bad data)
+- timestamp: 2026-11-29 08:38 UTC · source: engine: hourly scan (data check) · evidence: FACT: measured by engine/data_quality.py · confidence: measured · strategy: - · asset: BTC · timeframe: - · regime: - · review: 2026-12-29
+  - signals from this data are blocked while it lasts
+
+### START ETH 5m data: DEGRADED: volume 75x normal on candle 11-29 08:20 UTC (possible bad data)
+- timestamp: 2026-11-29 08:38 UTC · source: engine: hourly scan (data check) · evidence: FACT: measured by engine/data_quality.py · confidence: measured · strategy: - · asset: ETH · timeframe: - · regime: - · review: 2026-12-29
+  - signals from this data are blocked while it lasts
+
+### START SUI 5m data: DEGRADED: volume 52x normal on candle 11-29 08:20 UTC (possible bad data)
+- timestamp: 2026-11-29 08:38 UTC · source: engine: hourly scan (data check) · evidence: FACT: measured by engine/data_quality.py · confidence: measured · strategy: - · asset: SUI · timeframe: - · regime: - · review: 2026-12-29
+  - signals from this data are blocked while it lasts
+
+### START ZEC 5m data: DEGRADED: volume 62x normal on candle 11-29 08:20 UTC (possible bad data)
+- timestamp: 2026-11-29 08:38 UTC · source: engine: hourly scan (data check) · evidence: FACT: measured by engine/data_quality.py · confidence: measured · strategy: - · asset: ZEC · timeframe: - · regime: - · review: 2026-12-29
+  - signals from this data are blocked while it lasts
