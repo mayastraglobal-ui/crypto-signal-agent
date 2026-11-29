@@ -1851,3 +1851,12 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
   - derived hypothesis (tested): P11-MOMENTUM-V3-FRETEST@1.0 makes money after fees in regimes STRONG_BULL, WEAK_BULL, RANGE, HIGH_VOL_RANGE, WEAK_BEAR, STRONG_BEAR, EXPANSION, COMPRESSION, TRANSITION, UNCLEAR on 1h
   - limitations: Later entries than 30m (the first step can be half over); fewer signals.
   - test results: `memory/strategy_registry.csv` / report section 3
+
+### donchian_breakout-VEXIT-S4-FRETEST-S3@1.0 - Turtle-style breakout: price closes above the highest high of the last 20 candles with strong volume.
+- timestamp: 2026-11-29 07:55 UTC · source: strategies_lab.yaml card donchian_breakout-VEXIT-S4-FRETEST-S3@1.0 · evidence: BACKTEST_EVIDENCE: not tested when recorded · confidence: untested idea · strategy: donchian_breakout-VEXIT-S4-FRETEST-S3 v1.0 · asset: research coins · timeframe: 4h, 1h, 30m · regime: STRONG_BULL, WEAK_BULL, STRONG_BEAR, WEAK_BEAR, EXPANSION, COMPRESSION · review: 2027-02-27
+  - title / source: engine rule-significance test: donchian_breakout-VEXIT-S4-FRETEST@1.0 without one entry rule
+  - URL: https://www.nber.org/papers/w25882
+  - claim: The rule 'volume > vol_sma(20) * 1.5 / volume > vol_sma(20) * 1.5' adds nothing to donchian_breakout-VEXIT-S4-FRETEST@1.0: the simpler card without it should do at least as well on new data (fewer rules = less room for overfitting).
+  - derived hypothesis (tested): donchian_breakout-VEXIT-S4-FRETEST-S3@1.0 makes money after fees in regimes STRONG_BULL, WEAK_BULL, STRONG_BEAR, WEAK_BEAR, EXPANSION, COMPRESSION on 4h, 1h, 30m
+  - limitations: Many false breakouts in chop; wide stops; most of the profit comes from a few big trends.
+  - test results: `memory/strategy_registry.csv` / report section 3

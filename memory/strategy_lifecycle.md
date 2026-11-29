@@ -561,3 +561,8 @@ BACKTESTING = tested, not good enough yet · VALIDATION = passed the backtest ga
 
 ## 2026-11-26 08:50 UTC
 - **P07-SQUEEZE-RETEST-V2@1.0 1h**: BACKTESTING → **FAILED** (avg +0.01R/trade (needs +0.10R); profit factor 1.01; recovery factor 0.15 (net +9.1R / max drawdown 62.6R) - needs 3; Monte Carlo 95% worst drawdown per 100 trades 29.0R - limit 17R; not profitable in BOTH train and unseen test)
+
+## 2026-11-29 07:55 UTC
+- **donchian_breakout-VEXIT-S4-FRETEST-S3@1.0 1h**: FORMALIZED → **BACKTESTING** (avg +0.08R/trade (needs +0.10R); profit factor 1.16; Monte Carlo 95% worst drawdown per 100 trades 22.0R - limit 17R)
+- **donchian_breakout-VEXIT-S4-FRETEST-S3@1.0 30m**: FORMALIZED → **BACKTESTING** (avg +0.07R/trade (needs +0.10R); profit factor 1.13; Monte Carlo 95% worst drawdown per 100 trades 22.8R - limit 17R)
+- **donchian_breakout-VEXIT-S4-FRETEST-S3@1.0 4h**: FORMALIZED → **PAPER_TRADING** (passed every Phase 8 test - paper signals start (logged, PAPER emails))

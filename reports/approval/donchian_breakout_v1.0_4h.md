@@ -1,12 +1,12 @@
 # Approval pack: donchian_breakout v1.0 4h
 
-Written by the engine on 2026-11-28 08:22 UTC (AGENT_PROMPT.md section 21). Numbers only - the decision is yours.
+Written by the engine on 2026-11-29 07:55 UTC (AGENT_PROMPT.md section 21). Numbers only - the decision is yours.
 
 **Question: Approve donchian_breakout v1.0 4h for live emails? (yes/no)**
 
 To say yes, add this under `approvals:` in `config.yaml` (on GitHub: open the file, pencil icon, commit):
 ```
-  - {strategy: donchian_breakout, version: "1.0", tf: 4h, date: 2026-11-28}
+  - {strategy: donchian_breakout, version: "1.0", tf: 4h, date: 2026-11-29}
 ```
 The next daily research run moves it to APPROVED. To undo, delete the line. Saying nothing = no.
 **Check the trades before you say yes:**
@@ -16,7 +16,7 @@ The next daily research run moves it to APPROVED. To undo, delete the line. Sayi
 ## 0. Bull vs bear (the engine's numbers only - Phase 18)
 - Bull case: unseen part of the backtest (last 30%): +0.158R per trade over 283 trades; whole history: +0.162R per trade over 857 trades, profit factor 1.38; walk-forward: 5 of 5 time windows profitable, together +0.162R; costs +50%: +0.129R per trade; every parameter -20% / +20% stays profitable (12 variants); an edge on 6 coin(s): BNB, BTC, ETH, SOL, XRP, ZEC; paper trading: +0.29R per signal over 25 closed signals
 - Bear case: worst drawdown in the backtest: 16.3R · wins 56% of trades; by bad luck alone (Monte Carlo): 95% worst drawdown 21.0R, expected worst losing streak 11 in a row; systematic loss tags: false_breakout, trend_reversal, regime_mismatch, stop_too_tight (377 losing trades)
-- Risk manager: no veto (no high-impact event within 60 min; heat 0 of 3 open live positions; data GOOD, report 0.2 h old; day +0.0R / week +0.0R, no halt; 1 of 5 signal coins are in one of its regimes on 4H now (ZEC))
+- Risk manager: no veto (no high-impact event within 60 min; heat 0 of 3 open live positions; data GOOD, report 0.7 h old; day +0.0R / week +0.0R, no halt; 2 of 5 signal coins are in one of its regimes on 4H now (SOL, XRP))
 - A veto means "not now": wait until the risk manager has no veto before you say yes. No veto is never a reason to say yes - the decision stays yours.
 
 ## 1. Definition and lineage
@@ -35,7 +35,7 @@ The next daily research run moves it to APPROVED. To undo, delete the line. Sayi
 - Layer B, unseen part (last 30%): 283 trades · avg +0.158R · win rate 55% · profit factor 1.35 · max drawdown 14.3R
 - long / short: +0.165R (457) / +0.159R (400)
 - coins with an edge: BNB, BTC, ETH, SOL, XRP, ZEC
-- Layer A (last 15 days): 11 trades, avg +0.301R
+- Layer A (last 15 days): 9 trades, avg +0.162R
 
 ## 3. Walk-forward (Layer C)
 - 5 of 5 windows profitable, all judged windows together +0.162R over 779 trades - passed
