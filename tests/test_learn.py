@@ -118,8 +118,8 @@ class ParentField(unittest.TestCase):
 
 def I_cells():
     """A strong BACKTESTING cell of a library card (the engine's variant search input)."""
-    lib = {f"{c['id']}@{c['version']}": c for c in test_lab.LIB}
     key = "donchian_breakout@1.0"
+    lib = {key: test_lab.lib("donchian_breakout")}
     ev = dict(all=dict(n=120, avg_r=0.08), validate=dict(n=40, avg_r=0.06))
     cell = dict(strategy="donchian_breakout", version="1.0", tf="1h", status="BACKTESTING", evidence=ev,
                 attribution=dict(by_regime={}))

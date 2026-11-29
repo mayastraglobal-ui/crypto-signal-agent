@@ -39,6 +39,7 @@ CFG = yaml.safe_load(read(os.path.join(ROOT, "config.yaml")))
 CARDS, _, _ = SP.load(yaml.safe_load(read(os.path.join(ROOT, "strategies.yaml"))), RG.LABELS, scanner.TF_ORDER)
 LEGACY = ["trend_pullback", "donchian_breakout", "rsi2_dip_buy", "bb_squeeze_breakout", "macd_trend_cross",
           "supertrend_flip", "liquidity_sweep_reversal", "ema_9_21_cross"]
+RULES_CARDS = [*LEGACY, "donchian_breakout-VEXIT"]
 
 
 def card(sid):
@@ -139,7 +140,7 @@ class Translate(unittest.TestCase):
     def test_mode_per_card(self):
         for s in CARDS:
             ok, bad = P.check_card(s)
-            self.assertEqual(ok, s["id"] in LEGACY, (s["id"], bad))
+            self.assertEqual(ok, s["id"] in RULES_CARDS, (s["id"], bad))
             if not ok:
                 self.assertTrue(bad)
         ok, bad = P.check_card(card("S8-PDH-PDL-SWEEP-noSMC"))      # rules translate, the level targets do not
@@ -231,7 +232,7 @@ class Script(unittest.TestCase):
                 self.assertIn("//@version=6", text)
                 self.assertIn("Not financial advice", text)
                 self.assertIn(SP.fingerprint(s), text)
-                self.assertEqual(info["mode"], "RULES" if s["id"] in LEGACY else "REPLAY")
+                self.assertEqual(info["mode"], "RULES" if s["id"] in RULES_CARDS else "REPLAY")
                 for fn in re.findall(r"\b(f_\w+)\(", text):              # every custom function is defined
                     self.assertRegex(text, rf"(?m)^{fn}\(", (s["id"], fn))
                 self.assertEqual(text.count("strategy.entry("), 1)

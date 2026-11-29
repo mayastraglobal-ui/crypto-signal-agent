@@ -297,7 +297,9 @@ def rcell(sid, tf, status="BACKTESTING", n=60, val=0.2, allr=0.1, by_regime=None
 
 class VariantSearch(unittest.TestCase):
     def setUp(self):
-        ok, _, _, _ = SS.load_library(test_lab.LIB, [], rg.LABELS, tfm.TRADE_ORDER)
+        parents = [test_lab.lib(sid) for sid in ("donchian_breakout", "rsi2_dip_buy", "trend_pullback",
+                                                 "S5-SWEEP-MSS-FVG", "S5-SWEEP-MSS-FVG-noSMC")]
+        ok, _, _, _ = SS.load_library(parents, [], rg.LABELS, tfm.TRADE_ORDER)
         self.cards = {SS.key(x): x for x in ok}
 
     def run_vs(self, cells, n=3, cards=None):
