@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-11-30 20:11",
+ "generated_utc": "2026-11-30 21:08",
  "book": {
-  "utc": "2026-11-30 20:11",
-  "beijing": "2026-12-01 04:11",
+  "utc": "2026-11-30 21:08",
+  "beijing": "2026-12-01 05:08",
   "active": [],
   "awaiting": [],
   "paper": [
@@ -38,7 +38,7 @@
   "empty": false
  },
  "text": [
-  "POSITION BOOK \u2014 2026-11-30 20:11 UTC / 2026-12-01 04:11 Beijing",
+  "POSITION BOOK \u2014 2026-11-30 21:08 UTC / 2026-12-01 05:08 Beijing",
   "Active:    none",
   "Awaiting:  none",
   "Paper:     BTC \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-S4 v1.0 \u00b7 entry 58,104.01 \u00b7 stop 60,191.12 \u00b7 open -0.00R \u00b7 HOLD (PAPER_TRADING)",
@@ -1031,32 +1031,5 @@
    "missing": "close < 0"
   }
  ],
- "events_this_run": [
-  {
-   "time_utc": "2026-11-30 20:11",
-   "id": "BTC-4h-donchian_breakout-VEXIT-S4-2026-11-30 19:59",
-   "coin": "BTC",
-   "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT-S4",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "from_state": "",
-   "to_state": "ENTRY_TRIGGERED",
-   "price": 58104.01,
-   "note": "4h signal candle closed"
-  },
-  {
-   "time_utc": "2026-11-30 20:11",
-   "id": "BTC-4h-donchian_breakout-VEXIT-S4-2026-11-30 19:59",
-   "coin": "BTC",
-   "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT-S4",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "from_state": "ENTRY_TRIGGERED",
-   "to_state": "POSITION_ACTIVE",
-   "price": 58104.01,
-   "note": ""
-  }
- ]
+ "events_this_run": []
 }
