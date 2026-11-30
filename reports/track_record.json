@@ -1,5 +1,5 @@
 {
- "utc": "2026-11-30 08:16",
+ "utc": "2026-11-30 09:40",
  "settings": {
   "enabled": true,
   "streak_p": 0.05,
@@ -435,13 +435,13 @@
     "sd": 0.396
    },
    "backtest": {
-    "n": 729,
-    "avg_r": 0.014,
-    "win_rate": 33.5
+    "n": 730,
+    "avg_r": 0.013,
+    "win_rate": 33.4
    },
    "verdict": "watch",
    "why": [
-    "3 losses in a row - in its backtest (34% won) a run that long shows up in 29% of 3-trade periods"
+    "3 losses in a row - in its backtest (33% won) a run that long shows up in 30% of 3-trade periods"
    ],
    "last_utc": "2026-11-21 06:59",
    "sent": false
@@ -595,8 +595,8 @@
     "sd": 1.712
    },
    "backtest": {
-    "n": 650,
-    "avg_r": 0.039,
+    "n": 651,
+    "avg_r": 0.037,
     "win_rate": 36.6
    },
    "verdict": "ok",
@@ -1999,8 +1999,8 @@
     "sd": null
    },
    "backtest": {
-    "n": 702,
-    "avg_r": 0.022,
+    "n": 703,
+    "avg_r": 0.02,
     "win_rate": 34.9
    },
    "verdict": "ok",
@@ -2025,9 +2025,9 @@
     "sd": null
    },
    "backtest": {
-    "n": 49,
-    "avg_r": 0.059,
-    "win_rate": 32.7
+    "n": 50,
+    "avg_r": 0.045,
+    "win_rate": 32.0
    },
    "verdict": "ok",
    "why": [],
