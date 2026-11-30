@@ -43616,3 +43616,7 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-11-30 08:30,ZEC,15m,WEAK_BREAK,bear,753.99,,,0.039,London,1h,TRANSITION,no displacement,smc-1.0,Binance
 2026-11-30 08:45,ZEC,15m,SWEEP,bull,751.11,,,0.187,London,1h,TRANSITION,sell-side liquidity swept (swing low),smc-1.0,Binance
 2026-11-30 09:15,ZEC,15m,FVG_RETRACE,bull,,745.1,749.01,,London,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-11-30 10:00,BTC,30m,FVG,bear,,59387.56,59485.71,0.311,London,1h,RANGE,,smc-1.0,Binance
+2026-11-30 10:00,ETH,15m,OB_INVALID,bull,,1649.99,1655.75,,London,1h,RANGE,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-11-30 10:00,XRP,30m,FVG,bear,,0.9375,0.94,0.431,London,1h,RANGE,,smc-1.0,Binance
+2026-11-30 10:00,ZEC,1h,FVG_RETRACE,bull,,733.75,749.01,,London,4h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
