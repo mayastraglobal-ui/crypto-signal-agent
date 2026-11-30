@@ -1,5 +1,5 @@
 // TradeSentry donchian_breakout-VEXIT v1.0 4h - RULES mode
-// Exported by the engine on 2026-11-29 07:55 UTC (engine/pine.py). Do not edit - export again instead.
+// Exported by the engine on 2026-11-30 08:56 UTC (engine/pine.py). Do not edit - export again instead.
 // Card fingerprint: e6be66a6c86af65c · open it on a 4h chart (BINANCE:<COIN>USDT).
 // A CROSS-CHECK for your eyes (AGENT_PROMPT.md section 2): TradingView never sends signals; the engine's
 // numbers stay the reference. Research signal. Not financial advice.
@@ -10,7 +10,7 @@
 // Known small differences: entries fill at the next open without slippage (costs are charged as one
 // commission of 0.10% per side = long taker fee + slippage); when a stop and a target are both
 // touched in one candle the engine assumes the stop, TradingView's broker emulator may not; averages
-// can differ in the first candles of the chart. Engine signals embedded: 832 (research history (approval pack)).
+// can differ in the first candles of the chart. Engine signals embedded: 832 (research history of BNB, BTC, ETH, SOL, SUI, XRP, ZEC).
 //@version=6
 strategy("TradeSentry donchian_breakout-VEXIT v1.0 4h", overlay = true, initial_capital = 10000, pyramiding = 0, commission_type = strategy.commission.percent, commission_value = 0.1000, slippage = 0, default_qty_type = strategy.fixed, default_qty_value = 1, max_labels_count = 500, process_orders_on_close = false)
 

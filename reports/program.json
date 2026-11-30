@@ -1,10 +1,10 @@
 {
- "updated_utc": "2026-11-29 07:55",
+ "updated_utc": "2026-11-30 08:56",
  "tested_tonight": [
   1,
+  2,
   3,
-  5,
-  11,
+  6,
   12,
   13
  ],
@@ -13,14 +13,14 @@
   "3": "P03-FIB-PULLBACK-V5@1.0 1h is PAPER_TRADING - checked every night",
   "12": "P12-LEADER-V2@1.0 4h is VALIDATION - checked every night",
   "13": "P13-TURTLE-C@1.0 4h is PAPER_TRADING - checked every night",
-  "11": "tested longest ago (2026-11-24 10:14 UTC)",
-  "5": "tested longest ago (2026-11-25 09:03 UTC)"
+  "6": "tested longest ago (2026-11-25 09:03 UTC)",
+  "2": "tested longest ago (2026-11-26 08:50 UTC)"
  },
  "next_night": [
   1,
-  2,
   3,
-  6,
+  7,
+  8,
   12,
   13
  ],
@@ -47,7 +47,7 @@
    "id": "P01-BREAKOUT-V1",
    "tf": "4h",
    "status": "BACKTESTING",
-   "tested_utc": "2026-11-29 07:55",
+   "tested_utc": "2026-11-30 08:56",
    "trades": 1153,
    "win_rate": 39.5,
    "avg_r": 0.19,
@@ -149,7 +149,7 @@
    "id": "P01-BREAKOUT-V2",
    "tf": "1h",
    "status": "FAILED",
-   "tested_utc": "2026-11-29 07:55",
+   "tested_utc": "2026-11-30 08:56",
    "trades": 2018,
    "win_rate": 32.6,
    "avg_r": -0.009,
@@ -253,14 +253,14 @@
    "id": "P01-BREAKOUT-V2",
    "tf": "30m",
    "status": "PAPER_TRADING",
-   "tested_utc": "2026-11-29 07:55",
+   "tested_utc": "2026-11-30 08:56",
    "trades": 1305,
    "win_rate": 35.6,
    "avg_r": 0.007,
    "gross_avg_r": 0.071,
    "pf": 1.01,
-   "test_avg_r": 0.099,
-   "test_trades": 573,
+   "test_avg_r": 0.101,
+   "test_trades": 572,
    "long_avg_r": 0.003,
    "short_avg_r": 0.012,
    "fees_avg_r": 0.063,
@@ -322,8 +322,8 @@
      "gross_avg_r": 0.039,
      "total_r": -3.7,
      "positive": false,
-     "test_n": 81,
-     "test_avg_r": -0.036
+     "test_n": 80,
+     "test_avg_r": -0.023
     },
     "ZEC": {
      "n": 237,
@@ -358,14 +358,14 @@
    "id": "P01-BREAKOUT-V2",
    "tf": "15m",
    "status": "FAILED",
-   "tested_utc": "2026-11-29 07:55",
+   "tested_utc": "2026-11-30 08:56",
    "trades": 2041,
    "win_rate": 33.7,
    "avg_r": -0.051,
    "gross_avg_r": 0.036,
    "pf": 0.92,
-   "test_avg_r": -0.001,
-   "test_trades": 889,
+   "test_avg_r": 0.001,
+   "test_trades": 887,
    "long_avg_r": -0.056,
    "short_avg_r": -0.047,
    "fees_avg_r": 0.088,
@@ -427,8 +427,8 @@
      "gross_avg_r": 0.076,
      "total_r": -2.7,
      "positive": false,
-     "test_n": 117,
-     "test_avg_r": 0.008
+     "test_n": 115,
+     "test_avg_r": 0.027
     },
     "ZEC": {
      "n": 372,
@@ -461,7 +461,7 @@
    "id": "P01-BREAKOUT-V3",
    "tf": "4h",
    "status": "VALIDATION",
-   "tested_utc": "2026-11-29 07:55",
+   "tested_utc": "2026-11-30 08:56",
    "trades": 362,
    "win_rate": 40.9,
    "avg_r": 0.224,
@@ -553,7 +553,7 @@
     "XRP"
    ],
    "why_not": [
-    "multiple-testing bar: t-statistic 2.88 of the average trade, needs 3.77 after 608 trials"
+    "multiple-testing bar: t-statistic 2.88 of the average trade, needs 3.77 after 624 trials"
    ]
   },
   "P01-BREAKOUT-V4@1.0|4h": {
@@ -563,7 +563,7 @@
    "id": "P01-BREAKOUT-V4",
    "tf": "4h",
    "status": "BACKTESTING",
-   "tested_utc": "2026-11-29 07:55",
+   "tested_utc": "2026-11-30 08:56",
    "trades": 978,
    "win_rate": 39.6,
    "avg_r": 0.188,
@@ -665,17 +665,17 @@
    "id": "P01-BREAKOUT-V5",
    "tf": "1h",
    "status": "FAILED",
-   "tested_utc": "2026-11-29 07:55",
-   "trades": 4102,
+   "tested_utc": "2026-11-30 08:56",
+   "trades": 4104,
    "win_rate": 32.9,
-   "avg_r": -0.02,
+   "avg_r": -0.021,
    "gross_avg_r": 0.03,
    "pf": 0.97,
-   "test_avg_r": 0.007,
-   "test_trades": 1317,
+   "test_avg_r": 0.003,
+   "test_trades": 1318,
    "long_avg_r": -0.002,
-   "short_avg_r": -0.038,
-   "fees_avg_r": 0.05,
+   "short_avg_r": -0.039,
+   "fees_avg_r": 0.051,
    "coins": {
     "BNB": {
      "n": 673,
@@ -688,24 +688,24 @@
      "test_avg_r": -0.012
     },
     "BTC": {
-     "n": 702,
+     "n": 703,
      "win_rate": 34.9,
-     "avg_r": 0.022,
-     "gross_avg_r": 0.093,
-     "total_r": 15.3,
+     "avg_r": 0.02,
+     "gross_avg_r": 0.091,
+     "total_r": 14.1,
      "positive": true,
-     "test_n": 237,
-     "test_avg_r": -0.023
+     "test_n": 238,
+     "test_avg_r": -0.027
     },
     "ETH": {
-     "n": 729,
-     "win_rate": 33.5,
-     "avg_r": 0.014,
-     "gross_avg_r": 0.066,
-     "total_r": 10.5,
+     "n": 730,
+     "win_rate": 33.4,
+     "avg_r": 0.013,
+     "gross_avg_r": 0.064,
+     "total_r": 9.4,
      "positive": true,
-     "test_n": 224,
-     "test_avg_r": 0.004
+     "test_n": 225,
+     "test_avg_r": -0.001
     },
     "SOL": {
      "n": 536,
@@ -724,8 +724,8 @@
      "gross_avg_r": 0.112,
      "total_r": 20.2,
      "positive": true,
-     "test_n": 84,
-     "test_avg_r": 0.078
+     "test_n": 83,
+     "test_avg_r": 0.049
     },
     "XRP": {
      "n": 645,
@@ -756,9 +756,9 @@
    "why_not": [
     "avg -0.02R/trade (needs +0.10R)",
     "profit factor 0.97",
-    "recovery factor -0.39 (net -82.1R / max drawdown 212.0R) - needs 3",
-    "Monte Carlo 95% worst drawdown per 100 trades 30.2R - limit 17R",
-    "longest drawdown 2401 days = 71% of the tested period (limit 55%)",
+    "recovery factor -0.40 (net -84.3R / max drawdown 212.0R) - needs 3",
+    "Monte Carlo 95% worst drawdown per 100 trades 30.5R - limit 17R",
+    "longest drawdown 2405 days = 71% of the tested period (limit 55%)",
     "not profitable in BOTH train and unseen test"
    ]
   },
@@ -769,47 +769,47 @@
    "id": "P01-BREAKOUT-V5",
    "tf": "30m",
    "status": "FAILED",
-   "tested_utc": "2026-11-29 07:55",
-   "trades": 2868,
+   "tested_utc": "2026-11-30 08:56",
+   "trades": 2869,
    "win_rate": 33.0,
-   "avg_r": -0.072,
-   "gross_avg_r": 0.0,
+   "avg_r": -0.073,
+   "gross_avg_r": -0.0,
    "pf": 0.89,
-   "test_avg_r": -0.048,
-   "test_trades": 1215,
+   "test_avg_r": -0.05,
+   "test_trades": 1214,
    "long_avg_r": -0.077,
-   "short_avg_r": -0.067,
+   "short_avg_r": -0.068,
    "fees_avg_r": 0.072,
    "coins": {
     "BNB": {
-     "n": 476,
+     "n": 475,
      "win_rate": 30.9,
-     "avg_r": -0.155,
-     "gross_avg_r": -0.064,
-     "total_r": -73.9,
+     "avg_r": -0.153,
+     "gross_avg_r": -0.062,
+     "total_r": -72.8,
      "positive": false,
      "test_n": 175,
      "test_avg_r": -0.059
     },
     "BTC": {
-     "n": 371,
-     "win_rate": 34.5,
-     "avg_r": -0.095,
-     "gross_avg_r": 0.018,
-     "total_r": -35.2,
+     "n": 372,
+     "win_rate": 34.4,
+     "avg_r": -0.098,
+     "gross_avg_r": 0.015,
+     "total_r": -36.4,
      "positive": false,
      "test_n": 181,
-     "test_avg_r": -0.086
+     "test_avg_r": -0.089
     },
     "ETH": {
-     "n": 380,
-     "win_rate": 34.2,
-     "avg_r": -0.056,
-     "gross_avg_r": 0.022,
-     "total_r": -21.1,
+     "n": 381,
+     "win_rate": 34.1,
+     "avg_r": -0.059,
+     "gross_avg_r": 0.019,
+     "total_r": -22.3,
      "positive": false,
-     "test_n": 186,
-     "test_avg_r": 0.005
+     "test_n": 187,
+     "test_avg_r": -0.002
     },
     "SOL": {
      "n": 399,
@@ -828,8 +828,8 @@
      "gross_avg_r": 0.067,
      "total_r": 6.6,
      "positive": true,
-     "test_n": 118,
-     "test_avg_r": 0.022
+     "test_n": 117,
+     "test_avg_r": 0.002
     },
     "XRP": {
      "n": 386,
@@ -838,8 +838,8 @@
      "gross_avg_r": -0.02,
      "total_r": -35.0,
      "positive": false,
-     "test_n": 176,
-     "test_avg_r": -0.152
+     "test_n": 175,
+     "test_avg_r": -0.146
     },
     "ZEC": {
      "n": 502,
@@ -858,9 +858,9 @@
    "why_not": [
     "avg -0.07R/trade (needs +0.10R)",
     "profit factor 0.89",
-    "recovery factor -0.85 (net -206.8R / max drawdown 244.3R) - needs 3",
-    "Monte Carlo 95% worst drawdown per 100 trades 33.9R - limit 17R",
-    "longest drawdown 1769 days = 97% of the tested period (limit 55%)",
+    "recovery factor -0.85 (net -208.1R / max drawdown 244.3R) - needs 3",
+    "Monte Carlo 95% worst drawdown per 100 trades 34.5R - limit 17R",
+    "longest drawdown 1772 days = 98% of the tested period (limit 55%)",
     "not profitable in BOTH train and unseen test"
    ]
   },
@@ -871,16 +871,16 @@
    "id": "P01-BREAKOUT-V5",
    "tf": "15m",
    "status": "FAILED",
-   "tested_utc": "2026-11-29 07:55",
-   "trades": 4447,
+   "tested_utc": "2026-11-30 08:56",
+   "trades": 4448,
    "win_rate": 31.8,
-   "avg_r": -0.124,
+   "avg_r": -0.123,
    "gross_avg_r": -0.025,
    "pf": 0.82,
    "test_avg_r": -0.128,
-   "test_trades": 1888,
+   "test_trades": 1884,
    "long_avg_r": -0.144,
-   "short_avg_r": -0.106,
+   "short_avg_r": -0.105,
    "fees_avg_r": 0.099,
    "coins": {
     "BNB": {
@@ -894,24 +894,24 @@
      "test_avg_r": -0.225
     },
     "BTC": {
-     "n": 553,
-     "win_rate": 34.9,
-     "avg_r": -0.11,
-     "gross_avg_r": 0.042,
-     "total_r": -60.9,
+     "n": 554,
+     "win_rate": 34.8,
+     "avg_r": -0.112,
+     "gross_avg_r": 0.04,
+     "total_r": -62.2,
      "positive": false,
      "test_n": 260,
      "test_avg_r": -0.092
     },
     "ETH": {
-     "n": 602,
-     "win_rate": 29.2,
-     "avg_r": -0.192,
-     "gross_avg_r": -0.084,
-     "total_r": -115.4,
+     "n": 603,
+     "win_rate": 29.4,
+     "avg_r": -0.19,
+     "gross_avg_r": -0.083,
+     "total_r": -114.6,
      "positive": false,
-     "test_n": 303,
-     "test_avg_r": -0.146
+     "test_n": 304,
+     "test_avg_r": -0.143
     },
     "SOL": {
      "n": 623,
@@ -920,8 +920,8 @@
      "gross_avg_r": -0.007,
      "total_r": -55.9,
      "positive": false,
-     "test_n": 292,
-     "test_avg_r": -0.046
+     "test_n": 291,
+     "test_avg_r": -0.05
     },
     "SUI": {
      "n": 583,
@@ -930,8 +930,8 @@
      "gross_avg_r": 0.02,
      "total_r": -27.3,
      "positive": false,
-     "test_n": 201,
-     "test_avg_r": -0.128
+     "test_n": 199,
+     "test_avg_r": -0.143
     },
     "XRP": {
      "n": 591,
@@ -940,15 +940,15 @@
      "gross_avg_r": -0.061,
      "total_r": -95.1,
      "positive": false,
-     "test_n": 284,
-     "test_avg_r": -0.202
+     "test_n": 282,
+     "test_avg_r": -0.196
     },
     "ZEC": {
-     "n": 765,
+     "n": 764,
      "win_rate": 31.8,
-     "avg_r": -0.057,
-     "gross_avg_r": 0.006,
-     "total_r": -43.8,
+     "avg_r": -0.056,
+     "gross_avg_r": 0.008,
+     "total_r": -42.7,
      "positive": false,
      "test_n": 265,
      "test_avg_r": -0.047
@@ -958,9 +958,9 @@
    "why_not": [
     "avg -0.12R/trade (needs +0.10R)",
     "profit factor 0.82",
-    "recovery factor -0.94 (net -549.2R / max drawdown 583.3R) - needs 3",
-    "Monte Carlo 95% worst drawdown per 100 trades 37.8R - limit 17R",
-    "longest drawdown 1771 days = 97% of the tested period (limit 55%)",
+    "recovery factor -0.94 (net -548.6R / max drawdown 583.3R) - needs 3",
+    "Monte Carlo 95% worst drawdown per 100 trades 37.7R - limit 17R",
+    "longest drawdown 1772 days = 97% of the tested period (limit 55%)",
     "not profitable in BOTH train and unseen test"
    ]
   },
@@ -971,16 +971,16 @@
    "id": "P02-EMA-PULLBACK-V1",
    "tf": "4h",
    "status": "FAILED",
-   "tested_utc": "2026-11-26 08:50",
-   "trades": 324,
-   "win_rate": 31.2,
-   "avg_r": -0.037,
-   "gross_avg_r": 0.008,
+   "tested_utc": "2026-11-30 08:56",
+   "trades": 325,
+   "win_rate": 31.1,
+   "avg_r": -0.039,
+   "gross_avg_r": 0.007,
    "pf": 0.94,
-   "test_avg_r": -0.141,
-   "test_trades": 105,
+   "test_avg_r": -0.146,
+   "test_trades": 106,
    "long_avg_r": -0.066,
-   "short_avg_r": -0.007,
+   "short_avg_r": -0.011,
    "fees_avg_r": 0.046,
    "coins": {
     "BNB": {
@@ -1044,14 +1044,14 @@
      "test_avg_r": -0.221
     },
     "ZEC": {
-     "n": 49,
-     "win_rate": 32.7,
-     "avg_r": 0.059,
-     "gross_avg_r": 0.091,
-     "total_r": 2.9,
+     "n": 50,
+     "win_rate": 32.0,
+     "avg_r": 0.045,
+     "gross_avg_r": 0.077,
+     "total_r": 2.2,
      "positive": true,
-     "test_n": 14,
-     "test_avg_r": 0.029
+     "test_n": 15,
+     "test_avg_r": -0.015
     }
    },
    "positive_coins": [
@@ -1060,8 +1060,8 @@
    "why_not": [
     "avg -0.04R/trade (needs +0.10R)",
     "profit factor 0.94",
-    "recovery factor -0.41 (net -12.1R / max drawdown 29.7R) - needs 3",
-    "Monte Carlo 95% worst drawdown per 100 trades 30.9R - limit 17R",
+    "recovery factor -0.43 (net -12.7R / max drawdown 29.7R) - needs 3",
+    "Monte Carlo 95% worst drawdown per 100 trades 31.5R - limit 17R",
     "not profitable in BOTH train and unseen test"
    ]
   },
@@ -1072,14 +1072,14 @@
    "id": "P02-EMA-PULLBACK-V2",
    "tf": "1h",
    "status": "FAILED",
-   "tested_utc": "2026-11-26 08:50",
+   "tested_utc": "2026-11-30 08:56",
    "trades": 2514,
    "win_rate": 31.3,
    "avg_r": -0.09,
    "gross_avg_r": -0.024,
    "pf": 0.86,
-   "test_avg_r": -0.057,
-   "test_trades": 754,
+   "test_avg_r": -0.061,
+   "test_trades": 748,
    "long_avg_r": -0.124,
    "short_avg_r": -0.05,
    "fees_avg_r": 0.066,
@@ -1091,8 +1091,8 @@
      "gross_avg_r": -0.061,
      "total_r": -56.0,
      "positive": false,
-     "test_n": 105,
-     "test_avg_r": -0.145
+     "test_n": 103,
+     "test_avg_r": -0.181
     },
     "BTC": {
      "n": 460,
@@ -1101,8 +1101,8 @@
      "gross_avg_r": -0.028,
      "total_r": -53.8,
      "positive": false,
-     "test_n": 130,
-     "test_avg_r": -0.084
+     "test_n": 129,
+     "test_avg_r": -0.077
     },
     "ETH": {
      "n": 422,
@@ -1111,8 +1111,8 @@
      "gross_avg_r": -0.045,
      "total_r": -47.3,
      "positive": false,
-     "test_n": 125,
-     "test_avg_r": -0.077
+     "test_n": 124,
+     "test_avg_r": -0.069
     },
     "SOL": {
      "n": 287,
@@ -1131,8 +1131,8 @@
      "gross_avg_r": -0.098,
      "total_r": -25.7,
      "positive": false,
-     "test_n": 67,
-     "test_avg_r": -0.058
+     "test_n": 66,
+     "test_avg_r": -0.043
     },
     "XRP": {
      "n": 389,
@@ -1151,8 +1151,8 @@
      "gross_avg_r": 0.0,
      "total_r": -17.0,
      "positive": false,
-     "test_n": 103,
-     "test_avg_r": 0.101
+     "test_n": 102,
+     "test_avg_r": 0.078
     }
    },
    "positive_coins": [],
@@ -1160,7 +1160,7 @@
     "avg -0.09R/trade (needs +0.10R)",
     "profit factor 0.86",
     "recovery factor -0.85 (net -226.0R / max drawdown 266.9R) - needs 3",
-    "Monte Carlo 95% worst drawdown per 100 trades 35.0R - limit 17R",
+    "Monte Carlo 95% worst drawdown per 100 trades 34.9R - limit 17R",
     "longest drawdown 2715 days = 81% of the tested period (limit 55%)",
     "not profitable in BOTH train and unseen test"
    ]
@@ -1172,16 +1172,16 @@
    "id": "P02-EMA-PULLBACK-V2",
    "tf": "30m",
    "status": "FAILED",
-   "tested_utc": "2026-11-26 08:50",
+   "tested_utc": "2026-11-30 08:56",
    "trades": 2642,
    "win_rate": 29.4,
    "avg_r": -0.144,
    "gross_avg_r": -0.05,
    "pf": 0.78,
-   "test_avg_r": -0.13,
-   "test_trades": 1089,
+   "test_avg_r": -0.133,
+   "test_trades": 1083,
    "long_avg_r": -0.156,
-   "short_avg_r": -0.129,
+   "short_avg_r": -0.13,
    "fees_avg_r": 0.094,
    "coins": {
     "BNB": {
@@ -1191,8 +1191,8 @@
      "gross_avg_r": -0.049,
      "total_r": -72.4,
      "positive": false,
-     "test_n": 154,
-     "test_avg_r": -0.044
+     "test_n": 153,
+     "test_avg_r": -0.042
     },
     "BTC": {
      "n": 318,
@@ -1201,8 +1201,8 @@
      "gross_avg_r": -0.008,
      "total_r": -49.4,
      "positive": false,
-     "test_n": 141,
-     "test_avg_r": -0.125
+     "test_n": 140,
+     "test_avg_r": -0.12
     },
     "ETH": {
      "n": 351,
@@ -1211,8 +1211,8 @@
      "gross_avg_r": -0.011,
      "total_r": -40.5,
      "positive": false,
-     "test_n": 177,
-     "test_avg_r": -0.024
+     "test_n": 174,
+     "test_avg_r": -0.018
     },
     "SOL": {
      "n": 353,
@@ -1241,27 +1241,27 @@
      "gross_avg_r": 0.01,
      "total_r": -26.2,
      "positive": false,
-     "test_n": 152,
-     "test_avg_r": -0.273
+     "test_n": 149,
+     "test_avg_r": -0.293
     },
     "ZEC": {
      "n": 536,
      "win_rate": 28.4,
-     "avg_r": -0.158,
-     "gross_avg_r": -0.095,
-     "total_r": -84.9,
+     "avg_r": -0.159,
+     "gross_avg_r": -0.096,
+     "total_r": -85.3,
      "positive": false,
-     "test_n": 166,
-     "test_avg_r": -0.199
+     "test_n": 168,
+     "test_avg_r": -0.208
     }
    },
    "positive_coins": [],
    "why_not": [
     "avg -0.14R/trade (needs +0.10R)",
     "profit factor 0.78",
-    "recovery factor -0.95 (net -379.3R / max drawdown 398.3R) - needs 3",
-    "Monte Carlo 95% worst drawdown per 100 trades 39.3R - limit 17R",
-    "longest drawdown 1816 days = 100% of the tested period (limit 55%)",
+    "recovery factor -0.96 (net -379.6R / max drawdown 396.7R) - needs 3",
+    "Monte Carlo 95% worst drawdown per 100 trades 39.0R - limit 17R",
+    "longest drawdown 1817 days = 100% of the tested period (limit 55%)",
     "not profitable in BOTH train and unseen test"
    ]
   },
@@ -1272,16 +1272,16 @@
    "id": "P02-EMA-PULLBACK-V2",
    "tf": "15m",
    "status": "FAILED",
-   "tested_utc": "2026-11-26 08:50",
-   "trades": 4945,
+   "tested_utc": "2026-11-30 08:56",
+   "trades": 4947,
    "win_rate": 27.8,
    "avg_r": -0.209,
    "gross_avg_r": -0.077,
    "pf": 0.7,
-   "test_avg_r": -0.205,
-   "test_trades": 2035,
+   "test_avg_r": -0.206,
+   "test_trades": 2030,
    "long_avg_r": -0.23,
-   "short_avg_r": -0.186,
+   "short_avg_r": -0.187,
    "fees_avg_r": 0.132,
    "coins": {
     "BNB": {
@@ -1311,8 +1311,8 @@
      "gross_avg_r": -0.007,
      "total_r": -107.6,
      "positive": false,
-     "test_n": 350,
-     "test_avg_r": -0.119
+     "test_n": 349,
+     "test_avg_r": -0.117
     },
     "SOL": {
      "n": 620,
@@ -1321,8 +1321,8 @@
      "gross_avg_r": -0.059,
      "total_r": -104.1,
      "positive": false,
-     "test_n": 300,
-     "test_avg_r": -0.244
+     "test_n": 299,
+     "test_avg_r": -0.243
     },
     "SUI": {
      "n": 625,
@@ -1341,27 +1341,27 @@
      "gross_avg_r": 0.022,
      "total_r": -57.0,
      "positive": false,
-     "test_n": 261,
-     "test_avg_r": -0.187
+     "test_n": 256,
+     "test_avg_r": -0.195
     },
     "ZEC": {
-     "n": 1061,
+     "n": 1063,
      "win_rate": 25.5,
-     "avg_r": -0.224,
-     "gross_avg_r": -0.135,
-     "total_r": -237.8,
+     "avg_r": -0.225,
+     "gross_avg_r": -0.136,
+     "total_r": -239.1,
      "positive": false,
-     "test_n": 353,
-     "test_avg_r": -0.222
+     "test_n": 355,
+     "test_avg_r": -0.224
     }
    },
    "positive_coins": [],
    "why_not": [
     "avg -0.21R/trade (needs +0.10R)",
     "profit factor 0.70",
-    "recovery factor -0.97 (net -1033.8R / max drawdown 1065.0R) - needs 3",
-    "Monte Carlo 95% worst drawdown per 100 trades 46.9R - limit 17R",
-    "longest drawdown 1816 days = 100% of the tested period (limit 55%)",
+    "recovery factor -0.97 (net -1035.2R / max drawdown 1065.0R) - needs 3",
+    "Monte Carlo 95% worst drawdown per 100 trades 46.2R - limit 17R",
+    "longest drawdown 1819 days = 100% of the tested period (limit 55%)",
     "not profitable in BOTH train and unseen test"
    ]
   },
@@ -1372,16 +1372,16 @@
    "id": "P02-EMA-PULLBACK-V3",
    "tf": "4h",
    "status": "FAILED",
-   "tested_utc": "2026-11-26 08:50",
-   "trades": 126,
-   "win_rate": 23.0,
-   "avg_r": -0.253,
-   "gross_avg_r": -0.208,
-   "pf": 0.63,
-   "test_avg_r": -0.307,
-   "test_trades": 47,
+   "tested_utc": "2026-11-30 08:56",
+   "trades": 127,
+   "win_rate": 22.8,
+   "avg_r": -0.257,
+   "gross_avg_r": -0.211,
+   "pf": 0.62,
+   "test_avg_r": -0.314,
+   "test_trades": 48,
    "long_avg_r": -0.278,
-   "short_avg_r": -0.213,
+   "short_avg_r": -0.222,
    "fees_avg_r": 0.045,
    "coins": {
     "BNB": {
@@ -1445,25 +1445,25 @@
      "test_avg_r": -0.66
     },
     "ZEC": {
-     "n": 18,
-     "win_rate": 16.7,
-     "avg_r": -0.287,
-     "gross_avg_r": -0.261,
-     "total_r": -5.2,
+     "n": 19,
+     "win_rate": 15.8,
+     "avg_r": -0.305,
+     "gross_avg_r": -0.28,
+     "total_r": -5.8,
      "positive": false,
-     "test_n": 7,
-     "test_avg_r": -0.417
+     "test_n": 8,
+     "test_avg_r": -0.444
     }
    },
    "positive_coins": [
     "BNB"
    ],
    "why_not": [
-    "avg -0.25R/trade (needs +0.10R)",
-    "profit factor 0.63",
-    "recovery factor -0.99 (net -31.9R / max drawdown 32.3R) - needs 3",
-    "Monte Carlo 95% worst drawdown per 100 trades 47.4R - limit 17R",
-    "longest drawdown 2887 days = 93% of the tested period (limit 55%)",
+    "avg -0.26R/trade (needs +0.10R)",
+    "profit factor 0.62",
+    "recovery factor -0.99 (net -32.6R / max drawdown 33.0R) - needs 3",
+    "Monte Carlo 95% worst drawdown per 100 trades 47.6R - limit 17R",
+    "longest drawdown 2915 days = 93% of the tested period (limit 55%)",
     "not profitable in BOTH train and unseen test"
    ]
   },
@@ -1474,7 +1474,7 @@
    "id": "P02-EMA-PULLBACK-V4",
    "tf": "4h",
    "status": "BACKTESTING",
-   "tested_utc": "2026-11-26 08:50",
+   "tested_utc": "2026-11-30 08:56",
    "trades": 322,
    "win_rate": 35.1,
    "avg_r": 0.081,
@@ -1576,47 +1576,47 @@
    "id": "P02-EMA-PULLBACK-V5",
    "tf": "1h",
    "status": "FAILED",
-   "tested_utc": "2026-11-26 08:50",
-   "trades": 5268,
+   "tested_utc": "2026-11-30 08:56",
+   "trades": 5271,
    "win_rate": 30.2,
-   "avg_r": -0.11,
-   "gross_avg_r": -0.038,
+   "avg_r": -0.109,
+   "gross_avg_r": -0.037,
    "pf": 0.83,
-   "test_avg_r": -0.09,
-   "test_trades": 1576,
+   "test_avg_r": -0.092,
+   "test_trades": 1571,
    "long_avg_r": -0.128,
-   "short_avg_r": -0.09,
+   "short_avg_r": -0.089,
    "fees_avg_r": 0.072,
    "coins": {
     "BNB": {
-     "n": 924,
-     "win_rate": 27.9,
-     "avg_r": -0.17,
-     "gross_avg_r": -0.087,
-     "total_r": -157.3,
+     "n": 925,
+     "win_rate": 28.0,
+     "avg_r": -0.169,
+     "gross_avg_r": -0.086,
+     "total_r": -156.4,
      "positive": false,
-     "test_n": 262,
-     "test_avg_r": -0.224
+     "test_n": 261,
+     "test_avg_r": -0.235
     },
     "BTC": {
-     "n": 916,
-     "win_rate": 31.9,
-     "avg_r": -0.117,
-     "gross_avg_r": -0.019,
-     "total_r": -107.1,
+     "n": 917,
+     "win_rate": 32.0,
+     "avg_r": -0.116,
+     "gross_avg_r": -0.018,
+     "total_r": -106.2,
      "positive": false,
      "test_n": 274,
-     "test_avg_r": -0.008
+     "test_avg_r": -0.001
     },
     "ETH": {
-     "n": 852,
-     "win_rate": 29.2,
-     "avg_r": -0.145,
-     "gross_avg_r": -0.072,
-     "total_r": -123.9,
+     "n": 853,
+     "win_rate": 29.3,
+     "avg_r": -0.144,
+     "gross_avg_r": -0.071,
+     "total_r": -123.0,
      "positive": false,
      "test_n": 258,
-     "test_avg_r": -0.151
+     "test_avg_r": -0.144
     },
     "SOL": {
      "n": 627,
@@ -1635,8 +1635,8 @@
      "gross_avg_r": -0.075,
      "total_r": -43.4,
      "positive": false,
-     "test_n": 111,
-     "test_avg_r": -0.127
+     "test_n": 109,
+     "test_avg_r": -0.142
     },
     "XRP": {
      "n": 840,
@@ -1645,8 +1645,8 @@
      "gross_avg_r": -0.001,
      "total_r": -59.6,
      "positive": false,
-     "test_n": 271,
-     "test_avg_r": -0.009
+     "test_n": 270,
+     "test_avg_r": -0.012
     },
     "ZEC": {
      "n": 764,
@@ -1655,17 +1655,17 @@
      "gross_avg_r": -0.045,
      "total_r": -73.3,
      "positive": false,
-     "test_n": 219,
-     "test_avg_r": -0.043
+     "test_n": 218,
+     "test_avg_r": -0.055
     }
    },
    "positive_coins": [],
    "why_not": [
     "avg -0.11R/trade (needs +0.10R)",
     "profit factor 0.83",
-    "recovery factor -0.93 (net -577.8R / max drawdown 621.9R) - needs 3",
-    "Monte Carlo 95% worst drawdown per 100 trades 34.7R - limit 17R",
-    "longest drawdown 3027 days = 90% of the tested period (limit 55%)",
+    "recovery factor -0.92 (net -575.2R / max drawdown 621.9R) - needs 3",
+    "Monte Carlo 95% worst drawdown per 100 trades 35.5R - limit 17R",
+    "longest drawdown 3030 days = 90% of the tested period (limit 55%)",
     "not profitable in BOTH train and unseen test"
    ]
   },
@@ -1676,47 +1676,47 @@
    "id": "P02-EMA-PULLBACK-V5",
    "tf": "30m",
    "status": "FAILED",
-   "tested_utc": "2026-11-26 08:50",
-   "trades": 5697,
+   "tested_utc": "2026-11-30 08:56",
+   "trades": 5702,
    "win_rate": 29.0,
-   "avg_r": -0.171,
+   "avg_r": -0.17,
    "gross_avg_r": -0.067,
    "pf": 0.75,
-   "test_avg_r": -0.159,
-   "test_trades": 2266,
+   "test_avg_r": -0.161,
+   "test_trades": 2255,
    "long_avg_r": -0.198,
-   "short_avg_r": -0.143,
+   "short_avg_r": -0.142,
    "fees_avg_r": 0.104,
    "coins": {
     "BNB": {
-     "n": 952,
+     "n": 953,
      "win_rate": 27.9,
-     "avg_r": -0.246,
-     "gross_avg_r": -0.112,
-     "total_r": -234.5,
+     "avg_r": -0.247,
+     "gross_avg_r": -0.113,
+     "total_r": -235.6,
      "positive": false,
-     "test_n": 342,
-     "test_avg_r": -0.227
+     "test_n": 341,
+     "test_avg_r": -0.226
     },
     "BTC": {
-     "n": 700,
+     "n": 702,
      "win_rate": 30.9,
-     "avg_r": -0.22,
-     "gross_avg_r": -0.061,
-     "total_r": -153.7,
+     "avg_r": -0.217,
+     "gross_avg_r": -0.058,
+     "total_r": -152.4,
      "positive": false,
-     "test_n": 313,
-     "test_avg_r": -0.174
+     "test_n": 314,
+     "test_avg_r": -0.167
     },
     "ETH": {
-     "n": 687,
-     "win_rate": 28.4,
-     "avg_r": -0.195,
-     "gross_avg_r": -0.079,
-     "total_r": -133.9,
+     "n": 688,
+     "win_rate": 28.3,
+     "avg_r": -0.196,
+     "gross_avg_r": -0.08,
+     "total_r": -134.6,
      "positive": false,
-     "test_n": 333,
-     "test_avg_r": -0.107
+     "test_n": 331,
+     "test_avg_r": -0.106
     },
     "SOL": {
      "n": 770,
@@ -1725,8 +1725,8 @@
      "gross_avg_r": -0.035,
      "total_r": -93.2,
      "positive": false,
-     "test_n": 347,
-     "test_avg_r": -0.159
+     "test_n": 345,
+     "test_avg_r": -0.164
     },
     "SUI": {
      "n": 739,
@@ -1735,37 +1735,37 @@
      "gross_avg_r": -0.102,
      "total_r": -126.3,
      "positive": false,
-     "test_n": 248,
-     "test_avg_r": -0.113
+     "test_n": 246,
+     "test_avg_r": -0.12
     },
     "XRP": {
-     "n": 716,
-     "win_rate": 33.2,
-     "avg_r": -0.019,
-     "gross_avg_r": 0.086,
-     "total_r": -13.7,
+     "n": 717,
+     "win_rate": 33.3,
+     "avg_r": -0.016,
+     "gross_avg_r": 0.089,
+     "total_r": -11.4,
      "positive": false,
-     "test_n": 348,
-     "test_avg_r": -0.171
+     "test_n": 343,
+     "test_avg_r": -0.176
     },
     "ZEC": {
      "n": 1133,
      "win_rate": 26.8,
      "avg_r": -0.191,
      "gross_avg_r": -0.122,
-     "total_r": -216.6,
+     "total_r": -216.9,
      "positive": false,
      "test_n": 335,
-     "test_avg_r": -0.151
+     "test_avg_r": -0.156
     }
    },
    "positive_coins": [],
    "why_not": [
     "avg -0.17R/trade (needs +0.10R)",
     "profit factor 0.75",
-    "recovery factor -0.97 (net -971.9R / max drawdown 999.8R) - needs 3",
-    "Monte Carlo 95% worst drawdown per 100 trades 42.6R - limit 17R",
-    "longest drawdown 1816 days = 100% of the tested period (limit 55%)",
+    "recovery factor -0.97 (net -970.4R / max drawdown 997.1R) - needs 3",
+    "Monte Carlo 95% worst drawdown per 100 trades 42.7R - limit 17R",
+    "longest drawdown 1819 days = 100% of the tested period (limit 55%)",
     "not profitable in BOTH train and unseen test"
    ]
   },
@@ -1776,87 +1776,87 @@
    "id": "P02-EMA-PULLBACK-V5",
    "tf": "15m",
    "status": "FAILED",
-   "tested_utc": "2026-11-26 08:50",
-   "trades": 10683,
+   "tested_utc": "2026-11-30 08:56",
+   "trades": 10686,
    "win_rate": 27.2,
    "avg_r": -0.248,
    "gross_avg_r": -0.1,
    "pf": 0.66,
-   "test_avg_r": -0.257,
-   "test_trades": 4295,
+   "test_avg_r": -0.264,
+   "test_trades": 4282,
    "long_avg_r": -0.277,
-   "short_avg_r": -0.218,
+   "short_avg_r": -0.219,
    "fees_avg_r": 0.148,
    "coins": {
     "BNB": {
-     "n": 1756,
+     "n": 1754,
      "win_rate": 24.9,
-     "avg_r": -0.375,
-     "gross_avg_r": -0.184,
-     "total_r": -658.5,
+     "avg_r": -0.379,
+     "gross_avg_r": -0.187,
+     "total_r": -664.0,
      "positive": false,
-     "test_n": 622,
-     "test_avg_r": -0.444
+     "test_n": 625,
+     "test_avg_r": -0.448
     },
     "BTC": {
-     "n": 1352,
+     "n": 1354,
      "win_rate": 26.7,
-     "avg_r": -0.397,
+     "avg_r": -0.398,
      "gross_avg_r": -0.163,
-     "total_r": -537.0,
+     "total_r": -539.1,
      "positive": false,
-     "test_n": 621,
-     "test_avg_r": -0.445
+     "test_n": 617,
+     "test_avg_r": -0.453
     },
     "ETH": {
-     "n": 1363,
+     "n": 1365,
      "win_rate": 28.8,
      "avg_r": -0.243,
      "gross_avg_r": -0.078,
-     "total_r": -331.1,
+     "total_r": -331.8,
      "positive": false,
-     "test_n": 655,
-     "test_avg_r": -0.226
+     "test_n": 656,
+     "test_avg_r": -0.225
     },
     "SOL": {
-     "n": 1387,
-     "win_rate": 29.9,
-     "avg_r": -0.132,
+     "n": 1388,
+     "win_rate": 30.0,
+     "avg_r": -0.131,
      "gross_avg_r": -0.011,
-     "total_r": -182.7,
+     "total_r": -182.4,
      "positive": false,
-     "test_n": 636,
-     "test_avg_r": -0.171
+     "test_n": 631,
+     "test_avg_r": -0.183
     },
     "SUI": {
-     "n": 1379,
+     "n": 1380,
      "win_rate": 26.9,
-     "avg_r": -0.179,
-     "gross_avg_r": -0.081,
-     "total_r": -247.2,
+     "avg_r": -0.18,
+     "gross_avg_r": -0.082,
+     "total_r": -248.5,
      "positive": false,
      "test_n": 458,
      "test_avg_r": -0.148
     },
     "XRP": {
-     "n": 1267,
+     "n": 1269,
      "win_rate": 30.4,
-     "avg_r": -0.123,
-     "gross_avg_r": 0.025,
-     "total_r": -155.4,
+     "avg_r": -0.122,
+     "gross_avg_r": 0.026,
+     "total_r": -155.3,
      "positive": false,
-     "test_n": 634,
-     "test_avg_r": -0.2
+     "test_n": 625,
+     "test_avg_r": -0.214
     },
     "ZEC": {
-     "n": 2179,
+     "n": 2176,
      "win_rate": 25.1,
-     "avg_r": -0.245,
-     "gross_avg_r": -0.148,
-     "total_r": -534.7,
+     "avg_r": -0.244,
+     "gross_avg_r": -0.146,
+     "total_r": -531.4,
      "positive": false,
-     "test_n": 669,
-     "test_avg_r": -0.151
+     "test_n": 670,
+     "test_avg_r": -0.156
     }
    },
    "positive_coins": [],
@@ -1864,9 +1864,9 @@
     "not cost-viable: fees + slippage 0.26R per trade (stop must be \u2265 4x the round-trip cost)",
     "avg -0.25R/trade (needs +0.10R)",
     "profit factor 0.66",
-    "recovery factor -0.99 (net -2646.6R / max drawdown 2675.7R) - needs 3",
-    "Monte Carlo 95% worst drawdown per 100 trades 48.1R - limit 17R",
-    "longest drawdown 1822 days = 100% of the tested period (limit 55%)",
+    "recovery factor -0.99 (net -2652.6R / max drawdown 2672.4R) - needs 3",
+    "Monte Carlo 95% worst drawdown per 100 trades 49.0R - limit 17R",
+    "longest drawdown 1821 days = 100% of the tested period (limit 55%)",
     "not profitable in BOTH train and unseen test"
    ]
   },
@@ -1877,7 +1877,7 @@
    "id": "P03-FIB-PULLBACK-V1",
    "tf": "4h",
    "status": "FAILED",
-   "tested_utc": "2026-11-29 07:55",
+   "tested_utc": "2026-11-30 08:56",
    "trades": 262,
    "win_rate": 36.3,
    "avg_r": -0.031,
@@ -1980,14 +1980,14 @@
    "id": "P03-FIB-PULLBACK-V2",
    "tf": "1h",
    "status": "FAILED",
-   "tested_utc": "2026-11-29 07:55",
+   "tested_utc": "2026-11-30 08:56",
    "trades": 2442,
    "win_rate": 34.8,
    "avg_r": -0.084,
    "gross_avg_r": -0.015,
    "pf": 0.88,
-   "test_avg_r": -0.09,
-   "test_trades": 734,
+   "test_avg_r": -0.088,
+   "test_trades": 733,
    "long_avg_r": -0.103,
    "short_avg_r": -0.066,
    "fees_avg_r": 0.069,
@@ -2029,8 +2029,8 @@
      "gross_avg_r": 0.046,
      "total_r": -2.4,
      "positive": false,
-     "test_n": 95,
-     "test_avg_r": -0.053
+     "test_n": 94,
+     "test_avg_r": -0.041
     },
     "SUI": {
      "n": 159,
@@ -2082,16 +2082,16 @@
    "id": "P03-FIB-PULLBACK-V2",
    "tf": "30m",
    "status": "FAILED",
-   "tested_utc": "2026-11-29 07:55",
-   "trades": 2837,
+   "tested_utc": "2026-11-30 08:56",
+   "trades": 2835,
    "win_rate": 35.1,
-   "avg_r": -0.127,
-   "gross_avg_r": -0.02,
+   "avg_r": -0.126,
+   "gross_avg_r": -0.019,
    "pf": 0.82,
-   "test_avg_r": -0.061,
-   "test_trades": 913,
+   "test_avg_r": -0.058,
+   "test_trades": 911,
    "long_avg_r": -0.165,
-   "short_avg_r": -0.09,
+   "short_avg_r": -0.088,
    "fees_avg_r": 0.107,
    "coins": {
     "BNB": {
@@ -2131,8 +2131,8 @@
      "gross_avg_r": -0.061,
      "total_r": -62.1,
      "positive": false,
-     "test_n": 136,
-     "test_avg_r": -0.022
+     "test_n": 135,
+     "test_avg_r": -0.014
     },
     "SUI": {
      "n": 315,
@@ -2145,21 +2145,21 @@
      "test_avg_r": 0.121
     },
     "XRP": {
-     "n": 363,
-     "win_rate": 34.2,
-     "avg_r": -0.095,
-     "gross_avg_r": 0.001,
-     "total_r": -34.4,
+     "n": 362,
+     "win_rate": 34.3,
+     "avg_r": -0.092,
+     "gross_avg_r": 0.004,
+     "total_r": -33.2,
      "positive": false,
-     "test_n": 101,
-     "test_avg_r": -0.136
+     "test_n": 100,
+     "test_avg_r": -0.126
     },
     "ZEC": {
-     "n": 438,
-     "win_rate": 32.6,
-     "avg_r": -0.146,
-     "gross_avg_r": -0.077,
-     "total_r": -63.9,
+     "n": 437,
+     "win_rate": 32.7,
+     "avg_r": -0.144,
+     "gross_avg_r": -0.075,
+     "total_r": -62.8,
      "positive": false,
      "test_n": 163,
      "test_avg_r": -0.275
@@ -2169,8 +2169,8 @@
    "why_not": [
     "avg -0.13R/trade (needs +0.10R)",
     "profit factor 0.82",
-    "recovery factor -0.95 (net -359.5R / max drawdown 379.5R) - needs 3",
-    "Monte Carlo 95% worst drawdown per 100 trades 41.1R - limit 17R",
+    "recovery factor -0.95 (net -357.3R / max drawdown 377.2R) - needs 3",
+    "Monte Carlo 95% worst drawdown per 100 trades 40.6R - limit 17R",
     "longest drawdown 1827 days = 100% of the tested period (limit 55%)",
     "not profitable in BOTH train and unseen test"
    ]
@@ -2182,16 +2182,16 @@
    "id": "P03-FIB-PULLBACK-V2",
    "tf": "15m",
    "status": "FAILED",
-   "tested_utc": "2026-11-29 07:55",
-   "trades": 4811,
+   "tested_utc": "2026-11-30 08:56",
+   "trades": 4808,
    "win_rate": 34.0,
    "avg_r": -0.226,
    "gross_avg_r": -0.076,
    "pf": 0.71,
    "test_avg_r": -0.167,
-   "test_trades": 1521,
+   "test_trades": 1515,
    "long_avg_r": -0.25,
-   "short_avg_r": -0.201,
+   "short_avg_r": -0.202,
    "fees_avg_r": 0.15,
    "coins": {
     "BNB": {
@@ -2205,11 +2205,11 @@
      "test_avg_r": -0.169
     },
     "BTC": {
-     "n": 747,
+     "n": 746,
      "win_rate": 34.0,
-     "avg_r": -0.304,
-     "gross_avg_r": -0.078,
-     "total_r": -227.0,
+     "avg_r": -0.303,
+     "gross_avg_r": -0.077,
+     "total_r": -225.8,
      "positive": false,
      "test_n": 213,
      "test_avg_r": -0.208
@@ -2231,8 +2231,8 @@
      "gross_avg_r": -0.085,
      "total_r": -144.1,
      "positive": false,
-     "test_n": 220,
-     "test_avg_r": -0.354
+     "test_n": 219,
+     "test_avg_r": -0.357
     },
     "SUI": {
      "n": 492,
@@ -2245,13 +2245,13 @@
      "test_avg_r": -0.099
     },
     "XRP": {
-     "n": 628,
-     "win_rate": 35.4,
-     "avg_r": -0.14,
-     "gross_avg_r": -0.007,
-     "total_r": -88.2,
+     "n": 626,
+     "win_rate": 35.3,
+     "avg_r": -0.144,
+     "gross_avg_r": -0.011,
+     "total_r": -90.2,
      "positive": false,
-     "test_n": 189,
+     "test_n": 184,
      "test_avg_r": -0.089
     },
     "ZEC": {
@@ -2270,9 +2270,9 @@
     "not cost-viable: fees + slippage 0.26R per trade (stop must be \u2265 4x the round-trip cost)",
     "avg -0.23R/trade (needs +0.10R)",
     "profit factor 0.71",
-    "recovery factor -0.96 (net -1084.9R / max drawdown 1134.9R) - needs 3",
-    "Monte Carlo 95% worst drawdown per 100 trades 48.9R - limit 17R",
-    "longest drawdown 1830 days = 100% of the tested period (limit 55%)",
+    "recovery factor -0.96 (net -1085.7R / max drawdown 1134.6R) - needs 3",
+    "Monte Carlo 95% worst drawdown per 100 trades 48.0R - limit 17R",
+    "longest drawdown 1829 days = 100% of the tested period (limit 55%)",
     "not profitable in BOTH train and unseen test"
    ]
   },
@@ -2283,7 +2283,7 @@
    "id": "P03-FIB-PULLBACK-V3",
    "tf": "4h",
    "status": "FAILED",
-   "tested_utc": "2026-11-29 07:55",
+   "tested_utc": "2026-11-30 08:56",
    "trades": 90,
    "win_rate": 33.3,
    "avg_r": -0.078,
@@ -2386,7 +2386,7 @@
    "id": "P03-FIB-PULLBACK-V4",
    "tf": "4h",
    "status": "BACKTESTING",
-   "tested_utc": "2026-11-29 07:55",
+   "tested_utc": "2026-11-30 08:56",
    "trades": 259,
    "win_rate": 32.8,
    "avg_r": 0.039,
@@ -2489,54 +2489,54 @@
    "id": "P03-FIB-PULLBACK-V5",
    "tf": "1h",
    "status": "PAPER_TRADING",
-   "tested_utc": "2026-11-29 07:55",
-   "trades": 5203,
+   "tested_utc": "2026-11-30 08:56",
+   "trades": 5207,
    "win_rate": 33.7,
    "avg_r": -0.121,
    "gross_avg_r": -0.045,
    "pf": 0.83,
-   "test_avg_r": -0.115,
-   "test_trades": 1557,
+   "test_avg_r": -0.117,
+   "test_trades": 1559,
    "long_avg_r": -0.142,
-   "short_avg_r": -0.102,
+   "short_avg_r": -0.103,
    "fees_avg_r": 0.076,
    "coins": {
     "BNB": {
-     "n": 832,
-     "win_rate": 32.1,
-     "avg_r": -0.182,
-     "gross_avg_r": -0.096,
-     "total_r": -151.7,
-     "positive": false,
-     "test_n": 233,
-     "test_avg_r": -0.179
-    },
-    "BTC": {
-     "n": 886,
-     "win_rate": 33.4,
-     "avg_r": -0.186,
-     "gross_avg_r": -0.08,
-     "total_r": -164.4,
-     "positive": false,
-     "test_n": 263,
-     "test_avg_r": -0.208
-    },
-    "ETH": {
-     "n": 887,
-     "win_rate": 32.4,
-     "avg_r": -0.17,
-     "gross_avg_r": -0.089,
+     "n": 833,
+     "win_rate": 32.2,
+     "avg_r": -0.181,
+     "gross_avg_r": -0.095,
      "total_r": -150.9,
      "positive": false,
-     "test_n": 248,
-     "test_avg_r": -0.195
+     "test_n": 234,
+     "test_avg_r": -0.174
+    },
+    "BTC": {
+     "n": 887,
+     "win_rate": 33.4,
+     "avg_r": -0.187,
+     "gross_avg_r": -0.081,
+     "total_r": -165.5,
+     "positive": false,
+     "test_n": 264,
+     "test_avg_r": -0.212
+    },
+    "ETH": {
+     "n": 888,
+     "win_rate": 32.3,
+     "avg_r": -0.171,
+     "gross_avg_r": -0.091,
+     "total_r": -152.1,
+     "positive": false,
+     "test_n": 249,
+     "test_avg_r": -0.199
     },
     "SOL": {
-     "n": 650,
+     "n": 651,
      "win_rate": 36.6,
-     "avg_r": 0.039,
-     "gross_avg_r": 0.099,
-     "total_r": 25.4,
+     "avg_r": 0.037,
+     "gross_avg_r": 0.097,
+     "total_r": 24.3,
      "positive": true,
      "test_n": 201,
      "test_avg_r": 0.068
@@ -2548,8 +2548,8 @@
      "gross_avg_r": 0.087,
      "total_r": 11.0,
      "positive": true,
-     "test_n": 108,
-     "test_avg_r": 0.124
+     "test_n": 107,
+     "test_avg_r": 0.102
     },
     "XRP": {
      "n": 833,
@@ -2579,9 +2579,9 @@
    "why_not": [
     "avg -0.12R/trade (needs +0.10R)",
     "profit factor 0.83",
-    "recovery factor -0.96 (net -629.8R / max drawdown 655.2R) - needs 3",
-    "Monte Carlo 95% worst drawdown per 100 trades 39.1R - limit 17R",
-    "longest drawdown 3103 days = 92% of the tested period (limit 55%)",
+    "recovery factor -0.97 (net -632.4R / max drawdown 655.2R) - needs 3",
+    "Monte Carlo 95% worst drawdown per 100 trades 39.2R - limit 17R",
+    "longest drawdown 3107 days = 92% of the tested period (limit 55%)",
     "not profitable in BOTH train and unseen test"
    ]
   },
@@ -2592,57 +2592,57 @@
    "id": "P03-FIB-PULLBACK-V5",
    "tf": "30m",
    "status": "FAILED",
-   "tested_utc": "2026-11-29 07:55",
-   "trades": 6250,
-   "win_rate": 33.8,
-   "avg_r": -0.179,
-   "gross_avg_r": -0.059,
+   "tested_utc": "2026-11-30 08:56",
+   "trades": 6252,
+   "win_rate": 33.9,
+   "avg_r": -0.178,
+   "gross_avg_r": -0.058,
    "pf": 0.76,
-   "test_avg_r": -0.117,
-   "test_trades": 1935,
+   "test_avg_r": -0.118,
+   "test_trades": 1933,
    "long_avg_r": -0.226,
-   "short_avg_r": -0.137,
+   "short_avg_r": -0.136,
    "fees_avg_r": 0.12,
    "coins": {
     "BNB": {
      "n": 919,
-     "win_rate": 31.4,
-     "avg_r": -0.296,
-     "gross_avg_r": -0.136,
-     "total_r": -272.1,
+     "win_rate": 31.6,
+     "avg_r": -0.292,
+     "gross_avg_r": -0.132,
+     "total_r": -268.8,
      "positive": false,
      "test_n": 293,
-     "test_avg_r": -0.286
+     "test_avg_r": -0.273
     },
     "BTC": {
-     "n": 950,
+     "n": 951,
      "win_rate": 34.5,
-     "avg_r": -0.225,
-     "gross_avg_r": -0.049,
-     "total_r": -213.7,
+     "avg_r": -0.226,
+     "gross_avg_r": -0.05,
+     "total_r": -215.1,
      "positive": false,
-     "test_n": 269,
-     "test_avg_r": -0.181
+     "test_n": 268,
+     "test_avg_r": -0.191
     },
     "ETH": {
-     "n": 920,
-     "win_rate": 34.7,
-     "avg_r": -0.184,
-     "gross_avg_r": -0.051,
-     "total_r": -169.2,
+     "n": 921,
+     "win_rate": 34.6,
+     "avg_r": -0.185,
+     "gross_avg_r": -0.053,
+     "total_r": -170.5,
      "positive": false,
-     "test_n": 280,
-     "test_avg_r": -0.037
+     "test_n": 281,
+     "test_avg_r": -0.041
     },
     "SOL": {
-     "n": 980,
+     "n": 981,
      "win_rate": 34.6,
-     "avg_r": -0.13,
-     "gross_avg_r": -0.036,
-     "total_r": -127.1,
+     "avg_r": -0.131,
+     "gross_avg_r": -0.037,
+     "total_r": -128.3,
      "positive": false,
-     "test_n": 292,
-     "test_avg_r": 0.059
+     "test_n": 291,
+     "test_avg_r": 0.051
     },
     "SUI": {
      "n": 674,
@@ -2651,25 +2651,25 @@
      "gross_avg_r": -0.056,
      "total_r": -90.9,
      "positive": false,
-     "test_n": 219,
-     "test_avg_r": -0.074
+     "test_n": 218,
+     "test_avg_r": -0.085
     },
     "XRP": {
      "n": 896,
-     "win_rate": 35.7,
-     "avg_r": -0.1,
-     "gross_avg_r": 0.01,
-     "total_r": -89.9,
+     "win_rate": 35.8,
+     "avg_r": -0.096,
+     "gross_avg_r": 0.014,
+     "total_r": -86.3,
      "positive": false,
      "test_n": 267,
-     "test_avg_r": -0.127
+     "test_avg_r": -0.114
     },
     "ZEC": {
-     "n": 911,
+     "n": 910,
      "win_rate": 32.4,
-     "avg_r": -0.17,
-     "gross_avg_r": -0.092,
-     "total_r": -155.0,
+     "avg_r": -0.169,
+     "gross_avg_r": -0.091,
+     "total_r": -153.9,
      "positive": false,
      "test_n": 315,
      "test_avg_r": -0.163
@@ -2679,8 +2679,8 @@
    "why_not": [
     "avg -0.18R/trade (needs +0.10R)",
     "profit factor 0.76",
-    "recovery factor -0.98 (net -1117.9R / max drawdown 1141.7R) - needs 3",
-    "Monte Carlo 95% worst drawdown per 100 trades 45.2R - limit 17R",
+    "recovery factor -0.98 (net -1113.8R / max drawdown 1138.4R) - needs 3",
+    "Monte Carlo 95% worst drawdown per 100 trades 43.4R - limit 17R",
     "longest drawdown 1827 days = 100% of the tested period (limit 55%)",
     "not profitable in BOTH train and unseen test"
    ]
@@ -2692,16 +2692,16 @@
    "id": "P03-FIB-PULLBACK-V5",
    "tf": "15m",
    "status": "FAILED",
-   "tested_utc": "2026-11-29 07:55",
-   "trades": 10528,
+   "tested_utc": "2026-11-30 08:56",
+   "trades": 10523,
    "win_rate": 32.8,
-   "avg_r": -0.274,
+   "avg_r": -0.275,
    "gross_avg_r": -0.108,
    "pf": 0.66,
-   "test_avg_r": -0.24,
-   "test_trades": 3209,
+   "test_avg_r": -0.241,
+   "test_trades": 3197,
    "long_avg_r": -0.301,
-   "short_avg_r": -0.25,
+   "short_avg_r": -0.251,
    "fees_avg_r": 0.166,
    "coins": {
     "BNB": {
@@ -2711,38 +2711,38 @@
      "gross_avg_r": -0.235,
      "total_r": -692.0,
      "positive": false,
-     "test_n": 470,
-     "test_avg_r": -0.421
+     "test_n": 468,
+     "test_avg_r": -0.417
     },
     "BTC": {
-     "n": 1599,
+     "n": 1598,
      "win_rate": 33.8,
-     "avg_r": -0.331,
-     "gross_avg_r": -0.087,
-     "total_r": -528.7,
+     "avg_r": -0.33,
+     "gross_avg_r": -0.086,
+     "total_r": -527.5,
      "positive": false,
-     "test_n": 468,
-     "test_avg_r": -0.329
+     "test_n": 466,
+     "test_avg_r": -0.334
     },
     "ETH": {
-     "n": 1661,
+     "n": 1660,
      "win_rate": 33.0,
-     "avg_r": -0.279,
-     "gross_avg_r": -0.094,
-     "total_r": -463.1,
+     "avg_r": -0.278,
+     "gross_avg_r": -0.093,
+     "total_r": -462.0,
      "positive": false,
      "test_n": 505,
      "test_avg_r": -0.205
     },
     "SOL": {
-     "n": 1665,
+     "n": 1664,
      "win_rate": 34.1,
-     "avg_r": -0.197,
-     "gross_avg_r": -0.069,
-     "total_r": -327.5,
+     "avg_r": -0.198,
+     "gross_avg_r": -0.071,
+     "total_r": -329.9,
      "positive": false,
-     "test_n": 475,
-     "test_avg_r": -0.226
+     "test_n": 473,
+     "test_avg_r": -0.233
     },
     "SUI": {
      "n": 1111,
@@ -2751,18 +2751,18 @@
      "gross_avg_r": -0.099,
      "total_r": -232.6,
      "positive": false,
-     "test_n": 342,
-     "test_avg_r": -0.215
+     "test_n": 341,
+     "test_avg_r": -0.212
     },
     "XRP": {
-     "n": 1452,
-     "win_rate": 34.4,
-     "avg_r": -0.188,
-     "gross_avg_r": -0.034,
-     "total_r": -272.9,
+     "n": 1450,
+     "win_rate": 34.3,
+     "avg_r": -0.19,
+     "gross_avg_r": -0.035,
+     "total_r": -274.8,
      "positive": false,
-     "test_n": 433,
-     "test_avg_r": -0.141
+     "test_n": 428,
+     "test_avg_r": -0.142
     },
     "ZEC": {
      "n": 1504,
@@ -2780,9 +2780,9 @@
     "not cost-viable: fees + slippage 0.29R per trade (stop must be \u2265 4x the round-trip cost)",
     "avg -0.27R/trade (needs +0.10R)",
     "profit factor 0.66",
-    "recovery factor -0.99 (net -2887.6R / max drawdown 2905.0R) - needs 3",
-    "Monte Carlo 95% worst drawdown per 100 trades 54.5R - limit 17R",
-    "longest drawdown 1830 days = 100% of the tested period (limit 55%)",
+    "recovery factor -0.99 (net -2889.6R / max drawdown 2904.6R) - needs 3",
+    "Monte Carlo 95% worst drawdown per 100 trades 54.0R - limit 17R",
+    "longest drawdown 1829 days = 100% of the tested period (limit 55%)",
     "not profitable in BOTH train and unseen test"
    ]
   },
@@ -4319,7 +4319,7 @@
    "id": "P06-VWAP-REVERSION-V1",
    "tf": "4h",
    "status": "BACKTESTING",
-   "tested_utc": "2026-11-25 09:03",
+   "tested_utc": "2026-11-30 08:56",
    "trades": 1,
    "win_rate": 0.0,
    "avg_r": -1.089,
@@ -4418,7 +4418,7 @@
    "id": "P06-VWAP-REVERSION-V2",
    "tf": "1h",
    "status": "FAILED",
-   "tested_utc": "2026-11-25 09:03",
+   "tested_utc": "2026-11-30 08:56",
    "trades": 84,
    "win_rate": 42.9,
    "avg_r": -0.204,
@@ -4519,27 +4519,27 @@
    "id": "P06-VWAP-REVERSION-V2",
    "tf": "30m",
    "status": "FAILED",
-   "tested_utc": "2026-11-25 09:03",
-   "trades": 960,
+   "tested_utc": "2026-11-30 08:56",
+   "trades": 959,
    "win_rate": 40.7,
-   "avg_r": -0.22,
-   "gross_avg_r": -0.103,
-   "pf": 0.65,
-   "test_avg_r": -0.269,
-   "test_trades": 428,
-   "long_avg_r": -0.27,
-   "short_avg_r": -0.173,
+   "avg_r": -0.222,
+   "gross_avg_r": -0.106,
+   "pf": 0.64,
+   "test_avg_r": -0.265,
+   "test_trades": 427,
+   "long_avg_r": -0.268,
+   "short_avg_r": -0.18,
    "fees_avg_r": 0.117,
    "coins": {
     "BNB": {
-     "n": 164,
-     "win_rate": 38.4,
-     "avg_r": -0.37,
-     "gross_avg_r": -0.218,
-     "total_r": -60.7,
+     "n": 163,
+     "win_rate": 38.7,
+     "avg_r": -0.366,
+     "gross_avg_r": -0.213,
+     "total_r": -59.6,
      "positive": false,
-     "test_n": 75,
-     "test_avg_r": -0.419
+     "test_n": 74,
+     "test_avg_r": -0.407
     },
     "BTC": {
      "n": 117,
@@ -4558,8 +4558,8 @@
      "gross_avg_r": -0.319,
      "total_r": -47.8,
      "positive": false,
-     "test_n": 60,
-     "test_avg_r": -0.345
+     "test_n": 59,
+     "test_avg_r": -0.332
     },
     "SOL": {
      "n": 140,
@@ -4578,8 +4578,8 @@
      "gross_avg_r": 0.095,
      "total_r": 2.9,
      "positive": true,
-     "test_n": 51,
-     "test_avg_r": 0.038
+     "test_n": 50,
+     "test_avg_r": 0.062
     },
     "XRP": {
      "n": 104,
@@ -4593,13 +4593,13 @@
     },
     "ZEC": {
      "n": 186,
-     "win_rate": 48.9,
-     "avg_r": 0.026,
-     "gross_avg_r": 0.098,
-     "total_r": 4.8,
+     "win_rate": 48.4,
+     "avg_r": 0.009,
+     "gross_avg_r": 0.082,
+     "total_r": 1.7,
      "positive": true,
-     "test_n": 54,
-     "test_avg_r": -0.073
+     "test_n": 56,
+     "test_avg_r": -0.098
     }
    },
    "positive_coins": [
@@ -4608,9 +4608,9 @@
    ],
    "why_not": [
     "avg -0.22R/trade (needs +0.10R)",
-    "profit factor 0.65",
+    "profit factor 0.64",
     "max drawdown 234.2R",
-    "longest drawdown 1713 days = 94% of the tested period (limit 60%)",
+    "longest drawdown 1720 days = 95% of the tested period (limit 60%)",
     "not profitable in BOTH train and unseen test"
    ]
   },
@@ -4621,27 +4621,27 @@
    "id": "P06-VWAP-REVERSION-V2",
    "tf": "15m",
    "status": "FAILED",
-   "tested_utc": "2026-11-25 09:03",
-   "trades": 3981,
+   "tested_utc": "2026-11-30 08:56",
+   "trades": 3987,
    "win_rate": 34.8,
-   "avg_r": -0.332,
-   "gross_avg_r": -0.164,
-   "pf": 0.57,
-   "test_avg_r": -0.394,
-   "test_trades": 1632,
-   "long_avg_r": -0.349,
-   "short_avg_r": -0.315,
+   "avg_r": -0.333,
+   "gross_avg_r": -0.165,
+   "pf": 0.56,
+   "test_avg_r": -0.395,
+   "test_trades": 1634,
+   "long_avg_r": -0.348,
+   "short_avg_r": -0.318,
    "fees_avg_r": 0.168,
    "coins": {
     "BNB": {
-     "n": 697,
-     "win_rate": 32.6,
-     "avg_r": -0.44,
-     "gross_avg_r": -0.221,
-     "total_r": -306.5,
+     "n": 696,
+     "win_rate": 32.9,
+     "avg_r": -0.433,
+     "gross_avg_r": -0.214,
+     "total_r": -301.4,
      "positive": false,
      "test_n": 253,
-     "test_avg_r": -0.566
+     "test_avg_r": -0.556
     },
     "BTC": {
      "n": 514,
@@ -4654,14 +4654,14 @@
      "test_avg_r": -0.612
     },
     "ETH": {
-     "n": 445,
-     "win_rate": 32.1,
-     "avg_r": -0.433,
-     "gross_avg_r": -0.249,
-     "total_r": -192.5,
+     "n": 446,
+     "win_rate": 32.3,
+     "avg_r": -0.429,
+     "gross_avg_r": -0.245,
+     "total_r": -191.5,
      "positive": false,
-     "test_n": 212,
-     "test_avg_r": -0.409
+     "test_n": 210,
+     "test_avg_r": -0.392
     },
     "SOL": {
      "n": 529,
@@ -4670,8 +4670,8 @@
      "gross_avg_r": -0.179,
      "total_r": -165.3,
      "positive": false,
-     "test_n": 251,
-     "test_avg_r": -0.357
+     "test_n": 249,
+     "test_avg_r": -0.359
     },
     "SUI": {
      "n": 549,
@@ -4680,37 +4680,37 @@
      "gross_avg_r": -0.065,
      "total_r": -90.1,
      "positive": false,
-     "test_n": 160,
-     "test_avg_r": -0.278
+     "test_n": 159,
+     "test_avg_r": -0.272
     },
     "XRP": {
-     "n": 472,
-     "win_rate": 36.4,
-     "avg_r": -0.327,
-     "gross_avg_r": -0.16,
-     "total_r": -154.4,
+     "n": 476,
+     "win_rate": 36.3,
+     "avg_r": -0.332,
+     "gross_avg_r": -0.165,
+     "total_r": -157.9,
      "positive": false,
-     "test_n": 254,
-     "test_avg_r": -0.335
+     "test_n": 257,
+     "test_avg_r": -0.347
     },
     "ZEC": {
-     "n": 775,
-     "win_rate": 38.7,
-     "avg_r": -0.136,
-     "gross_avg_r": -0.031,
-     "total_r": -105.7,
+     "n": 777,
+     "win_rate": 38.4,
+     "avg_r": -0.147,
+     "gross_avg_r": -0.041,
+     "total_r": -113.9,
      "positive": false,
-     "test_n": 245,
-     "test_avg_r": -0.147
+     "test_n": 249,
+     "test_avg_r": -0.171
     }
    },
    "positive_coins": [],
    "why_not": [
     "not cost-viable: fees + slippage 0.28R per trade (stop must be \u2265 4x the round-trip cost)",
     "avg -0.33R/trade (needs +0.10R)",
-    "profit factor 0.57",
-    "max drawdown 1330.7R",
-    "longest drawdown 1705 days = 94% of the tested period (limit 60%)",
+    "profit factor 0.56",
+    "max drawdown 1334.6R",
+    "longest drawdown 1711 days = 94% of the tested period (limit 60%)",
     "not profitable in BOTH train and unseen test"
    ]
   },
@@ -4721,7 +4721,7 @@
    "id": "P06-VWAP-REVERSION-V3",
    "tf": "4h",
    "status": "BACKTESTING",
-   "tested_utc": "2026-11-25 09:03",
+   "tested_utc": "2026-11-30 08:56",
    "trades": 0,
    "win_rate": 0.0,
    "avg_r": 0.0,
@@ -4820,7 +4820,7 @@
    "id": "P06-VWAP-REVERSION-V4",
    "tf": "4h",
    "status": "BACKTESTING",
-   "tested_utc": "2026-11-25 09:03",
+   "tested_utc": "2026-11-30 08:56",
    "trades": 1,
    "win_rate": 0.0,
    "avg_r": -1.089,
@@ -8553,7 +8553,7 @@
    "id": "P12-LEADER-C",
    "tf": "4h",
    "status": "FAILED",
-   "tested_utc": "2026-11-29 07:55",
+   "tested_utc": "2026-11-30 08:56",
    "trades": 2831,
    "win_rate": 41.5,
    "avg_r": -0.004,
@@ -8657,7 +8657,7 @@
    "id": "P12-LEADER-V1",
    "tf": "4h",
    "status": "BACKTESTING",
-   "tested_utc": "2026-11-29 07:55",
+   "tested_utc": "2026-11-30 08:56",
    "trades": 577,
    "win_rate": 43.5,
    "avg_r": 0.105,
@@ -8758,7 +8758,7 @@
    "id": "P12-LEADER-V2",
    "tf": "4h",
    "status": "VALIDATION",
-   "tested_utc": "2026-11-29 07:55",
+   "tested_utc": "2026-11-30 08:56",
    "trades": 499,
    "win_rate": 47.1,
    "avg_r": 0.186,
@@ -8850,7 +8850,7 @@
     "ZEC"
    ],
    "why_not": [
-    "multiple-testing bar: t-statistic 3.37 of the average trade, needs 3.77 after 608 trials",
+    "multiple-testing bar: t-statistic 3.37 of the average trade, needs 3.77 after 624 trials",
     "\u00b120% test: look 3\u21922 gives +0.00R",
     "HIGH OVERFITTING RISK: 51% of the profit from window 2"
    ]
@@ -8862,7 +8862,7 @@
    "id": "P12-LEADER-V3",
    "tf": "1h",
    "status": "FAILED",
-   "tested_utc": "2026-11-29 07:55",
+   "tested_utc": "2026-11-30 08:56",
    "trades": 841,
    "win_rate": 34.8,
    "avg_r": -0.035,
@@ -8965,14 +8965,14 @@
    "id": "P13-TURTLE-C",
    "tf": "4h",
    "status": "PAPER_TRADING",
-   "tested_utc": "2026-11-29 07:55",
+   "tested_utc": "2026-11-30 08:56",
    "trades": 467,
    "win_rate": 51.2,
    "avg_r": 0.214,
    "gross_avg_r": 0.235,
    "pf": 1.75,
-   "test_avg_r": 0.196,
-   "test_trades": 128,
+   "test_avg_r": 0.191,
+   "test_trades": 127,
    "long_avg_r": 0.214,
    "short_avg_r": 0.0,
    "fees_avg_r": 0.02,
@@ -9044,8 +9044,8 @@
      "gross_avg_r": 0.127,
      "total_r": 7.5,
      "positive": true,
-     "test_n": 25,
-     "test_avg_r": 0.512
+     "test_n": 24,
+     "test_avg_r": 0.497
     }
    },
    "positive_coins": [
@@ -9066,14 +9066,14 @@
    "id": "P13-TURTLE-V1",
    "tf": "4h",
    "status": "VALIDATION",
-   "tested_utc": "2026-11-29 07:55",
+   "tested_utc": "2026-11-30 08:56",
    "trades": 157,
    "win_rate": 40.8,
    "avg_r": 1.834,
    "gross_avg_r": 1.948,
    "pf": 4.42,
-   "test_avg_r": 1.313,
-   "test_trades": 48,
+   "test_avg_r": 1.351,
+   "test_trades": 47,
    "long_avg_r": 1.834,
    "short_avg_r": 0.0,
    "fees_avg_r": 0.114,
@@ -9145,8 +9145,8 @@
      "gross_avg_r": 2.081,
      "total_r": 46.3,
      "positive": true,
-     "test_n": 7,
-     "test_avg_r": 6.842
+     "test_n": 6,
+     "test_avg_r": 8.065
     }
    },
    "positive_coins": [
@@ -9159,7 +9159,7 @@
     "ZEC"
    ],
    "why_not": [
-    "multiple-testing bar: t-statistic 3.44 of the average trade, needs 3.77 after 608 trials",
+    "multiple-testing bar: t-statistic 3.44 of the average trade, needs 3.77 after 624 trials",
     "HIGH OVERFITTING RISK: 52% of the profit from window 2"
    ]
   },
@@ -9170,7 +9170,7 @@
    "id": "P13-TURTLE-V2",
    "tf": "4h",
    "status": "VALIDATION",
-   "tested_utc": "2026-11-29 07:55",
+   "tested_utc": "2026-11-30 08:56",
    "trades": 124,
    "win_rate": 46.0,
    "avg_r": 1.999,
@@ -9263,7 +9263,7 @@
     "ZEC"
    ],
    "why_not": [
-    "multiple-testing bar: t-statistic 3.12 of the average trade, needs 3.77 after 608 trials",
+    "multiple-testing bar: t-statistic 3.12 of the average trade, needs 3.77 after 624 trials",
     "HIGH OVERFITTING RISK: 50% of the profit from window 2"
    ]
   },
@@ -9274,14 +9274,14 @@
    "id": "P13-TURTLE-V3",
    "tf": "4h",
    "status": "VALIDATION",
-   "tested_utc": "2026-11-29 07:55",
+   "tested_utc": "2026-11-30 08:56",
    "trades": 128,
    "win_rate": 40.6,
    "avg_r": 1.921,
    "gross_avg_r": 2.037,
    "pf": 4.65,
-   "test_avg_r": 1.58,
-   "test_trades": 40,
+   "test_avg_r": 1.634,
+   "test_trades": 39,
    "long_avg_r": 1.921,
    "short_avg_r": 0.0,
    "fees_avg_r": 0.116,
@@ -9353,8 +9353,8 @@
      "gross_avg_r": 2.219,
      "total_r": 43.1,
      "positive": true,
-     "test_n": 7,
-     "test_avg_r": 6.78
+     "test_n": 6,
+     "test_avg_r": 7.993
     }
    },
    "positive_coins": [
@@ -9367,7 +9367,7 @@
     "ZEC"
    ],
    "why_not": [
-    "multiple-testing bar: t-statistic 3.08 of the average trade, needs 3.77 after 608 trials",
+    "multiple-testing bar: t-statistic 3.08 of the average trade, needs 3.77 after 624 trials",
     "HIGH OVERFITTING RISK: 52% of the profit from window 2"
    ]
   }
