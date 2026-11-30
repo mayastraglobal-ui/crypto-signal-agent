@@ -1994,3 +1994,11 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
   - at entry: session -, conditions: range_market
   - what happened: -
   - root cause / fix: (review)
+
+### ZEC SHORT 4h P02-EMA-PULLBACK-V1 v1.0 - exit-rule -0.46R
+- timestamp: 2026-11-30 04:33 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: TEST result -0.46R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P02-EMA-PULLBACK-V1 v1.0 · asset: ZEC · timeframe: 4h · regime: WEAK_BEAR · review: 2026-12-07
+  - signal 2026-11-27 23:59 UTC, closed 2026-11-30 03:59 UTC, stage TEST
+  - MAE -0.74R / MFE +0.97R
+  - at entry: session -, conditions: low_relative_volume
+  - what happened: regime_mismatch
+  - root cause / fix: (review)

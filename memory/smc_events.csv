@@ -43534,3 +43534,19 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-11-30 02:00,ZEC,30m,FVG_FILLED,bull,,759.99,763.5,,Asia,1h,UNCLEAR,,smc-1.0,Binance
 2026-11-30 01:45,ZEC,15m,FVG_RETRACE,bull,,760.95,763.5,,Asia,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
 2026-11-30 01:45,ZEC,15m,FVG_FILLED,bull,,760.95,763.5,,Asia,1h,UNCLEAR,,smc-1.0,Binance
+2026-11-30 04:30,BTC,30m,FVG_RETRACE,bull,,60108.01,60290.58,,Asia,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-11-30 04:00,BTC,15m,SWEEP,bear,60613.61,,,0.14,Asia,1h,UNCLEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-11-30 04:00,ETH,1h,SWEEP,bear,1681.43,,,0.163,Asia,4h,UNCLEAR,"buy-side liquidity swept (PDH, swing high)",smc-1.0,Binance
+2026-11-30 04:00,ETH,30m,SWEEP,bear,1681.43,,,0.229,Asia,1h,RANGE,"buy-side liquidity swept (PDH, swing high)",smc-1.0,Binance
+2026-11-30 04:00,ETH,30m,FVG_RETRACE,bull,,1659.96,1668.22,,Asia,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-11-30 04:00,ETH,15m,SWEEP,bear,1681.43,,,0.318,Asia,1h,RANGE,"buy-side liquidity swept (PDH, swing high)",smc-1.0,Binance
+2026-11-30 04:15,ETH,15m,FVG,bull,,1671.45,1674.38,0.325,Asia,1h,RANGE,,smc-1.0,Binance
+2026-11-30 04:30,ETH,15m,FVG_RETRACE,bull,,1671.45,1674.38,,Asia,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-11-30 04:30,ETH,15m,FVG_FILLED,bull,,1671.45,1674.38,,Asia,1h,RANGE,,smc-1.0,Binance
+2026-11-30 04:00,SOL,1h,FVG_FILLED,bear,,71.95,72.14,,Asia,4h,COMPRESSION,,smc-1.0,Binance
+2026-11-30 04:00,SOL,30m,FVG_RETRACE,bull,,71.45,71.78,,Asia,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-11-30 04:30,SOL,15m,FVG_RETRACE,bull,,71.45,71.72,,Asia,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-11-30 04:00,XRP,30m,SWEEP,bear,0.9465,,,0.556,Asia,1h,RANGE,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-11-30 04:30,XRP,30m,FVG_RETRACE,bull,,0.9385,0.9413,,Asia,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-11-30 04:00,XRP,15m,SWEEP,bear,0.9465,,,0.762,Asia,1h,RANGE,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-11-30 04:00,ZEC,4h,WEAK_BREAK,bull,766.14,,,0.111,,1d,WEAK_BEAR,no displacement,smc-1.0,Binance

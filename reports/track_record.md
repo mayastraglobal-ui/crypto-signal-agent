@@ -1,15 +1,15 @@
 # 📈 Live track record
 
-Updated 2026-11-30 03:34 UTC by the hourly scan (engine/track_record.py). Every TEST / PAPER / LIVE setup the hourly scan recorded (entry at the signal close, after fees). 'Your alerts' = the setups that could reach your Telegram (versions of one setup counted once); the silent research records are the other positive program pairs GitHub keeps for the research. The alerts actually sent and your ✅ / ❌ are in the journal review.
+Updated 2026-11-30 04:33 UTC by the hourly scan (engine/track_record.py). Every TEST / PAPER / LIVE setup the hourly scan recorded (entry at the signal close, after fees). 'Your alerts' = the setups that could reach your Telegram (versions of one setup counted once); the silent research records are the other positive program pairs GitHub keeps for the research. The alerts actually sent and your ✅ / ❌ are in the journal review.
 
 | Stage | Closed | Win % | Average | Total | Worst drawdown | Longest losing run |
 |---|---:|---:|---:|---:|---:|---:|
 | **Your alerts** (could reach your Telegram) | 54 | 57 | +0.45R | +24.39R | 5.47R | 6 |
-| Silent research records (never sent to you) | 202 | 34 | -0.03R | -6.48R | 41.01R | 17 |
-| 🔵 TEST | 264 | 36 | +0.06R | +14.98R | 47.91R | 20 |
+| Silent research records (never sent to you) | 203 | 34 | -0.03R | -6.94R | 41.01R | 17 |
+| 🔵 TEST | 265 | 36 | +0.06R | +14.52R | 47.91R | 20 |
 | 🟡 PAPER | 140 | 51 | +0.34R | +47.62R | 34.80R | 19 |
 | 🟢 LIVE | 0 | - | - | +0.00R | 0.00R | 0 |
-| **All** | 404 | 41 | +0.15R | +62.59R | 59.17R | 30 |
+| **All** | 405 | 41 | +0.15R | +62.14R | 59.17R | 30 |
 
 ## 🚨 Drift monitor
 
@@ -120,6 +120,7 @@ Warning signs (no pause yet):
 | P01-BREAKOUT-V2 | 15m | SUI | 🔵 TEST | silent | 1 | 0 | -1.19R | +0.01R | -1.19R | 1.19R | ✅ |
 | P01-BREAKOUT-V2 | 15m | XRP | 🔵 TEST | silent | 1 | 0 | -1.19R | -0.01R | -1.19R | 1.19R | ✅ |
 | P01-BREAKOUT-V5 | 1h | BTC | 🔵 TEST | silent | 1 | 0 | -1.15R | +0.02R | -1.15R | 1.15R | ✅ |
+| P02-EMA-PULLBACK-V1 | 4h | ZEC | 🔵 TEST | silent | 1 | 0 | -0.46R | +0.06R | -0.46R | 0.46R | ✅ |
 | P03-FIB-PULLBACK-V2 | 1h | SUI | 🔵 TEST | silent | 1 | 100 | +2.48R | +0.04R | +2.48R | 0.00R | ✅ |
 | P04-MACD-SUPERTREND-V2 | 1h | XRP | 🔵 TEST | silent | 1 | 0 | -1.05R | +0.05R | -1.05R | 1.05R | ✅ |
 | P04-MACD-SUPERTREND-V4 | 4h | ZEC | 🔵 TEST | silent | 1 | 0 | -1.02R | +0.22R | -1.02R | 1.02R | ✅ |
@@ -155,4 +156,4 @@ Warning signs (no pause yet):
 | 2026-11-23 11:59 | +57.29R |
 | 2026-11-23 15:59 | +61.30R |
 | 2026-11-25 11:59 | +62.47R |
-| 2026-11-28 07:59 | +62.59R |
+| 2026-11-30 03:59 | +62.14R |

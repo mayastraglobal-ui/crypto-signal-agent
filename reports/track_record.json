@@ -1,5 +1,5 @@
 {
- "utc": "2026-11-30 03:34",
+ "utc": "2026-11-30 04:33",
  "settings": {
   "enabled": true,
   "streak_p": 0.05,
@@ -10,15 +10,15 @@
   "curve_points": 60
  },
  "total": {
-  "n": 404,
+  "n": 405,
   "wins": 166,
-  "win_rate": 41.1,
-  "avg_r": 0.155,
-  "total_r": 62.59,
+  "win_rate": 41.0,
+  "avg_r": 0.153,
+  "total_r": 62.14,
   "max_dd_r": 59.17,
-  "cur_loss_run": 0,
+  "cur_loss_run": 1,
   "max_loss_run": 30,
-  "sd": 1.458
+  "sd": 1.456
  },
  "yours": {
   "n": 54,
@@ -32,29 +32,29 @@
   "sd": 1.405
  },
  "silent": {
-  "n": 202,
+  "n": 203,
   "wins": 69,
-  "win_rate": 34.2,
-  "avg_r": -0.032,
-  "total_r": -6.48,
+  "win_rate": 34.0,
+  "avg_r": -0.034,
+  "total_r": -6.94,
   "max_dd_r": 41.01,
-  "cur_loss_run": 0,
+  "cur_loss_run": 1,
   "max_loss_run": 17,
-  "sd": 1.449
+  "sd": 1.446
  },
  "alerts_known": true,
  "by_stage": {
   "TEST": {
    "label": "\ud83d\udd35 TEST",
-   "n": 264,
+   "n": 265,
    "wins": 95,
-   "win_rate": 36.0,
-   "avg_r": 0.057,
-   "total_r": 14.98,
+   "win_rate": 35.8,
+   "avg_r": 0.055,
+   "total_r": 14.52,
    "max_dd_r": 47.91,
-   "cur_loss_run": 0,
+   "cur_loss_run": 1,
    "max_loss_run": 20,
-   "sd": 1.479
+   "sd": 1.477
   },
   "PAPER_TRADING": {
    "label": "\ud83d\udfe1 PAPER",
@@ -2009,6 +2009,32 @@
    "sent": false
   },
   {
+   "key": "P02-EMA-PULLBACK-V1@1.0|4h",
+   "coin": "ZEC",
+   "stage": "TEST",
+   "label": "\ud83d\udd35 TEST",
+   "live": {
+    "n": 1,
+    "wins": 0,
+    "win_rate": 0.0,
+    "avg_r": -0.459,
+    "total_r": -0.46,
+    "max_dd_r": 0.46,
+    "cur_loss_run": 1,
+    "max_loss_run": 1,
+    "sd": null
+   },
+   "backtest": {
+    "n": 49,
+    "avg_r": 0.059,
+    "win_rate": 32.7
+   },
+   "verdict": "ok",
+   "why": [],
+   "last_utc": "2026-11-30 03:59",
+   "sent": false
+  },
+  {
    "key": "P02-EMA-PULLBACK-V4@1.0|4h",
    "coin": "BTC",
    "stage": "TEST",
@@ -2909,8 +2935,8 @@
    "r": 62.47
   },
   {
-   "t": "2026-11-28 07:59",
-   "r": 62.59
+   "t": "2026-11-30 03:59",
+   "r": 62.14
   }
  ],
  "note": "Every TEST / PAPER / LIVE setup the hourly scan recorded (entry at the signal close, after fees). 'Your alerts' = the setups that could reach your Telegram (versions of one setup counted once); the silent research records are the other positive program pairs GitHub keeps for the research. The alerts actually sent and your \u2705 / \u274c are in the journal review."
