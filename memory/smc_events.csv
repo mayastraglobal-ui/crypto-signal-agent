@@ -43857,3 +43857,28 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-11-30 20:30,XRP,15m,WEAK_BREAK,bear,0.923,,,0.113,,1h,RANGE,no displacement,smc-1.0,Binance
 2026-11-30 20:45,XRP,15m,BOS,bull,0.9293,,,0.092,,1h,RANGE,no displacement,smc-1.0,Binance
 2026-11-30 21:00,ZEC,15m,FVG,bull,,768.8,774.75,0.605,,1h,UNCLEAR,,smc-1.0,Binance
+2026-11-30 22:00,BTC,1h,FVG_FILLED,bear,,58389.14,58860.55,,,4h,WEAK_BEAR,,smc-1.0,Binance
+2026-11-30 21:30,BTC,30m,FVG_RETRACE,bear,,58502.01,58860.55,,,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-11-30 21:30,BTC,30m,FVG_FILLED,bear,,58502.01,58860.55,,,1h,UNCLEAR,,smc-1.0,Binance
+2026-11-30 22:00,BTC,30m,FVG,bull,,58396.01,58688.22,0.743,,1h,UNCLEAR,,smc-1.0,Binance
+2026-11-30 21:15,BTC,15m,FVG_RETRACE,bear,,58645.59,58860.55,,,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-11-30 21:15,BTC,15m,FVG_FILLED,bear,,58645.59,58860.55,,,1h,UNCLEAR,,smc-1.0,Binance
+2026-11-30 21:30,BTC,15m,FVG,bull,,58396.01,58664.72,0.984,,1h,UNCLEAR,,smc-1.0,Binance
+2026-11-30 22:00,BTC,15m,FVG,bull,,58772.53,58849.94,0.296,,1h,UNCLEAR,,smc-1.0,Binance
+2026-11-30 21:30,ETH,30m,FVG_FILLED,bear,,1630.85,1634.76,,,1h,RANGE,,smc-1.0,Binance
+2026-11-30 21:30,ETH,30m,FVG,bull,,1625.24,1629.73,0.384,,1h,RANGE,,smc-1.0,Binance
+2026-11-30 21:15,ETH,15m,FVG_RETRACE,bull,,1623.99,1630.19,,,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-11-30 21:30,ETH,15m,FVG,bull,,1634.26,1636.6,0.29,,1h,RANGE,,smc-1.0,Binance
+2026-11-30 22:00,ETH,15m,FVG,bull,,1640.51,1642.75,0.29,,1h,RANGE,,smc-1.0,Binance
+2026-11-30 21:30,SOL,30m,FVG,bull,,70.48,70.67,0.387,,1h,RANGE,,smc-1.0,Binance
+2026-11-30 21:15,SOL,15m,FVG_RETRACE,bull,,70.46,70.71,,,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-11-30 22:00,SOL,15m,OB_INVALID,bear,,71.27,71.45,,,1h,RANGE,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-11-30 22:00,ZEC,1h,SWEEP,bear,791.88,,,0.301,,4h,RANGE,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-11-30 21:30,ZEC,30m,FVG,bull,,769.24,774.63,0.398,,1h,UNCLEAR,,smc-1.0,Binance
+2026-11-30 22:00,ZEC,30m,SWEEP,bear,791.88,,,0.417,,1h,TRANSITION,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-11-30 22:00,ZEC,30m,FVG_RETRACE,bull,,769.24,774.63,,,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-11-30 21:15,ZEC,15m,SWEEP,bear,782.61,,,0.515,,1h,UNCLEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-11-30 21:30,ZEC,15m,FVG_RETRACE,bull,,768.8,774.75,,,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-11-30 22:00,ZEC,15m,SWEEP,bear,791.88,,,0.6,,1h,TRANSITION,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-11-30 22:00,ZEC,15m,CHOCH,bull,782.61,,,0.902,,1h,TRANSITION,with displacement,smc-1.0,Binance
+2026-11-30 22:00,ZEC,15m,ORDER_BLOCK,bull,,774.63,781.53,,,1h,TRANSITION,last bearish candle before the displacement,smc-1.0,Binance
