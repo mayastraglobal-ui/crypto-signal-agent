@@ -1606,3 +1606,6 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 
 ## 2026-11-29 00:11 UTC
 - **EXCLUDED** SUI - 24h volume $22M < $50M; 7-day average volume $46M < $50M
+
+## 2026-11-30 19:11 UTC
+- **FLAG** ZEC - possible wash volume: 24h volume is 1,001x the 1% order-book depth (flag only, not excluded)
