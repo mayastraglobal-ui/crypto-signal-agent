@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-11-30 04:33",
+ "generated_utc": "2026-11-30 05:11",
  "book": {
-  "utc": "2026-11-30 04:33",
-  "beijing": "2026-11-30 12:33",
+  "utc": "2026-11-30 05:11",
+  "beijing": "2026-11-30 13:11",
   "active": [],
   "awaiting": [],
   "paper": [],
@@ -20,7 +20,7 @@
   "empty": true
  },
  "text": [
-  "POSITION BOOK \u2014 2026-11-30 04:33 UTC / 2026-11-30 12:33 Beijing",
+  "POSITION BOOK \u2014 2026-11-30 05:11 UTC / 2026-11-30 13:11 Beijing",
   "No open or pending positions.",
   "Day: +0.00R (limit -3R) \u00b7 Week: +0.00R (limit -6R) \u00b7 Heat: 0/3",
   "Risk:      no halt \u00b7 risk per trade 0.5% \u00b7 NEXT EVENT US jobs report / Employment Situation (Nov data) 2026-12-04 13:30 UTC"
@@ -724,19 +724,5 @@
    "missing": "close < 0"
   }
  ],
- "events_this_run": [
-  {
-   "time_utc": "2026-11-30 04:33",
-   "id": "ZEC-4h-P02-EMA-PULLBACK-V1-2026-11-27 23:59",
-   "coin": "ZEC",
-   "tf": "4h",
-   "strategy": "P02-EMA-PULLBACK-V1",
-   "version": "1.0",
-   "stage": "TEST",
-   "from_state": "POSITION_ACTIVE",
-   "to_state": "CLOSED",
-   "price": null,
-   "note": "EXIT_RULE -0.46R"
-  }
- ]
+ "events_this_run": []
 }
