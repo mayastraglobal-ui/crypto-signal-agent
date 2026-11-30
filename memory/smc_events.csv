@@ -43813,3 +43813,10 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-11-30 15:45,SOL,15m,SWEEP,bull,70.36,,,0.497,Silver Bullet,1h,RANGE,sell-side liquidity swept (swing low),smc-1.0,Binance
 2026-11-30 15:30,XRP,15m,WEAK_BREAK,bear,0.9276,,,0.283,Silver Bullet,1h,RANGE,no displacement,smc-1.0,Binance
 2026-11-30 16:00,ZEC,15m,FVG,bull,,756.47,763.19,0.652,Silver Bullet,1h,TRANSITION,,smc-1.0,Binance
+2026-11-30 17:00,ZEC,1h,SWEEP,bear,789.0,,,0.16,,4h,RANGE,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-11-30 16:30,ZEC,30m,SWEEP,bear,789.0,,,0.22,,1h,TRANSITION,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-11-30 16:30,ZEC,30m,FVG,bull,,758.53,764.11,0.394,,1h,TRANSITION,,smc-1.0,Binance
+2026-11-30 16:15,ZEC,15m,OB_INVALID,bear,,767.26,771.8,,,1h,TRANSITION,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-11-30 16:30,ZEC,15m,SWEEP,bear,789.0,,,0.279,,1h,TRANSITION,"buy-side liquidity swept (equal highs, swing high)",smc-1.0,Binance
+2026-11-30 16:30,ZEC,15m,WEAK_BREAK,bull,775.38,,,0.034,,1h,TRANSITION,no displacement,smc-1.0,Binance
+2026-11-30 16:45,ZEC,15m,BREAKER_RETEST,bull,,767.26,771.8,,,1h,TRANSITION,failed order block retested from the other side,smc-1.0,Binance
