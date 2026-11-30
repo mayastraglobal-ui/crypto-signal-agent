@@ -43831,3 +43831,15 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-11-30 19:00,BTC,30m,FVG,bear,,58502.01,58860.55,0.91,,1h,UNCLEAR,,smc-1.0,Binance
 2026-11-30 18:30,BTC,15m,FVG,bear,,58645.59,58860.55,0.705,,1h,HIGH_VOL_RANGE,,smc-1.0,Binance
 2026-11-30 19:00,SOL,15m,BOS,bear,70.58,,,0.342,,1h,RANGE,no displacement,smc-1.0,Binance
+2026-11-30 20:00,BTC,4h,BOS,bear,58237.0,,,0.131,,1d,WEAK_BEAR,no displacement,smc-1.0,Binance
+2026-11-30 20:00,BTC,1h,OB_INVALID,bull,,58237.0,58654.8,,,4h,WEAK_BEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-11-30 20:00,BTC,1h,FVG,bear,,58389.14,58860.55,0.845,,4h,WEAK_BEAR,,smc-1.0,Binance
+2026-11-30 19:30,ETH,30m,FVG,bear,,1630.85,1634.76,0.327,,1h,RANGE,,smc-1.0,Binance
+2026-11-30 19:15,ETH,15m,SWEEP,bull,1628.52,,,0.225,,1h,RANGE,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-11-30 19:45,ETH,15m,BOS,bear,1628.52,,,0.322,,1h,RANGE,no displacement,smc-1.0,Binance
+2026-11-30 19:30,XRP,30m,SWEEP,bull,0.9239,,,0.145,,1h,RANGE,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-11-30 19:15,XRP,15m,SWEEP,bull,0.9239,,,0.196,,1h,RANGE,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-11-30 20:00,ZEC,4h,SWEEP,bear,787.0,,,0.158,,1d,WEAK_BEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-11-30 20:00,ZEC,30m,FVG_RETRACE,bull,,758.53,764.11,,,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-11-30 19:45,ZEC,15m,BOS,bear,766.17,,,0.443,,1h,TRANSITION,no displacement,smc-1.0,Binance
+2026-11-30 19:45,ZEC,15m,FVG_RETRACE,bull,,756.47,763.19,,,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
