@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-01 11:11",
+ "utc": "2026-12-01 12:17",
  "settings": {
   "enabled": true,
   "streak_p": 0.05,
@@ -239,13 +239,13 @@
     "sd": 1.823
    },
    "backtest": {
-    "n": 163,
-    "avg_r": 0.456,
-    "win_rate": 45.4
+    "n": 164,
+    "avg_r": 0.446,
+    "win_rate": 45.1
    },
    "verdict": "watch",
    "why": [
-    "4 losses in a row - in its backtest (45% won) a run that long shows up in 37% of 8-trade periods"
+    "4 losses in a row - in its backtest (45% won) a run that long shows up in 38% of 8-trade periods"
    ],
    "last_utc": "2026-12-01 03:59",
    "sent": true
@@ -295,9 +295,9 @@
     "sd": 0.753
    },
    "backtest": {
-    "n": 123,
-    "avg_r": 0.035,
-    "win_rate": 34.1
+    "n": 122,
+    "avg_r": 0.045,
+    "win_rate": 34.4
    },
    "verdict": "watch",
    "why": [
