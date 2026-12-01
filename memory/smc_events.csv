@@ -44262,3 +44262,22 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-01 18:00,ETH,15m,BOS,bear,1683.0,,,0.157,,1h,TRANSITION,no displacement,smc-1.0,Binance
 2026-12-01 17:45,ZEC,15m,BOS,bull,855.87,,,0.576,,1h,WEAK_BULL,with displacement,smc-1.0,Binance
 2026-12-01 17:45,ZEC,15m,ORDER_BLOCK,bull,,842.85,849.59,,,1h,WEAK_BULL,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-01 19:00,BTC,15m,FVG,bull,,60547.36,60752.0,0.755,,1h,RANGE,,smc-1.0,Binance
+2026-12-01 19:00,ETH,15m,FVG_FILLED,bear,,1689.87,1694.26,,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-01 19:00,ETH,15m,FVG,bull,,1683.57,1689.46,0.685,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-01 18:45,SOL,15m,SWEEP,bear,73.83,,,0.288,,1h,TRANSITION,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-01 18:45,SOL,15m,CHOCH,bull,73.71,,,0.317,,1h,TRANSITION,with displacement,smc-1.0,Binance
+2026-12-01 18:45,SOL,15m,ORDER_BLOCK,bull,,73.04,73.42,,,1h,TRANSITION,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-01 18:45,SOL,15m,OB_RETEST,bear,,73.84,74.25,,,1h,TRANSITION,first return into the order block,smc-1.0,Binance
+2026-12-01 19:00,SOL,15m,FVG,bull,,73.22,73.68,1.225,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-01 19:00,XRP,30m,SWEEP,bear,0.96,,,0.293,,1h,UNCLEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-01 18:15,XRP,15m,SWEEP,bull,0.9507,,,0.139,,1h,UNCLEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-01 18:45,XRP,15m,BOS,bull,0.9575,,,0.217,,1h,UNCLEAR,no displacement,smc-1.0,Binance
+2026-12-01 19:00,XRP,15m,SWEEP,bear,0.96,,,0.39,,1h,UNCLEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-01 19:00,XRP,15m,FVG,bull,,0.9528,0.9569,0.935,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-01 19:00,ZEC,1h,SWEEP,bear,867.66,,,0.861,,4h,UNCLEAR,buy-side liquidity swept (equal highs),smc-1.0,Binance
+2026-12-01 19:00,ZEC,1h,BOS,bull,866.8,,,0.032,,4h,UNCLEAR,no displacement,smc-1.0,Binance
+2026-12-01 18:30,ZEC,30m,BOS,bull,866.8,,,0.355,,1h,TRANSITION,with displacement,smc-1.0,Binance
+2026-12-01 18:30,ZEC,30m,ORDER_BLOCK,bull,,841.01,851.0,,,1h,TRANSITION,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-01 18:45,ZEC,15m,FVG,bull,,858.26,868.84,1.085,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-01 19:00,ZEC,15m,FVG_RETRACE,bull,,858.26,868.84,,,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
