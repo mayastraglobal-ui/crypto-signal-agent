@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-01 13:11",
+ "generated_utc": "2026-12-01 14:11",
  "book": {
-  "utc": "2026-12-01 13:11",
-  "beijing": "2026-12-01 21:11",
+  "utc": "2026-12-01 14:11",
+  "beijing": "2026-12-01 22:11",
   "active": [],
   "awaiting": [],
   "paper": [
@@ -52,7 +52,7 @@
   "empty": false
  },
  "text": [
-  "POSITION BOOK \u2014 2026-12-01 13:11 UTC / 2026-12-01 21:11 Beijing",
+  "POSITION BOOK \u2014 2026-12-01 14:11 UTC / 2026-12-01 22:11 Beijing",
   "Active:    none",
   "Awaiting:  none",
   "Paper:     ZEC \u00b7 LONG \u00b7 4h \u00b7 P12-LEADER-V2 v1.0 \u00b7 entry 846.9500 \u00b7 stop 795.2604 \u00b7 open -0.09R \u00b7 HOLD (VALIDATION)",
@@ -392,7 +392,7 @@
    "stage": "PAPER_TRADING",
    "direction": "LONG",
    "state": "WATCH",
-   "rules_true": "3/5",
+   "rules_true": "2/5",
    "missing": null
   },
   {
@@ -667,7 +667,7 @@
    "stage": "PAPER_TRADING",
    "direction": "LONG",
    "state": "WATCH",
-   "rules_true": "3/5",
+   "rules_true": "2/5",
    "missing": null
   },
   {
