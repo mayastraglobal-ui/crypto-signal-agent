@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-01 16:16",
+ "utc": "2026-12-01 17:15",
  "settings": {
   "enabled": true,
   "streak_p": 0.05,
@@ -267,9 +267,9 @@
     "sd": 1.423
    },
    "backtest": {
-    "n": 366,
-    "avg_r": 0.027,
-    "win_rate": 38.3
+    "n": 365,
+    "avg_r": 0.03,
+    "win_rate": 38.4
    },
    "verdict": "watch",
    "why": [
@@ -543,9 +543,9 @@
     "sd": 1.441
    },
    "backtest": {
-    "n": 502,
-    "avg_r": 0.014,
-    "win_rate": 36.5
+    "n": 501,
+    "avg_r": 0.012,
+    "win_rate": 36.3
    },
    "verdict": "ok",
    "why": [],
@@ -1661,9 +1661,9 @@
     "sd": 1.135
    },
    "backtest": {
-    "n": 205,
-    "avg_r": 0.155,
-    "win_rate": 40.0
+    "n": 204,
+    "avg_r": 0.151,
+    "win_rate": 39.7
    },
    "verdict": "ok",
    "why": [],
