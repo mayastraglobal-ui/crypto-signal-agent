@@ -1618,3 +1618,6 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 
 ## 2026-12-01 06:11 UTC
 - **FLAG** ZEC - possible wash volume: 24h volume is 1,187x the 1% order-book depth (flag only, not excluded)
+
+## 2026-12-01 13:11 UTC
+- **EXCLUDED** NVDAB - only 173 days of history (need 180); 7-day average volume $39M < $50M
