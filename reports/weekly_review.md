@@ -1,13 +1,13 @@
 # Weekly review · 2026-W49
 
-Made 2026-12-01 17:15 UTC by the hourly scan (engine/weekly_review.py). Live = the program's 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
+Made 2026-12-01 18:11 UTC by the hourly scan (engine/weekly_review.py). Live = the program's 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
 
 ## System check
 
 - ✅ nightly research ran on 7 of the last 7 days (last 2026-12-01)
-- ✅ hourly scan: last run 2026-12-01 17:15 UTC
+- ✅ hourly scan: last run 2026-12-01 18:11 UTC
 - ✅ program rotation: 93 of 93 strategy / timeframe tests re-tested in the last 7 days
-- ✅ live watcher: last heartbeat 2026-12-01 15:31 UTC (47 min ago)
+- ✅ live watcher: last heartbeat 2026-12-01 16:36 UTC (40 min ago)
 - ✅ TEST setups closed this week (GitHub record): 4
 
 ## Totals
@@ -46,13 +46,12 @@ None this week (each needs 10+ closed live TEST setups, positive after fees, and
 
 ## Failure Lab (repairs for the loss causes)
 
-- new repair donchian_breakout-VEXIT-FDISP-FRETEST: donchian_breakout-VEXIT-FDISP@1.0 30m lost on false_breakout - testing RETEST
 - P01-BREAKOUT-V2-FDISP-FNOTEXT@1.0 30m (NOTEXT for overextended_entry): +0.28R vs parent +0.05R, unseen +0.43R vs +0.17R - helped
 - P01-BREAKOUT-V2-FDISP-FRETEST@1.0 30m (RETEST for overextended_entry): +0.14R vs parent +0.05R, unseen +0.27R vs +0.17R - helped
 - P01-BREAKOUT-V2-FDISP@1.0 30m (DISP for false_breakout): +0.05R vs parent +0.01R, unseen +0.17R vs +0.10R - helped
 - P01-BREAKOUT-V2-FRETEST@1.0 30m (RETEST for false_breakout): +0.06R vs parent +0.01R, unseen +0.15R vs +0.10R - helped
 - P01-BREAKOUT-V5-FDISP-FRETEST@1.0 15m (RETEST for false_breakout): +0.01R vs parent -0.13R, unseen +0.01R vs -0.11R - helped
-- repair record: RETEST helped 9 of 9, DISP helped 6 of 9, NOTEXT helped 3 of 4, HTF helped 0 of 1
+- repair record: RETEST helped 10 of 10, DISP helped 6 of 9, NOTEXT helped 3 of 4, HTF helped 0 of 1
 
 ## ⚡ Shock alarm (sudden moves between candle closes, information only)
 

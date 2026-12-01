@@ -37,7 +37,7 @@
   "paused": []
  },
  "week": "2026-W49",
- "utc": "2026-12-01 17:15",
+ "utc": "2026-12-01 18:11",
  "final": false,
  "rows": [
   {
@@ -1674,9 +1674,9 @@
     }
    },
    "backtest": {
-    "n": 366,
-    "avg_r": 0.027,
-    "win_rate": 38.3
+    "n": 365,
+    "avg_r": 0.03,
+    "win_rate": 38.4
    },
    "confidence": "-0.50R over 6 trades: too early to say anything",
    "sent": false
@@ -1858,9 +1858,9 @@
     }
    },
    "backtest": {
-    "n": 205,
-    "avg_r": 0.155,
-    "win_rate": 40.0
+    "n": 204,
+    "avg_r": 0.151,
+    "win_rate": 39.7
    },
    "confidence": "+1.65R over 2 trades: too early to say anything",
    "sent": false
@@ -2056,9 +2056,9 @@
     }
    },
    "backtest": {
-    "n": 502,
-    "avg_r": 0.014,
-    "win_rate": 36.5
+    "n": 501,
+    "avg_r": 0.012,
+    "win_rate": 36.3
    },
    "confidence": "-0.22R over 11 trades: not working so far",
    "sent": false
@@ -3399,7 +3399,7 @@
   },
   {
    "ok": true,
-   "text": "hourly scan: last run 2026-12-01 17:15 UTC"
+   "text": "hourly scan: last run 2026-12-01 18:11 UTC"
   },
   {
    "ok": true,
@@ -3407,7 +3407,7 @@
   },
   {
    "ok": true,
-   "text": "live watcher: last heartbeat 2026-12-01 15:31 UTC (47 min ago)"
+   "text": "live watcher: last heartbeat 2026-12-01 16:36 UTC (40 min ago)"
   },
   {
    "ok": true,
@@ -3446,20 +3446,19 @@
   "known": true
  },
  "failure_lab": {
-  "judged": 23,
-  "helped": 18,
+  "judged": 24,
+  "helped": 19,
   "passed": 2,
   "pending": 0,
-  "new": 1,
+  "new": 0,
   "retired": [],
   "lines": [
-   "new repair donchian_breakout-VEXIT-FDISP-FRETEST: donchian_breakout-VEXIT-FDISP@1.0 30m lost on false_breakout - testing RETEST",
    "P01-BREAKOUT-V2-FDISP-FNOTEXT@1.0 30m (NOTEXT for overextended_entry): +0.28R vs parent +0.05R, unseen +0.43R vs +0.17R - helped",
    "P01-BREAKOUT-V2-FDISP-FRETEST@1.0 30m (RETEST for overextended_entry): +0.14R vs parent +0.05R, unseen +0.27R vs +0.17R - helped",
    "P01-BREAKOUT-V2-FDISP@1.0 30m (DISP for false_breakout): +0.05R vs parent +0.01R, unseen +0.17R vs +0.10R - helped",
    "P01-BREAKOUT-V2-FRETEST@1.0 30m (RETEST for false_breakout): +0.06R vs parent +0.01R, unseen +0.15R vs +0.10R - helped",
    "P01-BREAKOUT-V5-FDISP-FRETEST@1.0 15m (RETEST for false_breakout): +0.01R vs parent -0.13R, unseen +0.01R vs -0.11R - helped",
-   "repair record: RETEST helped 9 of 9, DISP helped 6 of 9, NOTEXT helped 3 of 4, HTF helped 0 of 1"
+   "repair record: RETEST helped 10 of 10, DISP helped 6 of 9, NOTEXT helped 3 of 4, HTF helped 0 of 1"
   ]
  },
  "shocks": {
@@ -3525,7 +3524,7 @@
     "caught": false
    }
   ],
-  "checked_utc": "2026-12-01 16:18",
+  "checked_utc": "2026-12-01 17:16",
   "lines": [
    "25 shock(s) this week, 18 sent to Telegram (the rest: over the daily cap, paused or /shock off)",
    "by kind: fast move 11, broke yesterday's high 4, broke yesterday's low 4, volume spike 17",
@@ -3580,5 +3579,5 @@
   "idea_fee_gap_r": 0.15,
   "idea_5m_gap_r": 0.2
  },
- "telegram": "\ud83d\udcca <b>Weekly review \u00b7 2026-W49</b>\n\ud83d\udd35 <b>Your TEST alerts</b>: 0 closed this week (+0.0R) \u00b7 67 since the start (+0.35R a trade, after fees)\nSilent research records (not sent to you): 4 this week (+1.0R)\n\ud83d\udfe1 PAPER: 0 this week (+0.0R)\n\nNothing ready for PAPER yet: each needs 10+ live TEST setups, positive after fees.\n\nSystem check: \u2705 all parts ran\n\n\ud83d\udd27 Failure Lab: 23 repair(s) judged - 18 beat their parent, 2 reached VALIDATION; 0 waiting for a test\n\n\u26a1 Shocks: 25 this week (18 sent) \u00b7 4h later 14 kept going, 11 reversed \u00b7 a strategy alert followed 0\n\n\ud83d\udcc8 Track record (your alerts, after fees): 55 closed \u00b7 +0.42R a trade \u00b7 +23.3R \u00b7 worst drawdown 6.5R (/track)\n\n\ud83d\udd2c 4h with vs without the 5m check: passed - (0) \u00b7 rejected -1.00R (2) - same setups, before fees\n\n\ud83e\udded By 4H location: good 5 (-0.28R) \u00b7 middle 5 (+0.04R) \u00b7 against 166 (+0.32R) \u00b7 outside 227 (+0.06R)\n\n<i>PAPER is practice. Real-money (LIVE) signals still need 20 good paper signals and your approval.</i>"
+ "telegram": "\ud83d\udcca <b>Weekly review \u00b7 2026-W49</b>\n\ud83d\udd35 <b>Your TEST alerts</b>: 0 closed this week (+0.0R) \u00b7 67 since the start (+0.35R a trade, after fees)\nSilent research records (not sent to you): 4 this week (+1.0R)\n\ud83d\udfe1 PAPER: 0 this week (+0.0R)\n\nNothing ready for PAPER yet: each needs 10+ live TEST setups, positive after fees.\n\nSystem check: \u2705 all parts ran\n\n\ud83d\udd27 Failure Lab: 24 repair(s) judged - 19 beat their parent, 2 reached VALIDATION; 0 waiting for a test\n\n\u26a1 Shocks: 25 this week (18 sent) \u00b7 4h later 14 kept going, 11 reversed \u00b7 a strategy alert followed 0\n\n\ud83d\udcc8 Track record (your alerts, after fees): 55 closed \u00b7 +0.42R a trade \u00b7 +23.3R \u00b7 worst drawdown 6.5R (/track)\n\n\ud83d\udd2c 4h with vs without the 5m check: passed - (0) \u00b7 rejected -1.00R (2) - same setups, before fees\n\n\ud83e\udded By 4H location: good 5 (-0.28R) \u00b7 middle 5 (+0.04R) \u00b7 against 166 (+0.32R) \u00b7 outside 227 (+0.06R)\n\n<i>PAPER is practice. Real-money (LIVE) signals still need 20 good paper signals and your approval.</i>"
 }
