@@ -44302,3 +44302,21 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-01 20:45,ZEC,15m,FVG_FILLED,bull,,858.26,868.84,,,1h,TRANSITION,,smc-1.0,Binance
 2026-12-01 21:00,ZEC,15m,OB_RETEST,bull,,842.85,849.59,,,1h,TRANSITION,first return into the order block,smc-1.0,Binance
 2026-12-01 21:00,ZEC,15m,FVG,bear,,858.33,863.08,0.478,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-01 21:30,BTC,30m,SWEEP,bull,60352.45,,,0.483,,1h,RANGE,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-01 21:15,BTC,15m,WEAK_BREAK,bear,60352.45,,,0.245,,1h,RANGE,no displacement,smc-1.0,Binance
+2026-12-01 21:30,BTC,15m,FVG,bear,,60360.46,60434.25,0.341,,1h,RANGE,,smc-1.0,Binance
+2026-12-01 21:45,BTC,15m,FVG_RETRACE,bear,,60360.46,60434.25,,,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-01 21:30,ETH,30m,SWEEP,bull,1678.52,,,0.307,,1h,UNCLEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-01 21:30,ETH,30m,FVG_FILLED,bull,,1683.57,1689.93,,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-01 21:15,ETH,15m,SWEEP,bull,1678.52,,,0.485,,1h,UNCLEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-01 21:15,ETH,15m,FVG_FILLED,bull,,1683.57,1689.46,,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-01 21:30,ETH,15m,FVG,bear,,1681.52,1684.01,0.363,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-01 21:45,ETH,15m,FVG_RETRACE,bear,,1681.52,1684.01,,,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-01 21:30,SOL,30m,FVG_FILLED,bull,,73.22,73.61,,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-01 22:00,SOL,30m,FVG,bear,,73.32,73.5,0.4,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-01 21:15,SOL,15m,OB_RETEST,bull,,73.04,73.42,,,1h,TRANSITION,first return into the order block,smc-1.0,Binance
+2026-12-01 21:30,SOL,15m,FVG_FILLED,bull,,73.22,73.68,,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-01 21:30,SOL,15m,FVG,bear,,73.38,73.5,0.371,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-01 21:30,XRP,30m,BREAKER_RETEST,bull,,0.9553,0.9591,,,1h,RANGE,failed order block retested from the other side,smc-1.0,Binance
+2026-12-01 22:00,ZEC,1h,FVG,bear,,853.68,863.5,0.518,,4h,UNCLEAR,,smc-1.0,Binance
+2026-12-01 21:30,ZEC,30m,FVG,bear,,853.68,863.08,0.689,,1h,TRANSITION,,smc-1.0,Binance
