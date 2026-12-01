@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-11-30 23:11",
+ "generated_utc": "2026-12-01 00:11",
  "book": {
-  "utc": "2026-11-30 23:11",
-  "beijing": "2026-12-01 07:11",
+  "utc": "2026-12-01 00:11",
+  "beijing": "2026-12-01 08:11",
   "active": [],
   "awaiting": [],
   "paper": [
@@ -20,8 +20,8 @@
     "tp1": 53929.79557095438,
     "sim_tf": "4h",
     "since": "2026-11-30 19:59",
-    "open_r": -0.0,
-    "next_action": "HOLD"
+    "open_r": -0.72,
+    "next_action": "HOLD \u00b7 watch: opposing displacement candle"
    }
   ],
   "closed_today": [],
@@ -38,10 +38,10 @@
   "empty": false
  },
  "text": [
-  "POSITION BOOK \u2014 2026-11-30 23:11 UTC / 2026-12-01 07:11 Beijing",
+  "POSITION BOOK \u2014 2026-12-01 00:11 UTC / 2026-12-01 08:11 Beijing",
   "Active:    none",
   "Awaiting:  none",
-  "Paper:     BTC \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-S4 v1.0 \u00b7 entry 58,104.01 \u00b7 stop 60,191.12 \u00b7 open -0.00R \u00b7 HOLD (PAPER_TRADING)",
+  "Paper:     BTC \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-S4 v1.0 \u00b7 entry 58,104.01 \u00b7 stop 60,191.12 \u00b7 open -0.72R \u00b7 HOLD \u00b7 watch: opposing displacement candle (PAPER_TRADING)",
   "Closed:    none",
   "Day: +0.00R (limit -3R) \u00b7 Week: +0.00R (limit -6R) \u00b7 Heat: 0/3",
   "Risk:      no halt \u00b7 risk per trade 0.5% \u00b7 NEXT EVENT US jobs report / Employment Situation (Nov data) 2026-12-04 13:30 UTC"
@@ -93,7 +93,7 @@
    "direction": "SHORT",
    "state": "SETUP_FORMING",
    "rules_true": "3/4",
-   "missing": "adx(14) > 20"
+   "missing": "close < prev(lowest(low,20))"
   },
   {
    "coin": "BTC",
@@ -104,18 +104,29 @@
    "direction": "SHORT",
    "state": "SETUP_FORMING",
    "rules_true": "3/4",
-   "missing": "adx(14) > 20"
+   "missing": "close < prev(lowest(low,20))"
   },
   {
    "coin": "BTC",
    "tf": "4h",
    "strategy": "donchian_breakout-VEXIT-S4",
-   "version": "1.1",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "SETUP_FORMING",
+   "rules_true": "2/3",
+   "missing": "close < prev(lowest(low,20))"
+  },
+  {
+   "coin": "BTC",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT-FDISP-S2",
+   "version": "1.0",
    "stage": "PAPER_TRADING",
    "direction": "SHORT",
    "state": "SETUP_FORMING",
    "rules_true": "3/4",
-   "missing": "(close / shift(close,126) - 1) * 100 < btc_ret(126)"
+   "missing": "within(displacement_down, 3)"
   },
   {
    "coin": "BTC",
@@ -126,29 +137,7 @@
    "direction": "SHORT",
    "state": "SETUP_FORMING",
    "rules_true": "3/4",
-   "missing": "adx(14) > 20"
-  },
-  {
-   "coin": "BTC",
-   "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT-S4-FRETEST",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "SHORT",
-   "state": "SETUP_FORMING",
-   "rules_true": "3/4",
-   "missing": "(close / shift(close,126) - 1) * 100 < btc_ret(126)"
-  },
-  {
-   "coin": "BTC",
-   "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT-S4-FRETEST-S3",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "SHORT",
-   "state": "SETUP_FORMING",
-   "rules_true": "2/3",
-   "missing": "(close / shift(close,126) - 1) * 100 < btc_ret(126)"
+   "missing": "close < prev(lowest(low,20))"
   },
   {
    "coin": "ETH",
@@ -241,6 +230,17 @@
   {
    "coin": "ZEC",
    "tf": "4h",
+   "strategy": "P13-TURTLE-V3-S2",
+   "version": "1.0",
+   "stage": "VALIDATION",
+   "direction": "LONG",
+   "state": "SETUP_FORMING",
+   "rules_true": "2/3",
+   "missing": "close > prev(highest(high,330))"
+  },
+  {
+   "coin": "ZEC",
+   "tf": "4h",
    "strategy": "P12-LEADER-V2",
    "version": "1.0",
    "stage": "VALIDATION",
@@ -248,6 +248,17 @@
    "state": "SETUP_FORMING",
    "rules_true": "2/3",
    "missing": "btc_ret(3) >= 3"
+  },
+  {
+   "coin": "ZEC",
+   "tf": "4h",
+   "strategy": "P13-TURTLE-V3",
+   "version": "1.0",
+   "stage": "VALIDATION",
+   "direction": "LONG",
+   "state": "SETUP_FORMING",
+   "rules_true": "3/4",
+   "missing": "close > prev(highest(high,330))"
   },
   {
    "coin": "BTC",
@@ -263,12 +274,23 @@
   {
    "coin": "BTC",
    "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT-S4",
+   "version": "1.1",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "2/4",
+   "missing": null
+  },
+  {
+   "coin": "BTC",
+   "tf": "4h",
    "strategy": "donchian_breakout-VEXIT-S4-FDISP",
    "version": "1.0",
    "stage": "VALIDATION",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "3/5",
+   "rules_true": "2/5",
    "missing": null
   },
   {
@@ -307,7 +329,7 @@
   {
    "coin": "BTC",
    "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT-FDISP-S2",
+   "strategy": "donchian_breakout-VEXIT-S4-FRETEST",
    "version": "1.0",
    "stage": "PAPER_TRADING",
    "direction": "SHORT",
@@ -318,12 +340,23 @@
   {
    "coin": "BTC",
    "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT-S4-FRETEST-S3",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "1/3",
+   "missing": null
+  },
+  {
+   "coin": "BTC",
+   "tf": "4h",
    "strategy": "donchian_breakout-VEXIT-S4-FDISP-FRETEST",
    "version": "1.0",
    "stage": "PAPER_TRADING",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "3/5",
+   "rules_true": "2/5",
    "missing": null
   },
   {
@@ -741,7 +774,7 @@
    "stage": "VALIDATION",
    "direction": "LONG",
    "state": "WATCH",
-   "rules_true": "0/4",
+   "rules_true": "1/4",
    "missing": null
   },
   {
@@ -915,17 +948,6 @@
    "strategy": "P13-TURTLE-V3-S2",
    "version": "1.0",
    "stage": "VALIDATION",
-   "direction": "LONG",
-   "state": "WATCH",
-   "rules_true": "0/3",
-   "missing": null
-  },
-  {
-   "coin": "ZEC",
-   "tf": "4h",
-   "strategy": "P13-TURTLE-V3-S2",
-   "version": "1.0",
-   "stage": "VALIDATION",
    "direction": "SHORT",
    "state": "WATCH",
    "rules_true": "0/1",
@@ -985,17 +1007,6 @@
    "state": "WATCH",
    "rules_true": "0/1",
    "missing": "close < 0"
-  },
-  {
-   "coin": "ZEC",
-   "tf": "4h",
-   "strategy": "P13-TURTLE-V3",
-   "version": "1.0",
-   "stage": "VALIDATION",
-   "direction": "LONG",
-   "state": "WATCH",
-   "rules_true": "0/4",
-   "missing": null
   },
   {
    "coin": "ZEC",
