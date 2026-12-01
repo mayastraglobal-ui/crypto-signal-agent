@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-01 02:11",
+ "generated_utc": "2026-12-01 03:11",
  "book": {
-  "utc": "2026-12-01 02:11",
-  "beijing": "2026-12-01 10:11",
+  "utc": "2026-12-01 03:11",
+  "beijing": "2026-12-01 11:11",
   "active": [],
   "awaiting": [],
   "paper": [
@@ -38,7 +38,7 @@
   "empty": false
  },
  "text": [
-  "POSITION BOOK \u2014 2026-12-01 02:11 UTC / 2026-12-01 10:11 Beijing",
+  "POSITION BOOK \u2014 2026-12-01 03:11 UTC / 2026-12-01 11:11 Beijing",
   "Active:    none",
   "Awaiting:  none",
   "Paper:     BTC \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-S4 v1.0 \u00b7 entry 58,104.01 \u00b7 stop 60,191.12 \u00b7 open -0.72R \u00b7 HOLD \u00b7 watch: opposing displacement candle (PAPER_TRADING)",
@@ -84,17 +84,6 @@
   }
  },
  "watching": [
-  {
-   "coin": "BTC",
-   "tf": "1h",
-   "strategy": "P03-FIB-PULLBACK-V5",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "SHORT",
-   "state": "SETUP_FORMING",
-   "rules_true": "4/5",
-   "missing": "close < fib_618"
-  },
   {
    "coin": "BTC",
    "tf": "4h",
@@ -270,50 +259,6 @@
    "state": "SETUP_FORMING",
    "rules_true": "3/4",
    "missing": "close > prev(highest(high,330))"
-  },
-  {
-   "coin": "BTC",
-   "tf": "1h",
-   "strategy": "TRD-H4-BREAKOUT-S3",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "0/2",
-   "missing": null
-  },
-  {
-   "coin": "BTC",
-   "tf": "30m",
-   "strategy": "TRD-H4-BREAKOUT-FDISP-FNOTEXT",
-   "version": "1.0",
-   "stage": "VALIDATION",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "1/5",
-   "missing": null
-  },
-  {
-   "coin": "BTC",
-   "tf": "30m",
-   "strategy": "TRD-H4-BREAKOUT-S3-FDISP-FNOTEXT",
-   "version": "1.0",
-   "stage": "VALIDATION",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "1/4",
-   "missing": null
-  },
-  {
-   "coin": "BTC",
-   "tf": "30m",
-   "strategy": "P01-BREAKOUT-V2",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "0/3",
-   "missing": null
   },
   {
    "coin": "BTC",
@@ -523,39 +468,6 @@
    "state": "WATCH",
    "rules_true": "0/1",
    "missing": "close < 0"
-  },
-  {
-   "coin": "ETH",
-   "tf": "1h",
-   "strategy": "TRD-H4-BREAKOUT-S3",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "0/2",
-   "missing": null
-  },
-  {
-   "coin": "ETH",
-   "tf": "30m",
-   "strategy": "TRD-H4-BREAKOUT-FDISP-FNOTEXT",
-   "version": "1.0",
-   "stage": "VALIDATION",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "1/5",
-   "missing": null
-  },
-  {
-   "coin": "ETH",
-   "tf": "30m",
-   "strategy": "TRD-H4-BREAKOUT-S3-FDISP-FNOTEXT",
-   "version": "1.0",
-   "stage": "VALIDATION",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "1/4",
-   "missing": null
   },
   {
    "coin": "ETH",

@@ -43993,3 +43993,77 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-01 01:45,SOL,15m,SWEEP,bull,72.0,,,0.11,Asia,1h,RANGE,sell-side liquidity swept (swing low),smc-1.0,Binance
 2026-12-01 01:45,XRP,15m,SWEEP,bull,0.9357,,,0.134,Asia,1h,RANGE,sell-side liquidity swept (swing low),smc-1.0,Binance
 2026-12-01 01:30,ZEC,15m,WEAK_BREAK,bear,826.49,,,0.319,Asia,1h,EXPANSION,no displacement,smc-1.0,Binance
+2026-12-01 03:00,BTC,1h,BOS,bull,59929.69,,,0.552,Asia,4h,WEAK_BEAR,with displacement,smc-1.0,Binance
+2026-12-01 03:00,BTC,1h,ORDER_BLOCK,bull,,59266.66,59549.61,,Asia,4h,WEAK_BEAR,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-01 02:30,BTC,30m,BOS,bull,59807.99,,,1.517,Asia,1h,WEAK_BEAR,with displacement,smc-1.0,Binance
+2026-12-01 02:30,BTC,30m,ORDER_BLOCK,bull,,59315.78,59549.61,,Asia,1h,WEAK_BEAR,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-01 02:30,BTC,30m,FVG_FILLED,bear,,60132.01,60268.29,,Asia,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-01 02:30,BTC,30m,FVG_FILLED,bear,,59904.62,60022.0,,Asia,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-01 03:00,BTC,30m,FVG,bull,,59500.0,60089.11,1.345,Asia,1h,HIGH_VOL_RANGE,,smc-1.0,Binance
+2026-12-01 02:30,BTC,15m,BOS,bull,59807.99,,,2.148,Asia,1h,WEAK_BEAR,with displacement,smc-1.0,Binance
+2026-12-01 02:30,BTC,15m,ORDER_BLOCK,bull,,59274.2,59496.7,,Asia,1h,WEAK_BEAR,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-01 02:30,BTC,15m,FVG_RETRACE,bear,,60268.3,60337.47,,Asia,1h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-01 02:30,BTC,15m,FVG_FILLED,bear,,60268.3,60337.47,,Asia,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-01 02:30,BTC,15m,FVG_FILLED,bear,,60185.93,60268.29,,Asia,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-01 02:30,BTC,15m,FVG_FILLED,bear,,59904.62,59972.08,,Asia,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-01 02:30,BTC,15m,FVG,bull,,59496.7,59691.34,0.63,Asia,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-01 02:45,BTC,15m,FVG,bull,,59712.0,60203.54,1.599,Asia,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-01 03:00,BTC,15m,FVG_RETRACE,bull,,59712.0,60203.54,,Asia,1h,HIGH_VOL_RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-01 03:00,ETH,1h,SWEEP,bear,1691.27,,,0.654,Asia,4h,WEAK_BEAR,"buy-side liquidity swept (PDH, swing high)",smc-1.0,Binance
+2026-12-01 03:00,ETH,1h,CHOCH,bull,1669.9,,,1.159,Asia,4h,WEAK_BEAR,with displacement,smc-1.0,Binance
+2026-12-01 03:00,ETH,1h,ORDER_BLOCK,bull,,1654.53,1665.15,,Asia,4h,WEAK_BEAR,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-01 02:30,ETH,30m,SWEEP,bear,1691.27,,,0.42,Asia,1h,RANGE,"buy-side liquidity swept (PDH, swing high)",smc-1.0,Binance
+2026-12-01 02:30,ETH,30m,CHOCH,bull,1674.38,,,1.318,Asia,1h,RANGE,with displacement,smc-1.0,Binance
+2026-12-01 02:30,ETH,30m,ORDER_BLOCK,bull,,1656.75,1665.15,,Asia,1h,RANGE,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-01 02:30,ETH,30m,OB_INVALID,bear,,1655.93,1681.43,,Asia,1h,RANGE,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-01 03:00,ETH,30m,BREAKER_RETEST,bear,,1698.19,1702.65,,Asia,1h,HIGH_VOL_RANGE,failed order block retested from the other side,smc-1.0,Binance
+2026-12-01 03:00,ETH,30m,FVG,bull,,1662.14,1686.11,1.749,Asia,1h,HIGH_VOL_RANGE,,smc-1.0,Binance
+2026-12-01 02:15,ETH,15m,WEAK_BREAK,bull,1665.15,,,0.589,Asia,1h,RANGE,no displacement,smc-1.0,Binance
+2026-12-01 02:30,ETH,15m,SWEEP,bear,1691.27,,,0.583,Asia,1h,RANGE,"buy-side liquidity swept (PDH, swing high)",smc-1.0,Binance
+2026-12-01 02:30,ETH,15m,FVG_RETRACE,bear,,1692.3,1716.06,,Asia,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-01 02:30,ETH,15m,FVG,bull,,1661.21,1669.8,0.892,Asia,1h,RANGE,,smc-1.0,Binance
+2026-12-01 02:45,ETH,15m,FVG,bull,,1671.89,1686.11,1.479,Asia,1h,RANGE,,smc-1.0,Binance
+2026-12-01 03:00,ETH,15m,BREAKER_RETEST,bear,,1698.48,1702.65,,Asia,1h,HIGH_VOL_RANGE,failed order block retested from the other side,smc-1.0,Binance
+2026-12-01 03:00,SOL,1h,SWEEP,bear,73.93,,,0.217,Asia,4h,COMPRESSION,"buy-side liquidity swept (PDH, swing high)",smc-1.0,Binance
+2026-12-01 03:00,SOL,1h,FVG_FILLED,bear,,72.3,73.03,,Asia,4h,COMPRESSION,,smc-1.0,Binance
+2026-12-01 02:30,SOL,30m,CHOCH,bull,72.86,,,1.625,Asia,1h,RANGE,with displacement,smc-1.0,Binance
+2026-12-01 02:30,SOL,30m,ORDER_BLOCK,bull,,72.01,72.35,,Asia,1h,RANGE,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-01 02:30,SOL,30m,OB_INVALID,bear,,73.21,73.53,,Asia,1h,RANGE,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-01 02:30,SOL,30m,OB_INVALID,bear,,72.3,72.68,,Asia,1h,RANGE,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-01 02:30,SOL,30m,FVG_RETRACE,bear,,73.04,73.21,,Asia,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-01 02:30,SOL,30m,FVG_FILLED,bear,,73.04,73.21,,Asia,1h,RANGE,,smc-1.0,Binance
+2026-12-01 03:00,SOL,30m,SWEEP,bear,73.93,,,0.274,Asia,1h,UNCLEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-01 03:00,SOL,30m,BREAKER_RETEST,bull,,73.21,73.53,,Asia,1h,UNCLEAR,failed order block retested from the other side,smc-1.0,Binance
+2026-12-01 03:00,SOL,30m,FVG,bull,,72.32,73.45,1.921,Asia,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-01 02:15,SOL,15m,SWEEP,bear,72.86,,,0.113,Asia,1h,RANGE,buy-side liquidity swept (PDH),smc-1.0,Binance
+2026-12-01 02:30,SOL,15m,BOS,bull,72.86,,,2.127,Asia,1h,RANGE,with displacement,smc-1.0,Binance
+2026-12-01 02:30,SOL,15m,ORDER_BLOCK,bull,,72.03,72.28,,Asia,1h,RANGE,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-01 02:30,SOL,15m,OB_INVALID,bear,,73.3,73.53,,Asia,1h,RANGE,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-01 02:30,SOL,15m,FVG_RETRACE,bear,,73.22,73.3,,Asia,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-01 02:30,SOL,15m,FVG_FILLED,bear,,73.22,73.3,,Asia,1h,RANGE,,smc-1.0,Binance
+2026-12-01 02:30,SOL,15m,FVG,bull,,72.28,72.81,1.251,Asia,1h,RANGE,,smc-1.0,Binance
+2026-12-01 02:45,SOL,15m,BREAKER_RETEST,bull,,73.3,73.53,,Asia,1h,RANGE,failed order block retested from the other side,smc-1.0,Binance
+2026-12-01 02:45,SOL,15m,FVG,bull,,72.9,73.45,1.299,Asia,1h,RANGE,,smc-1.0,Binance
+2026-12-01 03:00,SOL,15m,SWEEP,bear,73.93,,,0.378,Asia,1h,UNCLEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-01 03:00,XRP,1h,SWEEP,bear,0.9558,,,0.218,Asia,4h,COMPRESSION,"buy-side liquidity swept (PDH, equal highs, swing high)",smc-1.0,Binance
+2026-12-01 03:00,XRP,1h,BOS,bull,0.9475,,,0.654,Asia,4h,COMPRESSION,with displacement,smc-1.0,Binance
+2026-12-01 03:00,XRP,1h,ORDER_BLOCK,bull,,0.9351,0.9409,,Asia,4h,COMPRESSION,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-01 02:30,XRP,30m,CHOCH,bull,0.9475,,,0.89,Asia,1h,RANGE,with displacement,smc-1.0,Binance
+2026-12-01 02:30,XRP,30m,ORDER_BLOCK,bull,,0.9363,0.9409,,Asia,1h,RANGE,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-01 02:30,XRP,30m,OB_INVALID,bear,,0.946,0.9493,,Asia,1h,RANGE,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-01 03:00,XRP,30m,SWEEP,bear,0.9558,,,0.267,Asia,1h,RANGE,buy-side liquidity swept (equal highs),smc-1.0,Binance
+2026-12-01 03:00,XRP,30m,FVG,bull,,0.9402,0.9513,1.573,Asia,1h,RANGE,,smc-1.0,Binance
+2026-12-01 02:15,XRP,15m,FVG_FILLED,bear,,0.9407,0.9427,,Asia,1h,RANGE,,smc-1.0,Binance
+2026-12-01 02:30,XRP,15m,BOS,bull,0.9471,,,1.294,Asia,1h,RANGE,with displacement,smc-1.0,Binance
+2026-12-01 02:30,XRP,15m,ORDER_BLOCK,bull,,0.9363,0.9399,,Asia,1h,RANGE,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-01 02:30,XRP,15m,FVG,bull,,0.9402,0.9439,0.721,Asia,1h,RANGE,,smc-1.0,Binance
+2026-12-01 02:45,XRP,15m,FVG,bull,,0.946,0.9513,1.043,Asia,1h,RANGE,,smc-1.0,Binance
+2026-12-01 03:00,XRP,15m,SWEEP,bear,0.9558,,,0.374,Asia,1h,RANGE,buy-side liquidity swept (equal highs),smc-1.0,Binance
+2026-12-01 03:00,ZEC,1h,FVG_FILLED,bear,,842.99,852.12,,Asia,4h,RANGE,,smc-1.0,Binance
+2026-12-01 02:30,ZEC,30m,BOS,bull,849.85,,,0.215,Asia,1h,TRANSITION,with displacement,smc-1.0,Binance
+2026-12-01 02:30,ZEC,30m,ORDER_BLOCK,bull,,822.59,835.97,,Asia,1h,TRANSITION,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-01 03:00,ZEC,30m,FVG,bull,,828.28,844.26,0.954,Asia,1h,EXPANSION,,smc-1.0,Binance
+2026-12-01 02:30,ZEC,15m,BOS,bull,849.85,,,0.314,Asia,1h,TRANSITION,with displacement,smc-1.0,Binance
+2026-12-01 02:30,ZEC,15m,ORDER_BLOCK,bull,,822.59,831.84,,Asia,1h,TRANSITION,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-01 02:30,ZEC,15m,FVG,bull,,828.08,831.84,0.334,Asia,1h,TRANSITION,,smc-1.0,Binance
+2026-12-01 02:45,ZEC,15m,FVG,bull,,834.28,844.26,0.89,Asia,1h,TRANSITION,,smc-1.0,Binance
