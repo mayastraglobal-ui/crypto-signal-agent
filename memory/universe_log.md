@@ -1621,3 +1621,6 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 
 ## 2026-12-01 13:11 UTC
 - **EXCLUDED** NVDAB - only 173 days of history (need 180); 7-day average volume $39M < $50M
+
+## 2026-12-01 15:16 UTC
+- **FLAG** BTC - possible wash volume: 24h volume is 1,121x the 1% order-book depth (flag only, not excluded)
