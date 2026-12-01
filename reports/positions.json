@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-01 04:16",
+ "generated_utc": "2026-12-01 05:11",
  "book": {
-  "utc": "2026-12-01 04:16",
-  "beijing": "2026-12-01 12:16",
+  "utc": "2026-12-01 05:11",
+  "beijing": "2026-12-01 13:11",
   "active": [],
   "awaiting": [],
   "paper": [],
@@ -34,7 +34,7 @@
   "empty": false
  },
  "text": [
-  "POSITION BOOK \u2014 2026-12-01 04:16 UTC / 2026-12-01 12:16 Beijing",
+  "POSITION BOOK \u2014 2026-12-01 05:11 UTC / 2026-12-01 13:11 Beijing",
   "Active:    none",
   "Awaiting:  none",
   "Paper:     none",
@@ -741,19 +741,5 @@
    "missing": "close < 0"
   }
  ],
- "events_this_run": [
-  {
-   "time_utc": "2026-12-01 04:16",
-   "id": "BTC-4h-donchian_breakout-VEXIT-S4-2026-11-30 19:59",
-   "coin": "BTC",
-   "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT-S4",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "from_state": "POSITION_ACTIVE",
-   "to_state": "CLOSED",
-   "price": null,
-   "note": "SL -1.05R"
-  }
- ]
+ "events_this_run": []
 }
