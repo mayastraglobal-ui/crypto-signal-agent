@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-01 15:16",
+ "generated_utc": "2026-12-01 16:16",
  "book": {
-  "utc": "2026-12-01 15:16",
-  "beijing": "2026-12-01 23:16",
+  "utc": "2026-12-01 16:16",
+  "beijing": "2026-12-02 00:16",
   "active": [],
   "awaiting": [],
   "paper": [
@@ -20,8 +20,8 @@
     "tp1": 950.3291633159034,
     "sim_tf": "4h",
     "since": "2026-12-01 07:59",
-    "open_r": -0.09,
-    "next_action": "HOLD"
+    "open_r": 0.0,
+    "next_action": "HOLD \u00b7 watch: regime changed RANGE -> UNCLEAR"
    }
   ],
   "closed_today": [
@@ -52,10 +52,10 @@
   "empty": false
  },
  "text": [
-  "POSITION BOOK \u2014 2026-12-01 15:16 UTC / 2026-12-01 23:16 Beijing",
+  "POSITION BOOK \u2014 2026-12-01 16:16 UTC / 2026-12-02 00:16 Beijing",
   "Active:    none",
   "Awaiting:  none",
-  "Paper:     ZEC \u00b7 LONG \u00b7 4h \u00b7 P12-LEADER-V2 v1.0 \u00b7 entry 846.9500 \u00b7 stop 795.2604 \u00b7 open -0.09R \u00b7 HOLD (VALIDATION)",
+  "Paper:     ZEC \u00b7 LONG \u00b7 4h \u00b7 P12-LEADER-V2 v1.0 \u00b7 entry 846.9500 \u00b7 stop 795.2604 \u00b7 open +0.00R \u00b7 HOLD \u00b7 watch: regime changed RANGE -> UNCLEAR (VALIDATION)",
   "Closed:    BTC SHORT 4h donchian_breakout-VEXIT-S4 SL -1.05R (paper)",
   "Day: +0.00R (limit -3R) \u00b7 Week: +0.00R (limit -6R) \u00b7 Heat: 0/3 \u00b7 paper today -1.05R",
   "Risk:      no halt \u00b7 risk per trade 0.5% \u00b7 NEXT EVENT US jobs report / Employment Situation (Nov data) 2026-12-04 13:30 UTC"
@@ -98,6 +98,28 @@
   }
  },
  "watching": [
+  {
+   "coin": "SOL",
+   "tf": "1h",
+   "strategy": "P03-FIB-PULLBACK-V5",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "LONG",
+   "state": "SETUP_FORMING",
+   "rules_true": "4/5",
+   "missing": "close > open"
+  },
+  {
+   "coin": "XRP",
+   "tf": "4h",
+   "strategy": "P12-LEADER-V2",
+   "version": "1.0",
+   "stage": "VALIDATION",
+   "direction": "LONG",
+   "state": "SETUP_FORMING",
+   "rules_true": "2/3",
+   "missing": "btc_ret(3) >= 3"
+  },
   {
    "coin": "ZEC",
    "tf": "4h",
@@ -150,7 +172,7 @@
    "stage": "VALIDATION",
    "direction": "LONG",
    "state": "WATCH",
-   "rules_true": "0/3",
+   "rules_true": "1/3",
    "missing": null
   },
   {
@@ -260,7 +282,7 @@
    "stage": "VALIDATION",
    "direction": "LONG",
    "state": "WATCH",
-   "rules_true": "0/3",
+   "rules_true": "1/3",
    "missing": null
   },
   {
@@ -348,7 +370,7 @@
    "stage": "VALIDATION",
    "direction": "LONG",
    "state": "WATCH",
-   "rules_true": "1/4",
+   "rules_true": "2/4",
    "missing": null
   },
   {
@@ -386,17 +408,6 @@
   },
   {
    "coin": "SOL",
-   "tf": "1h",
-   "strategy": "P03-FIB-PULLBACK-V5",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "LONG",
-   "state": "WATCH",
-   "rules_true": "3/5",
-   "missing": null
-  },
-  {
-   "coin": "SOL",
    "tf": "4h",
    "strategy": "P13-TURTLE-V3-S2",
    "version": "1.0",
@@ -425,7 +436,7 @@
    "stage": "VALIDATION",
    "direction": "LONG",
    "state": "WATCH",
-   "rules_true": "0/3",
+   "rules_true": "1/3",
    "missing": null
   },
   {
@@ -548,17 +559,6 @@
    "state": "WATCH",
    "rules_true": "0/1",
    "missing": "close < 0"
-  },
-  {
-   "coin": "XRP",
-   "tf": "4h",
-   "strategy": "P12-LEADER-V2",
-   "version": "1.0",
-   "stage": "VALIDATION",
-   "direction": "LONG",
-   "state": "WATCH",
-   "rules_true": "0/3",
-   "missing": null
   },
   {
    "coin": "XRP",
@@ -689,7 +689,7 @@
    "stage": "VALIDATION",
    "direction": "LONG",
    "state": "WATCH",
-   "rules_true": "0/3",
+   "rules_true": "1/3",
    "missing": null
   },
   {
@@ -783,8 +783,34 @@
  ],
  "events_this_run": [
   {
-   "time_utc": "2026-12-01 15:16",
-   "id": "ZEC-1h-P12-LEADER-V3-2026-12-01 11:59",
+   "time_utc": "2026-12-01 16:16",
+   "id": "ZEC-4h-P12-LEADER-V1-2026-12-01 11:59",
+   "coin": "ZEC",
+   "tf": "4h",
+   "strategy": "P12-LEADER-V1",
+   "version": "1.0",
+   "stage": "TEST",
+   "from_state": "AWAITING_FILL",
+   "to_state": "ENTRY_TRIGGERED",
+   "price": 834.0057790291265,
+   "note": "limit 834.006 filled in the 2026-12-01 12:00 UTC candle"
+  },
+  {
+   "time_utc": "2026-12-01 16:16",
+   "id": "ZEC-4h-P12-LEADER-V1-2026-12-01 11:59",
+   "coin": "ZEC",
+   "tf": "4h",
+   "strategy": "P12-LEADER-V1",
+   "version": "1.0",
+   "stage": "TEST",
+   "from_state": "ENTRY_TRIGGERED",
+   "to_state": "POSITION_ACTIVE",
+   "price": 834.0057790291265,
+   "note": "entry at 2026-12-01 12:00 UTC (limit)"
+  },
+  {
+   "time_utc": "2026-12-01 16:16",
+   "id": "ZEC-1h-P12-LEADER-V3-2026-12-01 14:59",
    "coin": "ZEC",
    "tf": "1h",
    "strategy": "P12-LEADER-V3",
@@ -792,12 +818,12 @@
    "stage": "TEST",
    "from_state": "AWAITING_FILL",
    "to_state": "ENTRY_TRIGGERED",
-   "price": 837.7974201248595,
-   "note": "limit 837.797 filled in the 2026-12-01 14:00 UTC candle"
+   "price": 846.8785165868499,
+   "note": "limit 846.879 filled in the 2026-12-01 15:00 UTC candle"
   },
   {
-   "time_utc": "2026-12-01 15:16",
-   "id": "ZEC-1h-P12-LEADER-V3-2026-12-01 11:59",
+   "time_utc": "2026-12-01 16:16",
+   "id": "ZEC-1h-P12-LEADER-V3-2026-12-01 14:59",
    "coin": "ZEC",
    "tf": "1h",
    "strategy": "P12-LEADER-V3",
@@ -805,21 +831,8 @@
    "stage": "TEST",
    "from_state": "ENTRY_TRIGGERED",
    "to_state": "POSITION_ACTIVE",
-   "price": 837.7974201248595,
-   "note": "entry at 2026-12-01 14:00 UTC (limit)"
-  },
-  {
-   "time_utc": "2026-12-01 15:16",
-   "id": "ZEC-1h-P12-LEADER-V3-2026-12-01 14:59",
-   "coin": "ZEC",
-   "tf": "1h",
-   "strategy": "P12-LEADER-V3",
-   "version": "1.0",
-   "stage": "TEST",
-   "from_state": "",
-   "to_state": "AWAITING_FILL",
    "price": 846.8785165868499,
-   "note": "1h signal closed - limit order placed"
+   "note": "entry at 2026-12-01 15:00 UTC (limit)"
   }
  ]
 }
