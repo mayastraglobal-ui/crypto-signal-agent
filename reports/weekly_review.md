@@ -1,13 +1,13 @@
 # Weekly review · 2026-W49
 
-Made 2026-12-01 03:11 UTC by the hourly scan (engine/weekly_review.py). Live = the program's 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
+Made 2026-12-01 04:16 UTC by the hourly scan (engine/weekly_review.py). Live = the program's 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
 
 ## System check
 
 - ✅ nightly research ran on 6 of the last 7 days (last 2026-11-30)
-- ✅ hourly scan: last run 2026-12-01 03:11 UTC
+- ✅ hourly scan: last run 2026-12-01 04:16 UTC
 - ✅ program rotation: 93 of 93 strategy / timeframe tests re-tested in the last 7 days
-- ✅ live watcher: last heartbeat 2026-12-01 01:25 UTC (47 min ago)
+- ✅ live watcher: last heartbeat 2026-12-01 02:30 UTC (42 min ago)
 - ✅ TEST setups closed this week (GitHub record): 4
 
 ## Totals
@@ -31,11 +31,11 @@ None this week (each needs 10+ closed live TEST setups, positive after fees, and
 - watcher alerts (5m-confirmed): 16 plan results, +1.22R a trade
 - every TEST setup (GitHub, no 5m check - your alerts and the silent records): 265, +0.11R a trade
 - the same setups side by side (live watcher twins, `confirm_5m.compare_tfs`):
-  - 4h: every setup without the 5m check -1.00R over 2 · the ones the 5m check passed none yet · the ones it rejected -1.00R over 2 · alerts sent (5m entry) +0.81R over 44 (plan results, before fees)
+  - 4h: every setup without the 5m check -1.00R over 2 · the ones the 5m check passed none yet · the ones it rejected -1.00R over 2 · alerts sent (5m entry) +0.77R over 45 (plan results, before fees)
 
 ## 📈 Live track record and drift monitor
 
-- **your alerts**: 54 closed, +0.45R a trade, +24.39R, worst drawdown 5.47R (after fees)
+- **your alerts**: 55 closed, +0.42R a trade, +23.34R, worst drawdown 6.51R (after fees)
 - silent research records: 203 closed, -0.03R a trade
 - paused by the drift monitor: nothing
 - the full table: reports/track_record.md
@@ -56,23 +56,23 @@ None this week (each needs 10+ closed live TEST setups, positive after fees, and
 
 ## ⚡ Shock alarm (sudden moves between candle closes, information only)
 
-- 22 shock(s) this week, 18 sent to Telegram (the rest: over the daily cap, paused or /shock off)
-- by kind: fast move 11, broke yesterday's high 1, broke yesterday's low 6, volume spike 15
-- by coin: BTC 6, SOL 5, ETH 5, XRP 3, ZEC 2, SUI 1
-- 4 hours later: 11 kept going, 11 reversed (average -0.25% in the shock's direction)
-- followed by a strategy alert in the same direction within 4h: 0 of 22 - the strategies missed most shocks: material for the research (a reversal or sweep version)
+- 23 shock(s) this week, 19 sent to Telegram (the rest: over the daily cap, paused or /shock off)
+- by kind: fast move 11, broke yesterday's high 1, broke yesterday's low 6, volume spike 16
+- by coin: BTC 6, SOL 5, ETH 5, XRP 3, ZEC 3, SUI 1
+- 4 hours later: 12 kept going, 11 reversed (average -0.22% in the shock's direction)
+- followed by a strategy alert in the same direction within 4h: 0 of 23 - the strategies missed most shocks: material for the research (a reversal or sweep version)
+-   2026-11-30 22:18 UTC ZEC UP +4.2% -> 4h later +0.6% (no strategy alert)
 -   2026-11-27 14:39 UTC ZEC DOWN -2.9% -> 4h later -1.6% (no strategy alert)
 -   2026-11-29 08:23 UTC ZEC DOWN -2.5% -> 4h later -3.0% (no strategy alert)
 -   2026-11-27 14:43 UTC ETH DOWN -2.4% -> 4h later +0.7% (no strategy alert)
 -   2026-11-27 14:40 UTC BTC DOWN -2.1% -> 4h later +0.5% (no strategy alert)
--   2026-11-24 15:17 UTC SUI DOWN -1.7% -> 4h later -1.3% (no strategy alert)
 
 ## 🧭 Location at the entry (4H structure, information only)
 
 - at a zone or edge that fits the direction: 5 setup(s), -0.28R a trade after fees, 1 won
 - middle of the 4H range: 5 setup(s), +0.04R a trade after fees, 2 won
 - at a zone or edge against the direction: 166 setup(s), +0.32R a trade after fees, 79 won
-- outside the 4H range (breakout): 226 setup(s), +0.06R a trade after fees, 84 won
+- outside the 4H range (breakout): 227 setup(s), +0.06R a trade after fees, 84 won
 - a difference counts only with 30+ setups in a group; then it is tested on 5 years before any rule
 
 ## Every live strategy / version / coin

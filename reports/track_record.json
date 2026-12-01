@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-01 03:11",
+ "utc": "2026-12-01 04:16",
  "settings": {
   "enabled": true,
   "streak_p": 0.05,
@@ -10,26 +10,26 @@
   "curve_points": 60
  },
  "total": {
-  "n": 405,
+  "n": 406,
   "wins": 166,
-  "win_rate": 41.0,
-  "avg_r": 0.153,
-  "total_r": 62.14,
+  "win_rate": 40.9,
+  "avg_r": 0.15,
+  "total_r": 61.09,
   "max_dd_r": 59.17,
-  "cur_loss_run": 1,
+  "cur_loss_run": 2,
   "max_loss_run": 30,
   "sd": 1.456
  },
  "yours": {
-  "n": 54,
+  "n": 55,
   "wins": 31,
-  "win_rate": 57.4,
-  "avg_r": 0.452,
-  "total_r": 24.39,
-  "max_dd_r": 5.47,
-  "cur_loss_run": 6,
-  "max_loss_run": 6,
-  "sd": 1.405
+  "win_rate": 56.4,
+  "avg_r": 0.424,
+  "total_r": 23.34,
+  "max_dd_r": 6.51,
+  "cur_loss_run": 7,
+  "max_loss_run": 7,
+  "sd": 1.407
  },
  "silent": {
   "n": 203,
@@ -58,13 +58,13 @@
   },
   "PAPER_TRADING": {
    "label": "\ud83d\udfe1 PAPER",
-   "n": 140,
+   "n": 141,
    "wins": 71,
-   "win_rate": 50.7,
-   "avg_r": 0.34,
-   "total_r": 47.62,
+   "win_rate": 50.4,
+   "avg_r": 0.33,
+   "total_r": 46.57,
    "max_dd_r": 34.8,
-   "cur_loss_run": 0,
+   "cur_loss_run": 1,
    "max_loss_run": 19,
    "sd": 1.403
   },
@@ -228,15 +228,15 @@
    "stage": "PAPER_TRADING",
    "label": "\ud83d\udfe1 PAPER",
    "live": {
-    "n": 7,
+    "n": 8,
     "wins": 4,
-    "win_rate": 57.1,
-    "avg_r": 0.997,
-    "total_r": 6.98,
-    "max_dd_r": 2.8,
-    "cur_loss_run": 3,
-    "max_loss_run": 3,
-    "sd": 1.808
+    "win_rate": 50.0,
+    "avg_r": 0.742,
+    "total_r": 5.93,
+    "max_dd_r": 3.84,
+    "cur_loss_run": 4,
+    "max_loss_run": 4,
+    "sd": 1.823
    },
    "backtest": {
     "n": 163,
@@ -245,9 +245,9 @@
    },
    "verdict": "watch",
    "why": [
-    "3 losses in a row - in its backtest (45% won) a run that long shows up in 59% of 7-trade periods"
+    "4 losses in a row - in its backtest (45% won) a run that long shows up in 37% of 8-trade periods"
    ],
-   "last_utc": "2026-11-22 11:59",
+   "last_utc": "2026-12-01 03:59",
    "sent": true
   },
   {
@@ -2935,8 +2935,8 @@
    "r": 62.47
   },
   {
-   "t": "2026-11-30 03:59",
-   "r": 62.14
+   "t": "2026-12-01 03:59",
+   "r": 61.09
   }
  ],
  "note": "Every TEST / PAPER / LIVE setup the hourly scan recorded (entry at the signal close, after fees). 'Your alerts' = the setups that could reach your Telegram (versions of one setup counted once); the silent research records are the other positive program pairs GitHub keeps for the research. The alerts actually sent and your \u2705 / \u274c are in the journal review."

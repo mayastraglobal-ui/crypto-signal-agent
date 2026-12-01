@@ -2002,3 +2002,11 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
   - at entry: session -, conditions: low_relative_volume
   - what happened: regime_mismatch
   - root cause / fix: (review)
+
+### BTC SHORT 4h donchian_breakout-VEXIT-S4 v1.0 - SL -1.05R
+- timestamp: 2026-12-01 04:16 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: PAPER_TRADING result -1.05R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: donchian_breakout-VEXIT-S4 v1.0 · asset: BTC · timeframe: 4h · regime: WEAK_BEAR · review: 2026-12-08
+  - signal 2026-11-30 19:59 UTC, closed 2026-12-01 03:59 UTC, stage PAPER_TRADING
+  - MAE -1.21R / MFE +0.11R
+  - at entry: session -, conditions: range_market, no_displacement
+  - what happened: false_breakout, regime_mismatch
+  - root cause / fix: (review)
