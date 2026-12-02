@@ -1,5 +1,5 @@
 {
- "last_entry_utc": "2026-12-01 08:45",
+ "last_entry_utc": "2026-12-02 15:16",
  "days": 30,
  "all": {
   "alerts": 67,
@@ -7,9 +7,9 @@
   "skipped": 0,
   "no_answer": 4,
   "plan_took": {
-   "n": 58,
-   "total_r": 48.849,
-   "avg_r": 0.842,
+   "n": 59,
+   "total_r": 47.849,
+   "avg_r": 0.811,
    "wins": 33
   },
   "plan_skipped": {
@@ -25,21 +25,21 @@
    "wins": 0
   },
   "plan_all": {
-   "n": 62,
-   "total_r": 44.849,
-   "avg_r": 0.723,
+   "n": 63,
+   "total_r": 43.849,
+   "avg_r": 0.696,
    "wins": 33
   },
   "yours": {
-   "n": 57,
-   "total_r": 61.52,
-   "avg_r": 1.079,
+   "n": 58,
+   "total_r": 60.52,
+   "avg_r": 1.043,
    "wins": 38
   },
   "gap": {
-   "n": 57,
+   "n": 58,
    "total_r": 14.346,
-   "avg_r": 0.252,
+   "avg_r": 0.247,
    "wins": 8
   },
   "early": {
@@ -57,7 +57,7 @@
     "wins": 0
    }
   },
-  "missing_result": 2
+  "missing_result": 1
  },
  "recent": {
   "alerts": 61,
@@ -65,9 +65,9 @@
   "skipped": 0,
   "no_answer": 3,
   "plan_took": {
-   "n": 53,
-   "total_r": 53.849,
-   "avg_r": 1.016,
+   "n": 54,
+   "total_r": 52.849,
+   "avg_r": 0.979,
    "wins": 33
   },
   "plan_skipped": {
@@ -83,21 +83,21 @@
    "wins": 0
   },
   "plan_all": {
-   "n": 56,
-   "total_r": 50.849,
-   "avg_r": 0.908,
+   "n": 57,
+   "total_r": 49.849,
+   "avg_r": 0.875,
    "wins": 33
   },
   "yours": {
-   "n": 52,
-   "total_r": 67.4,
-   "avg_r": 1.296,
+   "n": 53,
+   "total_r": 66.4,
+   "avg_r": 1.253,
    "wins": 38
   },
   "gap": {
-   "n": 52,
+   "n": 53,
    "total_r": 15.226,
-   "avg_r": 0.293,
+   "avg_r": 0.287,
    "wins": 8
   },
   "early": {
@@ -115,7 +115,7 @@
     "wins": 0
    }
   },
-  "missing_result": 2
+  "missing_result": 1
  },
  "per_strategy": [
   {
@@ -213,10 +213,10 @@
    "alerts": 1,
    "took": 1,
    "skipped": 0,
-   "plan_avg_r": null,
-   "plan_n": 0,
-   "your_avg_r": null,
-   "your_n": 0
+   "plan_avg_r": -1.0,
+   "plan_n": 1,
+   "your_avg_r": -1.0,
+   "your_n": 1
   },
   {
    "cell": "TRD-H4-BREAKOUT-S3 1h",
@@ -312,6 +312,10 @@
    "n": 1,
    "avg_r": -1.0
   },
+  "P12-LEADER-V2": {
+   "n": 1,
+   "avg_r": -1.0
+  },
   "TRD-H4-BREAKOUT-S3": {
    "n": 7,
    "avg_r": 1.882
@@ -338,15 +342,15 @@
     "wins": 0
    },
    "sent": {
-    "n": 45,
-    "total_r": 34.674,
-    "avg_r": 0.771,
+    "n": 46,
+    "total_r": 33.674,
+    "avg_r": 0.732,
     "wins": 25
    }
   }
  },
  "findings": [
-  "Your real results are +0.25R per trade above the plan (57 trades) - your execution adds to the strategy."
+  "Your real results are +0.25R per trade above the plan (58 trades) - your execution adds to the strategy."
  ],
  "decisions": [
   {

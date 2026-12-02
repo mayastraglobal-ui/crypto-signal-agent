@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-02 15:11",
+ "utc": "2026-12-02 16:11",
  "settings": {
   "enabled": true,
   "streak_p": 0.05,
@@ -10,25 +10,25 @@
   "curve_points": 60
  },
  "total": {
-  "n": 408,
+  "n": 409,
   "wins": 166,
-  "win_rate": 40.7,
-  "avg_r": 0.145,
-  "total_r": 59.01,
+  "win_rate": 40.6,
+  "avg_r": 0.142,
+  "total_r": 57.99,
   "max_dd_r": 59.17,
-  "cur_loss_run": 4,
+  "cur_loss_run": 5,
   "max_loss_run": 30,
   "sd": 1.454
  },
  "yours": {
-  "n": 55,
+  "n": 56,
   "wins": 31,
-  "win_rate": 56.4,
-  "avg_r": 0.424,
-  "total_r": 23.34,
-  "max_dd_r": 6.51,
-  "cur_loss_run": 7,
-  "max_loss_run": 7,
+  "win_rate": 55.4,
+  "avg_r": 0.399,
+  "total_r": 22.32,
+  "max_dd_r": 7.54,
+  "cur_loss_run": 8,
+  "max_loss_run": 8,
   "sd": 1.407
  },
  "silent": {
@@ -46,15 +46,15 @@
  "by_stage": {
   "TEST": {
    "label": "\ud83d\udd35 TEST",
-   "n": 267,
+   "n": 268,
    "wins": 95,
-   "win_rate": 35.6,
-   "avg_r": 0.047,
-   "total_r": 12.44,
+   "win_rate": 35.4,
+   "avg_r": 0.043,
+   "total_r": 11.41,
    "max_dd_r": 47.91,
-   "cur_loss_run": 3,
+   "cur_loss_run": 4,
    "max_loss_run": 20,
-   "sd": 1.474
+   "sd": 1.473
   },
   "PAPER_TRADING": {
    "label": "\ud83d\udfe1 PAPER",
@@ -1723,6 +1723,32 @@
    "sent": false
   },
   {
+   "key": "P12-LEADER-V1@1.0|4h",
+   "coin": "ZEC",
+   "stage": "TEST",
+   "label": "\ud83d\udd35 TEST",
+   "live": {
+    "n": 2,
+    "wins": 0,
+    "win_rate": 0.0,
+    "avg_r": -1.024,
+    "total_r": -2.05,
+    "max_dd_r": 2.05,
+    "cur_loss_run": 2,
+    "max_loss_run": 2,
+    "sd": 0.001
+   },
+   "backtest": {
+    "n": 116,
+    "avg_r": 0.41,
+    "win_rate": 50.9
+   },
+   "verdict": "ok",
+   "why": [],
+   "last_utc": "2026-12-02 15:59",
+   "sent": true
+  },
+  {
    "key": "P12-LEADER-V3@1.0|1h",
    "coin": "ZEC",
    "stage": "TEST",
@@ -2529,32 +2555,6 @@
    "sent": false
   },
   {
-   "key": "P12-LEADER-V1@1.0|4h",
-   "coin": "ZEC",
-   "stage": "TEST",
-   "label": "\ud83d\udd35 TEST",
-   "live": {
-    "n": 1,
-    "wins": 0,
-    "win_rate": 0.0,
-    "avg_r": -1.024,
-    "total_r": -1.02,
-    "max_dd_r": 1.02,
-    "cur_loss_run": 1,
-    "max_loss_run": 1,
-    "sd": null
-   },
-   "backtest": {
-    "n": 116,
-    "avg_r": 0.41,
-    "win_rate": 50.9
-   },
-   "verdict": "ok",
-   "why": [],
-   "last_utc": "2026-11-05 15:59",
-   "sent": true
-  },
-  {
    "key": "donchian_breakout-VEXIT-FDISP@1.0|4h",
    "coin": "BNB",
    "stage": "PAPER_TRADING",
@@ -2961,8 +2961,8 @@
    "r": 62.47
   },
   {
-   "t": "2026-12-02 00:59",
-   "r": 59.01
+   "t": "2026-12-02 15:59",
+   "r": 57.99
   }
  ],
  "note": "Every TEST / PAPER / LIVE setup the hourly scan recorded (entry at the signal close, after fees). 'Your alerts' = the setups that could reach your Telegram (versions of one setup counted once); the silent research records are the other positive program pairs GitHub keeps for the research. The alerts actually sent and your \u2705 / \u274c are in the journal review."

@@ -1,15 +1,15 @@
 # 📈 Live track record
 
-Updated 2026-12-02 15:11 UTC by the hourly scan (engine/track_record.py). Every TEST / PAPER / LIVE setup the hourly scan recorded (entry at the signal close, after fees). 'Your alerts' = the setups that could reach your Telegram (versions of one setup counted once); the silent research records are the other positive program pairs GitHub keeps for the research. The alerts actually sent and your ✅ / ❌ are in the journal review.
+Updated 2026-12-02 16:11 UTC by the hourly scan (engine/track_record.py). Every TEST / PAPER / LIVE setup the hourly scan recorded (entry at the signal close, after fees). 'Your alerts' = the setups that could reach your Telegram (versions of one setup counted once); the silent research records are the other positive program pairs GitHub keeps for the research. The alerts actually sent and your ✅ / ❌ are in the journal review.
 
 | Stage | Closed | Win % | Average | Total | Worst drawdown | Longest losing run |
 |---|---:|---:|---:|---:|---:|---:|
-| **Your alerts** (could reach your Telegram) | 55 | 56 | +0.42R | +23.34R | 6.51R | 7 |
+| **Your alerts** (could reach your Telegram) | 56 | 55 | +0.40R | +22.32R | 7.54R | 8 |
 | Silent research records (never sent to you) | 205 | 34 | -0.04R | -9.02R | 41.01R | 17 |
-| 🔵 TEST | 267 | 36 | +0.05R | +12.44R | 47.91R | 20 |
+| 🔵 TEST | 268 | 35 | +0.04R | +11.41R | 47.91R | 20 |
 | 🟡 PAPER | 141 | 50 | +0.33R | +46.57R | 34.80R | 19 |
 | 🟢 LIVE | 0 | - | - | +0.00R | 0.00R | 0 |
-| **All** | 408 | 41 | +0.14R | +59.01R | 59.17R | 30 |
+| **All** | 409 | 41 | +0.14R | +57.99R | 59.17R | 30 |
 
 ## 🚨 Drift monitor
 
@@ -67,6 +67,7 @@ Warning signs (no pause yet):
 | P01-BREAKOUT-V1 | 4h | SOL | 🔵 TEST | ✅ yes | 2 | 50 | -0.09R | +0.31R | -0.18R | 0.65R | ✅ |
 | P01-BREAKOUT-V4 | 4h | SOL | 🔵 TEST | ✅ yes | 2 | 50 | +0.23R | +0.32R | +0.47R | 1.03R | ✅ |
 | P07-SQUEEZE-RETEST-V3 | 4h | BTC | 🔵 TEST | ✅ yes | 2 | 100 | +2.47R | +0.44R | +4.94R | 0.00R | ✅ |
+| P12-LEADER-V1 | 4h | ZEC | 🔵 TEST | ✅ yes | 2 | 0 | -1.02R | +0.41R | -2.05R | 2.05R | ✅ |
 | donchian_breakout-VEXIT-FDISP-S2 | 4h | BTC | 🟡 PAPER | ✅ yes | 2 | 0 | -1.03R | +0.48R | -2.07R | 2.07R | ✅ |
 | donchian_breakout-VEXIT-FDISP-S2 | 4h | ETH | 🟡 PAPER | ✅ yes | 2 | 0 | -1.03R | +0.44R | -2.06R | 2.06R | ✅ |
 | donchian_breakout-VEXIT-FRETEST | 4h | BTC | 🟡 PAPER | ✅ yes | 2 | 0 | -0.90R | +0.56R | -1.80R | 1.80R | ✅ |
@@ -82,7 +83,6 @@ Warning signs (no pause yet):
 | P07-SQUEEZE-RETEST-V3 | 4h | XRP | 🔵 TEST | ✅ yes | 1 | 100 | +2.47R | +0.18R | +2.47R | 0.00R | ✅ |
 | P07-SQUEEZE-RETEST-V4 | 4h | BNB | 🔵 TEST | ✅ yes | 1 | 100 | +2.07R | +0.15R | +2.07R | 0.00R | ✅ |
 | P07-SQUEEZE-RETEST-V4 | 4h | BTC | 🔵 TEST | ✅ yes | 1 | 0 | -1.11R | +0.43R | -1.11R | 1.11R | ✅ |
-| P12-LEADER-V1 | 4h | ZEC | 🔵 TEST | ✅ yes | 1 | 0 | -1.02R | +0.41R | -1.02R | 1.02R | ✅ |
 | donchian_breakout-VEXIT-FDISP | 4h | BNB | 🟡 PAPER | ✅ yes | 1 | 100 | +0.93R | +0.16R | +0.93R | 0.00R | ✅ |
 | donchian_breakout-VEXIT-S4 | 4h | BNB | 🟡 PAPER | ✅ yes | 1 | 100 | +0.93R | +0.24R | +0.93R | 0.00R | ✅ |
 | donchian_breakout-VEXIT | 4h | BNB | 🟡 PAPER | ✅ yes | 1 | 100 | +0.93R | +0.29R | +0.93R | 0.00R | ✅ |
@@ -157,4 +157,4 @@ Warning signs (no pause yet):
 | 2026-11-23 11:59 | +57.29R |
 | 2026-11-23 15:59 | +61.30R |
 | 2026-11-25 11:59 | +62.47R |
-| 2026-12-02 00:59 | +59.01R |
+| 2026-12-02 15:59 | +57.99R |
