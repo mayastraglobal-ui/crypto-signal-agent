@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-02 22:54",
+ "utc": "2026-12-02 23:11",
  "settings": {
   "enabled": true,
   "streak_p": 0.05,
@@ -32,15 +32,15 @@
   "sd": 1.407
  },
  "silent": {
-  "n": 205,
-  "wins": 69,
-  "win_rate": 33.7,
-  "avg_r": -0.044,
-  "total_r": -9.02,
-  "max_dd_r": 41.01,
+  "n": 209,
+  "wins": 71,
+  "win_rate": 34.0,
+  "avg_r": -0.037,
+  "total_r": -7.76,
+  "max_dd_r": 42.06,
   "cur_loss_run": 3,
   "max_loss_run": 17,
-  "sd": 1.442
+  "sd": 1.441
  },
  "alerts_known": true,
  "by_stage": {
@@ -1174,7 +1174,7 @@
    "verdict": "ok",
    "why": [],
    "last_utc": "2026-11-21 15:59",
-   "sent": true
+   "sent": false
   },
   {
    "key": "P08-SESSION-BREAKOUT-V4@1.0|1h",

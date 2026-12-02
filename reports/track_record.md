@@ -1,11 +1,11 @@
 # 📈 Live track record
 
-Updated 2026-12-02 22:54 UTC by the hourly scan (engine/track_record.py). Every TEST / PAPER / LIVE setup the hourly scan recorded (entry at the signal close, after fees). 'Your alerts' = the setups that could reach your Telegram (versions of one setup counted once); the silent research records are the other positive program pairs GitHub keeps for the research. The alerts actually sent and your ✅ / ❌ are in the journal review.
+Updated 2026-12-02 23:11 UTC by the hourly scan (engine/track_record.py). Every TEST / PAPER / LIVE setup the hourly scan recorded (entry at the signal close, after fees). 'Your alerts' = the setups that could reach your Telegram (versions of one setup counted once); the silent research records are the other positive program pairs GitHub keeps for the research. The alerts actually sent and your ✅ / ❌ are in the journal review.
 
 | Stage | Closed | Win % | Average | Total | Worst drawdown | Longest losing run |
 |---|---:|---:|---:|---:|---:|---:|
 | **Your alerts** (could reach your Telegram) | 56 | 55 | +0.40R | +22.32R | 7.54R | 8 |
-| Silent research records (never sent to you) | 205 | 34 | -0.04R | -9.02R | 41.01R | 17 |
+| Silent research records (never sent to you) | 209 | 34 | -0.04R | -7.76R | 42.06R | 17 |
 | 🔵 TEST | 268 | 35 | +0.04R | +11.41R | 47.91R | 20 |
 | 🟡 PAPER | 141 | 50 | +0.33R | +46.57R | 34.80R | 19 |
 | 🟢 LIVE | 0 | - | - | +0.00R | 0.00R | 0 |
@@ -55,7 +55,6 @@ Warning signs (no pause yet):
 | donchian_breakout-VEXIT-S4 | 4h | ETH | 🟡 PAPER | ✅ yes | 5 | 40 | +0.06R | +0.38R | +0.28R | 3.10R | ✅ |
 | P01-BREAKOUT-V1 | 4h | SUI | 🔵 TEST | ✅ yes | 4 | 25 | -0.20R | +0.20R | -0.80R | 1.08R | ✅ |
 | P01-BREAKOUT-V3 | 4h | SUI | 🔵 TEST | ✅ yes | 4 | 25 | -0.20R | +0.40R | -0.80R | 1.08R | ✅ |
-| P01-BREAKOUT-V4 | 4h | ETH | 🔵 TEST | ✅ yes | 4 | 50 | +0.31R | +0.21R | +1.25R | 1.05R | ✅ |
 | donchian_breakout-VEXIT-FDISP | 4h | SUI | 🟡 PAPER | ✅ yes | 4 | 25 | -0.28R | +0.19R | -1.13R | 1.35R | ✅ |
 | donchian_breakout-VEXIT-S4 | 4h | SUI | 🟡 PAPER | ✅ yes | 4 | 25 | -0.28R | +0.20R | -1.13R | 1.35R | ✅ |
 | donchian_breakout-VEXIT | 4h | SUI | 🟡 PAPER | ✅ yes | 4 | 25 | -0.28R | +0.15R | -1.13R | 1.35R | ✅ |
@@ -107,6 +106,7 @@ Warning signs (no pause yet):
 | TRD-H4-BREAKOUT-S3 | 1h | SOL | 🔵 TEST | silent | 7 | 29 | -0.25R | +0.17R | -1.78R | 2.15R | ✅ |
 | P01-BREAKOUT-V2 | 15m | BTC | 🔵 TEST | silent | 6 | 33 | -0.59R | +0.09R | -3.57R | 3.57R | ✅ |
 | P04-MACD-SUPERTREND-V5 | 30m | SUI | 🔵 TEST | silent | 5 | 60 | +0.73R | +0.02R | +3.65R | 2.16R | ✅ |
+| P01-BREAKOUT-V4 | 4h | ETH | 🔵 TEST | silent | 4 | 50 | +0.31R | +0.21R | +1.25R | 1.05R | ✅ |
 | P08-SESSION-BREAKOUT-V4 | 1h | BTC | 🔵 TEST | silent | 4 | 50 | +0.38R | +0.04R | +1.51R | 1.12R | ✅ |
 | TRD-H4-BREAKOUT-S3 | 1h | SUI | 🔵 TEST | silent | 4 | 50 | +0.35R | +0.07R | +1.39R | 2.07R | ✅ |
 | P04-MACD-SUPERTREND-V2 | 1h | SOL | 🔵 TEST | silent | 3 | 33 | +0.10R | +0.04R | +0.31R | 1.07R | ✅ |

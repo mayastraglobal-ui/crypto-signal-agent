@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-02 22:54",
+ "generated_utc": "2026-12-02 23:11",
  "book": {
-  "utc": "2026-12-02 22:54",
-  "beijing": "2026-12-03 06:54",
+  "utc": "2026-12-02 23:11",
+  "beijing": "2026-12-03 07:11",
   "active": [],
   "awaiting": [],
   "paper": [],
@@ -34,7 +34,7 @@
   "empty": false
  },
  "text": [
-  "POSITION BOOK \u2014 2026-12-02 22:54 UTC / 2026-12-03 06:54 Beijing",
+  "POSITION BOOK \u2014 2026-12-02 23:11 UTC / 2026-12-03 07:11 Beijing",
   "Active:    none",
   "Awaiting:  none",
   "Paper:     none",
@@ -86,6 +86,17 @@
   }
  },
  "watching": [
+  {
+   "coin": "ETH",
+   "tf": "1h",
+   "strategy": "P03-FIB-PULLBACK-V5",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "SETUP_FORMING",
+   "rules_true": "4/5",
+   "missing": "high >= fib_500"
+  },
   {
    "coin": "ETH",
    "tf": "4h",
