@@ -1,25 +1,26 @@
 # Trend portfolio (paper)
 
-Daily close 2026-11-30 (updated 2026-12-01 00:12 UTC). 9 trend signals per coin (lookbacks 5, 10, 20, 30, 60, 90, 150, 250, 360 days): ON at a close above the lookback's high, OFF below its ratcheting mid-line. Target = the share ON. Long only, no leverage, equal parts. Paper only (`docs/TREND_PORTFOLIO.md`).
+Daily close 2026-12-01 (updated 2026-12-02 00:13 UTC). 9 trend signals per coin (lookbacks 5, 10, 20, 30, 60, 90, 150, 250, 360 days): ON at a close above the lookback's high, OFF below its ratcheting mid-line. Target = the share ON. Long only, no leverage, equal parts. Paper only (`docs/TREND_PORTFOLIO.md`).
 
 | Coin | Trends up | Target | Yesterday | Paper position | Change today | Price |
 |---|---|---:|---:|---:|---:|---:|
-| BNB | 0/9 | 0% | 0% | $0.00 | - | 554.72 |
-| BTC | 0/9 | 0% | 0% | $0.00 | - | 59,612.8 |
-| ETH | 0/9 | 0% | 0% | $0.00 | - | 1,665.49 |
-| SOL | 0/9 | 0% | 0% | $0.00 | - | 72.57 |
-| SUI | 0/9 | 0% | 0% | $0.00 | - | 0.6704 |
-| XRP | 0/9 | 0% | 0% | $0.00 | - | 0.943 |
-| ZEC | 1/9 | 11% | 0% | $15 | +$15 | 844.36 |
+| BNB | 0/9 | 0% | 0% | $0.00 | - | 565.92 |
+| BTC | 0/9 | 0% | 0% | $0.00 | - | 59,696.3 |
+| ETH | 0/9 | 0% | 0% | $0.00 | - | 1,663.52 |
+| SOL | 0/9 | 0% | 0% | $0.00 | - | 72.49 |
+| SUI | 0/9 | 0% | 0% | $0.00 | - | 0.668 |
+| XRP | 0/9 | 0% | 0% | $0.00 | - | 0.9474 |
+| ZEC | 1/9 | 11% | 11% | $15 | - | 826.75 |
 
-**Paper account: $961** (-3.90% since 2026-10-28, start $1,000) · invested $15.
+**Paper account: $961** (-3.93% since 2026-10-28, start $1,000) · invested $15.
 
-Backtest on the candles the scan has (since 2024-03-07, 999 days, costs included): portfolio +24.3% a year, Sharpe 1.19, worst drop 17.2% · holding the same coins +22.8% a year, Sharpe 0.64, worst drop 51.5%.
+Backtest on the candles the scan has (since 2024-03-08, 999 days, costs included): portfolio +24.6% a year, Sharpe 1.21, worst drop 17.2% · holding the same coins +22.6% a year, Sharpe 0.64, worst drop 51.5%.
 
 ## Paper account, last 30 days
 
 | Day | Account | Day's result |
 |---|---:|---:|
+| 2026-12-01 | $961 | -0.03% |
 | 2026-11-30 | $961 | -0.00% |
 | 2026-11-29 | $961 | +0.00% |
 | 2026-11-28 | $961 | +0.00% |
@@ -49,4 +50,3 @@ Backtest on the candles the scan has (since 2024-03-07, 999 days, costs included
 | 2026-11-04 | $992 | +0.72% |
 | 2026-11-03 | $985 | +0.51% |
 | 2026-11-02 | $980 | -0.70% |
-| 2026-11-01 | $987 | -0.02% |
