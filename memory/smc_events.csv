@@ -44797,3 +44797,13 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-02 20:00,ZEC,30m,FVG,bull,,785.52,788.58,0.326,,1h,UNCLEAR,,smc-1.0,Binance
 2026-12-02 19:30,ZEC,15m,FVG,bull,,784.32,790.93,0.95,,1h,UNCLEAR,,smc-1.0,Binance
 2026-12-02 19:45,ZEC,15m,FVG_RETRACE,bull,,784.32,790.93,,,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-02 20:30,BTC,30m,FVG_RETRACE,bull,,59537.72,59724.0,,,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-02 21:00,BTC,15m,FVG_RETRACE,bull,,59488.04,59665.03,,,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-02 20:30,ETH,30m,FVG_RETRACE,bull,,1668.45,1675.93,,,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-02 21:00,ETH,15m,FVG_RETRACE,bull,,1667.01,1674.41,,,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-02 21:00,SOL,1h,FVG,bull,,72.24,72.45,0.345,,4h,RANGE,,smc-1.0,Binance
+2026-12-02 20:30,SOL,30m,BREAKER_RETEST,bull,,72.33,72.56,,,1h,RANGE,failed order block retested from the other side,smc-1.0,Binance
+2026-12-02 20:30,SOL,30m,FVG_RETRACE,bull,,72.09,72.57,,,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-02 21:00,SOL,15m,FVG_RETRACE,bull,,72.09,72.5,,,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-02 20:30,XRP,30m,FVG_RETRACE,bull,,0.9355,0.9403,,,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-02 21:00,ZEC,15m,SWEEP,bear,798.89,,,0.161,,1h,UNCLEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
