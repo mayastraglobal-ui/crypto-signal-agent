@@ -1,20 +1,20 @@
 {
- "n": 29,
- "sent": 20,
- "done": 29,
+ "n": 28,
+ "sent": 19,
+ "done": 28,
  "kept": 14,
- "reversed": 15,
- "avg_after_4h": -0.19,
+ "reversed": 14,
+ "avg_after_4h": -0.18,
  "caught": 0,
  "by_coin": {
-  "ETH": 7,
   "BTC": 9,
+  "ETH": 6,
   "SOL": 6,
   "XRP": 4,
   "ZEC": 3
  },
  "by_kind": {
-  "volume": 21,
+  "volume": 20,
   "move": 11,
   "sweep_low": 4,
   "sweep_high": 4
@@ -61,13 +61,13 @@
    "caught": false
   }
  ],
- "checked_utc": "2026-12-02 07:12",
+ "checked_utc": "2026-12-02 08:12",
  "lines": [
-  "29 shock(s) this week, 20 sent to Telegram (the rest: over the daily cap, paused or /shock off)",
-  "by kind: fast move 11, broke yesterday's high 4, broke yesterday's low 4, volume spike 21",
-  "by coin: BTC 9, ETH 7, SOL 6, XRP 4, ZEC 3",
-  "4 hours later: 14 kept going, 15 reversed (average -0.19% in the shock's direction)",
-  "followed by a strategy alert in the same direction within 4h: 0 of 29 - the strategies missed most shocks: material for the research (a reversal or sweep version)",
+  "28 shock(s) this week, 19 sent to Telegram (the rest: over the daily cap, paused or /shock off)",
+  "by kind: fast move 11, broke yesterday's high 4, broke yesterday's low 4, volume spike 20",
+  "by coin: BTC 9, ETH 6, SOL 6, XRP 4, ZEC 3",
+  "4 hours later: 14 kept going, 14 reversed (average -0.18% in the shock's direction)",
+  "followed by a strategy alert in the same direction within 4h: 0 of 28 - the strategies missed most shocks: material for the research (a reversal or sweep version)",
   "  2026-11-30 22:18 UTC ZEC UP +4.2% -> 4h later +0.6% (no strategy alert)",
   "  2026-11-27 14:39 UTC ZEC DOWN -2.9% -> 4h later -1.6% (no strategy alert)",
   "  2026-11-29 08:23 UTC ZEC DOWN -2.5% -> 4h later -3.0% (no strategy alert)",
