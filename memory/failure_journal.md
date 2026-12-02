@@ -2026,3 +2026,11 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
   - at entry: session NY AM, conditions: no_displacement
   - what happened: -
   - root cause / fix: (review)
+
+### ZEC LONG 4h P12-LEADER-V2 v1.0 - SL -1.03R
+- timestamp: 2026-12-02 04:11 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: VALIDATION result -1.03R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P12-LEADER-V2 v1.0 · asset: ZEC · timeframe: 4h · regime: RANGE · review: 2026-12-09
+  - signal 2026-12-01 07:59 UTC, closed 2026-12-02 03:59 UTC, stage VALIDATION
+  - MAE -1.11R / MFE +0.71R
+  - at entry: session -, conditions: range_market, overextended_entry, late_entry
+  - what happened: -
+  - root cause / fix: (review)
