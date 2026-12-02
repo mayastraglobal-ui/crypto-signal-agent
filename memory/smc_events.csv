@@ -44753,3 +44753,20 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-02 16:00,ZEC,15m,OB_RETEST,bull,,774.63,781.53,,Silver Bullet,1h,UNCLEAR,first return into the order block,smc-1.0,Binance
 2026-12-02 16:00,ZEC,15m,FVG_RETRACE,bear,,790.79,798.0,,Silver Bullet,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
 2026-12-02 16:15,XRP,15m,OB_RETEST,bear,,0.9374,0.944,,,1h,RANGE,first return into the order block,smc-1.0,Binance
+2026-12-02 17:00,BTC,30m,SWEEP,bear,60155.99,,,0.13,,1h,RANGE,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-02 17:00,BTC,30m,FVG_FILLED,bear,,60085.84,60182.01,,,1h,RANGE,,smc-1.0,Binance
+2026-12-02 17:00,BTC,15m,SWEEP,bear,60155.99,,,0.169,,1h,RANGE,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-02 17:00,ETH,1h,FVG_RETRACE,bear,,1670.15,1676.52,,,4h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-02 17:00,ETH,1h,FVG_FILLED,bear,,1670.15,1676.52,,,4h,RANGE,,smc-1.0,Binance
+2026-12-02 17:00,ETH,15m,SWEEP,bear,1680.97,,,0.405,,1h,RANGE,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-02 17:00,SOL,1h,FVG_FILLED,bear,,72.56,72.8,,,4h,RANGE,,smc-1.0,Binance
+2026-12-02 17:00,SOL,30m,SWEEP,bear,72.79,,,0.335,,1h,RANGE,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-02 17:00,SOL,30m,FVG_FILLED,bear,,72.65,72.81,,,1h,RANGE,,smc-1.0,Binance
+2026-12-02 17:00,SOL,15m,SWEEP,bear,72.79,,,0.421,,1h,RANGE,"buy-side liquidity swept (equal highs, swing high)",smc-1.0,Binance
+2026-12-02 17:00,SOL,15m,OB_INVALID,bear,,72.33,72.5,,,1h,RANGE,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-02 17:00,SOL,15m,FVG_RETRACE,bear,,72.93,73.06,,,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-02 17:15,SOL,15m,BREAKER_RETEST,bull,,72.33,72.5,,,1h,RANGE,failed order block retested from the other side,smc-1.0,Binance
+2026-12-02 16:30,ZEC,30m,FVG_RETRACE,bear,,792.6,797.15,,,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-02 17:00,ZEC,30m,FVG_FILLED,bear,,792.6,797.15,,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-02 17:00,ZEC,15m,OB_RETEST,bear,,798.0,807.6,,,1h,UNCLEAR,first return into the order block,smc-1.0,Binance
+2026-12-02 17:00,ZEC,15m,FVG_FILLED,bear,,790.79,798.0,,,1h,UNCLEAR,,smc-1.0,Binance
