@@ -44392,3 +44392,11 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-02 00:00,XRP,1h,FVG,bear,,0.9502,0.9564,0.755,,4h,COMPRESSION,,smc-1.0,Binance
 2026-12-01 23:30,XRP,30m,FVG,bear,,0.9502,0.9537,0.639,,1h,RANGE,,smc-1.0,Binance
 2026-12-02 00:00,ZEC,1h,FVG,bear,,836.78,843.21,0.34,,4h,UNCLEAR,,smc-1.0,Binance
+2026-12-02 01:00,ZEC,1h,FVG_RETRACE,bull,,797.53,820.31,,,4h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-02 00:30,ZEC,30m,OB_INVALID,bull,,822.59,835.97,,,1h,TRANSITION,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-02 00:30,ZEC,30m,FVG_RETRACE,bull,,797.53,815.89,,,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-02 01:00,ZEC,30m,FVG,bear,,818.12,823.91,0.454,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-02 00:30,ZEC,15m,BOS,bear,822.32,,,0.895,,1h,TRANSITION,no displacement,smc-1.0,Binance
+2026-12-02 00:30,ZEC,15m,OB_INVALID,bull,,822.59,831.84,,,1h,TRANSITION,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-02 00:45,ZEC,15m,FVG,bear,,816.39,823.3,0.804,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-02 01:00,ZEC,15m,FVG_RETRACE,bear,,816.39,823.3,,,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance

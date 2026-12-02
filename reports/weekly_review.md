@@ -1,20 +1,20 @@
 # Weekly review · 2026-W49
 
-Made 2026-12-02 00:12 UTC by the hourly scan (engine/weekly_review.py). Live = the program's 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
+Made 2026-12-02 01:11 UTC by the hourly scan (engine/weekly_review.py). Live = the program's 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
 
 ## System check
 
 - ✅ nightly research ran on 6 of the last 7 days (last 2026-12-01)
-- ✅ hourly scan: last run 2026-12-02 00:12 UTC
+- ✅ hourly scan: last run 2026-12-02 01:11 UTC
 - ✅ program rotation: 93 of 93 strategy / timeframe tests re-tested in the last 7 days
-- ✅ live watcher: last heartbeat 2026-12-01 23:06 UTC (11 min ago)
-- ✅ TEST setups closed this week (GitHub record): 3
+- ✅ live watcher: last heartbeat 2026-12-02 00:10 UTC (3 min ago)
+- ✅ TEST setups closed this week (GitHub record): 5
 
 ## Totals
 
 - **Your alerts** (setups that could reach your Telegram): 67 closed since the start, +0.35R a trade; this week 0 (+0.00R)
-- Silent research records (strategies NOT sent to you, kept to check the research): 203 closed, -0.03R a trade; this week 3 (+2.11R)
-- TEST: 265 closed setups since the start, +0.06R a trade; this week 3 (+2.11R) (both groups)
+- Silent research records (strategies NOT sent to you, kept to check the research): 205 closed, -0.04R a trade; this week 5 (+0.03R)
+- TEST: 267 closed setups since the start, +0.05R a trade; this week 5 (+0.03R) (both groups)
 - PAPER: 5 closed signals, +0.46R a trade; this week 0 (+0.00R)
 
 ## Promote to 🟡 PAPER (your tap)
@@ -29,14 +29,14 @@ None this week (each needs 10+ closed live TEST setups, positive after fees, and
 ## With vs without the 5m check (before fees)
 
 - watcher alerts (5m-confirmed): 16 plan results, +1.22R a trade
-- every TEST setup (GitHub, no 5m check - your alerts and the silent records): 265, +0.11R a trade
+- every TEST setup (GitHub, no 5m check - your alerts and the silent records): 267, +0.10R a trade
 - the same setups side by side (live watcher twins, `confirm_5m.compare_tfs`):
   - 4h: every setup without the 5m check -1.00R over 2 · the ones the 5m check passed none yet · the ones it rejected -1.00R over 2 · alerts sent (5m entry) +0.77R over 45 (plan results, before fees)
 
 ## 📈 Live track record and drift monitor
 
 - **your alerts**: 55 closed, +0.42R a trade, +23.34R, worst drawdown 6.51R (after fees)
-- silent research records: 203 closed, -0.03R a trade
+- silent research records: 205 closed, -0.04R a trade
 - paused by the drift monitor: nothing
 - the full table: reports/track_record.md
 
@@ -71,7 +71,7 @@ None this week (each needs 10+ closed live TEST setups, positive after fees, and
 - at a zone or edge that fits the direction: 5 setup(s), -0.28R a trade after fees, 1 won
 - middle of the 4H range: 5 setup(s), +0.04R a trade after fees, 2 won
 - at a zone or edge against the direction: 166 setup(s), +0.32R a trade after fees, 79 won
-- outside the 4H range (breakout): 227 setup(s), +0.06R a trade after fees, 84 won
+- outside the 4H range (breakout): 229 setup(s), +0.05R a trade after fees, 84 won
 - a difference counts only with 30+ setups in a group; then it is tested on 5 years before any rule
 
 ## Every live strategy / version / coin
@@ -131,6 +131,7 @@ None this week (each needs 10+ closed live TEST setups, positive after fees, and
 | P04-MACD-SUPERTREND-V1 | 4h | ZEC | TEST | silent | 2 | 0 | -1.02R | -1.01R | 0 (+0.0R) | +0.12R | -1.02R over 2 trades: too early to say anything |
 | P04-MACD-SUPERTREND-V2 | 30m | XRP | TEST | silent | 2 | 100 | +1.65R | +1.75R | 0 (+0.0R) | +0.15R | +1.65R over 2 trades: too early to say anything |
 | P12-LEADER-V1 | 4h | SUI | TEST | silent | 2 | 50 | -0.45R | -0.43R | 1 (+0.1R) | +0.01R | -0.45R over 2 trades: too early to say anything |
+| P12-LEADER-V3 | 1h | ZEC | TEST | silent | 2 | 0 | -1.04R | -1.01R | 2 (-2.1R) | +0.29R | -1.04R over 2 trades: too early to say anything |
 | P01-BREAKOUT-V2 | 15m | SUI | TEST | silent | 1 | 0 | -1.19R | -1.06R | 0 (+0.0R) | +0.01R | -1.19R over 1 trade: too early to say anything |
 | P01-BREAKOUT-V2 | 15m | XRP | TEST | silent | 1 | 0 | -1.19R | -1.06R | 0 (+0.0R) | -0.01R | -1.19R over 1 trade: too early to say anything |
 | P01-BREAKOUT-V5 | 1h | BTC | TEST | silent | 1 | 0 | -1.15R | -1.05R | 0 (+0.0R) | +0.02R | -1.15R over 1 trade: too early to say anything |

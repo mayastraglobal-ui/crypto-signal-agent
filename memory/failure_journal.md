@@ -2010,3 +2010,19 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
   - at entry: session -, conditions: range_market, no_displacement
   - what happened: false_breakout, regime_mismatch
   - root cause / fix: (review)
+
+### ZEC LONG 1h P12-LEADER-V3 v1.0 - SL -1.04R
+- timestamp: 2026-12-02 01:11 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: TEST result -1.04R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P12-LEADER-V3 v1.0 · asset: ZEC · timeframe: 1h · regime: STRONG_BULL · review: 2026-12-09
+  - signal 2026-12-01 11:59 UTC, closed 2026-12-02 00:59 UTC, stage TEST
+  - MAE -1.03R / MFE +1.68R
+  - at entry: session outside killzones, conditions: low_relative_volume, no_displacement, wrong_session
+  - what happened: bad_target
+  - root cause / fix: (review)
+
+### ZEC LONG 1h P12-LEADER-V3 v1.0 - SL -1.04R
+- timestamp: 2026-12-02 01:11 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: TEST result -1.04R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P12-LEADER-V3 v1.0 · asset: ZEC · timeframe: 1h · regime: STRONG_BULL · review: 2026-12-09
+  - signal 2026-12-01 14:59 UTC, closed 2026-12-02 00:59 UTC, stage TEST
+  - MAE -1.29R / MFE +1.28R
+  - at entry: session NY AM, conditions: no_displacement
+  - what happened: -
+  - root cause / fix: (review)
