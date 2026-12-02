@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-02 18:31",
+ "generated_utc": "2026-12-02 19:25",
  "book": {
-  "utc": "2026-12-02 18:31",
-  "beijing": "2026-12-03 02:31",
+  "utc": "2026-12-02 19:25",
+  "beijing": "2026-12-03 03:25",
   "active": [],
   "awaiting": [],
   "paper": [],
@@ -34,7 +34,7 @@
   "empty": false
  },
  "text": [
-  "POSITION BOOK \u2014 2026-12-02 18:31 UTC / 2026-12-03 02:31 Beijing",
+  "POSITION BOOK \u2014 2026-12-02 19:25 UTC / 2026-12-03 03:25 Beijing",
   "Active:    none",
   "Awaiting:  none",
   "Paper:     none",
@@ -61,6 +61,12 @@
     "end_utc": "2026-12-04 13:30",
     "type": "NFP",
     "name": "US jobs report / Employment Situation (Nov data)"
+   },
+   {
+    "start_utc": "2026-12-09 19:00",
+    "end_utc": "2026-12-09 19:00",
+    "type": "FOMC",
+    "name": "FOMC decision (Dec 8-9 meeting) + press conference"
    }
   ],
   "next_event": "US jobs report / Employment Situation (Nov data) 2026-12-04 13:30 UTC",
@@ -80,6 +86,61 @@
   }
  },
  "watching": [
+  {
+   "coin": "BTC",
+   "tf": "1h",
+   "strategy": "P03-FIB-PULLBACK-V5",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "SETUP_FORMING",
+   "rules_true": "4/5",
+   "missing": "high >= fib_500"
+  },
+  {
+   "coin": "ETH",
+   "tf": "1h",
+   "strategy": "P03-FIB-PULLBACK-V5",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "SETUP_FORMING",
+   "rules_true": "4/5",
+   "missing": "high >= fib_500"
+  },
+  {
+   "coin": "BTC",
+   "tf": "1h",
+   "strategy": "TRD-H4-BREAKOUT-S3",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "0/2",
+   "missing": null
+  },
+  {
+   "coin": "BTC",
+   "tf": "30m",
+   "strategy": "TRD-H4-BREAKOUT-FDISP-FNOTEXT",
+   "version": "1.0",
+   "stage": "VALIDATION",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "1/5",
+   "missing": null
+  },
+  {
+   "coin": "BTC",
+   "tf": "30m",
+   "strategy": "TRD-H4-BREAKOUT-S3-FDISP-FNOTEXT",
+   "version": "1.0",
+   "stage": "VALIDATION",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "1/4",
+   "missing": null
+  },
   {
    "coin": "BTC",
    "tf": "4h",
@@ -211,6 +272,39 @@
    "state": "WATCH",
    "rules_true": "0/1",
    "missing": "close < 0"
+  },
+  {
+   "coin": "ETH",
+   "tf": "1h",
+   "strategy": "TRD-H4-BREAKOUT-S3",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "0/2",
+   "missing": null
+  },
+  {
+   "coin": "ETH",
+   "tf": "30m",
+   "strategy": "TRD-H4-BREAKOUT-FDISP-FNOTEXT",
+   "version": "1.0",
+   "stage": "VALIDATION",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "1/5",
+   "missing": null
+  },
+  {
+   "coin": "ETH",
+   "tf": "30m",
+   "strategy": "TRD-H4-BREAKOUT-S3-FDISP-FNOTEXT",
+   "version": "1.0",
+   "stage": "VALIDATION",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "1/4",
+   "missing": null
   },
   {
    "coin": "ETH",
