@@ -1,13 +1,13 @@
 # Crypto Signal Report
 
-**Updated:** 2026-12-03 03:25 Beijing time (2026-12-02 19:25 UTC) · data: Binance · 7 coins scanned
+**Updated:** 2026-12-03 03:28 Beijing time (2026-12-02 19:28 UTC) · data: Binance · 7 coins scanned
 
 > Signals only - not financial advice. Paper-trade first. Never risk money you cannot afford to lose.
 
 **Storage:** repository 48.2 MB (GitHub) · large files of this run 9.1 MB, published to branch `live-reports` (replaced every run, no history)
 
 ```
-POSITION BOOK — 2026-12-02 19:25 UTC / 2026-12-03 03:25 Beijing
+POSITION BOOK — 2026-12-02 19:28 UTC / 2026-12-03 03:28 Beijing
 Active:    none
 Awaiting:  none
 Paper:     none
@@ -19,22 +19,22 @@ Paper = signals of PAPER_TRADING / VALIDATION versions (tracked; PAPER_TRADING o
 
 ## 0. Data check
 - **System: GOOD** - all data passed the checks - signals allowed (all checks passed)
-- **Price cross-check** Binance vs OKX: largest difference 0.04% (limit 0.5%)
+- **Price cross-check** Binance vs OKX: largest difference 0.03% (limit 0.5%)
 - All 7 coins passed every check on every timeframe.
 - 49 small note(s) (e.g. unfinished candles ignored) - see `reports/data_quality.json`
 
 ### 0b. Futures market data (funding, open interest, long/short, taker) - Phase 17 C
-Checked 2026-12-02 19:24 UTC. History is saved every hour from now on (exchanges keep only ~30 days).
+Checked 2026-12-02 19:28 UTC. History is saved every hour from now on (exchanges keep only ~30 days).
 
 Every building block reads ONE series, the main source (OKX), in backtests and live; Binance is kept as a separate research series and never mixed in (their levels differ).
 
 | Coin | State | Main source | Main history | Funding now | Long/short | Taker buy/sell | Liquidated 24h (longs / shorts) | Problems |
 |---|---|---|---|---|---|---|---|---|
 | BTC | GOOD | okx | 2357 h since 2026-08-26 | +0.0066% | 2.96 | 1.38 | $7.7M / $5.5M | - |
-| ETH | GOOD | okx | 2357 h since 2026-08-26 | +0.0052% | 3.51 | 0.97 | $5.9M / $4.4M | - |
+| ETH | GOOD | okx | 2357 h since 2026-08-26 | +0.0052% | 3.51 | 0.97 | $5.6M / $4.4M | - |
 | SOL | GOOD | okx | 2357 h since 2026-08-26 | +0.0097% | 2.82 | 0.82 | $643k / $436k | - |
-| XRP | GOOD | okx | 2357 h since 2026-08-26 | +0.0014% | 3.06 | 0.79 | $180k / $69k | - |
-| ZEC | GOOD | okx | 2357 h since 2026-08-26 | +0.0074% | 1.00 | 0.75 | $4.2M / $1.1M | - |
+| XRP | GOOD | okx | 2357 h since 2026-08-26 | +0.0014% | 3.06 | 0.79 | $180k / $71k | - |
+| ZEC | GOOD | okx | 2357 h since 2026-08-26 | +0.0074% | 1.00 | 0.75 | $4.3M / $1.2M | - |
 | BNB | GOOD | okx | 2357 h since 2026-08-26 | +0.0014% | 1.62 | 0.64 | $1k / $26k | - |
 | SUI | GOOD | okx | 2357 h since 2026-08-26 | +0.0071% | 2.74 | 0.80 | $99k / $7k | - |
 
@@ -315,6 +315,7 @@ WATCH = the strategy's trend / regime filters are open; SETUP_FORMING = all entr
 | P02-EMA-PULLBACK-V4-S6-FHTF-S2 🧪 lab | 1.0 | 4h | **BACKTESTING** | 1764 | 35.9 | +0.111 | 1.16 | 72.5R | +0.12 / +0.10 | +0.11 / +0.12 | 4/5 | +0.08 | +0.04 | stable | 7 | 0.05R | 10, -0.18 (-0.09 / -1.03) | 1912 / 1850 of 4019 | 0 | profit factor 1.16; recovery factor 2.70 (net +195.4R / max drawdown 72.5R) - needs 3; Monte Carlo 95% worst drawdown per 100 trades 26.5R - limit 17R |
 | TRD-H4-BREAKOUT | 1.0 | 30m | **BACKTESTING** | 590 | 39.8 | +0.107 | 1.17 | 28.0R | -0.06 / +0.28 | +0.18 / +0.04 | 2/5 ✗ | +0.11 | +0.06 | stable | 6 | 0.06R | 11, +0.58 (+0.58 / +0.00) | 6 / 11 of 116 | 0 | profit factor 1.17; recovery factor 2.26 (net +63.1R / max drawdown 28.0R) - needs 3; Monte Carlo 95% worst drawdown per 100 trades 24.2R - limit 17R; not profitable in BOTH train and unseen test |
 | P12-LEADER-V1 🧪 lab | 1.0 | 4h | **BACKTESTING** | 578 | 43.4 | +0.103 | 1.22 | 10.0R | +0.09 / +0.17 | +0.10 / +0.00 | 4/5 | +0.07 | +0.05 | ✗  look 6→5: +0.00R | 5 | 0.04R | 4, -0.79 (-0.71 / -1.03) | 0 / 4 of 59 | 4 (-0.74) | Monte Carlo 95% worst drawdown per 100 trades 18.9R - limit 17R |
+| R4-HLHB 🧪 lab | 1.0 | 1h | **BACKTESTING** | 260 | 41.5 | +0.099 | 1.18 | 12.4R | +0.14 / +0.01 | -0.01 / +0.20 | 5/5 | +0.05 | +0.00 | ✗  rsi_n 10→8: -0.01R | 4 | 0.08R | 2, -1.14 (+0.00 / -1.14) | 113 / 59 of 180 | 0 | avg +0.10R/trade (needs +0.10R); profit factor 1.18; recovery factor 2.09 (net +25.8R / max drawdown 12.4R) - needs 3; Monte Carlo 95% worst drawdown per 100 trades 23.5R - limit 17R |
 | P01-BREAKOUT-V5-FDISP-FRETEST 🧪 lab | 1.0 | 1h | **BACKTESTING** | 2754 | 36.2 | +0.098 | 1.18 | 61.0R | +0.10 / +0.09 | +0.16 / +0.03 | 4/5 | +0.07 | +0.05 | stable | 6 | 0.05R | 15, +0.05 (+0.13 / -1.12) | 123 / 20 of 293 | 0 | avg +0.10R/trade (needs +0.10R); profit factor 1.18; Monte Carlo 95% worst drawdown per 100 trades 22.5R - limit 17R |
 | P05-RANGE-REVERSAL-V4-S1 🧪 lab | 1.0 | 4h | **BACKTESTING** | 428 | 37.4 | +0.097 | 1.15 | 21.7R | +0.05 / +0.22 | +0.14 / +0.06 | 4/5 | +0.05 | +0.00 | ✗  bb_k 2.0→2.4: -0.02R | 5 | 0.06R | 0, +0.00 (+0.00 / +0.00) | 2526 / 0 of 2613 | 0 | avg +0.10R/trade (needs +0.10R); profit factor 1.15; max drawdown 21.7R |
 | donchian_breakout-VEXIT-FDISP-FRETEST 🧪 lab | 1.0 | 30m | **BACKTESTING** | 1051 | 36.3 | +0.086 | 1.15 | 22.4R | +0.04 / +0.15 | +0.07 / +0.11 | 5/5 | +0.05 | +0.02 | stable | 5 | 0.07R | 18, -0.30 (-0.30 / +0.00) | 58 / 17 of 172 | 0 | avg +0.09R/trade (needs +0.10R); profit factor 1.15; Monte Carlo 95% worst drawdown per 100 trades 23.4R - limit 17R |
@@ -400,7 +401,6 @@ WATCH = the strategy's trend / regime filters are open; SETUP_FORMING = all entr
 | P04-MACD-SUPERTREND-V1 🧪 lab | 1.0 | 4h | **FAILED** | 395 | 36.5 | +0.130 | 1.21 | 37.1R | +0.26 / -0.17 | +0.18 / +0.07 | 3/5 | +0.10 | +0.07 | stable | 5 | 0.04R | 2, +0.71 (+0.71 / +0.00) | 290 / 111 of 420 | 4 (-0.15) | recovery factor 1.38 (net +51.2R / max drawdown 37.1R) - needs 3; Monte Carlo 95% worst drawdown per 100 trades 23.7R - limit 17R; not profitable in BOTH train and unseen test |
 | donchian_breakout-VEXIT-S4-FDISP-FNOTEXT 🧪 lab | 1.0 | 4h | **FAILED** | 39 | 41.0 | +0.107 | 1.18 | 8.0R | +0.30 / -0.10 | +0.23 / -0.03 | 2/5 ✗ | +0.08 | +0.06 | ✗  f_ext 2.0→1.6: -0.99R | 3 | 0.04R | 0, +0.00 (+0.00 / +0.00) | 33 / 7 of 50 | 0 | profit factor 1.18; recovery factor 0.52 (net +4.2R / max drawdown 8.0R) - needs 3; Monte Carlo 95% worst drawdown per 100 trades 23.4R - limit 17R; not profitable in BOTH train and unseen test |
 | P02-EMA-PULLBACK-V4-S2 🧪 lab | 1.0 | 4h | **FAILED** | 1182 | 36.4 | +0.102 | 1.15 | 58.4R | +0.17 / -0.04 | +0.16 / +0.04 | 2/5 ✗ | +0.07 | +0.03 | stable | 5 | 0.06R | 8, -0.35 (-0.26 / -1.03) | 2751 / 1124 of 3963 | 0 | profit factor 1.15; recovery factor 2.07 (net +120.9R / max drawdown 58.4R) - needs 3; Monte Carlo 95% worst drawdown per 100 trades 26.7R - limit 17R; not profitable in BOTH train and unseen test |
-| R4-HLHB 🧪 lab | 1.0 | 1h | **FAILED** | 260 | 41.5 | +0.099 | 1.18 | 12.4R | +0.14 / +0.01 | -0.01 / +0.20 | 5/5 | +0.05 | +0.00 | ✗  rsi_n 10→8: -0.01R | 4 | 0.08R | 2, -1.14 (+0.00 / -1.14) | 113 / 59 of 180 | 0 | avg +0.10R/trade (needs +0.10R); profit factor 1.18; recovery factor 2.09 (net +25.8R / max drawdown 12.4R) - needs 3; Monte Carlo 95% worst drawdown per 100 trades 23.5R - limit 17R |
 | bb_squeeze_breakout | 1.0 | 4h | **FAILED** | 220 | 51.8 | +0.038 | 1.07 | 27.8R | +0.19 / -0.30 | +0.16 / -0.07 | 2/5 ✗ | -0.01 | -0.04 | ✗  stop atr 1.5→1.8: -0.00R | 5 | 0.07R | 4, +0.41 (+1.87 / -1.05) | 151 / 47 of 225 | 0 | avg +0.04R/trade (needs +0.10R); profit factor 1.07; recovery factor 0.30 (net +8.3R / max drawdown 27.8R) - needs 3; Monte Carlo 95% worst drawdown per 100 trades 22.9R - limit 17R; not profitable in BOTH train and unseen test |
 | S5-SWEEP-MSS-FVG-noSMC | 1.0 | 15m | **FAILED** | 31 | 45.2 | +0.013 | 1.02 | 7.9R | +0.51 / -0.59 | +0.72 / -0.50 | 1/5 ✗ | -0.03 | -0.10 | ✗  stop max_width_atr 3.0→2.4: -0.09R | 3 | 0.16R | 0, +0.00 (+0.00 / +0.00) | 352 / 95 of 548 | 0 | avg +0.01R/trade (needs +0.10R); profit factor 1.02; not profitable in BOTH train and unseen test |
 | P07-SQUEEZE-RETEST-V2 🧪 lab | 1.0 | 1h | **FAILED** | 1065 | 34.5 | +0.009 | 1.01 | 62.6R | +0.02 / -0.01 | +0.07 / -0.08 | 1/5 ✗ | -0.04 | -0.09 | ✗  stop atr 1.5→1.2: -0.05R | 4 | 0.10R | 8, -0.40 (-0.40 / +0.00) | 215 / 47 of 298 | 1 (-1.05) | avg +0.01R/trade (needs +0.10R); profit factor 1.01; recovery factor 0.15 (net +9.1R / max drawdown 62.6R) - needs 3; Monte Carlo 95% worst drawdown per 100 trades 29.0R - limit 17R; not profitable in BOTH train and unseen test |
@@ -829,6 +829,7 @@ Every backtest trade gets reason tags by fixed rules (section 17; rules and numb
 | P02-EMA-PULLBACK-V4-S6-FHTF-S2 | 4h | BACKTESTING | 1764 (1130) | regime_mismatch, stop_too_tight, indicator_lag | regime_mismatch 52%, stop_too_tight 31%, indicator_lag 31% | +0.52R | -0.47R | +0.19 / +0.11 |
 | TRD-H4-BREAKOUT | 30m | BACKTESTING | 590 (355) | no_displacement, false_breakout | false_breakout 75%, no_displacement 48% | +0.49R | -0.43R | +0.19 / +0.11 |
 | P12-LEADER-V1 | 4h | BACKTESTING | 578 (327) | indicator_lag | indicator_lag 35% | +0.40R | -0.40R | +0.16 / +0.10 |
+| R4-HLHB | 1h | BACKTESTING | 260 (152) | indicator_lag | low_relative_volume 36%, indicator_lag 36% | +0.38R | -0.40R | +0.21 / +0.10 |
 | P01-BREAKOUT-V5-FDISP-FRETEST | 1h | BACKTESTING | 2754 (1757) | htf_conflict, false_breakout, regime_mismatch | false_breakout 53% | +0.66R | -0.36R | +0.16 / +0.10 |
 | P05-RANGE-REVERSAL-V4-S1 | 4h | BACKTESTING | 428 (268) | stop_too_tight | stop_too_tight 29% | +0.47R | -0.42R | +0.19 / +0.10 |
 | donchian_breakout-VEXIT-FDISP-FRETEST | 30m | BACKTESTING | 1051 (670) | false_breakout, trend_reversal | false_breakout 62% | +0.63R | -0.32R | +0.17 / +0.09 |
@@ -887,7 +888,6 @@ Every backtest trade gets reason tags by fixed rules (section 17; rules and numb
 | P04-MACD-SUPERTREND-V1 | 4h | FAILED | 395 (251) | overextended_entry, false_breakout, indicator_lag, structural_change | regime_mismatch 50%, overextended_entry 48%, false_breakout 47%, indicator_lag 30% | +0.43R | -0.37R | +0.19 / +0.13 |
 | donchian_breakout-VEXIT-S4-FDISP-FNOTEXT | 4h | FAILED | 39 (23) | structural_change | false_breakout 78% | +0.44R | -0.26R | +0.17 / +0.11 |
 | P02-EMA-PULLBACK-V4-S2 | 4h | FAILED | 1182 (752) | regime_mismatch, stop_too_tight, indicator_lag, structural_change | regime_mismatch 73%, indicator_lag 33%, stop_too_tight 29% | +0.45R | -0.45R | +0.19 / +0.10 |
-| R4-HLHB | 1h | FAILED | 260 (152) | indicator_lag | low_relative_volume 36%, indicator_lag 36% | +0.38R | -0.40R | +0.21 / +0.10 |
 | bb_squeeze_breakout | 4h | FAILED | 220 (106) | false_breakout, stop_too_tight, structural_change | false_breakout 59%, range_market 46%, stop_too_tight 42%, regime_mismatch 31% | +0.32R | -0.36R | +0.12 / +0.04 |
 | S5-SWEEP-MSS-FVG-noSMC | 15m | FAILED | 31 (17) | structural_change | - | +0.42R | -0.46R | +0.21 / +0.01 |
 | P07-SQUEEZE-RETEST-V2 | 1h | FAILED | 1065 (698) | false_breakout, regime_mismatch, structural_change | no_displacement 64%, false_breakout 53% | +0.47R | -0.47R | +0.13 / +0.01 |
@@ -1064,7 +1064,7 @@ Every backtest trade gets reason tags by fixed rules (section 17; rules and numb
 | `memory/experiments.md` | 187.9 KB | 104 | 2026-11-18 15:45 UTC |
 | `memory/failure_journal.md` | 162.2 KB | 255 | 2026-12-02 16:11 UTC |
 | `memory/family_gates_calibration.md` | 14.4 KB | - | - |
-| `memory/family_gates_shadow.csv` | 3672.7 KB | - | - |
+| `memory/family_gates_shadow.csv` | 3756.8 KB | - | - |
 | `memory/feature_notes.md` | 3.6 KB | - | - |
 | `memory/lessons.md` | 3.7 KB | 2 | 2026-11-01 15:50 UTC |
 | `memory/market_mechanics.md` | 20.7 KB | 20 | 2026-11-01 04:30 UTC |
@@ -1075,8 +1075,8 @@ Every backtest trade gets reason tags by fixed rules (section 17; rules and numb
 | `memory/retired_cards.csv` | 8.8 KB | - | - |
 | `memory/smc_events.csv` | 4686.1 KB | - | - |
 | `memory/smc_research.md` | 14.2 KB | 5 | 2026-11-01 04:30 UTC |
-| `memory/strategy_lifecycle.md` | 109.4 KB | - | - |
-| `memory/strategy_registry.csv` | 238.1 KB | - | - |
+| `memory/strategy_lifecycle.md` | 109.7 KB | - | - |
+| `memory/strategy_registry.csv` | 237.9 KB | - | - |
 | `memory/trials.csv` | 44.2 KB | - | - |
 | `memory/universe_log.md` | 78.5 KB | - | - |
 
