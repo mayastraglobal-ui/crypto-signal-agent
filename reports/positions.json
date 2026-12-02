@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-02 08:11",
+ "generated_utc": "2026-12-02 09:11",
  "book": {
-  "utc": "2026-12-02 08:11",
-  "beijing": "2026-12-02 16:11",
+  "utc": "2026-12-02 09:11",
+  "beijing": "2026-12-02 17:11",
   "active": [],
   "awaiting": [],
   "paper": [],
@@ -34,7 +34,7 @@
   "empty": false
  },
  "text": [
-  "POSITION BOOK \u2014 2026-12-02 08:11 UTC / 2026-12-02 16:11 Beijing",
+  "POSITION BOOK \u2014 2026-12-02 09:11 UTC / 2026-12-02 17:11 Beijing",
   "Active:    none",
   "Awaiting:  none",
   "Paper:     none",
@@ -80,6 +80,50 @@
   }
  },
  "watching": [
+  {
+   "coin": "BTC",
+   "tf": "1h",
+   "strategy": "TRD-H4-BREAKOUT-S3",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "0/2",
+   "missing": null
+  },
+  {
+   "coin": "BTC",
+   "tf": "1h",
+   "strategy": "P03-FIB-PULLBACK-V5",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "2/5",
+   "missing": null
+  },
+  {
+   "coin": "BTC",
+   "tf": "30m",
+   "strategy": "TRD-H4-BREAKOUT-FDISP-FNOTEXT",
+   "version": "1.0",
+   "stage": "VALIDATION",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "1/5",
+   "missing": null
+  },
+  {
+   "coin": "BTC",
+   "tf": "30m",
+   "strategy": "TRD-H4-BREAKOUT-S3-FDISP-FNOTEXT",
+   "version": "1.0",
+   "stage": "VALIDATION",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "1/4",
+   "missing": null
+  },
   {
    "coin": "BTC",
    "tf": "4h",
