@@ -98,6 +98,18 @@ class Follow(unittest.TestCase):
 
 
 class Helpers(unittest.TestCase):
+    def test_status_separates_strategy_timeframes(self):
+        info = dict(feed="offline", started_ms=T0, now_ms=T0, coins=[], open_trades=0, alerts_today=0,
+                    tests_on=False, watch=[("A", "4h", "LIVE"), ("B", "1h", "PAPER"),
+                                           ("B", "4h", "PAPER"), ("C", "1h", "TEST"), ("D", "1h", "CHECK")])
+        status = lv.status_text(info)
+        self.assertIn("🟡 <b>PAPER: 2</b>\n• B 1h\n• B 4h\n🟢 <b>LIVE: 1</b>\n• A 4h\n🔵 <b>TEST: 1</b>", status)
+        self.assertIn("CHECK: 1</b>\n• D 1h", status)
+        self.assertIn("TEST alerts: OFF", status)
+        empty = lv.status_text(dict(info, watch=[]))
+        for stage in ("PAPER", "LIVE", "TEST"):
+            self.assertIn(f"<b>{stage}: 0</b>", empty)
+
     def test_commands_and_durations(self):
         self.assertEqual(lv.parse_command("/Pause@my_bot 2h"), ("pause", "2h"))
         self.assertEqual(lv.parse_command("/status"), ("status", ""))
