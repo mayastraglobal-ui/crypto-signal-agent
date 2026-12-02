@@ -591,3 +591,6 @@ BACKTESTING = tested, not good enough yet · VALIDATION = passed the backtest ga
 - **donchian_breakout-VEXIT-FDISP-FRETEST@1.0 30m**: FORMALIZED → **BACKTESTING** (avg +0.09R/trade (needs +0.10R); profit factor 1.15; Monte Carlo 95% worst drawdown per 100 trades 23.4R - limit 17R)
 - **donchian_breakout-VEXIT-FDISP-FRETEST@1.0 4h**: FORMALIZED → **PAPER_TRADING** (passed every Phase 8 test - paper signals start (logged, PAPER emails))
 - **donchian_breakout-VEXIT-S4@1.0 4h**: PAPER_TRADING → **BACKTESTING** (failed the long-history test 2 runs in a row - leaves PAPER_TRADING)
+
+## 2026-12-02 18:40 UTC
+- **R4-HLHB@1.0 1h**: FAILED → **BACKTESTING** (avg +0.10R/trade (needs +0.10R); profit factor 1.18; recovery factor 2.09 (net +25.8R / max drawdown 12.4R) - needs 3; Monte Carlo 95% worst drawdown per 100 trades 23.5R - limit 17R)
