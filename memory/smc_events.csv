@@ -44410,3 +44410,14 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-02 02:00,XRP,15m,SWEEP,bull,0.9426,,,0.152,Asia,1h,UNCLEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
 2026-12-02 02:00,ZEC,1h,FVG,bear,,817.39,823.4,0.323,Asia,4h,UNCLEAR,,smc-1.0,Binance
 2026-12-02 01:15,ZEC,15m,FVG_RETRACE,bull,,797.53,809.78,,Asia,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-02 03:00,BTC,1h,FVG_RETRACE,bear,,59980.01,60194.44,,Asia,4h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-02 03:00,BTC,30m,FVG_RETRACE,bear,,59980.01,60213.98,,Asia,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-02 02:45,BTC,15m,CHOCH,bull,59891.54,,,0.642,Asia,1h,UNCLEAR,with displacement,smc-1.0,Binance
+2026-12-02 02:45,BTC,15m,ORDER_BLOCK,bull,,59664.0,59824.59,,Asia,1h,UNCLEAR,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-02 03:00,BTC,15m,OB_RETEST,bull,,59664.0,59824.59,,Asia,1h,UNCLEAR,first return into the order block,smc-1.0,Binance
+2026-12-02 03:00,ETH,1h,FVG_RETRACE,bear,,1669.02,1675.27,,Asia,4h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-02 03:00,ETH,30m,FVG_RETRACE,bear,,1669.02,1675.26,,Asia,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-02 02:15,ETH,15m,SWEEP,bull,1658.27,,,0.227,Asia,1h,UNCLEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-02 02:45,ETH,15m,WEAK_BREAK,bull,1666.37,,,0.497,Asia,1h,UNCLEAR,no displacement,smc-1.0,Binance
+2026-12-02 02:45,XRP,15m,OB_RETEST,bear,,0.9476,0.9494,,Asia,1h,UNCLEAR,first return into the order block,smc-1.0,Binance
+2026-12-02 02:45,XRP,15m,FVG_FILLED,bear,,0.9455,0.9476,,Asia,1h,UNCLEAR,,smc-1.0,Binance
