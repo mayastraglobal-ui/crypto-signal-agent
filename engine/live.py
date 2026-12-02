@@ -403,11 +403,19 @@ def status_text(i):
     lines.append("New trade alerts: ON" if p == 0 or (p > 0 and p <= now) else
                  "⏸ New trade alerts: PAUSED until /resume" if p < 0 else
                  f"⏸ New trade alerts: PAUSED until {bj(p)} (/resume to switch on now)")
-    real = [w for w in i["watch"] if w[2] != "TEST"]
-    tests = [w for w in i["watch"] if w[2] == "TEST"]
-    if tests or "tests_on" in i:
-        lines.append(f"🔵 TEST alerts: {'ON' if i.get('tests_on', True) else 'OFF (/tests on)'} · "
-                     f"{len(tests)} backtest-positive strategy timeframe(s) on their positive coins"
+    stages = {"PAPER": [], "LIVE": [], "TEST": []}
+    for sid, tf, label in i["watch"]:
+        stages.setdefault(label, []).append(f"{html.escape(sid)} {html.escape(tf)}")
+    lines.append("Watching strategy timeframes:")
+    for label, names in stages.items():
+        icon = LABEL_ICON.get(label, "🧪")
+        lines.append(f"{icon} <b>{html.escape(label)}: {len(names)}</b>")
+        if label != "TEST":
+            lines.extend(f"• {name}" for name in names)
+    if not i["watch"]:
+        lines.append("Waiting for eligible strategies from GitHub's daily research.")
+    if stages["TEST"] or "tests_on" in i:
+        lines.append(f"🔵 TEST alerts: {'ON' if i.get('tests_on', True) else 'OFF (/tests on)'}"
                      + (f" · {i['tests_today']} sent today (max {i['tests_max']})" if "tests_today" in i else ""))
     if "watch_on" in i:
         lines.append(f"👀 Watch notes: {'ON' if i['watch_on'] else 'OFF (/watch on)'}"
@@ -420,14 +428,6 @@ def status_text(i):
     if "shock_on" in i:
         lines.append(f"⚡ Shock alarm: {'ON' if i['shock_on'] else 'OFF (/shock on)'}"
                      + (f" · {i.get('shock_today', 0)} sent today (max {i.get('shock_max')})" if i["shock_on"] else ""))
-    if real:
-        lines.append(f"Watching {len(real)} strategy timeframe(s):")
-        lines += [f"• {sid} {tf} ({lab})" for sid, tf, lab in real]
-    elif tests:
-        lines.append("LIVE / PAPER: none yet - the weekly review promotes the best TEST strategies to PAPER.")
-    else:
-        lines.append("Watching 0 strategies: none is PAPER_TRADING or APPROVED yet. GitHub's daily research "
-                     "promotes them; the watcher picks them up within an hour.")
     lines.append("Coins: " + ", ".join(i["coins"]))
     lines.append(f"Trades you took, being followed: {i['open_trades']}" + (" (/trades)" if i["open_trades"] else ""))
     lines.append(f"Trade alerts sent today (the day starts 08:00 Beijing): {i['alerts_today']}")

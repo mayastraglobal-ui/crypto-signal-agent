@@ -66,7 +66,7 @@ Send these to your bot in Telegram (or type `/` and pick one). The bot only answ
 
 | Command | What you get |
 |---|---|
-| `/status` | Is it running, the last market check, which strategies it watches, paused or not, a newer version waiting |
+| `/status` | Is it running, the last market check, separate PAPER, LIVE and TEST counts (strategy × timeframe), PAPER and LIVE strategy names, pause status, a newer version waiting |
 | `/trades` | The trades you took that it is following, and your results of the last 30 days |
 | `/result 1.2` | Your real result of the last finished trade, in R after fees (-1 = the full stop lost, 2 = twice what you risked). `/result <id> 1.2` for an older one (ids in `/trades`) |
 | `/weather` | **The candles right now**, read live from OKX when you ask (since 2026-11-03). BTC in full: a **one-line summary** on top (🔴 BEARISH / 🟢 BULLISH / ⚪ MIXED - how many of Daily / 4H / 1H agree), 📅 **DAILY** trend = the last 2 closed daily candles + today's live candle + **yesterday's high / low** (⬇️ below yesterday's low = weak, ⬆️ above yesterday's high = strong), ⏱ **4 HOUR** trend = the last 3 closed 4H candles + the live one, ⏰ **1 HOUR** the same with 1H candles - 🟢 BULL / 🔴 BEAR (the colour most of them have; a tie: the bigger move). Then one line per other coin: Day · 4H · 1H trend (live), ⬇️ / ⬆️ outside yesterday's range. A day starts 08:00 Beijing. At the bottom 2 short lines: what the strategy alerts do now (from GitHub's hourly scan) and the next big event. If OKX does not answer, GitHub's full market weather is shown instead. It never creates a signal or changes a rule |
