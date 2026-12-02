@@ -44784,3 +44784,16 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-02 18:45,ZEC,15m,SWEEP,bull,781.27,,,0.673,,1h,UNCLEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
 2026-12-02 18:45,ZEC,15m,BOS,bear,784.37,,,0.328,,1h,UNCLEAR,no displacement,smc-1.0,Binance
 2026-12-02 18:45,ZEC,15m,FVG_FILLED,bull,,780.37,790.58,,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-02 20:00,BTC,30m,FVG,bull,,59537.72,59724.0,0.594,,1h,RANGE,,smc-1.0,Binance
+2026-12-02 19:30,BTC,15m,FVG,bull,,59488.04,59665.03,0.784,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-02 20:00,ETH,30m,FVG,bull,,1668.45,1675.93,0.748,,1h,RANGE,,smc-1.0,Binance
+2026-12-02 19:30,ETH,15m,FVG,bull,,1667.01,1674.41,1.034,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-02 19:30,SOL,30m,OB_INVALID,bear,,72.33,72.56,,,1h,RANGE,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-02 20:00,SOL,30m,FVG,bull,,72.09,72.57,1.074,,1h,RANGE,,smc-1.0,Binance
+2026-12-02 19:30,SOL,15m,FVG,bull,,72.09,72.5,1.284,,1h,RANGE,,smc-1.0,Binance
+2026-12-02 20:00,XRP,1h,BREAKER_RETEST,bear,,0.9351,0.9409,,,4h,COMPRESSION,failed order block retested from the other side,smc-1.0,Binance
+2026-12-02 20:00,XRP,30m,FVG,bull,,0.9355,0.9403,0.968,,1h,RANGE,,smc-1.0,Binance
+2026-12-02 19:30,XRP,15m,FVG,bull,,0.9352,0.9389,1.024,,1h,RANGE,,smc-1.0,Binance
+2026-12-02 20:00,ZEC,30m,FVG,bull,,785.52,788.58,0.326,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-02 19:30,ZEC,15m,FVG,bull,,784.32,790.93,0.95,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-02 19:45,ZEC,15m,FVG_RETRACE,bull,,784.32,790.93,,,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
