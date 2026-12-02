@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-02 04:11",
+ "generated_utc": "2026-12-02 05:02",
  "book": {
-  "utc": "2026-12-02 04:11",
-  "beijing": "2026-12-02 12:11",
+  "utc": "2026-12-02 05:02",
+  "beijing": "2026-12-02 13:02",
   "active": [],
   "awaiting": [],
   "paper": [],
@@ -34,7 +34,7 @@
   "empty": false
  },
  "text": [
-  "POSITION BOOK \u2014 2026-12-02 04:11 UTC / 2026-12-02 12:11 Beijing",
+  "POSITION BOOK \u2014 2026-12-02 05:02 UTC / 2026-12-02 13:02 Beijing",
   "Active:    none",
   "Awaiting:  none",
   "Paper:     none",
@@ -741,19 +741,5 @@
    "missing": "close < 0"
   }
  ],
- "events_this_run": [
-  {
-   "time_utc": "2026-12-02 04:11",
-   "id": "ZEC-4h-P12-LEADER-V2-2026-12-01 07:59",
-   "coin": "ZEC",
-   "tf": "4h",
-   "strategy": "P12-LEADER-V2",
-   "version": "1.0",
-   "stage": "VALIDATION",
-   "from_state": "POSITION_ACTIVE",
-   "to_state": "CLOSED",
-   "price": null,
-   "note": "SL -1.03R"
-  }
- ]
+ "events_this_run": []
 }
