@@ -45212,3 +45212,34 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-03 08:30,ZEC,30m,FVG_FILLED,bear,,722.11,725.7,,London,1h,TRANSITION,,smc-1.0,Binance
 2026-12-03 08:15,ZEC,15m,FVG_RETRACE,bear,,722.48,725.7,,London,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
 2026-12-03 08:30,ZEC,15m,FVG_FILLED,bear,,722.48,725.7,,London,1h,TRANSITION,,smc-1.0,Binance
+2026-12-03 10:00,BTC,30m,FVG,bear,,55435.75,55902.53,0.625,London,1h,EXPANSION,,smc-1.0,Binance
+2026-12-03 09:15,BTC,15m,SWEEP,bull,55866.0,,,0.568,London,1h,EXPANSION,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-03 09:15,BTC,15m,FVG_FILLED,bull,,55846.65,56052.33,,London,1h,EXPANSION,,smc-1.0,Binance
+2026-12-03 09:30,BTC,15m,BOS,bear,55866.0,,,1.081,London,1h,EXPANSION,with displacement,smc-1.0,Binance
+2026-12-03 09:30,BTC,15m,ORDER_BLOCK,bear,,55620.02,56006.17,,London,1h,EXPANSION,last bullish candle before the displacement,smc-1.0,Binance
+2026-12-03 09:45,BTC,15m,FVG,bear,,55435.75,55620.02,0.342,London,1h,EXPANSION,,smc-1.0,Binance
+2026-12-03 10:00,BTC,15m,FVG,bear,,54404.01,55170.0,1.165,London,1h,EXPANSION,,smc-1.0,Binance
+2026-12-03 09:30,ETH,30m,BOS,bear,1567.66,,,0.306,London,1h,WEAK_BEAR,no displacement,smc-1.0,Binance
+2026-12-03 10:00,ETH,30m,OB_INVALID,bull,,1558.73,1570.81,,London,1h,EXPANSION,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-03 09:15,ETH,15m,SWEEP,bull,1567.66,,,0.853,London,1h,WEAK_BEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-03 09:15,ETH,15m,OB_RETEST,bull,,1555.04,1562.72,,London,1h,WEAK_BEAR,first return into the order block,smc-1.0,Binance
+2026-12-03 09:15,ETH,15m,FVG_FILLED,bull,,1562.72,1568.75,,London,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-03 09:30,ETH,15m,BOS,bear,1569.78,,,0.551,London,1h,WEAK_BEAR,no displacement,smc-1.0,Binance
+2026-12-03 09:45,ETH,15m,SWEEP,bull,1538.0,,,0.721,London,1h,WEAK_BEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-03 09:45,ETH,15m,OB_INVALID,bull,,1555.04,1562.72,,London,1h,WEAK_BEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-03 10:00,SOL,1h,SWEEP,bull,64.87,,,0.652,London,4h,RANGE,"sell-side liquidity swept (PWL, swing low)",smc-1.0,Binance
+2026-12-03 10:00,SOL,1h,OB_INVALID,bull,,66.7,68.05,,London,4h,RANGE,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-03 10:00,SOL,30m,SWEEP,bull,64.87,,,0.778,London,1h,EXPANSION,"sell-side liquidity swept (PWL, swing low)",smc-1.0,Binance
+2026-12-03 10:00,SOL,30m,FVG,bear,,66.47,66.76,0.337,London,1h,EXPANSION,,smc-1.0,Binance
+2026-12-03 09:30,SOL,15m,SWEEP,bull,66.2,,,0.142,London,1h,EXPANSION,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-03 09:45,SOL,15m,BOS,bear,66.2,,,1.293,London,1h,EXPANSION,no displacement,smc-1.0,Binance
+2026-12-03 09:45,SOL,15m,FVG_FILLED,bull,,65.62,65.85,,London,1h,EXPANSION,,smc-1.0,Binance
+2026-12-03 10:00,SOL,15m,SWEEP,bull,64.87,,,0.907,London,1h,EXPANSION,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-03 10:00,XRP,1h,OB_INVALID,bull,,0.8931,0.9137,,London,4h,RANGE,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-03 10:00,XRP,30m,FVG_FILLED,bull,,0.875,0.895,,London,1h,EXPANSION,,smc-1.0,Binance
+2026-12-03 10:00,XRP,30m,FVG,bear,,0.8931,0.8999,0.782,London,1h,EXPANSION,,smc-1.0,Binance
+2026-12-03 09:30,XRP,15m,SWEEP,bull,0.8916,,,0.211,London,1h,WEAK_BEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-03 09:45,XRP,15m,BOS,bear,0.8916,,,2.091,London,1h,WEAK_BEAR,with displacement,smc-1.0,Binance
+2026-12-03 09:45,XRP,15m,ORDER_BLOCK,bear,,0.9017,0.906,,London,1h,WEAK_BEAR,last bullish candle before the displacement,smc-1.0,Binance
+2026-12-03 09:45,XRP,15m,FVG_FILLED,bull,,0.875,0.8864,,London,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-03 10:00,XRP,15m,FVG,bear,,0.8871,0.8904,0.435,London,1h,EXPANSION,,smc-1.0,Binance

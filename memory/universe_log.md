@@ -1639,3 +1639,7 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 
 ## 2026-12-03 06:16 UTC
 - **EXCLUDED** SOXLB - only 149 days of history (need 180); 7-day average volume $38M < $50M
+
+## 2026-12-03 10:11 UTC
+- **FLAG** BTC - possible wash volume: 24h volume is 1,243x the 1% order-book depth (flag only, not excluded)
+- **EXCLUDED** SUI - 7-day average volume $33M < $50M
