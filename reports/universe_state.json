@@ -6,8 +6,10 @@
  ],
  "in_streak": {},
  "out_streak": {},
- "suspended": {},
- "runs": 1507,
+ "suspended": {
+  "STRK": "2026-12-03"
+ },
+ "runs": 1508,
  "last_eligibility": {
   "BTC": [
    "volume_spike"
@@ -110,7 +112,9 @@
    "volume_7d"
   ],
   "STRK": [
-   "thin_book"
+   "big_move",
+   "thin_book",
+   "volume_7d"
   ],
   "MAGIC": [
    "big_move",

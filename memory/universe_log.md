@@ -1661,3 +1661,6 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 ## 2026-12-03 16:12 UTC
 - **EXCLUDED** SOL - one-day volume spike: 24h $1,717M is 3.2x the 7-day average
 - **LEAVE** SOL - not eligible: one-day volume spike: 24h $1,717M is 3.2x the 7-day average
+
+## 2026-12-03 18:11 UTC
+- **EXCLUDED** STRK - 7-day average volume $3M < $50M; 24h move +65.0% is beyond ±25% - suspended for the rest of the UTC day; order book too thin: $22k within 1% (need $250k)

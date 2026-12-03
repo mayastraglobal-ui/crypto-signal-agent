@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-03 17:16",
+ "generated_utc": "2026-12-03 18:11",
  "book": {
-  "utc": "2026-12-03 17:16",
-  "beijing": "2026-12-04 01:16",
+  "utc": "2026-12-03 18:11",
+  "beijing": "2026-12-04 02:11",
   "active": [],
   "awaiting": [],
   "paper": [
@@ -103,7 +103,7 @@
   "empty": false
  },
  "text": [
-  "POSITION BOOK \u2014 2026-12-03 17:16 UTC / 2026-12-04 01:16 Beijing",
+  "POSITION BOOK \u2014 2026-12-03 18:11 UTC / 2026-12-04 02:11 Beijing",
   "Active:    none",
   "Awaiting:  none",
   "Paper:     BTC \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-S2 v1.0 \u00b7 entry 52,510.76 \u00b7 stop 55,294.48 \u00b7 open -0.78R \u00b7 HOLD (PAPER_TRADING) | BTC \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST v1.0 \u00b7 entry 53,206.69 \u00b7 stop 55,990.41 \u00b7 open -0.53R \u00b7 HOLD (PAPER_TRADING) | BTC \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-FRETEST v1.0 \u00b7 entry 53,206.69 \u00b7 stop 55,990.41 \u00b7 open -0.53R \u00b7 HOLD (PAPER_TRADING) | BTC \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 52,510.76 \u00b7 stop 55,294.48 \u00b7 open -0.78R \u00b7 HOLD (VALIDATION)",
@@ -504,17 +504,6 @@
   },
   {
    "coin": "ZEC",
-   "tf": "1h",
-   "strategy": "P03-FIB-PULLBACK-V5",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "LONG",
-   "state": "WATCH",
-   "rules_true": "2/5",
-   "missing": null
-  },
-  {
-   "coin": "ZEC",
    "tf": "4h",
    "strategy": "P13-TURTLE-V3-S2",
    "version": "1.0",
@@ -613,19 +602,5 @@
    "missing": "close < 0"
   }
  ],
- "events_this_run": [
-  {
-   "time_utc": "2026-12-03 17:16",
-   "id": "BTC-1h-P01-BREAKOUT-V2-2026-12-03 09:59",
-   "coin": "BTC",
-   "tf": "1h",
-   "strategy": "P01-BREAKOUT-V2",
-   "version": "1.0",
-   "stage": "TEST",
-   "from_state": "POSITION_ACTIVE",
-   "to_state": "CLOSED",
-   "price": null,
-   "note": "SL -1.04R"
-  }
- ]
+ "events_this_run": []
 }
