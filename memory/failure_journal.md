@@ -2114,3 +2114,11 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
   - at entry: session outside killzones, conditions: overextended_entry, wrong_session
   - what happened: indicator_lag
   - root cause / fix: (review)
+
+### XRP SHORT 1h P07-SQUEEZE-RETEST-V2 v1.0 - SL -1.05R
+- timestamp: 2026-12-03 22:11 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: TEST result -1.05R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P07-SQUEEZE-RETEST-V2 v1.0 · asset: XRP · timeframe: 1h · regime: EXPANSION · review: 2026-12-10
+  - signal 2026-12-03 19:59 UTC, closed 2026-12-03 21:59 UTC, stage TEST
+  - MAE -1.47R / MFE +0.35R
+  - at entry: session outside killzones, conditions: overextended_entry, wrong_session
+  - what happened: false_breakout
+  - root cause / fix: (review)

@@ -1,14 +1,11 @@
 {
- "members": [
-  "XRP",
-  "ZEC"
- ],
+ "members": [],
  "in_streak": {},
  "out_streak": {},
  "suspended": {
   "STRK": "2026-12-03"
  },
- "runs": 1511,
+ "runs": 1512,
  "last_eligibility": {
   "BTC": [
    "volume_spike"
@@ -16,8 +13,12 @@
   "ETH": [
    "volume_spike"
   ],
-  "ZEC": [],
-  "XRP": [],
+  "ZEC": [
+   "volume_spike"
+  ],
+  "XRP": [
+   "volume_spike"
+  ],
   "SOL": [
    "volume_spike"
   ],
@@ -42,7 +43,6 @@
    "volume_7d"
   ],
   "ENA": [
-   "spread",
    "volume_7d"
   ],
   "SAGA": [

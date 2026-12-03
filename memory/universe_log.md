@@ -1671,3 +1671,10 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 ## 2026-12-03 21:11 UTC
 - **EXCLUDED** ETH - one-day volume spike: 24h $14,756M is 3.1x the 7-day average
 - **LEAVE** ETH - not eligible: one-day volume spike: 24h $14,756M is 3.1x the 7-day average
+
+## 2026-12-03 22:11 UTC
+- **EXCLUDED** XRP - one-day volume spike: 24h $512M is 3.2x the 7-day average
+- **EXCLUDED** ZEC - one-day volume spike: 24h $3,914M is 3.1x the 7-day average
+- **EXCLUDED** ENA - 7-day average volume $15M < $50M
+- **LEAVE** XRP - not eligible: one-day volume spike: 24h $512M is 3.2x the 7-day average
+- **LEAVE** ZEC - not eligible: one-day volume spike: 24h $3,914M is 3.1x the 7-day average

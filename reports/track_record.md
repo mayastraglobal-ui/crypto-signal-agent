@@ -1,15 +1,15 @@
 # 📈 Live track record
 
-Updated 2026-12-03 21:11 UTC by the hourly scan (engine/track_record.py). Every TEST / PAPER / LIVE setup the hourly scan recorded (entry at the signal close, after fees). 'Your alerts' = the setups that could reach your Telegram (versions of one setup counted once); the silent research records are the other positive program pairs GitHub keeps for the research. The alerts actually sent and your ✅ / ❌ are in the journal review.
+Updated 2026-12-03 22:11 UTC by the hourly scan (engine/track_record.py). Every TEST / PAPER / LIVE setup the hourly scan recorded (entry at the signal close, after fees). 'Your alerts' = the setups that could reach your Telegram (versions of one setup counted once); the silent research records are the other positive program pairs GitHub keeps for the research. The alerts actually sent and your ✅ / ❌ are in the journal review.
 
 | Stage | Closed | Win % | Average | Total | Worst drawdown | Longest losing run |
 |---|---:|---:|---:|---:|---:|---:|
 | **Your alerts** (could reach your Telegram) | 57 | 54 | +0.37R | +21.28R | 8.57R | 9 |
-| Silent research records (never sent to you) | 218 | 33 | -0.06R | -13.79R | 42.06R | 17 |
-| 🔵 TEST | 277 | 35 | +0.02R | +5.38R | 47.91R | 20 |
+| Silent research records (never sent to you) | 219 | 33 | -0.07R | -14.84R | 42.06R | 17 |
+| 🔵 TEST | 278 | 34 | +0.02R | +4.34R | 47.91R | 20 |
 | 🟡 PAPER | 142 | 50 | +0.32R | +45.54R | 34.80R | 19 |
 | 🟢 LIVE | 0 | - | - | +0.00R | 0.00R | 0 |
-| **All** | 419 | 40 | +0.12R | +50.92R | 59.17R | 30 |
+| **All** | 420 | 40 | +0.12R | +49.87R | 59.17R | 30 |
 
 ## 🚨 Drift monitor
 
@@ -129,6 +129,7 @@ Warning signs (no pause yet):
 | P04-MACD-SUPERTREND-V4 | 4h | ZEC | 🔵 TEST | silent | 1 | 0 | -1.02R | +0.22R | -1.02R | 1.02R | ✅ |
 | P07-SQUEEZE-RETEST-V1 | 4h | ETH | 🔵 TEST | silent | 1 | 100 | +2.48R | +0.09R | +2.48R | 0.00R | ✅ |
 | P07-SQUEEZE-RETEST-V2 | 1h | BTC | 🔵 TEST | silent | 1 | 0 | -1.05R | +0.04R | -1.05R | 1.05R | ✅ |
+| P07-SQUEEZE-RETEST-V2 | 1h | XRP | 🔵 TEST | silent | 1 | 0 | -1.05R | +0.04R | -1.05R | 1.05R | ✅ |
 | P07-SQUEEZE-RETEST-V5 | 1h | ZEC | 🔵 TEST | silent | 1 | 0 | -0.49R | +0.01R | -0.49R | 0.49R | ✅ |
 | P08-SESSION-BREAKOUT-V2 | 30m | SOL | 🔵 TEST | silent | 1 | 100 | +2.44R | +0.07R | +2.44R | 0.00R | ✅ |
 | P08-SESSION-BREAKOUT-V2 | 30m | SUI | 🔵 TEST | silent | 1 | 100 | +2.46R | +0.12R | +2.46R | 0.00R | ✅ |
@@ -140,23 +141,23 @@ Warning signs (no pause yet):
 
 | Closed | Running total |
 |---|---:|
-| 2026-11-21 11:59 | +97.67R |
-| 2026-11-21 13:59 | +95.45R |
-| 2026-11-21 15:59 | +104.17R |
-| 2026-11-21 15:59 | +102.48R |
-| 2026-11-21 15:59 | +96.29R |
+| 2026-11-21 07:59 | +103.54R |
+| 2026-11-21 07:59 | +105.15R |
+| 2026-11-21 11:59 | +102.82R |
+| 2026-11-21 12:59 | +95.58R |
+| 2026-11-21 15:59 | +99.05R |
+| 2026-11-21 15:59 | +104.55R |
+| 2026-11-21 15:59 | +97.32R |
 | 2026-11-21 15:59 | +90.12R |
-| 2026-11-22 08:29 | +83.42R |
-| 2026-11-22 11:59 | +83.46R |
-| 2026-11-22 11:59 | +78.07R |
-| 2026-11-22 11:59 | +72.03R |
-| 2026-11-22 15:59 | +65.88R |
-| 2026-11-23 03:59 | +59.64R |
+| 2026-11-22 11:59 | +84.66R |
+| 2026-11-22 11:59 | +81.83R |
+| 2026-11-22 11:59 | +75.11R |
+| 2026-11-22 11:59 | +67.92R |
+| 2026-11-23 03:59 | +60.67R |
 | 2026-11-23 11:59 | +62.59R |
-| 2026-11-23 11:59 | +61.36R |
-| 2026-11-23 11:59 | +57.29R |
-| 2026-11-23 15:59 | +61.30R |
-| 2026-11-25 11:59 | +62.47R |
-| 2026-12-02 15:59 | +57.99R |
-| 2026-12-03 14:59 | +55.13R |
-| 2026-12-03 20:29 | +50.92R |
+| 2026-11-23 11:59 | +60.95R |
+| 2026-11-23 15:59 | +57.55R |
+| 2026-11-23 15:59 | +62.11R |
+| 2026-12-02 00:59 | +60.05R |
+| 2026-12-03 14:59 | +56.16R |
+| 2026-12-03 21:59 | +49.87R |
