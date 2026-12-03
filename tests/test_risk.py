@@ -153,6 +153,20 @@ class EntryRules(unittest.TestCase):
         self.assertEqual(b.check(plan(direction="SHORT", stop=105.0, tp1=90.1)), ["rr_tp1"])
         self.assertEqual(b.check(plan(direction="SHORT", stop=105.0, tp1=90.0)), [])
 
+    def test_btc_4h_tp1_roundoff_and_shortfalls(self):
+        book = RK.Book(log(), NOW, S(), {})
+        entry, stop, target = 52510.76, 55294.48119491322, 46943.31761017357
+        risk = stop - entry
+        # December 3 BTC short; mirror the same price distances for a long.
+        for direction, sign in (("SHORT", -1), ("LONG", 1)):
+            p = plan(coin="BTC", timeframe="4h", direction=direction,
+                     entry=entry, stop=entry - sign * risk, tp1=entry + sign * (entry - target))
+            with self.subTest(direction=direction):
+                self.assertEqual(book.check(p), [])
+                for reward_r in (1.0, 1.999999):
+                    self.assertEqual(book.check(dict(p, tp1=entry + sign * reward_r * risk)), ["rr_tp1"])
+                self.assertEqual(book.check(dict(p, stop=entry)), ["rr_tp1"])
+
     def test_path_to_tp1(self):
         b = RK.Book(log(), NOW, S(), {})
         self.assertEqual(b.check(plan(levels=[105.0])), ["path"])                  # pool before TP1

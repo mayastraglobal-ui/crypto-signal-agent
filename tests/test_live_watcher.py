@@ -110,6 +110,19 @@ class EndToEnd(unittest.TestCase):
             self.assertEqual(self.w.tick(self.hour + 9000), [])          # duplicate guard
         self.assertIn("LIVE · LONG BTC", lv.message(a))
 
+    def test_tp1_warning_and_group_ranking_use_the_configured_minimum(self):
+        # Both targets exceed 2R. Only the second meets the configured 3R minimum.
+        self.w.RK["min_tp1_r"] = 3.0
+        self.w.cell_avg = {"A@1.0|4h": 0.9, "B@1.0|4h": 0.1}
+        first = dict(label="LIVE", coin="BTC", d=-1, tf="4h", strategy="A", version="1.0",
+                     key="A", entry=100.0, R=5.0, tps=[87.5])
+        second = dict(first, strategy="B", key="B", tps=[85.0])
+        with mock.patch.object(self.w, "_json", return_value={}):
+            alerts = [self.w._finish(a, self.hour) for a in (first, second)]
+        self.assertIn("reward to TP1 below 3R", alerts[0]["warnings"])
+        self.assertNotIn("reward to TP1 below 3R", alerts[1]["warnings"])
+        self.assertEqual(self.w.merge_same(alerts)[0]["strategy"], "B")
+
     def test_limit_card_alerts_its_limit_price(self):                 # roadmap step 2B
         lim = dict(self.plain, entry={"type": "limit", "offset_atr": 0.5, "valid_bars": 2})
         self.w.watch = [(lim, "1h", "PAPER")]

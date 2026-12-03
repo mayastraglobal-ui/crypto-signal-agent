@@ -313,6 +313,14 @@ def size(equity, pct, entry, stop, max_leverage):
     return dict(qty=qty, notional=qty * entry, leverage=qty * entry / equity, risk_usdt=qty * R, capped=capped)
 
 
+def meets_min_tp1_r(direction, entry, tp1, risk_distance, minimum_r):
+    """Compare in R units so rounding at the threshold is independent of the coin's price scale."""
+    if risk_distance <= 0:
+        return False
+    reward_r = direction * (tp1 - entry) / risk_distance
+    return np.isfinite(reward_r) and reward_r >= minimum_r - 1e-9
+
+
 def path_blocked(d, entry, tp1, R, levels, margin_r):
     """True when an OPPOSING level (long: pools / resistance above, short: below) lies between entry and TP1."""
     lim = tp1 - d * margin_r * R
@@ -374,7 +382,7 @@ class Book:
         if any(o["coin"] != p["coin"] and self.groups.get(o["coin"], o["coin"]) == g and o["direction"] == p["direction"]
                for o in self.open):
             fails.append("correlated")
-        if R <= 0 or d * (p["tp1"] - p["entry"]) < S["min_tp1_r"] * R - 1e-12:
+        if not meets_min_tp1_r(d, p["entry"], p["tp1"], R, S["min_tp1_r"]):
             fails.append("rr_tp1")
         if path_blocked(d, p["entry"], p["tp1"], R, p.get("levels") or [], S["path_margin_r"]):
             fails.append("path")
