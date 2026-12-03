@@ -1,5 +1,5 @@
 {
- "last_entry_utc": "2026-12-03 14:10",
+ "last_entry_utc": "2026-12-03 14:35",
  "days": 30,
  "all": {
   "alerts": 73,
@@ -7,9 +7,9 @@
   "skipped": 1,
   "no_answer": 5,
   "plan_took": {
-   "n": 59,
-   "total_r": 47.849,
-   "avg_r": 0.811,
+   "n": 61,
+   "total_r": 45.849,
+   "avg_r": 0.752,
    "wins": 33
   },
   "plan_skipped": {
@@ -25,21 +25,21 @@
    "wins": 1
   },
   "plan_all": {
-   "n": 65,
-   "total_r": 48.849,
-   "avg_r": 0.752,
+   "n": 67,
+   "total_r": 46.849,
+   "avg_r": 0.699,
    "wins": 35
   },
   "yours": {
-   "n": 58,
-   "total_r": 60.52,
-   "avg_r": 1.043,
+   "n": 59,
+   "total_r": 59.52,
+   "avg_r": 1.009,
    "wins": 38
   },
   "gap": {
-   "n": 58,
+   "n": 59,
    "total_r": 14.346,
-   "avg_r": 0.247,
+   "avg_r": 0.243,
    "wins": 8
   },
   "early": {
@@ -57,7 +57,7 @@
     "wins": 0
    }
   },
-  "missing_result": 5
+  "missing_result": 4
  },
  "recent": {
   "alerts": 67,
@@ -65,9 +65,9 @@
   "skipped": 1,
   "no_answer": 4,
   "plan_took": {
-   "n": 54,
-   "total_r": 52.849,
-   "avg_r": 0.979,
+   "n": 56,
+   "total_r": 50.849,
+   "avg_r": 0.908,
    "wins": 33
   },
   "plan_skipped": {
@@ -83,21 +83,21 @@
    "wins": 1
   },
   "plan_all": {
-   "n": 59,
-   "total_r": 54.849,
-   "avg_r": 0.93,
+   "n": 61,
+   "total_r": 52.849,
+   "avg_r": 0.866,
    "wins": 35
   },
   "yours": {
-   "n": 53,
-   "total_r": 66.4,
-   "avg_r": 1.253,
+   "n": 54,
+   "total_r": 65.4,
+   "avg_r": 1.211,
    "wins": 38
   },
   "gap": {
-   "n": 53,
+   "n": 54,
    "total_r": 15.226,
-   "avg_r": 0.287,
+   "avg_r": 0.282,
    "wins": 8
   },
   "early": {
@@ -115,7 +115,7 @@
     "wins": 0
    }
   },
-  "missing_result": 5
+  "missing_result": 4
  },
  "per_strategy": [
   {
@@ -133,8 +133,8 @@
    "alerts": 3,
    "took": 1,
    "skipped": 1,
-   "plan_avg_r": 2.5,
-   "plan_n": 2,
+   "plan_avg_r": 1.333,
+   "plan_n": 3,
    "your_avg_r": null,
    "your_n": 0
   },
@@ -233,10 +233,10 @@
    "alerts": 12,
    "took": 12,
    "skipped": 0,
-   "plan_avg_r": 1.152,
-   "plan_n": 11,
-   "your_avg_r": 1.52,
-   "your_n": 10
+   "plan_avg_r": 0.973,
+   "plan_n": 12,
+   "your_avg_r": 1.291,
+   "your_n": 11
   },
   {
    "cell": "donchian_breakout-VEXIT 4h",
@@ -370,7 +370,7 @@
   }
  },
  "findings": [
-  "Your real results are +0.25R per trade above the plan (58 trades) - your execution adds to the strategy."
+  "Your real results are +0.24R per trade above the plan (59 trades) - your execution adds to the strategy."
  ],
  "decisions": [
   {

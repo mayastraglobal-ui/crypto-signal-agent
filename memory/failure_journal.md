@@ -2058,3 +2058,27 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
   - at entry: session NY AM, conditions: overextended_entry, late_entry
   - what happened: -
   - root cause / fix: (review)
+
+### ETH SHORT 1h P01-BREAKOUT-V5 v1.0 - SL -1.04R
+- timestamp: 2026-12-03 15:11 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: TEST result -1.04R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P01-BREAKOUT-V5 v1.0 · asset: ETH · timeframe: 1h · regime: EXPANSION · review: 2026-12-10
+  - signal 2026-12-03 09:59 UTC, closed 2026-12-03 14:59 UTC, stage TEST
+  - MAE -1.08R / MFE +1.20R
+  - at entry: session London, conditions: overextended_entry, late_entry, no_displacement
+  - what happened: -
+  - root cause / fix: (review)
+
+### BTC SHORT 1h TRD-H4-BREAKOUT-S3 v1.0 - SL -1.03R
+- timestamp: 2026-12-03 15:11 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: PAPER_TRADING result -1.03R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: TRD-H4-BREAKOUT-S3 v1.0 · asset: BTC · timeframe: 1h · regime: EXPANSION · review: 2026-12-10
+  - signal 2026-12-03 12:59 UTC, closed 2026-12-03 14:59 UTC, stage PAPER_TRADING
+  - MAE -1.23R / MFE +0.03R
+  - at entry: session NY AM, conditions: overextended_entry, late_entry
+  - what happened: false_breakout
+  - root cause / fix: (review)
+
+### BTC SHORT 1h P01-BREAKOUT-V2 v1.0 - SL -1.03R
+- timestamp: 2026-12-03 15:11 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: TEST result -1.03R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P01-BREAKOUT-V2 v1.0 · asset: BTC · timeframe: 1h · regime: EXPANSION · review: 2026-12-10
+  - signal 2026-12-03 12:59 UTC, closed 2026-12-03 14:59 UTC, stage TEST
+  - MAE -1.11R / MFE +0.15R
+  - at entry: session NY AM, conditions: overextended_entry, late_entry
+  - what happened: false_breakout
+  - root cause / fix: (review)
