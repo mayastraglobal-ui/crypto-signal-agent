@@ -9,7 +9,7 @@
  "suspended": {
   "STRK": "2026-12-03"
  },
- "runs": 1509,
+ "runs": 1510,
  "last_eligibility": {
   "BTC": [
    "volume_spike"
@@ -40,7 +40,10 @@
   "AVAX": [
    "volume_7d"
   ],
-  "ENA": [],
+  "ENA": [
+   "spread",
+   "volume_7d"
+  ],
   "SAGA": [
    "big_move",
    "thin_book",

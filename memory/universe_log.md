@@ -1664,3 +1664,6 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 
 ## 2026-12-03 18:11 UTC
 - **EXCLUDED** STRK - 7-day average volume $3M < $50M; 24h move +65.0% is beyond ±25% - suspended for the rest of the UTC day; order book too thin: $22k within 1% (need $250k)
+
+## 2026-12-03 20:12 UTC
+- **EXCLUDED** ENA - 7-day average volume $15M < $50M; spread 0.101% > 0.1%
