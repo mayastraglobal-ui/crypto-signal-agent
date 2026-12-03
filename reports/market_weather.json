@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-03 16:12",
+ "utc": "2026-12-03 17:16",
  "verdict": {
   "code": "CHOPPY",
   "icon": "\ud83c\udf2b",
@@ -35,7 +35,7 @@
    "adx": {
     "1d": 44.0,
     "4h": 21.0,
-    "1h": 37.0
+    "1h": 36.0
    },
    "vol": {
     "atr_pct": 5.81,
@@ -64,10 +64,10 @@
    },
    "crowd": {
     "funding_pct": -0.0042,
-    "oi_24h_pct": 7.7,
+    "oi_24h_pct": 9.9,
     "label": "neutral"
    },
-   "change_24h": -3.48
+   "change_24h": -3.22
   },
   {
    "coin": "XRP",
@@ -113,10 +113,10 @@
    },
    "crowd": {
     "funding_pct": 0.0077,
-    "oi_24h_pct": 13.7,
+    "oi_24h_pct": 12.6,
     "label": "neutral"
    },
-   "change_24h": -5.4
+   "change_24h": -6.57
   },
   {
    "coin": "ZEC",
@@ -162,10 +162,10 @@
    },
    "crowd": {
     "funding_pct": -0.0131,
-    "oi_24h_pct": -18.1,
-    "label": "leaning short"
+    "oi_24h_pct": 8.0,
+    "label": "crowded short"
    },
-   "change_24h": 12.29
+   "change_24h": 12.25
   }
  ],
  "alts_vs_btc_24h": null,
@@ -175,32 +175,33 @@
   "yesterday": 12
  },
  "btc_dominance": {
-  "pct": 56.122,
-  "utc": "2026-12-03 16:12",
-  "ch24": -1.54,
-  "ch7": -1.87,
+  "pct": 55.848,
+  "utc": "2026-12-03 17:16",
+  "ch24": -1.74,
+  "ch7": -2.09,
   "read": "no 24h comparison yet (it needs a day of readings)"
  },
  "events": [
   {
    "start_utc": "2026-12-04 13:30",
    "name": "US jobs report / Employment Situation (Nov data)",
-   "hours": 21.3
+   "hours": 20.2
   },
   {
    "start_utc": "2026-12-09 19:00",
    "name": "FOMC decision (Dec 8-9 meeting) + press conference",
-   "hours": 146.8
+   "hours": 145.7
   },
   {
    "start_utc": "2026-12-10 13:30",
    "name": "US CPI (Nov data)",
-   "hours": 165.3
+   "hours": 164.2
   }
  ],
  "blackout_now": [],
  "warnings": [
-  "High-impact event within 24 hours: no new trades from 1 hour before to 1 hour after."
+  "High-impact event within 24 hours: no new trades from 1 hour before to 1 hour after.",
+  "ZEC is crowded short: many traders are short and paying for it - a sharp move against them (a squeeze) is more likely than usual."
  ],
  "settings": {
   "funding_long_pct": 0.03,
@@ -210,5 +211,5 @@
   "min_similar": 30
  },
  "note": "Explains the market. It never creates a signal and never changes a rule, a size or an approval.",
- "telegram": "\ud83c\udf2b <b>Market weather \u00b7 12-04 00:12 Beijing</b>\nVerdict: <b>Choppy - stay out</b>\nThe timeframes disagree (for example 1D up, 1H down). Longs and shorts both get stopped out.\n\nBTC dominance: 56.1% \u00b7 24h -1.54 pt \u00b7 7d -1.87 pt\n   no 24h comparison yet (it needs a day of readings)\nMood (Fear & Greed): Extreme Fear 13\n\n<b>Coins</b>\n\u2198\ufe0f ETH: downtrend on the daily chart (not confirmed)\n\ud83d\udd34 XRP: trend down\n\u2198\ufe0f ZEC: bounce in a downtrend (daily) \u00b7 leaning short\n\n<b>Events</b>\n\u2022 US jobs report / Employment Situation (Nov data) 12-04 21:30 Beijing\n\u2022 FOMC decision (Dec 8-9 meeting) + press conference 12-10 03:00 Beijing\n\u2022 US CPI (Nov data) 12-10 21:30 Beijing\n\n\u26a0\ufe0f High-impact event within 24 hours: no new trades from 1 hour before to 1 hour after.\n\nFits today: waiting until 1D, 4H and 1H agree - no trade is the right trade\nAvoid: any trade; trading on feeling or headlines\n\n<i>Explains the market only - it never creates a signal or changes your risk rules.</i>"
+ "telegram": "\ud83c\udf2b <b>Market weather \u00b7 12-04 01:16 Beijing</b>\nVerdict: <b>Choppy - stay out</b>\nThe timeframes disagree (for example 1D up, 1H down). Longs and shorts both get stopped out.\n\nBTC dominance: 55.8% \u00b7 24h -1.74 pt \u00b7 7d -2.09 pt\n   no 24h comparison yet (it needs a day of readings)\nMood (Fear & Greed): Extreme Fear 13\n\n<b>Coins</b>\n\u2198\ufe0f ETH: downtrend on the daily chart (not confirmed)\n\ud83d\udd34 XRP: trend down\n\u2198\ufe0f ZEC: bounce in a downtrend (daily) \u00b7 crowded short\n\n<b>Events</b>\n\u2022 US jobs report / Employment Situation (Nov data) 12-04 21:30 Beijing\n\u2022 FOMC decision (Dec 8-9 meeting) + press conference 12-10 03:00 Beijing\n\u2022 US CPI (Nov data) 12-10 21:30 Beijing\n\n\u26a0\ufe0f High-impact event within 24 hours: no new trades from 1 hour before to 1 hour after.\n\u26a0\ufe0f ZEC is crowded short: many traders are short and paying for it - a sharp move against them (a squeeze) is more likely than usual.\n\nFits today: waiting until 1D, 4H and 1H agree - no trade is the right trade\nAvoid: any trade; trading on feeling or headlines\n\n<i>Explains the market only - it never creates a signal or changes your risk rules.</i>"
 }

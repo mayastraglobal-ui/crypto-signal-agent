@@ -45438,3 +45438,18 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-03 15:30,ZEC,15m,OB_INVALID,bear,,863.08,874.78,,Silver Bullet,1h,EXPANSION,closed through the order block - it becomes a breaker,smc-1.0,Binance
 2026-12-03 15:45,ZEC,15m,BREAKER_RETEST,bull,,863.08,874.78,,Silver Bullet,1h,EXPANSION,failed order block retested from the other side,smc-1.0,Binance
 2026-12-03 15:45,ZEC,15m,FVG,bull,,866.4,873.75,0.286,Silver Bullet,1h,EXPANSION,,smc-1.0,Binance
+2026-12-03 17:00,ETH,1h,FVG,bull,,1588.12,1608.11,0.707,,4h,UNCLEAR,,smc-1.0,Binance
+2026-12-03 16:45,XRP,15m,FVG_RETRACE,bull,,0.8822,0.8852,,,1h,STRONG_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-03 17:00,XRP,15m,FVG_FILLED,bull,,0.8822,0.8852,,,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-03 17:00,XRP,15m,FVG,bear,,0.8842,0.8872,0.335,,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-03 17:15,XRP,15m,FVG,bear,,0.8781,0.883,0.561,,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-03 17:00,ZEC,1h,SWEEP,bear,903.48,,,0.443,,4h,HIGH_VOL_RANGE,"buy-side liquidity swept (PWH, swing high)",smc-1.0,Binance
+2026-12-03 17:00,ZEC,1h,FVG_RETRACE,bear,,904.08,911.44,,,4h,HIGH_VOL_RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-03 17:00,ZEC,1h,FVG_FILLED,bear,,904.08,911.44,,,4h,HIGH_VOL_RANGE,,smc-1.0,Binance
+2026-12-03 16:30,ZEC,30m,OB_RETEST,bear,,911.44,921.93,,,1h,EXPANSION,first return into the order block,smc-1.0,Binance
+2026-12-03 16:30,ZEC,30m,FVG_RETRACE,bear,,908.16,912.33,,,1h,EXPANSION,first retrace into the gap,smc-1.0,Binance
+2026-12-03 16:30,ZEC,30m,FVG_FILLED,bear,,908.16,912.33,,,1h,EXPANSION,,smc-1.0,Binance
+2026-12-03 16:15,ZEC,15m,SWEEP,bear,903.48,,,0.567,,1h,EXPANSION,"buy-side liquidity swept (PWH, swing high)",smc-1.0,Binance
+2026-12-03 16:15,ZEC,15m,FVG_RETRACE,bear,,913.36,917.12,,,1h,EXPANSION,first retrace into the gap,smc-1.0,Binance
+2026-12-03 16:15,ZEC,15m,FVG_FILLED,bear,,913.36,917.12,,,1h,EXPANSION,,smc-1.0,Binance
+2026-12-03 17:15,ZEC,15m,FVG_RETRACE,bull,,866.4,873.75,,,1h,EXPANSION,first retrace into the gap,smc-1.0,Binance
