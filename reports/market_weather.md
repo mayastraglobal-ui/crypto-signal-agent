@@ -2,16 +2,16 @@
 
 What kind of day it is, from the hourly scan's own numbers (engine/weather.py). Explains the market only: it never creates a signal or changes a rule.
 
-- verdict (2026-12-03 12:12 UTC): **Trend day ↓** - BTC and most coins point down on 1D / 4H / 1H.
+- verdict (2026-12-03 13:11 UTC): **Trend day ↓** - BTC and most coins point down on 1D / 4H / 1H.
 - coins: BTC trend down, ETH trend down, SOL trend down, XRP trend down, ZEC trend down
 - fits: shorts with the trend, on bounces; only coins marked trend down · avoid: longs / buying the dip; chasing a candle that already fell
-- BTC: daily price trend DOWN · -23.3% in 30 days; 1D WEAK_BEAR / 4H EXPANSION / 1H EXPANSION (1D/4H/1H bearish, 1W TRANSITION); volatility high (higher than 91% of the last year); usual 24h move ±1.5%, 8 of 10 similar days within ±3.6%; crowding neutral (funding +0.0009%/8h, OI -0.4% 24h)
-- ETH: daily price trend DOWN · -26.9% in 30 days; 1D STRONG_BEAR / 4H RANGE / 1H EXPANSION (1D/1H bearish, 1W UNCLEAR); volatility high (higher than 81% of the last year); usual 24h move ±1.9%, 8 of 10 similar days within ±4.2%; crowding neutral (funding +0.0004%/8h, OI +5.5% 24h)
-- SOL: daily price trend DOWN · -23.3% in 30 days; 1D WEAK_BEAR / 4H RANGE / 1H EXPANSION (1D/1H bearish, 1W UNCLEAR); volatility normal (higher than 70% of the last year); usual 24h move ±2.3%, 8 of 10 similar days within ±4.6%; crowding neutral (funding -0.0074%/8h, OI +3.0% 24h)
-- XRP: daily price trend DOWN · -25.8% in 30 days; 1D WEAK_BEAR / 4H UNCLEAR / 1H EXPANSION (1D/1H bearish, 1W UNCLEAR); volatility normal (higher than 69% of the last year); usual 24h move ±1.6%, 8 of 10 similar days within ±3.7%; crowding neutral (funding -0.0093%/8h, OI +12.6% 24h)
-- ZEC: daily price trend DOWN · -32.1% in 30 days · lower highs and lower lows; 1D WEAK_BEAR / 4H RANGE / 1H EXPANSION (1D/1H bearish, 1W TRANSITION); volatility high (higher than 83% of the last year); usual 24h move ±3.5%, 8 of 10 similar days within ±7.6%; crowding neutral (funding +0.0100%/8h, OI -17.5% 24h)
-- altcoins vs BTC (24h, median): +1.9%
-- BTC dominance (CoinGecko): 56.74%, 24h -0.96 pt, 7d -2.01 pt - BTC down + BTC.D down: altcoins falling less than BTC
+- BTC: daily price trend DOWN · -23.3% in 30 days; 1D WEAK_BEAR / 4H EXPANSION / 1H EXPANSION (1D/4H/1H bearish, 1W TRANSITION); volatility high (higher than 91% of the last year); usual 24h move ±1.5%, 8 of 10 similar days within ±3.6%; crowding neutral (funding +0.0009%/8h, OI +0.5% 24h)
+- ETH: daily price trend DOWN · -26.9% in 30 days; 1D STRONG_BEAR / 4H RANGE / 1H STRONG_BEAR (1D/1H bearish, 1W UNCLEAR); volatility high (higher than 81% of the last year); usual 24h move ±1.9%, 8 of 10 similar days within ±4.2%; crowding neutral (funding +0.0004%/8h, OI +5.2% 24h)
+- SOL: daily price trend DOWN · -23.3% in 30 days; 1D WEAK_BEAR / 4H RANGE / 1H EXPANSION (1D/1H bearish, 1W UNCLEAR); volatility normal (higher than 70% of the last year); usual 24h move ±2.3%, 8 of 10 similar days within ±4.6%; crowding neutral (funding -0.0074%/8h, OI +1.8% 24h)
+- XRP: daily price trend DOWN · -25.8% in 30 days; 1D WEAK_BEAR / 4H UNCLEAR / 1H EXPANSION (1D/1H bearish, 1W UNCLEAR); volatility normal (higher than 69% of the last year); usual 24h move ±1.6%, 8 of 10 similar days within ±3.7%; crowding neutral (funding -0.0093%/8h, OI +13.5% 24h)
+- ZEC: daily price trend DOWN · -32.1% in 30 days · lower highs and lower lows; 1D WEAK_BEAR / 4H RANGE / 1H EXPANSION (1D/1H bearish, 1W TRANSITION); volatility high (higher than 83% of the last year); usual 24h move ±3.5%, 8 of 10 similar days within ±7.6%; crowding neutral (funding +0.0100%/8h, OI -18.1% 24h)
+- altcoins vs BTC (24h, median): +3.0%
+- BTC dominance (CoinGecko): 55.56%, 24h -2.10 pt, 7d -2.40 pt - BTC down + BTC.D down: altcoins falling less than BTC
 - event: US jobs report / Employment Situation (Nov data) 2026-12-04 13:30 UTC
 - event: FOMC decision (Dec 8-9 meeting) + press conference 2026-12-09 19:00 UTC
 - warning: BTC's daily range is high (top 9% of the year): stops need room - the alerts' size at your fixed % risk already gets smaller when the stop is wider.

@@ -1,11 +1,11 @@
 {
- "last_entry_utc": "2026-12-03 12:10",
+ "last_entry_utc": "2026-12-03 13:10",
  "days": 30,
  "all": {
-  "alerts": 71,
-  "took": 63,
+  "alerts": 73,
+  "took": 67,
   "skipped": 1,
-  "no_answer": 7,
+  "no_answer": 5,
   "plan_took": {
    "n": 59,
    "total_r": 47.849,
@@ -57,13 +57,13 @@
     "wins": 0
    }
   },
-  "missing_result": 1
+  "missing_result": 5
  },
  "recent": {
-  "alerts": 65,
-  "took": 58,
+  "alerts": 67,
+  "took": 62,
   "skipped": 1,
-  "no_answer": 6,
+  "no_answer": 4,
   "plan_took": {
    "n": 54,
    "total_r": 52.849,
@@ -115,7 +115,7 @@
     "wins": 0
    }
   },
-  "missing_result": 1
+  "missing_result": 5
  },
  "per_strategy": [
   {
@@ -130,8 +130,8 @@
   },
   {
    "cell": "P01-BREAKOUT-V2 30m",
-   "alerts": 2,
-   "took": 0,
+   "alerts": 3,
+   "took": 1,
    "skipped": 1,
    "plan_avg_r": 2.5,
    "plan_n": 2,
@@ -230,8 +230,8 @@
   },
   {
    "cell": "TRD-H4-BREAKOUT-S3 1h",
-   "alerts": 11,
-   "took": 11,
+   "alerts": 12,
+   "took": 12,
    "skipped": 0,
    "plan_avg_r": 1.152,
    "plan_n": 11,
@@ -251,7 +251,7 @@
   {
    "cell": "donchian_breakout-VEXIT-FDISP 4h",
    "alerts": 16,
-   "took": 15,
+   "took": 16,
    "skipped": 0,
    "plan_avg_r": 1.586,
    "plan_n": 15,
@@ -261,7 +261,7 @@
   {
    "cell": "donchian_breakout-VEXIT-FDISP-FRETEST 4h",
    "alerts": 1,
-   "took": 0,
+   "took": 1,
    "skipped": 0,
    "plan_avg_r": null,
    "plan_n": 0,

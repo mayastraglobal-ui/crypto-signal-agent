@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-03 12:12",
+ "generated_utc": "2026-12-03 13:11",
  "book": {
-  "utc": "2026-12-03 12:12",
-  "beijing": "2026-12-03 20:12",
+  "utc": "2026-12-03 13:11",
+  "beijing": "2026-12-03 21:11",
   "active": [],
   "awaiting": [],
   "paper": [
@@ -72,6 +72,21 @@
     "signal": "2026-12-03 11:59",
     "valid_bars": 5,
     "bars": 0
+   },
+   {
+    "id": "BTC-1h-TRD-H4-BREAKOUT-S3-2026-12-03 12:59",
+    "coin": "BTC",
+    "direction": "SHORT",
+    "tf": "1h",
+    "strategy": "TRD-H4-BREAKOUT-S3",
+    "version": "1.0",
+    "stage": "PAPER_TRADING",
+    "state": "AWAITING_FILL",
+    "limit": 51433.95,
+    "stop": 53352.44703245456,
+    "signal": "2026-12-03 12:59",
+    "valid_bars": 2,
+    "bars": 0
    }
   ],
   "day_r": 0.0,
@@ -86,10 +101,10 @@
   "empty": false
  },
  "text": [
-  "POSITION BOOK \u2014 2026-12-03 12:12 UTC / 2026-12-03 20:12 Beijing",
+  "POSITION BOOK \u2014 2026-12-03 13:11 UTC / 2026-12-03 21:11 Beijing",
   "Active:    none",
   "Awaiting:  none",
-  "Limit:     BTC \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST (PAPER_TRADING) \u00b7 limit 53,206.69 \u00b7 0/5 candles waited | BTC \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-FRETEST (PAPER_TRADING) \u00b7 limit 53,206.69 \u00b7 0/5 candles waited",
+  "Limit:     BTC \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST (PAPER_TRADING) \u00b7 limit 53,206.69 \u00b7 0/5 candles waited | BTC \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-FRETEST (PAPER_TRADING) \u00b7 limit 53,206.69 \u00b7 0/5 candles waited | BTC \u00b7 SHORT \u00b7 1h \u00b7 TRD-H4-BREAKOUT-S3 (PAPER_TRADING) \u00b7 limit 51,433.95 \u00b7 0/2 candles waited",
   "Paper:     BTC \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-S2 v1.0 \u00b7 entry 52,510.76 \u00b7 stop 55,294.48 \u00b7 open -0.00R \u00b7 HOLD (PAPER_TRADING) | BTC \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 52,510.76 \u00b7 stop 55,294.48 \u00b7 open -0.00R \u00b7 HOLD (VALIDATION)",
   "Closed:    none",
   "Day: +0.00R (limit -3R) \u00b7 Week: +0.00R (limit -6R) \u00b7 Heat: 0/3",
@@ -167,17 +182,6 @@
   }
  },
  "watching": [
-  {
-   "coin": "BTC",
-   "tf": "1h",
-   "strategy": "TRD-H4-BREAKOUT-S3",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "SHORT",
-   "state": "SETUP_FORMING",
-   "rules_true": "1/2",
-   "missing": "close < prev(lowest(low,20))"
-  },
   {
    "coin": "BTC",
    "tf": "4h",
@@ -287,28 +291,6 @@
    "state": "SETUP_FORMING",
    "rules_true": "2/3",
    "missing": "btc_ret(3) >= 3"
-  },
-  {
-   "coin": "ZEC",
-   "tf": "1h",
-   "strategy": "TRD-H4-BREAKOUT-S3",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "SHORT",
-   "state": "SETUP_FORMING",
-   "rules_true": "1/2",
-   "missing": "trend4h_short == 1"
-  },
-  {
-   "coin": "ZEC",
-   "tf": "1h",
-   "strategy": "P03-FIB-PULLBACK-V5",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "SHORT",
-   "state": "SETUP_FORMING",
-   "rules_true": "4/5",
-   "missing": "high >= fib_500"
   },
   {
    "coin": "BTC",
@@ -835,7 +817,7 @@
    "stage": "VALIDATION",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "1/4",
+   "rules_true": "0/4",
    "missing": null
   },
   {
@@ -958,6 +940,28 @@
    "state": "WATCH",
    "rules_true": "0/1",
    "missing": "close < 0"
+  },
+  {
+   "coin": "ZEC",
+   "tf": "1h",
+   "strategy": "TRD-H4-BREAKOUT-S3",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "0/2",
+   "missing": null
+  },
+  {
+   "coin": "ZEC",
+   "tf": "1h",
+   "strategy": "P03-FIB-PULLBACK-V5",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "3/5",
+   "missing": null
   },
   {
    "coin": "ZEC",
@@ -1116,133 +1120,55 @@
  ],
  "events_this_run": [
   {
-   "time_utc": "2026-12-03 12:12",
-   "id": "BTC-4h-donchian_breakout-2026-12-03 11:59",
+   "time_utc": "2026-12-03 13:11",
+   "id": "BTC-1h-TRD-H4-BREAKOUT-S3-2026-12-03 12:59",
    "coin": "BTC",
-   "tf": "4h",
-   "strategy": "donchian_breakout",
-   "version": "1.0",
-   "stage": "APPROVED",
-   "from_state": "",
-   "to_state": "NO_TRADE",
-   "price": 52510.76,
-   "note": "14.9 reward to TP1 below 2R"
-  },
-  {
-   "time_utc": "2026-12-03 12:12",
-   "id": "BTC-4h-donchian_breakout-VEXIT-2026-12-03 11:59",
-   "coin": "BTC",
-   "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT",
-   "version": "1.0",
-   "stage": "APPROVED",
-   "from_state": "",
-   "to_state": "NO_TRADE",
-   "price": 52510.76,
-   "note": "14.9 reward to TP1 below 2R"
-  },
-  {
-   "time_utc": "2026-12-03 12:12",
-   "id": "BTC-4h-donchian_breakout-VEXIT-FDISP-2026-12-03 11:59",
-   "coin": "BTC",
-   "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT-FDISP",
-   "version": "1.0",
-   "stage": "APPROVED",
-   "from_state": "",
-   "to_state": "NO_TRADE",
-   "price": 52510.76,
-   "note": "14.9 reward to TP1 below 2R"
-  },
-  {
-   "time_utc": "2026-12-03 12:12",
-   "id": "BTC-4h-donchian_breakout-VEXIT-FDISP-S2-2026-12-03 11:59",
-   "coin": "BTC",
-   "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT-FDISP-S2",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "from_state": "",
-   "to_state": "ENTRY_TRIGGERED",
-   "price": 52510.76,
-   "note": "4h signal candle closed"
-  },
-  {
-   "time_utc": "2026-12-03 12:12",
-   "id": "BTC-4h-donchian_breakout-VEXIT-FDISP-S2-2026-12-03 11:59",
-   "coin": "BTC",
-   "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT-FDISP-S2",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "from_state": "ENTRY_TRIGGERED",
-   "to_state": "POSITION_ACTIVE",
-   "price": 52510.76,
-   "note": ""
-  },
-  {
-   "time_utc": "2026-12-03 12:12",
-   "id": "BTC-4h-donchian_breakout-VEXIT-FRETEST-2026-12-03 11:59",
-   "coin": "BTC",
-   "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT-FRETEST",
+   "tf": "1h",
+   "strategy": "TRD-H4-BREAKOUT-S3",
    "version": "1.0",
    "stage": "PAPER_TRADING",
    "from_state": "",
    "to_state": "AWAITING_FILL",
-   "price": 53206.6902987283,
-   "note": "4h signal closed - limit order placed"
+   "price": 51433.95,
+   "note": "1h signal closed - limit order placed"
   },
   {
-   "time_utc": "2026-12-03 12:12",
-   "id": "BTC-4h-donchian_breakout-VEXIT-FDISP-FRETEST-2026-12-03 11:59",
+   "time_utc": "2026-12-03 13:11",
+   "id": "BTC-1h-P01-BREAKOUT-V2-2026-12-03 12:59",
    "coin": "BTC",
-   "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT-FDISP-FRETEST",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "from_state": "",
-   "to_state": "AWAITING_FILL",
-   "price": 53206.6902987283,
-   "note": "4h signal closed - limit order placed"
-  },
-  {
-   "time_utc": "2026-12-03 12:12",
-   "id": "BTC-4h-P01-BREAKOUT-V1-2026-12-03 11:59",
-   "coin": "BTC",
-   "tf": "4h",
-   "strategy": "P01-BREAKOUT-V1",
+   "tf": "1h",
+   "strategy": "P01-BREAKOUT-V2",
    "version": "1.0",
    "stage": "TEST",
    "from_state": "",
    "to_state": "AWAITING_FILL",
-   "price": 52858.72514936415,
-   "note": "4h signal closed - limit order placed"
+   "price": 51673.76212905682,
+   "note": "1h signal closed - limit order placed"
   },
   {
-   "time_utc": "2026-12-03 12:12",
-   "id": "BTC-4h-P01-BREAKOUT-V3-2026-12-03 11:59",
+   "time_utc": "2026-12-03 13:11",
+   "id": "BTC-15m-P01-BREAKOUT-V2-2026-12-03 12:14",
    "coin": "BTC",
-   "tf": "4h",
-   "strategy": "P01-BREAKOUT-V3",
+   "tf": "15m",
+   "strategy": "P01-BREAKOUT-V2",
    "version": "1.0",
-   "stage": "VALIDATION",
+   "stage": "TEST",
    "from_state": "",
    "to_state": "ENTRY_TRIGGERED",
-   "price": 52510.76,
-   "note": "4h signal candle closed"
+   "price": 51330.96,
+   "note": "15m signal candle closed"
   },
   {
-   "time_utc": "2026-12-03 12:12",
-   "id": "BTC-4h-P01-BREAKOUT-V3-2026-12-03 11:59",
+   "time_utc": "2026-12-03 13:11",
+   "id": "BTC-15m-P01-BREAKOUT-V2-2026-12-03 12:14",
    "coin": "BTC",
-   "tf": "4h",
-   "strategy": "P01-BREAKOUT-V3",
+   "tf": "15m",
+   "strategy": "P01-BREAKOUT-V2",
    "version": "1.0",
-   "stage": "VALIDATION",
+   "stage": "TEST",
    "from_state": "ENTRY_TRIGGERED",
    "to_state": "POSITION_ACTIVE",
-   "price": 52510.76,
+   "price": 51330.96,
    "note": ""
   }
  ]

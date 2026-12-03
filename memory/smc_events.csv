@@ -45279,3 +45279,23 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-03 11:45,ZEC,15m,FVG_FILLED,bull,,695.27,699.62,,,1h,STRONG_BEAR,,smc-1.0,Binance
 2026-12-03 12:00,ZEC,15m,BOS,bear,705.06,,,0.256,,1h,EXPANSION,no displacement,smc-1.0,Binance
 2026-12-03 12:00,ZEC,15m,FVG,bear,,709.05,713.01,0.338,,1h,EXPANSION,,smc-1.0,Binance
+2026-12-03 13:00,BTC,1h,FVG,bear,,52587.14,52829.87,0.253,NY AM,4h,EXPANSION,,smc-1.0,Binance
+2026-12-03 12:30,BTC,30m,BOS,bear,52200.0,,,0.454,NY AM,1h,EXPANSION,no displacement,smc-1.0,Binance
+2026-12-03 12:15,BTC,15m,BOS,bear,52200.0,,,1.395,NY AM,1h,EXPANSION,with displacement,smc-1.0,Binance
+2026-12-03 12:15,BTC,15m,ORDER_BLOCK,bear,,52670.67,53181.35,,NY AM,1h,EXPANSION,last bullish candle before the displacement,smc-1.0,Binance
+2026-12-03 12:30,ETH,30m,SWEEP,bull,1505.87,,,1.417,NY AM,1h,EXPANSION,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-03 12:15,ETH,15m,BOS,bear,1514.33,,,1.606,NY AM,1h,EXPANSION,with displacement,smc-1.0,Binance
+2026-12-03 12:15,ETH,15m,ORDER_BLOCK,bear,,1518.56,1531.59,,NY AM,1h,EXPANSION,last bullish candle before the displacement,smc-1.0,Binance
+2026-12-03 12:30,ETH,15m,OB_RETEST,bear,,1518.56,1531.59,,NY AM,1h,EXPANSION,first return into the order block,smc-1.0,Binance
+2026-12-03 13:00,SOL,1h,FVG,bear,,64.25,64.54,0.261,NY AM,4h,RANGE,,smc-1.0,Binance
+2026-12-03 13:00,SOL,30m,FVG,bear,,63.61,64.09,0.523,NY AM,1h,EXPANSION,,smc-1.0,Binance
+2026-12-03 12:30,SOL,15m,FVG,bear,,63.83,64.12,0.358,NY AM,1h,EXPANSION,,smc-1.0,Binance
+2026-12-03 13:00,XRP,1h,FVG,bear,,0.8714,0.8776,0.537,NY AM,4h,UNCLEAR,,smc-1.0,Binance
+2026-12-03 12:30,XRP,30m,FVG,bear,,0.8714,0.8747,0.336,NY AM,1h,EXPANSION,,smc-1.0,Binance
+2026-12-03 13:00,XRP,30m,FVG,bear,,0.8644,0.8696,0.523,NY AM,1h,EXPANSION,,smc-1.0,Binance
+2026-12-03 13:00,ZEC,1h,SWEEP,bull,690.11,,,0.392,NY AM,4h,RANGE,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-03 12:30,ZEC,30m,SWEEP,bull,690.11,,,0.491,NY AM,1h,EXPANSION,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-03 12:15,ZEC,15m,SWEEP,bull,690.11,,,0.597,NY AM,1h,EXPANSION,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-03 12:15,ZEC,15m,FVG_RETRACE,bull,,684.85,687.37,,NY AM,1h,EXPANSION,first retrace into the gap,smc-1.0,Binance
+2026-12-03 12:15,ZEC,15m,FVG_FILLED,bull,,684.85,687.37,,NY AM,1h,EXPANSION,,smc-1.0,Binance
+2026-12-03 12:30,ZEC,15m,FVG_RETRACE,bear,,709.05,713.01,,NY AM,1h,EXPANSION,first retrace into the gap,smc-1.0,Binance

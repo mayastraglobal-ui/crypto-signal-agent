@@ -1646,3 +1646,6 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 
 ## 2026-12-03 11:11 UTC
 - **EXCLUDED** BNB - 7-day average volume $26M < $50M
+
+## 2026-12-03 13:11 UTC
+- **EXCLUDED** HYPE - only 70 days of history (need 180); 7-day average volume $34M < $50M; order book too thin: $249k within 1% (need $250k)
