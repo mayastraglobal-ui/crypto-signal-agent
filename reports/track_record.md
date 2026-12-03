@@ -1,15 +1,15 @@
 # 📈 Live track record
 
-Updated 2026-12-03 13:11 UTC by the hourly scan (engine/track_record.py). Every TEST / PAPER / LIVE setup the hourly scan recorded (entry at the signal close, after fees). 'Your alerts' = the setups that could reach your Telegram (versions of one setup counted once); the silent research records are the other positive program pairs GitHub keeps for the research. The alerts actually sent and your ✅ / ❌ are in the journal review.
+Updated 2026-12-03 14:11 UTC by the hourly scan (engine/track_record.py). Every TEST / PAPER / LIVE setup the hourly scan recorded (entry at the signal close, after fees). 'Your alerts' = the setups that could reach your Telegram (versions of one setup counted once); the silent research records are the other positive program pairs GitHub keeps for the research. The alerts actually sent and your ✅ / ❌ are in the journal review.
 
 | Stage | Closed | Win % | Average | Total | Worst drawdown | Longest losing run |
 |---|---:|---:|---:|---:|---:|---:|
 | **Your alerts** (could reach your Telegram) | 56 | 55 | +0.40R | +22.32R | 7.54R | 8 |
-| Silent research records (never sent to you) | 211 | 34 | -0.03R | -6.45R | 42.06R | 17 |
-| 🔵 TEST | 270 | 36 | +0.05R | +12.73R | 47.91R | 20 |
+| Silent research records (never sent to you) | 212 | 34 | -0.04R | -7.51R | 42.06R | 17 |
+| 🔵 TEST | 271 | 35 | +0.04R | +11.67R | 47.91R | 20 |
 | 🟡 PAPER | 141 | 50 | +0.33R | +46.57R | 34.80R | 19 |
 | 🟢 LIVE | 0 | - | - | +0.00R | 0.00R | 0 |
-| **All** | 411 | 41 | +0.14R | +59.30R | 59.17R | 30 |
+| **All** | 412 | 40 | +0.14R | +58.24R | 59.17R | 30 |
 
 ## 🚨 Drift monitor
 
@@ -20,8 +20,8 @@ Warning signs (no pause yet):
 - P01-BREAKOUT-V1@1.0 4h on BTC: 3 losses in a row - in its backtest (45% won) a run that long shows up in 72% of 9-trade periods
 - donchian_breakout-VEXIT-FDISP@1.0 4h on BTC: 3 losses in a row - in its backtest (47% won) a run that long shows up in 68% of 9-trade periods
 - donchian_breakout-VEXIT@1.0 4h on BTC: 3 losses in a row - in its backtest (47% won) a run that long shows up in 68% of 9-trade periods
+- P01-BREAKOUT-V2@1.0 15m on BTC: 4 losses in a row - in its backtest (40% won) a run that long shows up in 50% of 8-trade periods
 - donchian_breakout-VEXIT-S4@1.0 4h on BTC: 4 losses in a row - in its backtest (45% won) a run that long shows up in 38% of 8-trade periods
-- P01-BREAKOUT-V2@1.0 15m on BTC: 3 losses in a row - in its backtest (40% won) a run that long shows up in 71% of 7-trade periods
 - P04-MACD-SUPERTREND-V2@1.0 15m on ETH: 4 losses in a row - in its backtest (38% won) a run that long shows up in 37% of 6-trade periods
 - P07-SQUEEZE-RETEST-V2@1.0 30m on ETH: 4 losses in a row - in its backtest (34% won) a run that long shows up in 34% of 5-trade periods
 - P01-BREAKOUT-V2@1.0 1h on SOL: 3 losses in a row - in its backtest (34% won) a run that long shows up in 28% of 3-trade periods
@@ -90,7 +90,7 @@ Warning signs (no pause yet):
 | donchian_breakout | 4h | BNB | 🟡 PAPER | ✅ yes | 1 | 100 | +1.24R | +0.21R | +1.24R | 0.00R | ✅ |
 | P01-BREAKOUT-V5 | 30m | SUI | 🔵 TEST | silent | 8 | 0 | -0.98R | +0.02R | -7.86R | 7.86R | 🚨 paused |
 | TRD-H4-BREAKOUT-S3 | 1h | ETH | 🔵 TEST | silent | 15 | 33 | +0.11R | +0.07R | +1.61R | 3.17R | ⚠️ watch |
-| P01-BREAKOUT-V2 | 15m | BTC | 🔵 TEST | silent | 7 | 29 | -0.67R | +0.09R | -4.69R | 4.69R | ⚠️ watch |
+| P01-BREAKOUT-V2 | 15m | BTC | 🔵 TEST | silent | 8 | 25 | -0.72R | +0.09R | -5.75R | 5.75R | ⚠️ watch |
 | P04-MACD-SUPERTREND-V2 | 15m | ETH | 🔵 TEST | silent | 6 | 17 | -0.50R | +0.03R | -2.99R | 4.43R | ⚠️ watch |
 | P07-SQUEEZE-RETEST-V2 | 30m | ETH | 🔵 TEST | silent | 5 | 20 | -0.80R | +0.04R | -3.98R | 4.53R | ⚠️ watch |
 | P01-BREAKOUT-V2 | 1h | SOL | 🔵 TEST | silent | 3 | 0 | -1.05R | +0.02R | -3.15R | 3.15R | ⚠️ watch |
@@ -158,4 +158,4 @@ Warning signs (no pause yet):
 | 2026-11-23 15:59 | +61.30R |
 | 2026-11-25 11:59 | +62.47R |
 | 2026-12-02 15:59 | +57.99R |
-| 2026-12-03 07:29 | +59.30R |
+| 2026-12-03 13:59 | +58.24R |

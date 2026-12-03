@@ -1,15 +1,15 @@
 {
  "track": {
   "total": {
-   "n": 411,
+   "n": 412,
    "wins": 167,
-   "win_rate": 40.6,
-   "avg_r": 0.144,
-   "total_r": 59.3,
+   "win_rate": 40.5,
+   "avg_r": 0.141,
+   "total_r": 58.24,
    "max_dd_r": 59.17,
-   "cur_loss_run": 0,
+   "cur_loss_run": 1,
    "max_loss_run": 30,
-   "sd": 1.456
+   "sd": 1.455
   },
   "yours": {
    "n": 56,
@@ -23,21 +23,21 @@
    "sd": 1.407
   },
   "silent": {
-   "n": 211,
+   "n": 212,
    "wins": 72,
-   "win_rate": 34.1,
-   "avg_r": -0.031,
-   "total_r": -6.45,
+   "win_rate": 34.0,
+   "avg_r": -0.035,
+   "total_r": -7.51,
    "max_dd_r": 42.06,
-   "cur_loss_run": 0,
+   "cur_loss_run": 1,
    "max_loss_run": 17,
-   "sd": 1.447
+   "sd": 1.445
   },
   "alerts_known": true,
   "paused": []
  },
  "week": "2026-W49",
- "utc": "2026-12-03 13:11",
+ "utc": "2026-12-03 14:11",
  "final": false,
  "rows": [
   {
@@ -247,25 +247,25 @@
    "version": "V2",
    "tf": "15m",
    "live": {
-    "n": 7,
-    "win_rate": 28.6,
-    "avg_r": -0.67,
-    "total_r": -4.69,
-    "sd": 0.732652584465386
+    "n": 8,
+    "win_rate": 25.0,
+    "avg_r": -0.718,
+    "total_r": -5.75,
+    "sd": 0.6920468476091155
    },
    "week": {
-    "n": 1,
+    "n": 2,
     "win_rate": 0.0,
-    "avg_r": -1.122,
-    "total_r": -1.12,
-    "sd": 0.0
+    "avg_r": -1.09,
+    "total_r": -2.18,
+    "sd": 0.04525483399593908
    },
    "gross": {
-    "n": 7,
-    "win_rate": 28.6,
-    "avg_r": -0.514,
-    "total_r": -3.6,
-    "sd": 0.810131029966317
+    "n": 8,
+    "win_rate": 25.0,
+    "avg_r": -0.577,
+    "total_r": -4.61,
+    "sd": 0.77102895072568
    },
    "by_market": {
     "CHOPPY": {
@@ -276,11 +276,11 @@
      "sd": 0.0
     },
     "DOWN": {
-     "n": 4,
-     "win_rate": 25.0,
-     "avg_r": -0.819,
-     "total_r": -3.28,
-     "sd": 0.5739496929174194
+     "n": 5,
+     "win_rate": 20.0,
+     "avg_r": -0.867,
+     "total_r": -4.33,
+     "sd": 0.5084405569975707
     },
     "UP": {
      "n": 2,
@@ -295,7 +295,7 @@
     "avg_r": 0.093,
     "win_rate": 39.9
    },
-   "confidence": "-0.67R over 7 trades: too early to say anything",
+   "confidence": "-0.72R over 8 trades: too early to say anything",
    "sent": false
   },
   {
@@ -3364,8 +3364,8 @@
  "five_min": {
   "confirmed_n": 17,
   "confirmed_r": 1.091,
-  "all_n": 270,
-  "all_gross_r": 0.099,
+  "all_n": 271,
+  "all_gross_r": 0.094,
   "by_strategy": [
    {
     "strategy": "P01-BREAKOUT-V1",
@@ -3468,7 +3468,7 @@
   },
   {
    "ok": true,
-   "text": "hourly scan: last run 2026-12-03 13:11 UTC"
+   "text": "hourly scan: last run 2026-12-03 14:11 UTC"
   },
   {
    "ok": true,
@@ -3476,20 +3476,20 @@
   },
   {
    "ok": true,
-   "text": "live watcher: last heartbeat 2026-12-03 11:10 UTC (63 min ago)"
+   "text": "live watcher: last heartbeat 2026-12-03 12:15 UTC (58 min ago)"
   },
   {
    "ok": true,
-   "text": "TEST setups closed this week (GitHub record): 7"
+   "text": "TEST setups closed this week (GitHub record): 8"
   }
  ],
  "totals": {
   "TEST": {
-   "n": 270,
-   "total_r": 12.76,
-   "avg_r": 0.047,
-   "week_n": 7,
-   "week_total_r": -2.13
+   "n": 271,
+   "total_r": 11.7,
+   "avg_r": 0.043,
+   "week_n": 8,
+   "week_total_r": -3.19
   },
   "PAPER": {
    "n": 5,
@@ -3506,11 +3506,11 @@
    "week_total_r": -1.02
   },
   "SILENT": {
-   "n": 211,
-   "total_r": -6.42,
-   "avg_r": -0.03,
-   "week_n": 6,
-   "week_total_r": -1.11
+   "n": 212,
+   "total_r": -7.48,
+   "avg_r": -0.035,
+   "week_n": 7,
+   "week_total_r": -2.17
   },
   "known": true
  },
@@ -3593,7 +3593,7 @@
     "caught": false
    }
   ],
-  "checked_utc": "2026-12-03 12:13",
+  "checked_utc": "2026-12-03 13:13",
   "lines": [
    "44 shock(s) this week, 30 sent to Telegram (the rest: over the daily cap, paused or /shock off)",
    "by kind: fast move 13, broke yesterday's high 4, broke yesterday's low 6, volume spike 34",
@@ -3632,8 +3632,8 @@
   {
    "verdict": "outside",
    "text": "outside the 4H range (breakout)",
-   "n": 231,
-   "avg_r": 0.039,
+   "n": 232,
+   "avg_r": 0.034,
    "wins": 84
   }
  ],
@@ -3648,5 +3648,5 @@
   "idea_fee_gap_r": 0.15,
   "idea_5m_gap_r": 0.2
  },
- "telegram": "\ud83d\udcca <b>Weekly review \u00b7 2026-W49</b>\n\ud83d\udd35 <b>Your TEST alerts</b>: 1 closed this week (-1.0R) \u00b7 64 since the start (+0.34R a trade, after fees)\nSilent research records (not sent to you): 6 this week (-1.1R)\n\ud83d\udfe1 PAPER: 0 this week (+0.0R)\n\n<b>Ready for \ud83d\udfe1 PAPER</b> (tap to promote):\n1. Trend momentum (MACD + Supertrend) V5 30m \u00b7 XRP\n   +0.00R over 12 trades: still uncertain - could be luck\n\nSystem check: \u2705 all parts ran\n\n\ud83d\udd27 Failure Lab: 24 repair(s) judged - 20 beat their parent, 2 reached VALIDATION; 0 waiting for a test\n\n\u26a1 Shocks: 44 this week (30 sent) \u00b7 4h later 21 kept going, 23 reversed \u00b7 a strategy alert followed 2\n\n\ud83d\udcc8 Track record (your alerts, after fees): 56 closed \u00b7 +0.40R a trade \u00b7 +22.3R \u00b7 worst drawdown 7.5R (/track)\n\n\ud83d\udd2c 4h with vs without the 5m check: passed - (0) \u00b7 rejected -1.00R (2) - same setups, before fees\n\n\ud83e\udded By 4H location: good 5 (-0.28R) \u00b7 middle 5 (+0.04R) \u00b7 against 167 (+0.33R) \u00b7 outside 231 (+0.04R)\n\n<i>PAPER is practice. Real-money (LIVE) signals still need 20 good paper signals and your approval.</i>"
+ "telegram": "\ud83d\udcca <b>Weekly review \u00b7 2026-W49</b>\n\ud83d\udd35 <b>Your TEST alerts</b>: 1 closed this week (-1.0R) \u00b7 64 since the start (+0.34R a trade, after fees)\nSilent research records (not sent to you): 7 this week (-2.2R)\n\ud83d\udfe1 PAPER: 0 this week (+0.0R)\n\n<b>Ready for \ud83d\udfe1 PAPER</b> (tap to promote):\n1. Trend momentum (MACD + Supertrend) V5 30m \u00b7 XRP\n   +0.00R over 12 trades: still uncertain - could be luck\n\nSystem check: \u2705 all parts ran\n\n\ud83d\udd27 Failure Lab: 24 repair(s) judged - 20 beat their parent, 2 reached VALIDATION; 0 waiting for a test\n\n\u26a1 Shocks: 44 this week (30 sent) \u00b7 4h later 21 kept going, 23 reversed \u00b7 a strategy alert followed 2\n\n\ud83d\udcc8 Track record (your alerts, after fees): 56 closed \u00b7 +0.40R a trade \u00b7 +22.3R \u00b7 worst drawdown 7.5R (/track)\n\n\ud83d\udd2c 4h with vs without the 5m check: passed - (0) \u00b7 rejected -1.00R (2) - same setups, before fees\n\n\ud83e\udded By 4H location: good 5 (-0.28R) \u00b7 middle 5 (+0.04R) \u00b7 against 167 (+0.33R) \u00b7 outside 232 (+0.03R)\n\n<i>PAPER is practice. Real-money (LIVE) signals still need 20 good paper signals and your approval.</i>"
 }

@@ -2050,3 +2050,11 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
   - at entry: session outside killzones, conditions: overextended_entry, late_entry, wrong_session
   - what happened: volatility_spike, false_breakout
   - root cause / fix: (review)
+
+### BTC SHORT 15m P01-BREAKOUT-V2 v1.0 - SL -1.06R
+- timestamp: 2026-12-03 14:11 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: TEST result -1.06R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P01-BREAKOUT-V2 v1.0 · asset: BTC · timeframe: 15m · regime: EXPANSION · review: 2026-12-10
+  - signal 2026-12-03 12:14 UTC, closed 2026-12-03 13:59 UTC, stage TEST
+  - MAE -1.09R / MFE +0.35R
+  - at entry: session NY AM, conditions: overextended_entry, late_entry
+  - what happened: -
+  - root cause / fix: (review)

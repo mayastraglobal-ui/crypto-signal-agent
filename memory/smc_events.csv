@@ -45299,3 +45299,44 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-03 12:15,ZEC,15m,FVG_RETRACE,bull,,684.85,687.37,,NY AM,1h,EXPANSION,first retrace into the gap,smc-1.0,Binance
 2026-12-03 12:15,ZEC,15m,FVG_FILLED,bull,,684.85,687.37,,NY AM,1h,EXPANSION,,smc-1.0,Binance
 2026-12-03 12:30,ZEC,15m,FVG_RETRACE,bear,,709.05,713.01,,NY AM,1h,EXPANSION,first retrace into the gap,smc-1.0,Binance
+2026-12-03 14:00,ETH,1h,FVG_RETRACE,bear,,1545.7,1568.11,,NY AM,4h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-03 14:00,ETH,30m,FVG_RETRACE,bear,,1545.7,1554.23,,NY AM,1h,EXPANSION,first retrace into the gap,smc-1.0,Binance
+2026-12-03 14:00,ETH,30m,FVG_FILLED,bear,,1545.7,1554.23,,NY AM,1h,EXPANSION,,smc-1.0,Binance
+2026-12-03 14:00,ETH,30m,FVG,bull,,1519.53,1527.0,0.349,NY AM,1h,EXPANSION,,smc-1.0,Binance
+2026-12-03 13:30,ETH,15m,FVG,bull,,1512.55,1523.2,0.592,NY AM,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-03 13:45,ETH,15m,OB_INVALID,bear,,1518.56,1531.59,,NY AM,1h,STRONG_BEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-03 14:00,ETH,15m,BREAKER_RETEST,bear,,1555.04,1562.72,,NY AM,1h,EXPANSION,failed order block retested from the other side,smc-1.0,Binance
+2026-12-03 14:00,SOL,1h,FVG_RETRACE,bear,,64.25,64.54,,NY AM,4h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-03 14:00,SOL,1h,FVG_FILLED,bear,,64.25,64.54,,NY AM,4h,RANGE,,smc-1.0,Binance
+2026-12-03 13:30,SOL,30m,FVG_RETRACE,bear,,63.61,64.09,,NY AM,1h,EXPANSION,first retrace into the gap,smc-1.0,Binance
+2026-12-03 13:30,SOL,30m,FVG_FILLED,bear,,63.61,64.09,,NY AM,1h,EXPANSION,,smc-1.0,Binance
+2026-12-03 14:00,SOL,30m,FVG_RETRACE,bear,,64.81,65.14,,NY AM,1h,EXPANSION,first retrace into the gap,smc-1.0,Binance
+2026-12-03 14:00,SOL,30m,FVG_FILLED,bear,,64.81,65.14,,NY AM,1h,EXPANSION,,smc-1.0,Binance
+2026-12-03 13:15,SOL,15m,FVG_RETRACE,bear,,63.83,64.12,,NY AM,1h,EXPANSION,first retrace into the gap,smc-1.0,Binance
+2026-12-03 13:15,SOL,15m,FVG_FILLED,bear,,63.83,64.12,,NY AM,1h,EXPANSION,,smc-1.0,Binance
+2026-12-03 13:30,SOL,15m,FVG,bull,,63.43,63.71,0.362,NY AM,1h,EXPANSION,,smc-1.0,Binance
+2026-12-03 14:00,SOL,15m,FVG_RETRACE,bear,,65.09,65.34,,NY AM,1h,EXPANSION,first retrace into the gap,smc-1.0,Binance
+2026-12-03 14:00,SOL,15m,FVG_FILLED,bear,,65.09,65.34,,NY AM,1h,EXPANSION,,smc-1.0,Binance
+2026-12-03 13:30,XRP,30m,FVG_RETRACE,bear,,0.8644,0.8696,,NY AM,1h,EXPANSION,first retrace into the gap,smc-1.0,Binance
+2026-12-03 14:00,XRP,30m,FVG_FILLED,bear,,0.8644,0.8696,,NY AM,1h,EXPANSION,,smc-1.0,Binance
+2026-12-03 14:00,ZEC,1h,BREAKER_RETEST,bear,,758.64,776.8,,NY AM,4h,RANGE,failed order block retested from the other side,smc-1.0,Binance
+2026-12-03 14:00,ZEC,1h,FVG_RETRACE,bear,,765.67,778.27,,NY AM,4h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-03 14:00,ZEC,1h,FVG_RETRACE,bear,,744.6,759.59,,NY AM,4h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-03 14:00,ZEC,1h,FVG_FILLED,bear,,744.6,759.59,,NY AM,4h,RANGE,,smc-1.0,Binance
+2026-12-03 14:00,ZEC,30m,CHOCH,bull,736.6,,,1.76,NY AM,1h,EXPANSION,with displacement,smc-1.0,Binance
+2026-12-03 14:00,ZEC,30m,ORDER_BLOCK,bull,,683.12,711.87,,NY AM,1h,EXPANSION,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-03 14:00,ZEC,30m,FVG_RETRACE,bear,,765.67,774.79,,NY AM,1h,EXPANSION,first retrace into the gap,smc-1.0,Binance
+2026-12-03 14:00,ZEC,30m,FVG_RETRACE,bear,,753.83,759.59,,NY AM,1h,EXPANSION,first retrace into the gap,smc-1.0,Binance
+2026-12-03 14:00,ZEC,30m,FVG_FILLED,bear,,753.83,759.59,,NY AM,1h,EXPANSION,,smc-1.0,Binance
+2026-12-03 14:00,ZEC,30m,FVG,bull,,709.72,729.3,1.089,NY AM,1h,EXPANSION,,smc-1.0,Binance
+2026-12-03 13:15,ZEC,15m,FVG_FILLED,bear,,709.05,713.01,,NY AM,1h,EXPANSION,,smc-1.0,Binance
+2026-12-03 13:30,ZEC,15m,FVG,bull,,709.72,716.53,0.49,NY AM,1h,EXPANSION,,smc-1.0,Binance
+2026-12-03 13:45,ZEC,15m,CHOCH,bull,736.6,,,1.319,NY AM,1h,EXPANSION,with displacement,smc-1.0,Binance
+2026-12-03 13:45,ZEC,15m,ORDER_BLOCK,bull,,683.12,703.16,,NY AM,1h,EXPANSION,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-03 13:45,ZEC,15m,FVG_RETRACE,bear,,753.83,756.42,,NY AM,1h,EXPANSION,first retrace into the gap,smc-1.0,Binance
+2026-12-03 13:45,ZEC,15m,FVG_FILLED,bear,,753.83,756.42,,NY AM,1h,EXPANSION,,smc-1.0,Binance
+2026-12-03 13:45,ZEC,15m,FVG,bull,,723.55,729.3,0.387,NY AM,1h,EXPANSION,,smc-1.0,Binance
+2026-12-03 14:00,ZEC,15m,FVG_RETRACE,bear,,768.33,774.79,,NY AM,1h,EXPANSION,first retrace into the gap,smc-1.0,Binance
+2026-12-03 14:00,ZEC,15m,FVG_RETRACE,bear,,765.67,768.02,,NY AM,1h,EXPANSION,first retrace into the gap,smc-1.0,Binance
+2026-12-03 14:00,ZEC,15m,FVG_FILLED,bear,,765.67,768.02,,NY AM,1h,EXPANSION,,smc-1.0,Binance
+2026-12-03 14:00,ZEC,15m,FVG,bull,,733.74,750.0,1.074,NY AM,1h,EXPANSION,,smc-1.0,Binance

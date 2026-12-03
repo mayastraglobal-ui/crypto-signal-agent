@@ -1649,3 +1649,8 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 
 ## 2026-12-03 13:11 UTC
 - **EXCLUDED** HYPE - only 70 days of history (need 180); 7-day average volume $34M < $50M; order book too thin: $249k within 1% (need $250k)
+
+## 2026-12-03 14:11 UTC
+- **EXCLUDED** BTC - one-day volume spike: 24h $19,569M is 3.3x the 7-day average
+- **FLAG** ZEC - possible wash volume: 24h volume is 1,376x the 1% order-book depth (flag only, not excluded)
+- **LEAVE** BTC - not eligible: one-day volume spike: 24h $19,569M is 3.3x the 7-day average
