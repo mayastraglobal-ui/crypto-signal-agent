@@ -45201,3 +45201,14 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-03 07:30,ZEC,15m,FVG,bear,,722.48,725.7,0.294,London,1h,TRANSITION,,smc-1.0,Binance
 2026-12-03 07:45,ZEC,15m,BREAKER_RETEST,bear,,713.03,720.61,,London,1h,TRANSITION,failed order block retested from the other side,smc-1.0,Binance
 2026-12-03 07:45,ZEC,15m,FVG_FILLED,bull,,705.28,712.99,,London,1h,TRANSITION,,smc-1.0,Binance
+2026-12-03 08:30,ETH,30m,FVG_RETRACE,bear,,1586.14,1595.14,,London,1h,EXPANSION,first retrace into the gap,smc-1.0,Binance
+2026-12-03 08:45,ETH,15m,SWEEP,bull,1569.78,,,0.133,London,1h,EXPANSION,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-03 09:00,SOL,30m,FVG_RETRACE,bear,,67.18,67.71,,London,1h,EXPANSION,first retrace into the gap,smc-1.0,Binance
+2026-12-03 08:45,SOL,15m,BREAKER_RETEST,bear,,67.23,68.0,,London,1h,EXPANSION,failed order block retested from the other side,smc-1.0,Binance
+2026-12-03 08:30,XRP,15m,FVG,bull,,0.8999,0.9017,0.313,London,1h,EXPANSION,,smc-1.0,Binance
+2026-12-03 08:45,XRP,15m,FVG_RETRACE,bull,,0.8999,0.9017,,London,1h,EXPANSION,first retrace into the gap,smc-1.0,Binance
+2026-12-03 08:45,XRP,15m,FVG_FILLED,bull,,0.8999,0.9017,,London,1h,EXPANSION,,smc-1.0,Binance
+2026-12-03 08:30,ZEC,30m,FVG_RETRACE,bear,,722.11,725.7,,London,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-03 08:30,ZEC,30m,FVG_FILLED,bear,,722.11,725.7,,London,1h,TRANSITION,,smc-1.0,Binance
+2026-12-03 08:15,ZEC,15m,FVG_RETRACE,bear,,722.48,725.7,,London,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-03 08:30,ZEC,15m,FVG_FILLED,bear,,722.48,725.7,,London,1h,TRANSITION,,smc-1.0,Binance
