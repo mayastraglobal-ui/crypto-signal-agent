@@ -1767,7 +1767,7 @@ class Watcher:
 
     def merge_same(self, alerts):
         """2026-10-11: PAPER / LIVE alerts of one pass for the same coin, direction and label are ONE trade (e.g. the
-        three Donchian 4H versions in PAPER fire together) -> one message: the version with TP1 >= 2R and the best
+        three Donchian 4H versions in PAPER fire together) -> one message: the version meeting the minimum TP1 reward with the best
         backtest first, the others listed in 'same'. Each version keeps its own cooldown; GitHub's paper record
         still counts every version separately."""
         groups, rest = {}, []
@@ -1779,7 +1779,8 @@ class Watcher:
         out = []
         for g in groups.values():
             def rank(a):
-                tp1_ok = bool(a["tps"]) and a["d"] * (a["tps"][0] - a["entry"]) / a["R"] >= 2.0 - 1e-9
+                tp1_ok = bool(a["tps"]) and rk.meets_min_tp1_r(
+                    a["d"], a["entry"], a["tps"][0], a["R"], self.RK["min_tp1_r"])
                 return (not tp1_ok, -self.cell_avg.get(f"{a['strategy']}@{a['version']}|{a['tf']}", 0.0))
             g = sorted(g, key=rank)
             best = dict(g[0], same=[f"{a['strategy']} v{a['version']} {a['tf']}" for a in g[1:]])
@@ -1926,8 +1927,9 @@ class Watcher:
             warn.append(f"high-impact event within {mins} min ({ev[0][3]}) - the risk rules say NO live entry now")
         if self.calendar_problem:
             warn.append(f"event calendar unreadable: {self.calendar_problem}")
-        if not pbook and a["tps"] and a["d"] * (a["tps"][0] - a["entry"]) / a["R"] < float(RK.get("min_tp1_r", 2.0)) - 1e-9:
-            warn.append(f"reward to TP1 below {RK.get('min_tp1_r', 2.0):g}R")
+        if not pbook and a["tps"] and not rk.meets_min_tp1_r(
+                a["d"], a["entry"], a["tps"][0], a["R"], RK["min_tp1_r"]):
+            warn.append(f"reward to TP1 below {RK['min_tp1_r']:g}R")
         pct = float(self.cfg["account"]["risk_per_trade_pct"])
         notes = []
         gh = self._json("reports/risk_state.json") or {}          # GitHub's risk %: first live month, drawdown brake
