@@ -1667,3 +1667,7 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 
 ## 2026-12-03 20:12 UTC
 - **EXCLUDED** ENA - 7-day average volume $15M < $50M; spread 0.101% > 0.1%
+
+## 2026-12-03 21:11 UTC
+- **EXCLUDED** ETH - one-day volume spike: 24h $14,756M is 3.1x the 7-day average
+- **LEAVE** ETH - not eligible: one-day volume spike: 24h $14,756M is 3.1x the 7-day average

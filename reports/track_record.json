@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-03 20:12",
+ "utc": "2026-12-03 21:11",
  "settings": {
   "enabled": true,
   "streak_p": 0.05,
@@ -10,15 +10,15 @@
   "curve_points": 60
  },
  "total": {
-  "n": 418,
+  "n": 419,
   "wins": 167,
-  "win_rate": 40.0,
-  "avg_r": 0.124,
-  "total_r": 51.98,
+  "win_rate": 39.9,
+  "avg_r": 0.122,
+  "total_r": 50.92,
   "max_dd_r": 59.17,
-  "cur_loss_run": 7,
+  "cur_loss_run": 8,
   "max_loss_run": 30,
-  "sd": 1.452
+  "sd": 1.451
  },
  "yours": {
   "n": 57,
@@ -32,29 +32,29 @@
   "sd": 1.408
  },
  "silent": {
-  "n": 217,
+  "n": 218,
   "wins": 72,
-  "win_rate": 33.2,
-  "avg_r": -0.059,
-  "total_r": -12.74,
+  "win_rate": 33.0,
+  "avg_r": -0.063,
+  "total_r": -13.79,
   "max_dd_r": 42.06,
-  "cur_loss_run": 6,
+  "cur_loss_run": 7,
   "max_loss_run": 17,
-  "sd": 1.436
+  "sd": 1.434
  },
  "alerts_known": true,
  "by_stage": {
   "TEST": {
    "label": "\ud83d\udd35 TEST",
-   "n": 276,
+   "n": 277,
    "wins": 96,
-   "win_rate": 34.8,
-   "avg_r": 0.023,
-   "total_r": 6.44,
+   "win_rate": 34.7,
+   "avg_r": 0.019,
+   "total_r": 5.38,
    "max_dd_r": 47.91,
-   "cur_loss_run": 6,
+   "cur_loss_run": 7,
    "max_loss_run": 20,
-   "sd": 1.469
+   "sd": 1.468
   },
   "PAPER_TRADING": {
    "label": "\ud83d\udfe1 PAPER",
@@ -557,6 +557,32 @@
    "sent": true
   },
   {
+   "key": "P04-MACD-SUPERTREND-V5@1.0|30m",
+   "coin": "XRP",
+   "stage": "TEST",
+   "label": "\ud83d\udd35 TEST",
+   "live": {
+    "n": 13,
+    "wins": 4,
+    "win_rate": 30.8,
+    "avg_r": -0.077,
+    "total_r": -1.0,
+    "max_dd_r": 5.69,
+    "cur_loss_run": 1,
+    "max_loss_run": 4,
+    "sd": 1.534
+   },
+   "backtest": {
+    "n": 501,
+    "avg_r": 0.012,
+    "win_rate": 36.3
+   },
+   "verdict": "ok",
+   "why": [],
+   "last_utc": "2026-12-03 20:29",
+   "sent": false
+  },
+  {
    "key": "P01-BREAKOUT-V2@1.0|30m",
    "coin": "BTC",
    "stage": "TEST",
@@ -580,32 +606,6 @@
    "verdict": "ok",
    "why": [],
    "last_utc": "2026-11-22 08:29",
-   "sent": false
-  },
-  {
-   "key": "P04-MACD-SUPERTREND-V5@1.0|30m",
-   "coin": "XRP",
-   "stage": "TEST",
-   "label": "\ud83d\udd35 TEST",
-   "live": {
-    "n": 12,
-    "wins": 4,
-    "win_rate": 33.3,
-    "avg_r": 0.004,
-    "total_r": 0.05,
-    "max_dd_r": 5.69,
-    "cur_loss_run": 0,
-    "max_loss_run": 4,
-    "sd": 1.573
-   },
-   "backtest": {
-    "n": 501,
-    "avg_r": 0.012,
-    "win_rate": 36.3
-   },
-   "verdict": "ok",
-   "why": [],
-   "last_utc": "2026-12-03 07:29",
    "sent": false
   },
   {
@@ -2973,8 +2973,8 @@
    "r": 55.13
   },
   {
-   "t": "2026-12-03 16:59",
-   "r": 51.98
+   "t": "2026-12-03 20:29",
+   "r": 50.92
   }
  ],
  "note": "Every TEST / PAPER / LIVE setup the hourly scan recorded (entry at the signal close, after fees). 'Your alerts' = the setups that could reach your Telegram (versions of one setup counted once); the silent research records are the other positive program pairs GitHub keeps for the research. The alerts actually sent and your \u2705 / \u274c are in the journal review."

@@ -1,6 +1,5 @@
 {
  "members": [
-  "ETH",
   "XRP",
   "ZEC"
  ],
@@ -9,12 +8,14 @@
  "suspended": {
   "STRK": "2026-12-03"
  },
- "runs": 1510,
+ "runs": 1511,
  "last_eligibility": {
   "BTC": [
    "volume_spike"
   ],
-  "ETH": [],
+  "ETH": [
+   "volume_spike"
+  ],
   "ZEC": [],
   "XRP": [],
   "SOL": [
