@@ -2,15 +2,16 @@
 
 From journal/my_trades.csv on the branch `journal` (the live watcher's Telegram buttons, the plan result of every alert and your /result replies). Plan = the backtest rules followed on 5m candles, before fees. Report only: nothing here changes a strategy, a gate or a cost.
 
-Last journal entry: 2026-12-02 15:16 UTC
-- Last 30 days: 61 alerts · took 58 · skipped 0 · no answer 3
+Last journal entry: 2026-12-03 06:00 UTC
+- Last 30 days: 62 alerts · took 58 · skipped 0 · no answer 4
   - plan result: took +0.98R avg over 54 · skipped no result yet · no answer -1.00R avg over 3
   - your real results: +1.25R avg over 53 · gap to the plan +0.29R per trade (53)
-- All time: 67 alerts · took 63 · skipped 0 · no answer 4
+- All time: 68 alerts · took 63 · skipped 0 · no answer 5
   - plan result: took +0.81R avg over 59 · skipped no result yet · no answer -1.00R avg over 4
   - your real results: +1.04R avg over 58 · gap to the plan +0.25R per trade (58)
 - Per strategy (all time): cell · alerts · took · plan avg · your avg
   - P01-BREAKOUT-V1 4h · 1 · 1 · -1.00R (1) · -1.20R (1)
+  - P01-BREAKOUT-V2 30m · 1 · 0 · - · -
   - P01-BREAKOUT-V5 1h · 1 · 1 · -1.00R (1) · -1.20R (1)
   - P02-EMA-PULLBACK-V4 4h · 1 · 1 · +3.88R (1) · +3.90R (1)
   - P03-FIB-PULLBACK-V5 1h · 4 · 4 · -0.12R (4) · -0.12R (4)
