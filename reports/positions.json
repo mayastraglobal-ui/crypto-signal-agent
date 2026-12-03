@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-03 22:11",
+ "generated_utc": "2026-12-03 23:11",
  "book": {
-  "utc": "2026-12-03 22:11",
-  "beijing": "2026-12-04 06:11",
+  "utc": "2026-12-03 23:11",
+  "beijing": "2026-12-04 07:11",
   "active": [
    {
     "id": "XRP-4h-donchian_breakout-VEXIT-FDISP-2026-12-03 19:59",
@@ -186,7 +186,7 @@
   "empty": false
  },
  "text": [
-  "POSITION BOOK \u2014 2026-12-03 22:11 UTC / 2026-12-04 06:11 Beijing",
+  "POSITION BOOK \u2014 2026-12-03 23:11 UTC / 2026-12-04 07:11 Beijing",
   "Active:    XRP \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP v1.0 \u00b7 entry 0.8452 \u00b7 stop 0.891094 \u00b7 open -0.00R \u00b7 HOLD",
   "Awaiting:  none",
   "Limit:     XRP \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST (PAPER_TRADING) \u00b7 limit 0.856674 \u00b7 0/5 candles waited | XRP \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-FRETEST (PAPER_TRADING) \u00b7 limit 0.856674 \u00b7 0/5 candles waited",
@@ -243,19 +243,5 @@
   }
  },
  "watching": [],
- "events_this_run": [
-  {
-   "time_utc": "2026-12-03 22:11",
-   "id": "XRP-1h-P07-SQUEEZE-RETEST-V2-2026-12-03 19:59",
-   "coin": "XRP",
-   "tf": "1h",
-   "strategy": "P07-SQUEEZE-RETEST-V2",
-   "version": "1.0",
-   "stage": "TEST",
-   "from_state": "POSITION_ACTIVE",
-   "to_state": "CLOSED",
-   "price": null,
-   "note": "SL -1.05R"
-  }
- ]
+ "events_this_run": []
 }
