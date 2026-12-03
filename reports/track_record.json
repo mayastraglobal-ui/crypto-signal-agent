@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-03 15:11",
+ "utc": "2026-12-03 16:12",
  "settings": {
   "enabled": true,
   "streak_p": 0.05,
@@ -10,15 +10,15 @@
   "curve_points": 60
  },
  "total": {
-  "n": 415,
+  "n": 417,
   "wins": 167,
-  "win_rate": 40.2,
-  "avg_r": 0.133,
-  "total_r": 55.13,
+  "win_rate": 40.0,
+  "avg_r": 0.127,
+  "total_r": 53.02,
   "max_dd_r": 59.17,
-  "cur_loss_run": 4,
+  "cur_loss_run": 6,
   "max_loss_run": 30,
-  "sd": 1.454
+  "sd": 1.452
  },
  "yours": {
   "n": 57,
@@ -32,29 +32,29 @@
   "sd": 1.408
  },
  "silent": {
-  "n": 214,
+  "n": 216,
   "wins": 72,
-  "win_rate": 33.6,
-  "avg_r": -0.045,
-  "total_r": -9.58,
+  "win_rate": 33.3,
+  "avg_r": -0.054,
+  "total_r": -11.7,
   "max_dd_r": 42.06,
-  "cur_loss_run": 3,
+  "cur_loss_run": 5,
   "max_loss_run": 17,
-  "sd": 1.441
+  "sd": 1.438
  },
  "alerts_known": true,
  "by_stage": {
   "TEST": {
    "label": "\ud83d\udd35 TEST",
-   "n": 273,
+   "n": 275,
    "wins": 96,
-   "win_rate": 35.2,
-   "avg_r": 0.035,
-   "total_r": 9.59,
+   "win_rate": 34.9,
+   "avg_r": 0.027,
+   "total_r": 7.48,
    "max_dd_r": 47.91,
-   "cur_loss_run": 3,
+   "cur_loss_run": 5,
    "max_loss_run": 20,
-   "sd": 1.472
+   "sd": 1.47
   },
   "PAPER_TRADING": {
    "label": "\ud83d\udfe1 PAPER",
@@ -195,6 +195,34 @@
    "sent": true
   },
   {
+   "key": "P01-BREAKOUT-V2@1.0|15m",
+   "coin": "BTC",
+   "stage": "TEST",
+   "label": "\ud83d\udd35 TEST",
+   "live": {
+    "n": 9,
+    "wins": 2,
+    "win_rate": 22.2,
+    "avg_r": -0.757,
+    "total_r": -6.81,
+    "max_dd_r": 6.81,
+    "cur_loss_run": 5,
+    "max_loss_run": 5,
+    "sd": 0.658
+   },
+   "backtest": {
+    "n": 263,
+    "avg_r": 0.093,
+    "win_rate": 39.9
+   },
+   "verdict": "watch",
+   "why": [
+    "5 losses in a row - in its backtest (40% won) a run that long shows up in 34% of 9-trade periods"
+   ],
+   "last_utc": "2026-12-03 15:44",
+   "sent": false
+  },
+  {
    "key": "donchian_breakout-VEXIT-FDISP@1.0|4h",
    "coin": "BTC",
    "stage": "PAPER_TRADING",
@@ -249,34 +277,6 @@
    ],
    "last_utc": "2026-11-22 11:59",
    "sent": true
-  },
-  {
-   "key": "P01-BREAKOUT-V2@1.0|15m",
-   "coin": "BTC",
-   "stage": "TEST",
-   "label": "\ud83d\udd35 TEST",
-   "live": {
-    "n": 8,
-    "wins": 2,
-    "win_rate": 25.0,
-    "avg_r": -0.718,
-    "total_r": -5.75,
-    "max_dd_r": 5.75,
-    "cur_loss_run": 4,
-    "max_loss_run": 4,
-    "sd": 0.692
-   },
-   "backtest": {
-    "n": 263,
-    "avg_r": 0.093,
-    "win_rate": 39.9
-   },
-   "verdict": "watch",
-   "why": [
-    "4 losses in a row - in its backtest (40% won) a run that long shows up in 50% of 8-trade periods"
-   ],
-   "last_utc": "2026-12-03 13:59",
-   "sent": false
   },
   {
    "key": "donchian_breakout-VEXIT-S4@1.0|4h",
@@ -1181,6 +1181,32 @@
    "sent": false
   },
   {
+   "key": "P08-SESSION-BREAKOUT-V1@1.0|1h",
+   "coin": "BTC",
+   "stage": "TEST",
+   "label": "\ud83d\udd35 TEST",
+   "live": {
+    "n": 4,
+    "wins": 1,
+    "win_rate": 25.0,
+    "avg_r": -0.144,
+    "total_r": -0.58,
+    "max_dd_r": 2.0,
+    "cur_loss_run": 1,
+    "max_loss_run": 2,
+    "sd": 1.745
+   },
+   "backtest": {
+    "n": 233,
+    "avg_r": 0.051,
+    "win_rate": 38.6
+   },
+   "verdict": "ok",
+   "why": [],
+   "last_utc": "2026-12-03 15:59",
+   "sent": false
+  },
+  {
    "key": "P08-SESSION-BREAKOUT-V4@1.0|1h",
    "coin": "BTC",
    "stage": "TEST",
@@ -1413,32 +1439,6 @@
    "why": [],
    "last_utc": "2026-11-21 03:59",
    "sent": true
-  },
-  {
-   "key": "P08-SESSION-BREAKOUT-V1@1.0|1h",
-   "coin": "BTC",
-   "stage": "TEST",
-   "label": "\ud83d\udd35 TEST",
-   "live": {
-    "n": 3,
-    "wins": 1,
-    "win_rate": 33.3,
-    "avg_r": 0.159,
-    "total_r": 0.48,
-    "max_dd_r": 2.0,
-    "cur_loss_run": 0,
-    "max_loss_run": 2,
-    "sd": 2.005
-   },
-   "backtest": {
-    "n": 233,
-    "avg_r": 0.051,
-    "win_rate": 38.6
-   },
-   "verdict": "ok",
-   "why": [],
-   "last_utc": "2026-11-21 04:59",
-   "sent": false
   },
   {
    "key": "donchian_breakout-VEXIT-FDISP@1.0|4h",
@@ -2971,6 +2971,10 @@
   {
    "t": "2026-12-03 14:59",
    "r": 55.13
+  },
+  {
+   "t": "2026-12-03 15:59",
+   "r": 53.02
   }
  ],
  "note": "Every TEST / PAPER / LIVE setup the hourly scan recorded (entry at the signal close, after fees). 'Your alerts' = the setups that could reach your Telegram (versions of one setup counted once); the silent research records are the other positive program pairs GitHub keeps for the research. The alerts actually sent and your \u2705 / \u274c are in the journal review."

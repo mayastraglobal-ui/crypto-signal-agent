@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-03 15:11",
+ "utc": "2026-12-03 16:12",
  "verdict": {
   "code": "CHOPPY",
   "icon": "\ud83c\udf2b",
@@ -17,7 +17,7 @@
   "UP": 0,
   "DOWN": 1,
   "RANGE": 0,
-  "CHOPPY": 3
+  "CHOPPY": 2
  },
  "coins": [
   {
@@ -25,17 +25,17 @@
    "verdict": "CHOPPY",
    "permission": "NO TRADE",
    "turning": null,
-   "why": "timeframes disagree (1D STRONG_BEAR, 4H RANGE, 1H EXPANSION)",
+   "why": "timeframes disagree (1D STRONG_BEAR, 4H UNCLEAR, 1H EXPANSION)",
    "labels": {
     "1w": "UNCLEAR",
     "1d": "STRONG_BEAR",
-    "4h": "RANGE",
+    "4h": "UNCLEAR",
     "1h": "EXPANSION"
    },
    "adx": {
     "1d": 44.0,
-    "4h": 19.0,
-    "1h": 39.0
+    "4h": 21.0,
+    "1h": 37.0
    },
    "vol": {
     "atr_pct": 5.81,
@@ -63,60 +63,11 @@
     "price": 1647.16
    },
    "crowd": {
-    "funding_pct": 0.0004,
-    "oi_24h_pct": 6.0,
+    "funding_pct": -0.0042,
+    "oi_24h_pct": 7.7,
     "label": "neutral"
    },
-   "change_24h": -5.45
-  },
-  {
-   "coin": "SOL",
-   "verdict": "CHOPPY",
-   "permission": "NO TRADE",
-   "turning": "up",
-   "why": "timeframes disagree (1D WEAK_BEAR, 4H RANGE, 1H EXPANSION)",
-   "labels": {
-    "1w": "UNCLEAR",
-    "1d": "WEAK_BEAR",
-    "4h": "RANGE",
-    "1h": "EXPANSION"
-   },
-   "adx": {
-    "1d": 39.0,
-    "4h": 18.0,
-    "1h": 41.0
-   },
-   "vol": {
-    "atr_pct": 5.79,
-    "vol_pctile": 70.0,
-    "vol_label": "normal",
-    "usual_move_pct": 2.27,
-    "move_8of10_pct": 4.57,
-    "days": 518,
-    "basis": "similar days",
-    "price": 70.55,
-    "band": [
-     67.324515,
-     73.775485
-    ]
-   },
-   "price": {
-    "dir": "down",
-    "chg_pct": -23.3,
-    "days": 30,
-    "sma20": 71.8565,
-    "sma50": 86.9182,
-    "sma200": 87.3517,
-    "swing": null,
-    "near200": false,
-    "price": 70.55
-   },
-   "crowd": {
-    "funding_pct": -0.0074,
-    "oi_24h_pct": 1.0,
-    "label": "neutral"
-   },
-   "change_24h": -8.05
+   "change_24h": -3.48
   },
   {
    "coin": "XRP",
@@ -128,12 +79,12 @@
     "1w": "UNCLEAR",
     "1d": "WEAK_BEAR",
     "4h": "UNCLEAR",
-    "1h": "EXPANSION"
+    "1h": "STRONG_BEAR"
    },
    "adx": {
     "1d": 32.0,
-    "4h": 21.0,
-    "1h": 47.0
+    "4h": 24.0,
+    "1h": 46.0
    },
    "vol": {
     "atr_pct": 5.44,
@@ -161,28 +112,28 @@
     "price": 0.9273
    },
    "crowd": {
-    "funding_pct": -0.0093,
+    "funding_pct": 0.0077,
     "oi_24h_pct": 13.7,
     "label": "neutral"
    },
-   "change_24h": -6.35
+   "change_24h": -5.4
   },
   {
    "coin": "ZEC",
    "verdict": "CHOPPY",
    "permission": "NO TRADE",
    "turning": "up",
-   "why": "timeframes disagree (1D WEAK_BEAR, 4H RANGE, 1H EXPANSION)",
+   "why": "timeframes disagree (1D WEAK_BEAR, 4H HIGH_VOL_RANGE, 1H EXPANSION)",
    "labels": {
     "1w": "TRANSITION",
     "1d": "WEAK_BEAR",
-    "4h": "RANGE",
+    "4h": "HIGH_VOL_RANGE",
     "1h": "EXPANSION"
    },
    "adx": {
     "1d": 29.0,
     "4h": 19.0,
-    "1h": 42.0
+    "1h": 41.0
    },
    "vol": {
     "atr_pct": 12.28,
@@ -210,11 +161,11 @@
     "price": 770.52
    },
    "crowd": {
-    "funding_pct": 0.01,
+    "funding_pct": -0.0131,
     "oi_24h_pct": -18.1,
-    "label": "neutral"
+    "label": "leaning short"
    },
-   "change_24h": 8.13
+   "change_24h": 12.29
   }
  ],
  "alts_vs_btc_24h": null,
@@ -224,27 +175,27 @@
   "yesterday": 12
  },
  "btc_dominance": {
-  "pct": 55.588,
-  "utc": "2026-12-03 15:11",
-  "ch24": -1.99,
-  "ch7": -2.42,
+  "pct": 56.122,
+  "utc": "2026-12-03 16:12",
+  "ch24": -1.54,
+  "ch7": -1.87,
   "read": "no 24h comparison yet (it needs a day of readings)"
  },
  "events": [
   {
    "start_utc": "2026-12-04 13:30",
    "name": "US jobs report / Employment Situation (Nov data)",
-   "hours": 22.3
+   "hours": 21.3
   },
   {
    "start_utc": "2026-12-09 19:00",
    "name": "FOMC decision (Dec 8-9 meeting) + press conference",
-   "hours": 147.8
+   "hours": 146.8
   },
   {
    "start_utc": "2026-12-10 13:30",
    "name": "US CPI (Nov data)",
-   "hours": 166.3
+   "hours": 165.3
   }
  ],
  "blackout_now": [],
@@ -259,5 +210,5 @@
   "min_similar": 30
  },
  "note": "Explains the market. It never creates a signal and never changes a rule, a size or an approval.",
- "telegram": "\ud83c\udf2b <b>Market weather \u00b7 12-03 23:11 Beijing</b>\nVerdict: <b>Choppy - stay out</b>\nThe timeframes disagree (for example 1D up, 1H down). Longs and shorts both get stopped out.\n\nBTC dominance: 55.6% \u00b7 24h -1.99 pt \u00b7 7d -2.42 pt\n   no 24h comparison yet (it needs a day of readings)\nMood (Fear & Greed): Extreme Fear 13\n\n<b>Coins</b>\n\u2198\ufe0f ETH: downtrend on the daily chart (not confirmed)\n\u2198\ufe0f SOL: bounce in a downtrend (daily)\n\ud83d\udd34 XRP: trend down\n\u2198\ufe0f ZEC: bounce in a downtrend (daily)\n\n<b>Events</b>\n\u2022 US jobs report / Employment Situation (Nov data) 12-04 21:30 Beijing\n\u2022 FOMC decision (Dec 8-9 meeting) + press conference 12-10 03:00 Beijing\n\u2022 US CPI (Nov data) 12-10 21:30 Beijing\n\n\u26a0\ufe0f High-impact event within 24 hours: no new trades from 1 hour before to 1 hour after.\n\nFits today: waiting until 1D, 4H and 1H agree - no trade is the right trade\nAvoid: any trade; trading on feeling or headlines\n\n<i>Explains the market only - it never creates a signal or changes your risk rules.</i>"
+ "telegram": "\ud83c\udf2b <b>Market weather \u00b7 12-04 00:12 Beijing</b>\nVerdict: <b>Choppy - stay out</b>\nThe timeframes disagree (for example 1D up, 1H down). Longs and shorts both get stopped out.\n\nBTC dominance: 56.1% \u00b7 24h -1.54 pt \u00b7 7d -1.87 pt\n   no 24h comparison yet (it needs a day of readings)\nMood (Fear & Greed): Extreme Fear 13\n\n<b>Coins</b>\n\u2198\ufe0f ETH: downtrend on the daily chart (not confirmed)\n\ud83d\udd34 XRP: trend down\n\u2198\ufe0f ZEC: bounce in a downtrend (daily) \u00b7 leaning short\n\n<b>Events</b>\n\u2022 US jobs report / Employment Situation (Nov data) 12-04 21:30 Beijing\n\u2022 FOMC decision (Dec 8-9 meeting) + press conference 12-10 03:00 Beijing\n\u2022 US CPI (Nov data) 12-10 21:30 Beijing\n\n\u26a0\ufe0f High-impact event within 24 hours: no new trades from 1 hour before to 1 hour after.\n\nFits today: waiting until 1D, 4H and 1H agree - no trade is the right trade\nAvoid: any trade; trading on feeling or headlines\n\n<i>Explains the market only - it never creates a signal or changes your risk rules.</i>"
 }

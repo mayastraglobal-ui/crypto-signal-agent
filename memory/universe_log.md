@@ -1657,3 +1657,7 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 
 ## 2026-12-03 15:11 UTC
 - **EXCLUDED** HYPE - only 70 days of history (need 180); 7-day average volume $34M < $50M
+
+## 2026-12-03 16:12 UTC
+- **EXCLUDED** SOL - one-day volume spike: 24h $1,717M is 3.2x the 7-day average
+- **LEAVE** SOL - not eligible: one-day volume spike: 24h $1,717M is 3.2x the 7-day average

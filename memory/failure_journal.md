@@ -2082,3 +2082,19 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
   - at entry: session NY AM, conditions: overextended_entry, late_entry
   - what happened: false_breakout
   - root cause / fix: (review)
+
+### BTC SHORT 1h P08-SESSION-BREAKOUT-V1 v1.0 - SL -1.05R
+- timestamp: 2026-12-03 16:12 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: TEST result -1.05R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P08-SESSION-BREAKOUT-V1 v1.0 · asset: BTC · timeframe: 1h · regime: EXPANSION · review: 2026-12-10
+  - signal 2026-12-03 09:59 UTC, closed 2026-12-03 15:59 UTC, stage TEST
+  - MAE -1.15R / MFE +1.81R
+  - at entry: session London, conditions: overextended_entry, late_entry
+  - what happened: false_breakout, bad_target
+  - root cause / fix: (review)
+
+### BTC SHORT 15m P01-BREAKOUT-V2 v1.0 - SL -1.06R
+- timestamp: 2026-12-03 16:12 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: TEST result -1.06R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P01-BREAKOUT-V2 v1.0 · asset: BTC · timeframe: 15m · regime: EXPANSION · review: 2026-12-10
+  - signal 2026-12-03 09:59 UTC, closed 2026-12-03 15:44 UTC, stage TEST
+  - MAE -1.10R / MFE +1.66R
+  - at entry: session London, conditions: overextended_entry, late_entry
+  - what happened: bad_target
+  - root cause / fix: (review)

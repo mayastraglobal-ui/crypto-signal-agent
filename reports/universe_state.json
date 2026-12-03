@@ -1,14 +1,13 @@
 {
  "members": [
   "ETH",
-  "SOL",
   "XRP",
   "ZEC"
  ],
  "in_streak": {},
  "out_streak": {},
  "suspended": {},
- "runs": 1505,
+ "runs": 1506,
  "last_eligibility": {
   "BTC": [
    "volume_spike"
@@ -16,7 +15,9 @@
   "ETH": [],
   "ZEC": [],
   "XRP": [],
-  "SOL": [],
+  "SOL": [
+   "volume_spike"
+  ],
   "PROVE": [
    "thin_book"
   ],

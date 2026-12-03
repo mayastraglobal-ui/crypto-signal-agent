@@ -1,11 +1,11 @@
 {
- "last_entry_utc": "2026-12-03 14:35",
+ "last_entry_utc": "2026-12-03 16:00",
  "days": 30,
  "all": {
-  "alerts": 73,
+  "alerts": 74,
   "took": 67,
   "skipped": 1,
-  "no_answer": 5,
+  "no_answer": 6,
   "plan_took": {
    "n": 61,
    "total_r": 45.849,
@@ -60,10 +60,10 @@
   "missing_result": 4
  },
  "recent": {
-  "alerts": 67,
+  "alerts": 68,
   "took": 62,
   "skipped": 1,
-  "no_answer": 4,
+  "no_answer": 5,
   "plan_took": {
    "n": 56,
    "total_r": 50.849,
@@ -270,7 +270,7 @@
   },
   {
    "cell": "donchian_breakout-VEXIT-FDISP-S2 4h",
-   "alerts": 4,
+   "alerts": 5,
    "took": 3,
    "skipped": 0,
    "plan_avg_r": -1.0,
