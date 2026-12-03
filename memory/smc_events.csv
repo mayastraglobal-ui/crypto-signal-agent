@@ -45243,3 +45243,16 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-03 09:45,XRP,15m,ORDER_BLOCK,bear,,0.9017,0.906,,London,1h,WEAK_BEAR,last bullish candle before the displacement,smc-1.0,Binance
 2026-12-03 09:45,XRP,15m,FVG_FILLED,bull,,0.875,0.8864,,London,1h,WEAK_BEAR,,smc-1.0,Binance
 2026-12-03 10:00,XRP,15m,FVG,bear,,0.8871,0.8904,0.435,London,1h,EXPANSION,,smc-1.0,Binance
+2026-12-03 11:00,BTC,1h,FVG,bear,,54036.51,55902.53,2.053,,4h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-03 10:30,BTC,30m,FVG,bear,,54036.51,55170.0,1.454,,1h,EXPANSION,,smc-1.0,Binance
+2026-12-03 11:00,BTC,15m,FVG,bear,,53301.55,53500.0,0.297,,1h,EXPANSION,,smc-1.0,Binance
+2026-12-03 11:00,ETH,1h,FVG,bear,,1545.7,1568.11,0.941,,4h,RANGE,,smc-1.0,Binance
+2026-12-03 10:30,ETH,30m,FVG,bear,,1545.7,1554.23,0.451,,1h,EXPANSION,,smc-1.0,Binance
+2026-12-03 11:00,SOL,1h,FVG,bear,,66.08,66.72,0.595,,4h,RANGE,,smc-1.0,Binance
+2026-12-03 11:00,SOL,15m,FVG,bear,,65.09,65.34,0.348,,1h,EXPANSION,,smc-1.0,Binance
+2026-12-03 11:00,XRP,1h,BREAKER_RETEST,bear,,0.8931,0.9137,,,4h,RANGE,failed order block retested from the other side,smc-1.0,Binance
+2026-12-03 11:00,XRP,1h,FVG,bear,,0.8941,0.8987,0.421,,4h,RANGE,,smc-1.0,Binance
+2026-12-03 10:30,XRP,30m,FVG_RETRACE,bear,,0.8931,0.8999,,,1h,EXPANSION,first retrace into the gap,smc-1.0,Binance
+2026-12-03 10:15,XRP,15m,FVG_RETRACE,bear,,0.8871,0.8904,,,1h,EXPANSION,first retrace into the gap,smc-1.0,Binance
+2026-12-03 10:15,XRP,15m,FVG_FILLED,bear,,0.8871,0.8904,,,1h,EXPANSION,,smc-1.0,Binance
+2026-12-03 10:15,ZEC,15m,SWEEP,bear,729.0,,,0.648,,1h,WEAK_BEAR,buy-side liquidity swept (swing high),smc-1.0,Binance

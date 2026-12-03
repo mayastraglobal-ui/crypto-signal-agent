@@ -1,11 +1,11 @@
 {
- "last_entry_utc": "2026-12-03 09:40",
+ "last_entry_utc": "2026-12-03 10:47",
  "days": 30,
  "all": {
   "alerts": 69,
   "took": 63,
-  "skipped": 0,
-  "no_answer": 6,
+  "skipped": 1,
+  "no_answer": 5,
   "plan_took": {
    "n": 59,
    "total_r": 47.849,
@@ -13,16 +13,16 @@
    "wins": 33
   },
   "plan_skipped": {
-   "n": 0,
-   "total_r": 0.0,
-   "avg_r": null,
-   "wins": 0
+   "n": 1,
+   "total_r": 2.5,
+   "avg_r": 2.5,
+   "wins": 1
   },
   "plan_no_answer": {
-   "n": 5,
-   "total_r": -1.5,
-   "avg_r": -0.3,
-   "wins": 1
+   "n": 4,
+   "total_r": -4.0,
+   "avg_r": -1.0,
+   "wins": 0
   },
   "plan_all": {
    "n": 64,
@@ -62,8 +62,8 @@
  "recent": {
   "alerts": 63,
   "took": 58,
-  "skipped": 0,
-  "no_answer": 5,
+  "skipped": 1,
+  "no_answer": 4,
   "plan_took": {
    "n": 54,
    "total_r": 52.849,
@@ -71,16 +71,16 @@
    "wins": 33
   },
   "plan_skipped": {
-   "n": 0,
-   "total_r": 0.0,
-   "avg_r": null,
-   "wins": 0
+   "n": 1,
+   "total_r": 2.5,
+   "avg_r": 2.5,
+   "wins": 1
   },
   "plan_no_answer": {
-   "n": 4,
-   "total_r": -0.5,
-   "avg_r": -0.125,
-   "wins": 1
+   "n": 3,
+   "total_r": -3.0,
+   "avg_r": -1.0,
+   "wins": 0
   },
   "plan_all": {
    "n": 58,
@@ -132,7 +132,7 @@
    "cell": "P01-BREAKOUT-V2 30m",
    "alerts": 2,
    "took": 0,
-   "skipped": 0,
+   "skipped": 1,
    "plan_avg_r": 2.5,
    "plan_n": 1,
    "your_avg_r": null,
