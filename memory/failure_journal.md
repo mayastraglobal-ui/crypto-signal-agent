@@ -2122,3 +2122,11 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
   - at entry: session outside killzones, conditions: overextended_entry, wrong_session
   - what happened: false_breakout
   - root cause / fix: (review)
+
+### BTC SHORT 15m P01-BREAKOUT-V2 v1.0 - SL -1.07R
+- timestamp: 2026-12-04 11:11 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: TEST result -1.07R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P01-BREAKOUT-V2 v1.0 · asset: BTC · timeframe: 15m · regime: WEAK_BEAR · review: 2026-12-11
+  - signal 2026-12-04 07:59 UTC, closed 2026-12-04 10:29 UTC, stage TEST
+  - MAE -1.10R / MFE +0.45R
+  - at entry: session London, conditions: no_displacement
+  - what happened: false_breakout
+  - root cause / fix: (review)

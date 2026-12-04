@@ -1,18 +1,17 @@
 {
  "members": [
+  "BTC",
   "ETH",
   "SOL",
   "XRP"
  ],
- "in_streak": {
-  "BTC": 1
- },
+ "in_streak": {},
  "out_streak": {},
  "suspended": {
   "STRK": "2026-12-04",
   "ZEC": "2026-12-04"
  },
- "runs": 1524,
+ "runs": 1525,
  "last_eligibility": {
   "BTC": [],
   "ETH": [],
@@ -93,8 +92,7 @@
    "volume_7d"
   ],
   "HYPE": [
-   "history",
-   "thin_book"
+   "history"
   ],
   "SAND": [
    "thin_book",

@@ -1719,3 +1719,7 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 ## 2026-12-04 10:11 UTC
 - **ELIGIBLE** BTC - passes every rule again
 - **EXCLUDED** HYPE - only 71 days of history (need 180); order book too thin: $247k within 1% (need $250k)
+
+## 2026-12-04 11:11 UTC
+- **EXCLUDED** HYPE - only 71 days of history (need 180)
+- **JOIN** BTC - on your coin list and passes every rule (2 runs in a row)
