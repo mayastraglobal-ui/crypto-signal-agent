@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-04 02:32",
+ "generated_utc": "2026-12-04 03:11",
  "book": {
-  "utc": "2026-12-04 02:32",
-  "beijing": "2026-12-04 10:32",
+  "utc": "2026-12-04 03:11",
+  "beijing": "2026-12-04 11:11",
   "active": [
    {
     "id": "XRP-4h-donchian_breakout-VEXIT-FDISP-2026-12-03 19:59",
@@ -192,7 +192,7 @@
   "empty": false
  },
  "text": [
-  "POSITION BOOK \u2014 2026-12-04 02:32 UTC / 2026-12-04 10:32 Beijing",
+  "POSITION BOOK \u2014 2026-12-04 03:11 UTC / 2026-12-04 11:11 Beijing",
   "Active:    XRP \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP v1.0 \u00b7 entry 0.8452 \u00b7 stop 0.891094 \u00b7 open -0.12R \u00b7 HOLD",
   "Awaiting:  none",
   "Paper:     BTC \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-S2 v1.0 \u00b7 entry 52,510.76 \u00b7 stop 55,294.48 \u00b7 open -0.12R \u00b7 HOLD (PAPER_TRADING) | BTC \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST v1.0 \u00b7 entry 53,206.69 \u00b7 stop 55,990.41 \u00b7 open +0.13R \u00b7 HOLD (PAPER_TRADING) | BTC \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-FRETEST v1.0 \u00b7 entry 53,206.69 \u00b7 stop 55,990.41 \u00b7 open +0.13R \u00b7 HOLD (PAPER_TRADING) | BTC \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 52,510.76 \u00b7 stop 55,294.48 \u00b7 open -0.12R \u00b7 HOLD (VALIDATION) | XRP \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-S2 v1.0 \u00b7 entry 0.8452 \u00b7 stop 0.891094 \u00b7 open -0.12R \u00b7 HOLD (PAPER_TRADING) | XRP \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST v1.0 \u00b7 entry 0.856674 \u00b7 stop 0.902568 \u00b7 open +0.13R \u00b7 HOLD (PAPER_TRADING) | XRP \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-FRETEST v1.0 \u00b7 entry 0.856674 \u00b7 stop 0.902568 \u00b7 open +0.13R \u00b7 HOLD (PAPER_TRADING) | XRP \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 0.8452 \u00b7 stop 0.891094 \u00b7 open -0.12R \u00b7 HOLD (VALIDATION) | XRP \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-S2 v1.0 \u00b7 entry 0.8506 \u00b7 stop 0.899044 \u00b7 open -0.00R \u00b7 HOLD (PAPER_TRADING)",
@@ -356,17 +356,6 @@
    "state": "SETUP_FORMING",
    "rules_true": "3/4",
    "missing": "close < prev(lowest(low,20))"
-  },
-  {
-   "coin": "ZEC",
-   "tf": "1h",
-   "strategy": "P03-FIB-PULLBACK-V5",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "LONG",
-   "state": "SETUP_FORMING",
-   "rules_true": "4/5",
-   "missing": "low <= fib_500"
   },
   {
    "coin": "ZEC",
@@ -898,6 +887,17 @@
   },
   {
    "coin": "ZEC",
+   "tf": "1h",
+   "strategy": "P03-FIB-PULLBACK-V5",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "LONG",
+   "state": "WATCH",
+   "rules_true": "3/5",
+   "missing": null
+  },
+  {
+   "coin": "ZEC",
    "tf": "4h",
    "strategy": "P13-TURTLE-V3-S2",
    "version": "1.0",
@@ -996,5 +996,19 @@
    "missing": "close < 0"
   }
  ],
- "events_this_run": []
+ "events_this_run": [
+  {
+   "time_utc": "2026-12-04 03:11",
+   "id": "ZEC-1h-P07-SQUEEZE-RETEST-V5-2026-12-03 20:59",
+   "coin": "ZEC",
+   "tf": "1h",
+   "strategy": "P07-SQUEEZE-RETEST-V5",
+   "version": "1.0",
+   "stage": "TEST",
+   "from_state": "AWAITING_FILL",
+   "to_state": "EXPIRED",
+   "price": null,
+   "note": "limit 920.069 not filled within 6 1h candles - no trade"
+  }
+ ]
 }
