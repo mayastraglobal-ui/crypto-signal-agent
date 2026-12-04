@@ -45850,3 +45850,22 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-04 11:15,SOL,15m,FVG_FILLED,bull,,66.95,67.34,,,1h,HIGH_VOL_RANGE,,smc-1.0,Binance
 2026-12-04 12:15,SOL,15m,SWEEP,bull,66.09,,,0.143,NY AM,1h,HIGH_VOL_RANGE,sell-side liquidity swept (swing low),smc-1.0,Binance
 2026-12-04 12:00,XRP,4h,FVG,bear,,0.8341,0.8481,0.568,,1d,WEAK_BEAR,,smc-1.0,Binance
+2026-12-04 12:30,BTC,30m,WEAK_BREAK,bull,51897.55,,,0.527,NY AM,1h,STRONG_BEAR,no displacement,smc-1.0,Binance
+2026-12-04 13:00,BTC,30m,FVG,bull,,51296.78,51900.01,0.72,NY AM,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-04 12:30,BTC,15m,BOS,bull,51897.55,,,0.808,NY AM,1h,STRONG_BEAR,with displacement,smc-1.0,Binance
+2026-12-04 12:30,BTC,15m,ORDER_BLOCK,bull,,50982.4,51290.84,,NY AM,1h,STRONG_BEAR,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-04 12:45,BTC,15m,FVG,bull,,51425.21,51954.33,0.921,NY AM,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-04 13:00,BTC,15m,FVG_RETRACE,bull,,51425.21,51954.33,,NY AM,1h,STRONG_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-04 12:30,ETH,30m,WEAK_BREAK,bull,1589.59,,,0.091,NY AM,1h,UNCLEAR,no displacement,smc-1.0,Binance
+2026-12-04 13:00,ETH,30m,FVG,bull,,1571.51,1577.56,0.305,NY AM,1h,HIGH_VOL_RANGE,,smc-1.0,Binance
+2026-12-04 12:30,ETH,15m,BOS,bull,1589.59,,,0.144,NY AM,1h,UNCLEAR,with displacement,smc-1.0,Binance
+2026-12-04 12:30,ETH,15m,ORDER_BLOCK,bull,,1565.07,1571.31,,NY AM,1h,UNCLEAR,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-04 12:45,ETH,15m,FVG,bull,,1574.02,1581.62,0.587,NY AM,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-04 13:00,ETH,15m,FVG_RETRACE,bull,,1574.02,1581.62,,NY AM,1h,HIGH_VOL_RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-04 13:00,SOL,1h,BOS,bear,66.09,,,0.008,NY AM,4h,WEAK_BEAR,no displacement,smc-1.0,Binance
+2026-12-04 13:00,SOL,30m,BOS,bear,66.09,,,0.01,NY AM,1h,HIGH_VOL_RANGE,no displacement,smc-1.0,Binance
+2026-12-04 13:00,SOL,15m,WEAK_BREAK,bear,66.46,,,0.587,NY AM,1h,HIGH_VOL_RANGE,no displacement,smc-1.0,Binance
+2026-12-04 12:30,XRP,15m,BOS,bull,0.8302,,,0.201,NY AM,1h,STRONG_BEAR,with displacement,smc-1.0,Binance
+2026-12-04 12:30,XRP,15m,ORDER_BLOCK,bull,,0.8146,0.8202,,NY AM,1h,STRONG_BEAR,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-04 12:45,XRP,15m,FVG,bull,,0.819,0.8243,0.663,NY AM,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-04 13:00,XRP,15m,FVG_RETRACE,bull,,0.819,0.8243,,NY AM,1h,STRONG_BEAR,first retrace into the gap,smc-1.0,Binance
