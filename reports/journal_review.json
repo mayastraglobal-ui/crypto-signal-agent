@@ -1,11 +1,11 @@
 {
- "last_entry_utc": "2026-12-04 08:00",
+ "last_entry_utc": "2026-12-04 08:12",
  "days": 30,
  "all": {
   "alerts": 78,
-  "took": 69,
+  "took": 71,
   "skipped": 1,
-  "no_answer": 8,
+  "no_answer": 6,
   "plan_took": {
    "n": 61,
    "total_r": 45.849,
@@ -57,13 +57,13 @@
     "wins": 0
    }
   },
-  "missing_result": 6
+  "missing_result": 8
  },
  "recent": {
   "alerts": 72,
-  "took": 64,
+  "took": 66,
   "skipped": 1,
-  "no_answer": 7,
+  "no_answer": 5,
   "plan_took": {
    "n": 56,
    "total_r": 50.849,
@@ -115,7 +115,7 @@
     "wins": 0
    }
   },
-  "missing_result": 6
+  "missing_result": 8
  },
  "per_strategy": [
   {
@@ -241,7 +241,7 @@
   {
    "cell": "donchian_breakout-VEXIT 4h",
    "alerts": 11,
-   "took": 8,
+   "took": 9,
    "skipped": 0,
    "plan_avg_r": 0.85,
    "plan_n": 10,
@@ -281,7 +281,7 @@
   {
    "cell": "donchian_breakout-VEXIT-FRETEST 4h",
    "alerts": 11,
-   "took": 10,
+   "took": 11,
    "skipped": 0,
    "plan_avg_r": 0.0,
    "plan_n": 7,

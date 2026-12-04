@@ -45806,3 +45806,17 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-04 08:00,ETH,30m,FVG_FILLED,bull,,1536.08,1547.63,,London,1h,UNCLEAR,,smc-1.0,Binance
 2026-12-04 08:00,ETH,15m,SWEEP,bull,1543.87,,,0.666,London,1h,UNCLEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
 2026-12-04 08:00,XRP,15m,WEAK_BREAK,bear,0.8313,,,0.139,London,1h,STRONG_BEAR,no displacement,smc-1.0,Binance
+2026-12-04 08:30,ETH,30m,BOS,bear,1543.87,,,0.355,London,1h,UNCLEAR,no displacement,smc-1.0,Binance
+2026-12-04 08:30,ETH,15m,WEAK_BREAK,bear,1543.87,,,0.53,London,1h,UNCLEAR,no displacement,smc-1.0,Binance
+2026-12-04 09:00,SOL,1h,SWEEP,bull,66.24,,,0.114,London,4h,TRANSITION,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-04 08:30,SOL,30m,BOS,bear,66.59,,,0.477,London,1h,HIGH_VOL_RANGE,no displacement,smc-1.0,Binance
+2026-12-04 08:30,SOL,30m,FVG,bear,,67.08,67.33,0.271,London,1h,HIGH_VOL_RANGE,,smc-1.0,Binance
+2026-12-04 09:00,SOL,30m,FVG_RETRACE,bear,,67.08,67.33,,London,1h,HIGH_VOL_RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-04 09:00,SOL,30m,FVG_FILLED,bear,,67.08,67.33,,London,1h,HIGH_VOL_RANGE,,smc-1.0,Binance
+2026-12-04 08:30,SOL,15m,WEAK_BREAK,bear,66.59,,,0.706,London,1h,HIGH_VOL_RANGE,no displacement,smc-1.0,Binance
+2026-12-04 08:30,SOL,15m,OB_INVALID,bull,,66.25,66.86,,London,1h,HIGH_VOL_RANGE,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-04 08:45,SOL,15m,BREAKER_RETEST,bear,,66.25,66.86,,London,1h,HIGH_VOL_RANGE,failed order block retested from the other side,smc-1.0,Binance
+2026-12-04 08:30,XRP,30m,FVG,bear,,0.8315,0.8358,0.365,London,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-04 09:00,XRP,30m,FVG_RETRACE,bear,,0.8315,0.8358,,London,1h,STRONG_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-04 08:15,XRP,15m,FVG,bear,,0.8315,0.8372,0.693,London,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-04 08:45,XRP,15m,FVG_RETRACE,bear,,0.8315,0.8372,,London,1h,STRONG_BEAR,first retrace into the gap,smc-1.0,Binance

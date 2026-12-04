@@ -1,6 +1,5 @@
 {
  "members": [
-  "BTC",
   "ETH",
   "SOL",
   "XRP"
@@ -11,9 +10,11 @@
   "STRK": "2026-12-04",
   "ZEC": "2026-12-04"
  },
- "runs": 1522,
+ "runs": 1523,
  "last_eligibility": {
-  "BTC": [],
+  "BTC": [
+   "volume_spike"
+  ],
   "ETH": [],
   "ZEC": [
    "big_move"

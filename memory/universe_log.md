@@ -1711,3 +1711,7 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 ## 2026-12-04 08:11 UTC
 - **FLAG** ETH - possible wash volume: 24h volume is 1,178x the 1% order-book depth (flag only, not excluded)
 - **JOIN** BTC - on your coin list and passes every rule (2 runs in a row)
+
+## 2026-12-04 09:11 UTC
+- **EXCLUDED** BTC - one-day volume spike: 24h $28,975M is 3.0x the 7-day average
+- **LEAVE** BTC - not eligible: one-day volume spike: 24h $28,975M is 3.0x the 7-day average
