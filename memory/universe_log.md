@@ -1678,3 +1678,15 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 - **EXCLUDED** ENA - 7-day average volume $15M < $50M
 - **LEAVE** XRP - not eligible: one-day volume spike: 24h $512M is 3.2x the 7-day average
 - **LEAVE** ZEC - not eligible: one-day volume spike: 24h $3,914M is 3.1x the 7-day average
+
+## 2026-12-04 00:13 UTC
+- **ELIGIBLE** ETH - passes every rule again
+- **ELIGIBLE** SOL - passes every rule again
+- **ELIGIBLE** XRP - passes every rule again
+- **ELIGIBLE** ZEC - passes every rule again
+- **EXCLUDED** HYPE - only 71 days of history (need 180)
+- **EXCLUDED** UNI - 7-day average volume $28M < $50M; order book too thin: $246k within 1% (need $250k)
+- **JOIN** ETH - on your coin list and passes every rule
+- **JOIN** SOL - on your coin list and passes every rule
+- **JOIN** XRP - on your coin list and passes every rule
+- **JOIN** ZEC - on your coin list and passes every rule

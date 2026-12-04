@@ -1,27 +1,24 @@
 {
- "members": [],
+ "members": [
+  "ETH",
+  "SOL",
+  "XRP",
+  "ZEC"
+ ],
  "in_streak": {},
  "out_streak": {},
  "suspended": {
-  "STRK": "2026-12-03"
+  "STRK": "2026-12-04"
  },
- "runs": 1513,
+ "runs": 1514,
  "last_eligibility": {
   "BTC": [
    "volume_spike"
   ],
-  "ETH": [
-   "volume_spike"
-  ],
-  "ZEC": [
-   "volume_spike"
-  ],
-  "XRP": [
-   "volume_spike"
-  ],
-  "SOL": [
-   "volume_spike"
-  ],
+  "ETH": [],
+  "ZEC": [],
+  "XRP": [],
+  "SOL": [],
   "PROVE": [
    "thin_book"
   ],
@@ -34,6 +31,7 @@
    "volume_7d"
   ],
   "UNI": [
+   "thin_book",
    "volume_7d"
   ],
   "SUI": [
@@ -93,8 +91,7 @@
    "volume_7d"
   ],
   "HYPE": [
-   "history",
-   "volume_7d"
+   "history"
   ],
   "SAND": [
    "thin_book",
