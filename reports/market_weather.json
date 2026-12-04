@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-04 04:11",
+ "utc": "2026-12-04 05:11",
  "verdict": {
   "code": "CHOPPY",
   "icon": "\ud83c\udf2b",
@@ -64,10 +64,10 @@
    },
    "crowd": {
     "funding_pct": 0.0082,
-    "oi_24h_pct": 2.0,
+    "oi_24h_pct": 2.2,
     "label": "neutral"
    },
-   "change_24h": -4.54
+   "change_24h": -4.27
   },
   {
    "coin": "SOL",
@@ -116,7 +116,7 @@
     "oi_24h_pct": -0.5,
     "label": "neutral"
    },
-   "change_24h": -4.49
+   "change_24h": -4.47
   },
   {
    "coin": "XRP",
@@ -162,10 +162,10 @@
    },
    "crowd": {
     "funding_pct": 0.0048,
-    "oi_24h_pct": 11.9,
+    "oi_24h_pct": 6.1,
     "label": "neutral"
    },
-   "change_24h": -8.92
+   "change_24h": -8.74
   },
   {
    "coin": "ZEC",
@@ -182,7 +182,7 @@
    "adx": {
     "1d": 27.0,
     "4h": 23.0,
-    "1h": 44.0
+    "1h": 42.0
    },
    "vol": {
     "atr_pct": 11.64,
@@ -214,7 +214,7 @@
     "oi_24h_pct": 18.6,
     "label": "neutral"
    },
-   "change_24h": 16.98
+   "change_24h": 18.53
   }
  ],
  "alts_vs_btc_24h": null,
@@ -224,27 +224,27 @@
   "yesterday": 13
  },
  "btc_dominance": {
-  "pct": 55.206,
-  "utc": "2026-12-04 04:11",
-  "ch24": -2.41,
-  "ch7": -2.76,
+  "pct": 55.15,
+  "utc": "2026-12-04 05:11",
+  "ch24": -2.32,
+  "ch7": -2.79,
   "read": "no 24h comparison yet (it needs a day of readings)"
  },
  "events": [
   {
    "start_utc": "2026-12-04 13:30",
    "name": "US jobs report / Employment Situation (Nov data)",
-   "hours": 9.3
+   "hours": 8.3
   },
   {
    "start_utc": "2026-12-09 19:00",
    "name": "FOMC decision (Dec 8-9 meeting) + press conference",
-   "hours": 134.8
+   "hours": 133.8
   },
   {
    "start_utc": "2026-12-10 13:30",
    "name": "US CPI (Nov data)",
-   "hours": 153.3
+   "hours": 152.3
   }
  ],
  "blackout_now": [],
@@ -259,5 +259,5 @@
   "min_similar": 30
  },
  "note": "Explains the market. It never creates a signal and never changes a rule, a size or an approval.",
- "telegram": "\ud83c\udf2b <b>Market weather \u00b7 12-04 12:11 Beijing</b>\nVerdict: <b>Choppy - stay out</b>\nThe timeframes disagree (for example 1D up, 1H down). Longs and shorts both get stopped out.\n\nBTC dominance: 55.2% \u00b7 24h -2.41 pt \u00b7 7d -2.76 pt\n   no 24h comparison yet (it needs a day of readings)\nMood (Fear & Greed): Extreme Fear 6\n\n<b>Coins</b>\n\ud83d\udd34 ETH: trend down\n\u2198\ufe0f SOL: downtrend on the daily chart (not confirmed)\n\ud83d\udd34 XRP: trend down\n\u2197\ufe0f ZEC: turning up (not confirmed)\n\n<b>Events</b>\n\u2022 US jobs report / Employment Situation (Nov data) 12-04 21:30 Beijing\n\u2022 FOMC decision (Dec 8-9 meeting) + press conference 12-10 03:00 Beijing\n\u2022 US CPI (Nov data) 12-10 21:30 Beijing\n\n\u26a0\ufe0f High-impact event within 24 hours: no new trades from 1 hour before to 1 hour after.\n\nFits today: waiting until 1D, 4H and 1H agree - no trade is the right trade\nAvoid: any trade; trading on feeling or headlines\n\n<i>Explains the market only - it never creates a signal or changes your risk rules.</i>"
+ "telegram": "\ud83c\udf2b <b>Market weather \u00b7 12-04 13:11 Beijing</b>\nVerdict: <b>Choppy - stay out</b>\nThe timeframes disagree (for example 1D up, 1H down). Longs and shorts both get stopped out.\n\nBTC dominance: 55.1% \u00b7 24h -2.32 pt \u00b7 7d -2.79 pt\n   no 24h comparison yet (it needs a day of readings)\nMood (Fear & Greed): Extreme Fear 6\n\n<b>Coins</b>\n\ud83d\udd34 ETH: trend down\n\u2198\ufe0f SOL: downtrend on the daily chart (not confirmed)\n\ud83d\udd34 XRP: trend down\n\u2197\ufe0f ZEC: turning up (not confirmed)\n\n<b>Events</b>\n\u2022 US jobs report / Employment Situation (Nov data) 12-04 21:30 Beijing\n\u2022 FOMC decision (Dec 8-9 meeting) + press conference 12-10 03:00 Beijing\n\u2022 US CPI (Nov data) 12-10 21:30 Beijing\n\n\u26a0\ufe0f High-impact event within 24 hours: no new trades from 1 hour before to 1 hour after.\n\nFits today: waiting until 1D, 4H and 1H agree - no trade is the right trade\nAvoid: any trade; trading on feeling or headlines\n\n<i>Explains the market only - it never creates a signal or changes your risk rules.</i>"
 }
