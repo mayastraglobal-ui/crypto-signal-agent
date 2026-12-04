@@ -1715,3 +1715,7 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 ## 2026-12-04 09:11 UTC
 - **EXCLUDED** BTC - one-day volume spike: 24h $28,975M is 3.0x the 7-day average
 - **LEAVE** BTC - not eligible: one-day volume spike: 24h $28,975M is 3.0x the 7-day average
+
+## 2026-12-04 10:11 UTC
+- **ELIGIBLE** BTC - passes every rule again
+- **EXCLUDED** HYPE - only 71 days of history (need 180); order book too thin: $247k within 1% (need $250k)
