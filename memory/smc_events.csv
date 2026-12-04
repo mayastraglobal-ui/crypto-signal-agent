@@ -45653,3 +45653,20 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-04 00:45,XRP,15m,FVG,bull,,0.8525,0.8593,0.769,,1h,STRONG_BEAR,,smc-1.0,Binance
 2026-12-04 01:15,XRP,15m,FVG_RETRACE,bear,,0.8653,0.8698,,Asia,1h,STRONG_BEAR,first retrace into the gap,smc-1.0,Binance
 2026-12-04 01:15,XRP,15m,FVG_FILLED,bear,,0.8653,0.8698,,Asia,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-04 02:00,ETH,1h,FVG_RETRACE,bull,,1586.42,1603.48,,Asia,4h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-04 02:00,ETH,30m,FVG_RETRACE,bull,,1581.8,1598.24,,Asia,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-04 01:45,ETH,15m,SWEEP,bull,1608.43,,,0.878,Asia,1h,UNCLEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-04 02:00,ETH,15m,WEAK_BREAK,bear,1608.43,,,0.457,Asia,1h,UNCLEAR,no displacement,smc-1.0,Binance
+2026-12-04 02:00,ETH,15m,OB_INVALID,bull,,1603.48,1628.65,,Asia,1h,UNCLEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-04 02:15,ETH,15m,BREAKER_RETEST,bear,,1603.48,1628.65,,Asia,1h,UNCLEAR,failed order block retested from the other side,smc-1.0,Binance
+2026-12-04 02:00,SOL,1h,FVG_FILLED,bull,,68.55,69.4,,Asia,4h,EXPANSION,,smc-1.0,Binance
+2026-12-04 02:00,SOL,30m,BOS,bear,68.7,,,0.047,Asia,1h,UNCLEAR,no displacement,smc-1.0,Binance
+2026-12-04 02:00,SOL,30m,FVG_FILLED,bull,,68.55,69.01,,Asia,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-04 01:30,SOL,15m,FVG_FILLED,bull,,69.03,69.29,,Asia,1h,TRANSITION,,smc-1.0,Binance
+2026-12-04 01:45,SOL,15m,SWEEP,bull,68.7,,,0.259,Asia,1h,TRANSITION,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-04 02:00,SOL,15m,WEAK_BREAK,bear,68.7,,,0.071,Asia,1h,UNCLEAR,no displacement,smc-1.0,Binance
+2026-12-04 02:00,XRP,30m,FVG_RETRACE,bull,,0.8561,0.8593,,Asia,1h,STRONG_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-04 02:00,XRP,30m,FVG_FILLED,bull,,0.8561,0.8593,,Asia,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-04 02:30,XRP,30m,FVG,bear,,0.8579,0.8616,0.309,Asia,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-04 01:45,XRP,15m,FVG_RETRACE,bull,,0.8525,0.8593,,Asia,1h,STRONG_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-04 02:30,ZEC,15m,SWEEP,bull,935.0,,,0.108,Asia,1h,WEAK_BULL,sell-side liquidity swept (swing low),smc-1.0,Binance

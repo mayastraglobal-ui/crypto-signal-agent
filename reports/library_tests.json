@@ -9,7 +9,7 @@
    "trades": 968,
    "avg_r": 0.164,
    "test_avg_r": 0.281,
-   "tested_utc": "2026-12-04 00:16",
+   "tested_utc": "2026-12-04 01:28",
    "library": true,
    "coins": {
     "BTC": {
@@ -36,14 +36,6 @@
      "test_avg_r": null,
      "positive": true
     },
-    "BNB": {
-     "n": 145,
-     "avg_r": 0.185,
-     "win_rate": 40.0,
-     "test_n": 0,
-     "test_avg_r": null,
-     "positive": true
-    },
     "XRP": {
      "n": 120,
      "avg_r": 0.299,
@@ -59,6 +51,14 @@
      "test_n": 0,
      "test_avg_r": null,
      "positive": false
+    },
+    "BNB": {
+     "n": 145,
+     "avg_r": 0.185,
+     "win_rate": 40.0,
+     "test_n": 0,
+     "test_avg_r": null,
+     "positive": true
     },
     "SUI": {
      "n": 56,

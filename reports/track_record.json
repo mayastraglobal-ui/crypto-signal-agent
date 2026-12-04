@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-04 01:17",
+ "utc": "2026-12-04 02:32",
  "settings": {
   "enabled": true,
   "streak_p": 0.05,
@@ -32,15 +32,15 @@
   "sd": 1.408
  },
  "silent": {
-  "n": 219,
+  "n": 220,
   "wins": 72,
-  "win_rate": 32.9,
-  "avg_r": -0.068,
-  "total_r": -14.84,
+  "win_rate": 32.7,
+  "avg_r": -0.072,
+  "total_r": -15.88,
   "max_dd_r": 42.06,
   "cur_loss_run": 8,
   "max_loss_run": 17,
-  "sd": 1.433
+  "sd": 1.431
  },
  "alerts_known": true,
  "by_stage": {
@@ -573,9 +573,9 @@
     "sd": 1.534
    },
    "backtest": {
-    "n": 501,
-    "avg_r": 0.012,
-    "win_rate": 36.3
+    "n": 503,
+    "avg_r": 0.015,
+    "win_rate": 36.4
    },
    "verdict": "ok",
    "why": [],
@@ -1197,9 +1197,9 @@
     "sd": 1.745
    },
    "backtest": {
-    "n": 233,
-    "avg_r": 0.051,
-    "win_rate": 38.6
+    "n": 234,
+    "avg_r": 0.046,
+    "win_rate": 38.5
    },
    "verdict": "ok",
    "why": [],
@@ -1223,9 +1223,9 @@
     "sd": 1.721
    },
    "backtest": {
-    "n": 222,
-    "avg_r": 0.039,
-    "win_rate": 36.9
+    "n": 223,
+    "avg_r": 0.034,
+    "win_rate": 36.8
    },
    "verdict": "ok",
    "why": [],
@@ -2192,7 +2192,7 @@
    "verdict": "ok",
    "why": [],
    "last_utc": "2026-11-23 03:59",
-   "sent": true
+   "sent": false
   },
   {
    "key": "P04-MACD-SUPERTREND-V4@1.0|4h",
