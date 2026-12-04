@@ -45930,3 +45930,11 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-04 16:45,ETH,15m,OB_RETEST,bull,,1544.62,1550.34,,,1h,HIGH_VOL_RANGE,first return into the order block,smc-1.0,Binance
 2026-12-04 16:45,ETH,15m,FVG_FILLED,bull,,1549.73,1572.58,,,1h,HIGH_VOL_RANGE,,smc-1.0,Binance
 2026-12-04 16:45,XRP,15m,SWEEP,bull,0.8012,,,0.155,,1h,STRONG_BEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-04 17:45,BTC,15m,OB_INVALID,bull,,50380.61,50636.88,,,1h,WEAK_BEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-04 18:00,BTC,15m,BREAKER_RETEST,bear,,50380.61,50636.88,,,1h,WEAK_BEAR,failed order block retested from the other side,smc-1.0,Binance
+2026-12-04 17:45,ETH,15m,BOS,bear,1550.66,,,0.002,,1h,HIGH_VOL_RANGE,no displacement,smc-1.0,Binance
+2026-12-04 18:00,SOL,15m,WEAK_BREAK,bear,64.0,,,0.115,,1h,WEAK_BEAR,no displacement,smc-1.0,Binance
+2026-12-04 18:00,SOL,15m,FVG,bear,,64.19,64.38,0.321,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-04 18:00,XRP,30m,FVG,bear,,0.7945,0.8,0.501,,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-04 17:15,XRP,15m,BOS,bear,0.8012,,,0.325,,1h,STRONG_BEAR,no displacement,smc-1.0,Binance
+2026-12-04 18:00,XRP,15m,FVG,bear,,0.7862,0.7941,1.046,,1h,STRONG_BEAR,,smc-1.0,Binance
