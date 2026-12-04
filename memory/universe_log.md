@@ -1723,3 +1723,6 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 ## 2026-12-04 11:11 UTC
 - **EXCLUDED** HYPE - only 71 days of history (need 180)
 - **JOIN** BTC - on your coin list and passes every rule (2 runs in a row)
+
+## 2026-12-04 15:07 UTC
+- **FLAG** ETH - possible wash volume: 24h volume is 1,032x the 1% order-book depth (flag only, not excluded)
