@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-04 22:11",
+ "generated_utc": "2026-12-04 23:12",
  "book": {
-  "utc": "2026-12-04 22:11",
-  "beijing": "2026-12-05 06:11",
+  "utc": "2026-12-04 23:12",
+  "beijing": "2026-12-05 07:12",
   "active": [
    {
     "id": "XRP-4h-donchian_breakout-VEXIT-FDISP-2026-12-03 19:59",
@@ -219,14 +219,14 @@
     "strategy": "TRD-H4-BREAKOUT-S3",
     "version": "1.0",
     "stage": "PAPER_TRADING",
-    "state": "POSITION_ACTIVE",
+    "state": "TP1_HIT",
     "entry": 50624.86,
-    "stop": 52918.666635252026,
+    "stop": 50624.86,
     "tp1": 46037.24672949595,
     "sim_tf": "1h",
     "since": "2026-12-04 08:00",
-    "open_r": 1.11,
-    "next_action": "HOLD"
+    "open_r": 2.01,
+    "next_action": "HOLD - stop at breakeven"
    },
    {
     "id": "BTC-1h-TRD-H4-BREAKOUT-S3-2026-12-04 18:59",
@@ -242,7 +242,7 @@
     "tp1": 44534.219576971795,
     "sim_tf": "1h",
     "since": "2026-12-04 19:00",
-    "open_r": 0.42,
+    "open_r": 1.34,
     "next_action": "HOLD"
    },
    {
@@ -276,7 +276,7 @@
     "tp1": 44316.16246433096,
     "sim_tf": "1h",
     "since": "2026-12-04 20:00",
-    "open_r": 0.32,
+    "open_r": 1.24,
     "next_action": "HOLD"
    },
    {
@@ -328,6 +328,21 @@
     "signal": "2026-12-04 19:59",
     "valid_bars": 5,
     "bars": 0
+   },
+   {
+    "id": "BTC-1h-TRD-H4-BREAKOUT-S3-2026-12-04 22:59",
+    "coin": "BTC",
+    "direction": "SHORT",
+    "tf": "1h",
+    "strategy": "TRD-H4-BREAKOUT-S3",
+    "version": "1.0",
+    "stage": "PAPER_TRADING",
+    "state": "AWAITING_FILL",
+    "limit": 46018.56,
+    "stop": 48702.483628984126,
+    "signal": "2026-12-04 22:59",
+    "valid_bars": 2,
+    "bars": 0
    }
   ],
   "day_r": 0.0,
@@ -342,11 +357,11 @@
   "empty": false
  },
  "text": [
-  "POSITION BOOK \u2014 2026-12-04 22:11 UTC / 2026-12-05 06:11 Beijing",
+  "POSITION BOOK \u2014 2026-12-04 23:12 UTC / 2026-12-05 07:12 Beijing",
   "Active:    XRP \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP v1.0 \u00b7 entry 0.8452 \u00b7 stop 0.891094 \u00b7 open +1.53R \u00b7 HOLD \u00b7 watch: regime changed EXPANSION -> TRANSITION",
   "Awaiting:  none",
-  "Limit:     BTC \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST (PAPER_TRADING) \u00b7 limit 49,771.64 \u00b7 0/5 candles waited | SOL \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST (PAPER_TRADING) \u00b7 limit 63.3139 \u00b7 0/5 candles waited",
-  "Paper:     BTC \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-S2 v1.0 \u00b7 entry 52,510.76 \u00b7 stop 55,294.48 \u00b7 open +1.34R \u00b7 HOLD \u00b7 watch: regime changed EXPANSION -> STRONG_BEAR (PAPER_TRADING) | BTC \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST v1.0 \u00b7 entry 53,206.69 \u00b7 stop 55,990.41 \u00b7 open +1.59R \u00b7 HOLD \u00b7 watch: regime changed EXPANSION -> STRONG_BEAR (PAPER_TRADING) | BTC \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-FRETEST v1.0 \u00b7 entry 53,206.69 \u00b7 stop 55,990.41 \u00b7 open +1.59R \u00b7 HOLD \u00b7 watch: regime changed EXPANSION -> STRONG_BEAR (PAPER_TRADING) | BTC \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 52,510.76 \u00b7 stop 55,294.48 \u00b7 open +1.34R \u00b7 HOLD \u00b7 watch: regime changed EXPANSION -> STRONG_BEAR (VALIDATION) | XRP \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-S2 v1.0 \u00b7 entry 0.8452 \u00b7 stop 0.891094 \u00b7 open +1.53R \u00b7 HOLD \u00b7 watch: regime changed EXPANSION -> TRANSITION (PAPER_TRADING) | XRP \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST v1.0 \u00b7 entry 0.856674 \u00b7 stop 0.902568 \u00b7 open +1.78R \u00b7 HOLD \u00b7 watch: regime changed EXPANSION -> TRANSITION (PAPER_TRADING) | XRP \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-FRETEST v1.0 \u00b7 entry 0.856674 \u00b7 stop 0.902568 \u00b7 open +1.78R \u00b7 HOLD \u00b7 watch: regime changed EXPANSION -> TRANSITION (PAPER_TRADING) | XRP \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 0.8452 \u00b7 stop 0.891094 \u00b7 open +1.53R \u00b7 HOLD \u00b7 watch: regime changed EXPANSION -> TRANSITION (VALIDATION) | XRP \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-S2 v1.0 \u00b7 entry 0.8506 \u00b7 stop 0.899044 \u00b7 open +1.56R \u00b7 HOLD \u00b7 watch: regime changed EXPANSION -> TRANSITION (PAPER_TRADING) | BTC \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST v1.0 \u00b7 entry 51,575.43 \u00b7 stop 55,377.70 \u00b7 open +0.73R \u00b7 HOLD \u00b7 watch: regime changed EXPANSION -> STRONG_BEAR (PAPER_TRADING) | BTC \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 50,624.86 \u00b7 stop 54,427.13 \u00b7 open +0.48R \u00b7 HOLD \u00b7 watch: regime changed EXPANSION -> STRONG_BEAR (VALIDATION) | BTC \u00b7 SHORT \u00b7 1h \u00b7 TRD-H4-BREAKOUT-S3 v1.0 \u00b7 entry 50,624.86 \u00b7 stop 52,918.67 \u00b7 open +1.11R \u00b7 HOLD (PAPER_TRADING) | BTC \u00b7 SHORT \u00b7 1h \u00b7 TRD-H4-BREAKOUT-S3 v1.0 \u00b7 entry 49,005.20 \u00b7 stop 51,240.69 \u00b7 open +0.42R \u00b7 HOLD (PAPER_TRADING) | BTC \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 48,786.33 \u00b7 stop 52,727.57 \u00b7 open -0.00R \u00b7 HOLD (VALIDATION) | BTC \u00b7 SHORT \u00b7 1h \u00b7 TRD-H4-BREAKOUT-S3 v1.0 \u00b7 entry 48,786.33 \u00b7 stop 51,021.41 \u00b7 open +0.32R \u00b7 HOLD (PAPER_TRADING) | SOL \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 62.1300 \u00b7 stop 66.8656 \u00b7 open -0.00R \u00b7 HOLD (VALIDATION)",
+  "Limit:     BTC \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST (PAPER_TRADING) \u00b7 limit 49,771.64 \u00b7 0/5 candles waited | SOL \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST (PAPER_TRADING) \u00b7 limit 63.3139 \u00b7 0/5 candles waited | BTC \u00b7 SHORT \u00b7 1h \u00b7 TRD-H4-BREAKOUT-S3 (PAPER_TRADING) \u00b7 limit 46,018.56 \u00b7 0/2 candles waited",
+  "Paper:     BTC \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-S2 v1.0 \u00b7 entry 52,510.76 \u00b7 stop 55,294.48 \u00b7 open +1.34R \u00b7 HOLD \u00b7 watch: regime changed EXPANSION -> STRONG_BEAR (PAPER_TRADING) | BTC \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST v1.0 \u00b7 entry 53,206.69 \u00b7 stop 55,990.41 \u00b7 open +1.59R \u00b7 HOLD \u00b7 watch: regime changed EXPANSION -> STRONG_BEAR (PAPER_TRADING) | BTC \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-FRETEST v1.0 \u00b7 entry 53,206.69 \u00b7 stop 55,990.41 \u00b7 open +1.59R \u00b7 HOLD \u00b7 watch: regime changed EXPANSION -> STRONG_BEAR (PAPER_TRADING) | BTC \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 52,510.76 \u00b7 stop 55,294.48 \u00b7 open +1.34R \u00b7 HOLD \u00b7 watch: regime changed EXPANSION -> STRONG_BEAR (VALIDATION) | XRP \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-S2 v1.0 \u00b7 entry 0.8452 \u00b7 stop 0.891094 \u00b7 open +1.53R \u00b7 HOLD \u00b7 watch: regime changed EXPANSION -> TRANSITION (PAPER_TRADING) | XRP \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST v1.0 \u00b7 entry 0.856674 \u00b7 stop 0.902568 \u00b7 open +1.78R \u00b7 HOLD \u00b7 watch: regime changed EXPANSION -> TRANSITION (PAPER_TRADING) | XRP \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-FRETEST v1.0 \u00b7 entry 0.856674 \u00b7 stop 0.902568 \u00b7 open +1.78R \u00b7 HOLD \u00b7 watch: regime changed EXPANSION -> TRANSITION (PAPER_TRADING) | XRP \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 0.8452 \u00b7 stop 0.891094 \u00b7 open +1.53R \u00b7 HOLD \u00b7 watch: regime changed EXPANSION -> TRANSITION (VALIDATION) | XRP \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-S2 v1.0 \u00b7 entry 0.8506 \u00b7 stop 0.899044 \u00b7 open +1.56R \u00b7 HOLD \u00b7 watch: regime changed EXPANSION -> TRANSITION (PAPER_TRADING) | BTC \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST v1.0 \u00b7 entry 51,575.43 \u00b7 stop 55,377.70 \u00b7 open +0.73R \u00b7 HOLD \u00b7 watch: regime changed EXPANSION -> STRONG_BEAR (PAPER_TRADING) | BTC \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 50,624.86 \u00b7 stop 54,427.13 \u00b7 open +0.48R \u00b7 HOLD \u00b7 watch: regime changed EXPANSION -> STRONG_BEAR (VALIDATION) | BTC \u00b7 SHORT \u00b7 1h \u00b7 TRD-H4-BREAKOUT-S3 v1.0 \u00b7 entry 50,624.86 \u00b7 stop 50,624.86 \u00b7 open +2.01R \u00b7 HOLD - stop at breakeven (PAPER_TRADING) | BTC \u00b7 SHORT \u00b7 1h \u00b7 TRD-H4-BREAKOUT-S3 v1.0 \u00b7 entry 49,005.20 \u00b7 stop 51,240.69 \u00b7 open +1.34R \u00b7 HOLD (PAPER_TRADING) | BTC \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 48,786.33 \u00b7 stop 52,727.57 \u00b7 open -0.00R \u00b7 HOLD (VALIDATION) | BTC \u00b7 SHORT \u00b7 1h \u00b7 TRD-H4-BREAKOUT-S3 v1.0 \u00b7 entry 48,786.33 \u00b7 stop 51,021.41 \u00b7 open +1.24R \u00b7 HOLD (PAPER_TRADING) | SOL \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 62.1300 \u00b7 stop 66.8656 \u00b7 open -0.00R \u00b7 HOLD (VALIDATION)",
   "Closed:    none",
   "Day: +0.00R (limit -3R) \u00b7 Week: +0.00R (limit -6R) \u00b7 Heat: 1/3",
   "Risk:      no halt \u00b7 risk per trade 0.5% \u00b7 NEXT EVENT FOMC decision (Dec 8-9 meeting) + press conference 2026-12-09 19:00 UTC"
@@ -438,14 +453,25 @@
  "watching": [
   {
    "coin": "BTC",
-   "tf": "1h",
-   "strategy": "TRD-H4-BREAKOUT-S3",
+   "tf": "30m",
+   "strategy": "TRD-H4-BREAKOUT-FDISP-FNOTEXT",
    "version": "1.0",
-   "stage": "PAPER_TRADING",
+   "stage": "VALIDATION",
    "direction": "SHORT",
    "state": "SETUP_FORMING",
-   "rules_true": "1/2",
-   "missing": "close < prev(lowest(low,20))"
+   "rules_true": "4/5",
+   "missing": "ema(close,20) - close < 2.0 * atr(14)"
+  },
+  {
+   "coin": "BTC",
+   "tf": "30m",
+   "strategy": "TRD-H4-BREAKOUT-S3-FDISP-FNOTEXT",
+   "version": "1.0",
+   "stage": "VALIDATION",
+   "direction": "SHORT",
+   "state": "SETUP_FORMING",
+   "rules_true": "3/4",
+   "missing": "ema(close,20) - close < 2.0 * atr(14)"
   },
   {
    "coin": "BTC",
@@ -525,28 +551,6 @@
    "missing": "trend4h_short == 1"
   },
   {
-   "coin": "ETH",
-   "tf": "30m",
-   "strategy": "P01-BREAKOUT-V2",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "SHORT",
-   "state": "SETUP_FORMING",
-   "rules_true": "2/3",
-   "missing": "close < prev(lowest(low,20))"
-  },
-  {
-   "coin": "SOL",
-   "tf": "1h",
-   "strategy": "TRD-H4-BREAKOUT-S3",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "SHORT",
-   "state": "SETUP_FORMING",
-   "rules_true": "1/2",
-   "missing": "close < prev(lowest(low,20))"
-  },
-  {
    "coin": "SOL",
    "tf": "4h",
    "strategy": "donchian_breakout-VEXIT-FDISP",
@@ -613,17 +617,6 @@
    "missing": "within(displacement_down, 3)"
   },
   {
-   "coin": "XRP",
-   "tf": "1h",
-   "strategy": "TRD-H4-BREAKOUT-S3",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "SHORT",
-   "state": "SETUP_FORMING",
-   "rules_true": "1/2",
-   "missing": "close < prev(lowest(low,20))"
-  },
-  {
    "coin": "BTC",
    "tf": "1h",
    "strategy": "P03-FIB-PULLBACK-V5",
@@ -632,39 +625,6 @@
    "direction": "SHORT",
    "state": "WATCH",
    "rules_true": "3/5",
-   "missing": null
-  },
-  {
-   "coin": "BTC",
-   "tf": "30m",
-   "strategy": "TRD-H4-BREAKOUT-FDISP-FNOTEXT",
-   "version": "1.0",
-   "stage": "VALIDATION",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "2/5",
-   "missing": null
-  },
-  {
-   "coin": "BTC",
-   "tf": "30m",
-   "strategy": "TRD-H4-BREAKOUT-S3-FDISP-FNOTEXT",
-   "version": "1.0",
-   "stage": "VALIDATION",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "2/4",
-   "missing": null
-  },
-  {
-   "coin": "BTC",
-   "tf": "30m",
-   "strategy": "P01-BREAKOUT-V2",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "1/3",
    "missing": null
   },
   {
@@ -1093,7 +1053,7 @@
    "stage": "VALIDATION",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "1/5",
+   "rules_true": "3/5",
    "missing": null
   },
   {
@@ -1104,18 +1064,7 @@
    "stage": "VALIDATION",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "1/4",
-   "missing": null
-  },
-  {
-   "coin": "SOL",
-   "tf": "30m",
-   "strategy": "P01-BREAKOUT-V2",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "1/3",
+   "rules_true": "2/4",
    "missing": null
   },
   {
@@ -1302,7 +1251,7 @@
    "stage": "VALIDATION",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "2/5",
+   "rules_true": "3/5",
    "missing": null
   },
   {
@@ -1449,5 +1398,448 @@
    "missing": "close < 0"
   }
  ],
- "events_this_run": []
+ "events_this_run": [
+  {
+   "time_utc": "2026-12-04 23:12",
+   "id": "XRP-1h-TRD-H4-BREAKOUT-S3-2026-12-04 05:59",
+   "coin": "XRP",
+   "tf": "1h",
+   "strategy": "TRD-H4-BREAKOUT-S3",
+   "version": "1.0",
+   "stage": "TEST",
+   "from_state": "TP1_HIT",
+   "to_state": "CLOSED",
+   "price": null,
+   "note": "TP2 +2.48R"
+  },
+  {
+   "time_utc": "2026-12-04 23:12",
+   "id": "BTC-1h-TRD-H4-BREAKOUT-S3-2026-12-04 07:59",
+   "coin": "BTC",
+   "tf": "1h",
+   "strategy": "TRD-H4-BREAKOUT-S3",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "from_state": "POSITION_ACTIVE",
+   "to_state": "TP1_HIT",
+   "price": 50624.86,
+   "note": "TP1 reached - stop moved to breakeven"
+  },
+  {
+   "time_utc": "2026-12-04 23:12",
+   "id": "XRP-1h-TRD-H4-BREAKOUT-S3-2026-12-04 07:59",
+   "coin": "XRP",
+   "tf": "1h",
+   "strategy": "TRD-H4-BREAKOUT-S3",
+   "version": "1.0",
+   "stage": "TEST",
+   "from_state": "TP1_HIT",
+   "to_state": "CLOSED",
+   "price": null,
+   "note": "TP2 +2.49R"
+  },
+  {
+   "time_utc": "2026-12-04 23:12",
+   "id": "XRP-1h-TRD-H4-BREAKOUT-S3-2026-12-04 09:59",
+   "coin": "XRP",
+   "tf": "1h",
+   "strategy": "TRD-H4-BREAKOUT-S3",
+   "version": "1.0",
+   "stage": "TEST",
+   "from_state": "POSITION_ACTIVE",
+   "to_state": "TP1_HIT",
+   "price": null,
+   "note": "TP1 reached - stop moved to breakeven"
+  },
+  {
+   "time_utc": "2026-12-04 23:12",
+   "id": "XRP-1h-TRD-H4-BREAKOUT-S3-2026-12-04 09:59",
+   "coin": "XRP",
+   "tf": "1h",
+   "strategy": "TRD-H4-BREAKOUT-S3",
+   "version": "1.0",
+   "stage": "TEST",
+   "from_state": "TP1_HIT",
+   "to_state": "CLOSED",
+   "price": null,
+   "note": "TP2 +2.49R"
+  },
+  {
+   "time_utc": "2026-12-04 23:12",
+   "id": "XRP-1h-TRD-H4-BREAKOUT-S3-2026-12-04 15:59",
+   "coin": "XRP",
+   "tf": "1h",
+   "strategy": "TRD-H4-BREAKOUT-S3",
+   "version": "1.0",
+   "stage": "TEST",
+   "from_state": "POSITION_ACTIVE",
+   "to_state": "TP1_HIT",
+   "price": null,
+   "note": "TP1 reached - stop moved to breakeven"
+  },
+  {
+   "time_utc": "2026-12-04 23:12",
+   "id": "XRP-1h-TRD-H4-BREAKOUT-S3-2026-12-04 15:59",
+   "coin": "XRP",
+   "tf": "1h",
+   "strategy": "TRD-H4-BREAKOUT-S3",
+   "version": "1.0",
+   "stage": "TEST",
+   "from_state": "TP1_HIT",
+   "to_state": "CLOSED",
+   "price": null,
+   "note": "TP2 +2.49R"
+  },
+  {
+   "time_utc": "2026-12-04 23:12",
+   "id": "XRP-30m-P04-MACD-SUPERTREND-V5-2026-12-04 15:59",
+   "coin": "XRP",
+   "tf": "30m",
+   "strategy": "P04-MACD-SUPERTREND-V5",
+   "version": "1.0",
+   "stage": "TEST",
+   "from_state": "POSITION_ACTIVE",
+   "to_state": "TP1_HIT",
+   "price": null,
+   "note": "TP1 reached - stop moved to breakeven"
+  },
+  {
+   "time_utc": "2026-12-04 23:12",
+   "id": "XRP-30m-P04-MACD-SUPERTREND-V5-2026-12-04 15:59",
+   "coin": "XRP",
+   "tf": "30m",
+   "strategy": "P04-MACD-SUPERTREND-V5",
+   "version": "1.0",
+   "stage": "TEST",
+   "from_state": "TP1_HIT",
+   "to_state": "CLOSED",
+   "price": null,
+   "note": "TP2 +2.47R"
+  },
+  {
+   "time_utc": "2026-12-04 23:12",
+   "id": "BTC-30m-P04-MACD-SUPERTREND-V2-2026-12-04 16:59",
+   "coin": "BTC",
+   "tf": "30m",
+   "strategy": "P04-MACD-SUPERTREND-V2",
+   "version": "1.0",
+   "stage": "TEST",
+   "from_state": "TP1_HIT",
+   "to_state": "CLOSED",
+   "price": null,
+   "note": "TP2 +2.48R"
+  },
+  {
+   "time_utc": "2026-12-04 23:12",
+   "id": "XRP-1h-TRD-H4-BREAKOUT-S3-2026-12-04 17:59",
+   "coin": "XRP",
+   "tf": "1h",
+   "strategy": "TRD-H4-BREAKOUT-S3",
+   "version": "1.0",
+   "stage": "TEST",
+   "from_state": "POSITION_ACTIVE",
+   "to_state": "TP1_HIT",
+   "price": 0.7859,
+   "note": "TP1 reached - stop moved to breakeven"
+  },
+  {
+   "time_utc": "2026-12-04 23:12",
+   "id": "BTC-1h-P04-MACD-SUPERTREND-V2-2026-12-04 18:59",
+   "coin": "BTC",
+   "tf": "1h",
+   "strategy": "P04-MACD-SUPERTREND-V2",
+   "version": "1.0",
+   "stage": "TEST",
+   "from_state": "POSITION_ACTIVE",
+   "to_state": "TP1_HIT",
+   "price": 49284.63627643926,
+   "note": "TP1 reached - stop moved to breakeven"
+  },
+  {
+   "time_utc": "2026-12-04 23:12",
+   "id": "BTC-15m-P01-BREAKOUT-V2-2026-12-04 18:59",
+   "coin": "BTC",
+   "tf": "15m",
+   "strategy": "P01-BREAKOUT-V2",
+   "version": "1.0",
+   "stage": "TEST",
+   "from_state": "POSITION_ACTIVE",
+   "to_state": "TP1_HIT",
+   "price": null,
+   "note": "TP1 reached - stop moved to breakeven"
+  },
+  {
+   "time_utc": "2026-12-04 23:12",
+   "id": "BTC-15m-P01-BREAKOUT-V2-2026-12-04 18:59",
+   "coin": "BTC",
+   "tf": "15m",
+   "strategy": "P01-BREAKOUT-V2",
+   "version": "1.0",
+   "stage": "TEST",
+   "from_state": "TP1_HIT",
+   "to_state": "CLOSED",
+   "price": null,
+   "note": "TP2 +2.47R"
+  },
+  {
+   "time_utc": "2026-12-04 23:12",
+   "id": "XRP-1h-TRD-H4-BREAKOUT-S3-2026-12-04 18:59",
+   "coin": "XRP",
+   "tf": "1h",
+   "strategy": "TRD-H4-BREAKOUT-S3",
+   "version": "1.0",
+   "stage": "TEST",
+   "from_state": "POSITION_ACTIVE",
+   "to_state": "TP1_HIT",
+   "price": 0.7788,
+   "note": "TP1 reached - stop moved to breakeven"
+  },
+  {
+   "time_utc": "2026-12-04 23:12",
+   "id": "BTC-15m-P01-BREAKOUT-V2-2026-12-04 19:59",
+   "coin": "BTC",
+   "tf": "15m",
+   "strategy": "P01-BREAKOUT-V2",
+   "version": "1.0",
+   "stage": "TEST",
+   "from_state": "POSITION_ACTIVE",
+   "to_state": "TP1_HIT",
+   "price": null,
+   "note": "TP1 reached - stop moved to breakeven"
+  },
+  {
+   "time_utc": "2026-12-04 23:12",
+   "id": "BTC-15m-P01-BREAKOUT-V2-2026-12-04 19:59",
+   "coin": "BTC",
+   "tf": "15m",
+   "strategy": "P01-BREAKOUT-V2",
+   "version": "1.0",
+   "stage": "TEST",
+   "from_state": "TP1_HIT",
+   "to_state": "CLOSED",
+   "price": null,
+   "note": "TP2 +2.47R"
+  },
+  {
+   "time_utc": "2026-12-04 23:12",
+   "id": "SOL-1h-TRD-H4-BREAKOUT-S3-2026-12-04 19:59",
+   "coin": "SOL",
+   "tf": "1h",
+   "strategy": "TRD-H4-BREAKOUT-S3",
+   "version": "1.0",
+   "stage": "TEST",
+   "from_state": "POSITION_ACTIVE",
+   "to_state": "TP1_HIT",
+   "price": null,
+   "note": "TP1 reached - stop moved to breakeven"
+  },
+  {
+   "time_utc": "2026-12-04 23:12",
+   "id": "SOL-1h-TRD-H4-BREAKOUT-S3-2026-12-04 19:59",
+   "coin": "SOL",
+   "tf": "1h",
+   "strategy": "TRD-H4-BREAKOUT-S3",
+   "version": "1.0",
+   "stage": "TEST",
+   "from_state": "TP1_HIT",
+   "to_state": "CLOSED",
+   "price": null,
+   "note": "TP2 +2.49R"
+  },
+  {
+   "time_utc": "2026-12-04 23:12",
+   "id": "XRP-1h-TRD-H4-BREAKOUT-S3-2026-12-04 19:59",
+   "coin": "XRP",
+   "tf": "1h",
+   "strategy": "TRD-H4-BREAKOUT-S3",
+   "version": "1.0",
+   "stage": "TEST",
+   "from_state": "POSITION_ACTIVE",
+   "to_state": "TP1_HIT",
+   "price": 0.7751,
+   "note": "TP1 reached - stop moved to breakeven"
+  },
+  {
+   "time_utc": "2026-12-04 23:12",
+   "id": "BTC-15m-P01-BREAKOUT-V2-2026-12-04 20:14",
+   "coin": "BTC",
+   "tf": "15m",
+   "strategy": "P01-BREAKOUT-V2",
+   "version": "1.0",
+   "stage": "TEST",
+   "from_state": "POSITION_ACTIVE",
+   "to_state": "TP1_HIT",
+   "price": null,
+   "note": "TP1 reached - stop moved to breakeven"
+  },
+  {
+   "time_utc": "2026-12-04 23:12",
+   "id": "BTC-15m-P01-BREAKOUT-V2-2026-12-04 20:14",
+   "coin": "BTC",
+   "tf": "15m",
+   "strategy": "P01-BREAKOUT-V2",
+   "version": "1.0",
+   "stage": "TEST",
+   "from_state": "TP1_HIT",
+   "to_state": "CLOSED",
+   "price": null,
+   "note": "TP2 +2.47R"
+  },
+  {
+   "time_utc": "2026-12-04 23:12",
+   "id": "ETH-15m-P04-MACD-SUPERTREND-V2-2026-12-04 20:14",
+   "coin": "ETH",
+   "tf": "15m",
+   "strategy": "P04-MACD-SUPERTREND-V2",
+   "version": "1.0",
+   "stage": "TEST",
+   "from_state": "POSITION_ACTIVE",
+   "to_state": "TP1_HIT",
+   "price": null,
+   "note": "TP1 reached - stop moved to breakeven"
+  },
+  {
+   "time_utc": "2026-12-04 23:12",
+   "id": "ETH-15m-P04-MACD-SUPERTREND-V2-2026-12-04 20:14",
+   "coin": "ETH",
+   "tf": "15m",
+   "strategy": "P04-MACD-SUPERTREND-V2",
+   "version": "1.0",
+   "stage": "TEST",
+   "from_state": "TP1_HIT",
+   "to_state": "CLOSED",
+   "price": null,
+   "note": "TP2 +2.46R"
+  },
+  {
+   "time_utc": "2026-12-04 23:12",
+   "id": "BTC-1h-TRD-H4-BREAKOUT-S3-2026-12-04 22:59",
+   "coin": "BTC",
+   "tf": "1h",
+   "strategy": "TRD-H4-BREAKOUT-S3",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "from_state": "",
+   "to_state": "AWAITING_FILL",
+   "price": 46018.56,
+   "note": "1h signal closed - limit order placed"
+  },
+  {
+   "time_utc": "2026-12-04 23:12",
+   "id": "BTC-15m-P01-BREAKOUT-V2-2026-12-04 22:59",
+   "coin": "BTC",
+   "tf": "15m",
+   "strategy": "P01-BREAKOUT-V2",
+   "version": "1.0",
+   "stage": "TEST",
+   "from_state": "",
+   "to_state": "ENTRY_TRIGGERED",
+   "price": 46018.56,
+   "note": "15m signal candle closed"
+  },
+  {
+   "time_utc": "2026-12-04 23:12",
+   "id": "BTC-15m-P01-BREAKOUT-V2-2026-12-04 22:59",
+   "coin": "BTC",
+   "tf": "15m",
+   "strategy": "P01-BREAKOUT-V2",
+   "version": "1.0",
+   "stage": "TEST",
+   "from_state": "ENTRY_TRIGGERED",
+   "to_state": "POSITION_ACTIVE",
+   "price": 46018.56,
+   "note": ""
+  },
+  {
+   "time_utc": "2026-12-04 23:12",
+   "id": "ETH-30m-P01-BREAKOUT-V2-2026-12-04 22:59",
+   "coin": "ETH",
+   "tf": "30m",
+   "strategy": "P01-BREAKOUT-V2",
+   "version": "1.0",
+   "stage": "TEST",
+   "from_state": "",
+   "to_state": "ENTRY_TRIGGERED",
+   "price": 1407.8,
+   "note": "30m signal candle closed"
+  },
+  {
+   "time_utc": "2026-12-04 23:12",
+   "id": "ETH-30m-P01-BREAKOUT-V2-2026-12-04 22:59",
+   "coin": "ETH",
+   "tf": "30m",
+   "strategy": "P01-BREAKOUT-V2",
+   "version": "1.0",
+   "stage": "TEST",
+   "from_state": "ENTRY_TRIGGERED",
+   "to_state": "POSITION_ACTIVE",
+   "price": 1407.8,
+   "note": ""
+  },
+  {
+   "time_utc": "2026-12-04 23:12",
+   "id": "SOL-1h-TRD-H4-BREAKOUT-S3-2026-12-04 22:59",
+   "coin": "SOL",
+   "tf": "1h",
+   "strategy": "TRD-H4-BREAKOUT-S3",
+   "version": "1.0",
+   "stage": "TEST",
+   "from_state": "",
+   "to_state": "AWAITING_FILL",
+   "price": 56.54,
+   "note": "1h signal closed - limit order placed"
+  },
+  {
+   "time_utc": "2026-12-04 23:12",
+   "id": "SOL-1h-P01-BREAKOUT-V2-2026-12-04 22:59",
+   "coin": "SOL",
+   "tf": "1h",
+   "strategy": "P01-BREAKOUT-V2",
+   "version": "1.0",
+   "stage": "TEST",
+   "from_state": "",
+   "to_state": "AWAITING_FILL",
+   "price": 57.00598052811689,
+   "note": "1h signal closed - limit order placed"
+  },
+  {
+   "time_utc": "2026-12-04 23:12",
+   "id": "SOL-30m-P01-BREAKOUT-V2-2026-12-04 22:59",
+   "coin": "SOL",
+   "tf": "30m",
+   "strategy": "P01-BREAKOUT-V2",
+   "version": "1.0",
+   "stage": "TEST",
+   "from_state": "",
+   "to_state": "ENTRY_TRIGGERED",
+   "price": 56.54,
+   "note": "30m signal candle closed"
+  },
+  {
+   "time_utc": "2026-12-04 23:12",
+   "id": "SOL-30m-P01-BREAKOUT-V2-2026-12-04 22:59",
+   "coin": "SOL",
+   "tf": "30m",
+   "strategy": "P01-BREAKOUT-V2",
+   "version": "1.0",
+   "stage": "TEST",
+   "from_state": "ENTRY_TRIGGERED",
+   "to_state": "POSITION_ACTIVE",
+   "price": 56.54,
+   "note": ""
+  },
+  {
+   "time_utc": "2026-12-04 23:12",
+   "id": "XRP-1h-TRD-H4-BREAKOUT-S3-2026-12-04 22:59",
+   "coin": "XRP",
+   "tf": "1h",
+   "strategy": "TRD-H4-BREAKOUT-S3",
+   "version": "1.0",
+   "stage": "TEST",
+   "from_state": "",
+   "to_state": "AWAITING_FILL",
+   "price": 0.7276,
+   "note": "1h signal closed - limit order placed"
+  }
+ ]
 }
