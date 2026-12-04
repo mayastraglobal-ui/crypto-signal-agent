@@ -597,3 +597,7 @@ BACKTESTING = tested, not good enough yet · VALIDATION = passed the backtest ga
 
 ## 2026-12-04 00:16 UTC
 - **P01-BREAKOUT-V3@1.0 4h**: VALIDATION → **BACKTESTING** (Monte Carlo 95% worst drawdown per 100 trades 18.0R - limit 17R)
+
+## 2026-12-04 01:28 UTC
+- **P01-BREAKOUT-V3@1.0 4h**: BACKTESTING → **VALIDATION** (multiple-testing bar: t-statistic 2.88 of the average trade, needs 3.78 after 636 trials)
+- **P04-MACD-SUPERTREND-V3@1.0 4h**: BACKTESTING → **FAILED** (Monte Carlo 95% worst drawdown per 100 trades 18.9R - limit 17R; not profitable in BOTH train and unseen test)
