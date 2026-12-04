@@ -1,11 +1,11 @@
 {
- "last_entry_utc": "2026-12-04 01:10",
+ "last_entry_utc": "2026-12-04 08:00",
  "days": 30,
  "all": {
-  "alerts": 76,
+  "alerts": 78,
   "took": 69,
   "skipped": 1,
-  "no_answer": 6,
+  "no_answer": 8,
   "plan_took": {
    "n": 61,
    "total_r": 45.849,
@@ -60,10 +60,10 @@
   "missing_result": 6
  },
  "recent": {
-  "alerts": 70,
+  "alerts": 72,
   "took": 64,
   "skipped": 1,
-  "no_answer": 5,
+  "no_answer": 7,
   "plan_took": {
    "n": 56,
    "total_r": 50.849,
@@ -240,7 +240,7 @@
   },
   {
    "cell": "donchian_breakout-VEXIT 4h",
-   "alerts": 10,
+   "alerts": 11,
    "took": 8,
    "skipped": 0,
    "plan_avg_r": 0.85,
@@ -280,7 +280,7 @@
   },
   {
    "cell": "donchian_breakout-VEXIT-FRETEST 4h",
-   "alerts": 10,
+   "alerts": 11,
    "took": 10,
    "skipped": 0,
    "plan_avg_r": 0.0,

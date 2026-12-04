@@ -2,11 +2,11 @@
 
 From journal/my_trades.csv on the branch `journal` (the live watcher's Telegram buttons, the plan result of every alert and your /result replies). Plan = the backtest rules followed on 5m candles, before fees. Report only: nothing here changes a strategy, a gate or a cost.
 
-Last journal entry: 2026-12-04 01:10 UTC
-- Last 30 days: 70 alerts · took 64 · skipped 1 · no answer 5
+Last journal entry: 2026-12-04 08:00 UTC
+- Last 30 days: 72 alerts · took 64 · skipped 1 · no answer 7
   - plan result: took +0.91R avg over 56 · skipped +2.50R avg over 1 · no answer -0.12R avg over 4
   - your real results: +1.21R avg over 54 · gap to the plan +0.28R per trade (54)
-- All time: 76 alerts · took 69 · skipped 1 · no answer 6
+- All time: 78 alerts · took 69 · skipped 1 · no answer 8
   - plan result: took +0.75R avg over 61 · skipped +2.50R avg over 1 · no answer -0.30R avg over 5
   - your real results: +1.01R avg over 59 · gap to the plan +0.24R per trade (59)
 - Per strategy (all time): cell · alerts · took · plan avg · your avg
@@ -22,11 +22,11 @@ Last journal entry: 2026-12-04 01:10 UTC
   - P12-LEADER-V1 4h · 1 · 1 · -1.00R (1) · -1.20R (1)
   - P12-LEADER-V2 4h · 1 · 1 · -1.00R (1) · -1.00R (1)
   - TRD-H4-BREAKOUT-S3 1h · 12 · 12 · +0.97R (12) · +1.29R (11)
-  - donchian_breakout-VEXIT 4h · 10 · 8 · +0.85R (10) · +1.75R (8)
+  - donchian_breakout-VEXIT 4h · 11 · 8 · +0.85R (10) · +1.75R (8)
   - donchian_breakout-VEXIT-FDISP 4h · 17 · 17 · +1.59R (15) · +1.95R (15)
   - donchian_breakout-VEXIT-FDISP-FRETEST 4h · 2 · 2 · - · -
   - donchian_breakout-VEXIT-FDISP-S2 4h · 5 · 3 · -1.00R (4) · -1.00R (3)
-  - donchian_breakout-VEXIT-FRETEST 4h · 10 · 10 · +0.00R (7) · +0.29R (7)
+  - donchian_breakout-VEXIT-FRETEST 4h · 11 · 10 · +0.00R (7) · +0.29R (7)
   - donchian_breakout-VEXIT-S4 4h · 2 · 1 · -1.00R (2) · -1.00R (1)
 - With vs without the 5m check (the same setups):
   - 4h: every setup without the 5m check -1.00R over 2 · the ones the 5m check passed none yet · the ones it rejected -1.00R over 2 · alerts sent (5m entry) +0.73R over 46 (plan results, before fees)

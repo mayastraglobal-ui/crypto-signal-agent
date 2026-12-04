@@ -1707,3 +1707,7 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 - **ELIGIBLE** BTC - passes every rule again
 - **EXCLUDED** ZEC - 24h move +25.9% is beyond ±25% - suspended for the rest of the UTC day
 - **LEAVE** ZEC - not eligible: 24h move +25.9% is beyond ±25% - suspended for the rest of the UTC day
+
+## 2026-12-04 08:11 UTC
+- **FLAG** ETH - possible wash volume: 24h volume is 1,178x the 1% order-book depth (flag only, not excluded)
+- **JOIN** BTC - on your coin list and passes every rule (2 runs in a row)
