@@ -594,3 +594,6 @@ BACKTESTING = tested, not good enough yet · VALIDATION = passed the backtest ga
 
 ## 2026-12-02 18:40 UTC
 - **R4-HLHB@1.0 1h**: FAILED → **BACKTESTING** (avg +0.10R/trade (needs +0.10R); profit factor 1.18; recovery factor 2.09 (net +25.8R / max drawdown 12.4R) - needs 3; Monte Carlo 95% worst drawdown per 100 trades 23.5R - limit 17R)
+
+## 2026-12-04 00:16 UTC
+- **P01-BREAKOUT-V3@1.0 4h**: VALIDATION → **BACKTESTING** (Monte Carlo 95% worst drawdown per 100 trades 18.0R - limit 17R)
