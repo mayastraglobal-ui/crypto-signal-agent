@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-04 18:11",
+ "utc": "2026-12-04 19:11",
  "settings": {
   "enabled": true,
   "streak_p": 0.05,
@@ -10,15 +10,15 @@
   "curve_points": 60
  },
  "total": {
-  "n": 421,
-  "wins": 167,
-  "win_rate": 39.7,
-  "avg_r": 0.116,
-  "total_r": 48.81,
+  "n": 423,
+  "wins": 169,
+  "win_rate": 40.0,
+  "avg_r": 0.127,
+  "total_r": 53.74,
   "max_dd_r": 59.47,
-  "cur_loss_run": 10,
+  "cur_loss_run": 0,
   "max_loss_run": 30,
-  "sd": 1.45
+  "sd": 1.456
  },
  "yours": {
   "n": 57,
@@ -32,29 +32,29 @@
   "sd": 1.408
  },
  "silent": {
-  "n": 221,
-  "wins": 72,
-  "win_rate": 32.6,
-  "avg_r": -0.077,
-  "total_r": -16.94,
+  "n": 223,
+  "wins": 74,
+  "win_rate": 33.2,
+  "avg_r": -0.054,
+  "total_r": -12.01,
   "max_dd_r": 42.06,
-  "cur_loss_run": 9,
+  "cur_loss_run": 0,
   "max_loss_run": 17,
-  "sd": 1.429
+  "sd": 1.443
  },
  "alerts_known": true,
  "by_stage": {
   "TEST": {
    "label": "\ud83d\udd35 TEST",
-   "n": 279,
-   "wins": 96,
-   "win_rate": 34.4,
-   "avg_r": 0.012,
-   "total_r": 3.27,
+   "n": 281,
+   "wins": 98,
+   "win_rate": 34.9,
+   "avg_r": 0.029,
+   "total_r": 8.2,
    "max_dd_r": 47.91,
-   "cur_loss_run": 9,
+   "cur_loss_run": 0,
    "max_loss_run": 20,
-   "sd": 1.465
+   "sd": 1.474
   },
   "PAPER_TRADING": {
    "label": "\ud83d\udfe1 PAPER",
@@ -562,15 +562,15 @@
    "stage": "TEST",
    "label": "\ud83d\udd35 TEST",
    "live": {
-    "n": 13,
-    "wins": 4,
-    "win_rate": 30.8,
-    "avg_r": -0.077,
-    "total_r": -1.0,
+    "n": 14,
+    "wins": 5,
+    "win_rate": 35.7,
+    "avg_r": 0.104,
+    "total_r": 1.46,
     "max_dd_r": 5.69,
-    "cur_loss_run": 1,
+    "cur_loss_run": 0,
     "max_loss_run": 4,
-    "sd": 1.534
+    "sd": 1.623
    },
    "backtest": {
     "n": 503,
@@ -579,7 +579,7 @@
    },
    "verdict": "ok",
    "why": [],
-   "last_utc": "2026-12-03 20:29",
+   "last_utc": "2026-12-04 18:29",
    "sent": false
   },
   {
@@ -1415,6 +1415,32 @@
    "sent": false
   },
   {
+   "key": "P04-MACD-SUPERTREND-V2@1.0|30m",
+   "coin": "XRP",
+   "stage": "TEST",
+   "label": "\ud83d\udd35 TEST",
+   "live": {
+    "n": 3,
+    "wins": 3,
+    "win_rate": 100.0,
+    "avg_r": 1.925,
+    "total_r": 5.77,
+    "max_dd_r": 0.0,
+    "cur_loss_run": 0,
+    "max_loss_run": 0,
+    "sd": 0.93
+   },
+   "backtest": {
+    "n": 204,
+    "avg_r": 0.151,
+    "win_rate": 39.7
+   },
+   "verdict": "ok",
+   "why": [],
+   "last_utc": "2026-12-04 18:29",
+   "sent": false
+  },
+  {
    "key": "P07-SQUEEZE-RETEST-V1@1.0|4h",
    "coin": "BTC",
    "stage": "TEST",
@@ -1646,32 +1672,6 @@
    "verdict": "ok",
    "why": [],
    "last_utc": "2026-11-17 23:59",
-   "sent": false
-  },
-  {
-   "key": "P04-MACD-SUPERTREND-V2@1.0|30m",
-   "coin": "XRP",
-   "stage": "TEST",
-   "label": "\ud83d\udd35 TEST",
-   "live": {
-    "n": 2,
-    "wins": 2,
-    "win_rate": 100.0,
-    "avg_r": 1.653,
-    "total_r": 3.31,
-    "max_dd_r": 0.0,
-    "cur_loss_run": 0,
-    "max_loss_run": 0,
-    "sd": 1.135
-   },
-   "backtest": {
-    "n": 204,
-    "avg_r": 0.151,
-    "win_rate": 39.7
-   },
-   "verdict": "ok",
-   "why": [],
-   "last_utc": "2026-11-14 20:59",
    "sent": false
   },
   {
@@ -2961,6 +2961,10 @@
   {
    "t": "2026-12-04 10:29",
    "r": 48.81
+  },
+  {
+   "t": "2026-12-04 18:29",
+   "r": 53.74
   }
  ],
  "note": "Every TEST / PAPER / LIVE setup the hourly scan recorded (entry at the signal close, after fees). 'Your alerts' = the setups that could reach your Telegram (versions of one setup counted once); the silent research records are the other positive program pairs GitHub keeps for the research. The alerts actually sent and your \u2705 / \u274c are in the journal review."

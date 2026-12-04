@@ -1,15 +1,15 @@
 # 📈 Live track record
 
-Updated 2026-12-04 18:11 UTC by the hourly scan (engine/track_record.py). Every TEST / PAPER / LIVE setup the hourly scan recorded (entry at the signal close, after fees). 'Your alerts' = the setups that could reach your Telegram (versions of one setup counted once); the silent research records are the other positive program pairs GitHub keeps for the research. The alerts actually sent and your ✅ / ❌ are in the journal review.
+Updated 2026-12-04 19:11 UTC by the hourly scan (engine/track_record.py). Every TEST / PAPER / LIVE setup the hourly scan recorded (entry at the signal close, after fees). 'Your alerts' = the setups that could reach your Telegram (versions of one setup counted once); the silent research records are the other positive program pairs GitHub keeps for the research. The alerts actually sent and your ✅ / ❌ are in the journal review.
 
 | Stage | Closed | Win % | Average | Total | Worst drawdown | Longest losing run |
 |---|---:|---:|---:|---:|---:|---:|
 | **Your alerts** (could reach your Telegram) | 57 | 54 | +0.37R | +21.28R | 8.57R | 9 |
-| Silent research records (never sent to you) | 221 | 33 | -0.08R | -16.94R | 42.06R | 17 |
-| 🔵 TEST | 279 | 34 | +0.01R | +3.27R | 47.91R | 20 |
+| Silent research records (never sent to you) | 223 | 33 | -0.05R | -12.01R | 42.06R | 17 |
+| 🔵 TEST | 281 | 35 | +0.03R | +8.20R | 47.91R | 20 |
 | 🟡 PAPER | 142 | 50 | +0.32R | +45.54R | 34.80R | 19 |
 | 🟢 LIVE | 0 | - | - | +0.00R | 0.00R | 0 |
-| **All** | 421 | 40 | +0.12R | +48.81R | 59.47R | 30 |
+| **All** | 423 | 40 | +0.13R | +53.74R | 59.47R | 30 |
 
 ## 🚨 Drift monitor
 
@@ -97,7 +97,7 @@ Warning signs (no pause yet):
 | P01-BREAKOUT-V5 | 1h | ETH | 🔵 TEST | silent | 4 | 0 | -0.89R | +0.01R | -3.57R | 3.57R | ⚠️ watch |
 | P01-BREAKOUT-V2 | 1h | SOL | 🔵 TEST | silent | 3 | 0 | -1.05R | +0.02R | -3.15R | 3.15R | ⚠️ watch |
 | P01-BREAKOUT-V2 | 30m | SUI | 🔵 TEST | silent | 3 | 0 | -1.06R | +0.12R | -3.20R | 3.20R | ⚠️ watch |
-| P04-MACD-SUPERTREND-V5 | 30m | XRP | 🔵 TEST | silent | 13 | 31 | -0.08R | +0.01R | -1.00R | 5.69R | ✅ |
+| P04-MACD-SUPERTREND-V5 | 30m | XRP | 🔵 TEST | silent | 14 | 36 | +0.10R | +0.01R | +1.46R | 5.69R | ✅ |
 | P01-BREAKOUT-V2 | 30m | BTC | 🔵 TEST | silent | 12 | 50 | +0.53R | +0.10R | +6.31R | 1.28R | ✅ |
 | P03-FIB-PULLBACK-V5 | 1h | SOL | 🔵 TEST | silent | 10 | 40 | +0.13R | +0.04R | +1.30R | 3.63R | ✅ |
 | TRD-H4-BREAKOUT-S3 | 1h | XRP | 🔵 TEST | silent | 10 | 30 | -0.14R | +0.30R | -1.39R | 4.20R | ✅ |
@@ -113,10 +113,10 @@ Warning signs (no pause yet):
 | TRD-H4-BREAKOUT-S3 | 1h | SUI | 🔵 TEST | silent | 4 | 50 | +0.35R | +0.07R | +1.39R | 2.07R | ✅ |
 | P04-MACD-SUPERTREND-V2 | 1h | SOL | 🔵 TEST | silent | 3 | 33 | +0.10R | +0.04R | +0.31R | 1.07R | ✅ |
 | P04-MACD-SUPERTREND-V2 | 30m | SUI | 🔵 TEST | silent | 3 | 67 | +0.82R | +0.19R | +2.45R | 0.90R | ✅ |
+| P04-MACD-SUPERTREND-V2 | 30m | XRP | 🔵 TEST | silent | 3 | 100 | +1.93R | +0.15R | +5.77R | 0.00R | ✅ |
 | P01-BREAKOUT-V2 | 1h | SUI | 🔵 TEST | silent | 2 | 50 | +0.01R | +0.15R | +0.02R | 1.03R | ✅ |
 | P04-MACD-SUPERTREND-V1 | 4h | ETH | 🔵 TEST | silent | 2 | 50 | +0.72R | +0.17R | +1.44R | 1.03R | ✅ |
 | P04-MACD-SUPERTREND-V1 | 4h | ZEC | 🔵 TEST | silent | 2 | 0 | -1.02R | +0.12R | -2.04R | 2.04R | ✅ |
-| P04-MACD-SUPERTREND-V2 | 30m | XRP | 🔵 TEST | silent | 2 | 100 | +1.65R | +0.15R | +3.31R | 0.00R | ✅ |
 | P12-LEADER-V1 | 4h | SUI | 🔵 TEST | silent | 2 | 50 | -0.45R | +0.01R | -0.90R | 1.03R | ✅ |
 | P12-LEADER-V3 | 1h | ZEC | 🔵 TEST | silent | 2 | 0 | -1.04R | +0.28R | -2.08R | 2.08R | ✅ |
 | P01-BREAKOUT-V2 | 15m | SUI | 🔵 TEST | silent | 1 | 0 | -1.19R | +0.01R | -1.19R | 1.19R | ✅ |
@@ -141,7 +141,6 @@ Warning signs (no pause yet):
 
 | Closed | Running total |
 |---|---:|
-| 2026-11-21 07:59 | +103.54R |
 | 2026-11-21 07:59 | +105.15R |
 | 2026-11-21 11:59 | +102.82R |
 | 2026-11-21 12:59 | +95.58R |
@@ -161,3 +160,4 @@ Warning signs (no pause yet):
 | 2026-12-02 00:59 | +60.05R |
 | 2026-12-03 14:59 | +56.16R |
 | 2026-12-04 10:29 | +48.81R |
+| 2026-12-04 18:29 | +53.74R |

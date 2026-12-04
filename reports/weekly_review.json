@@ -1,15 +1,15 @@
 {
  "track": {
   "total": {
-   "n": 421,
-   "wins": 167,
-   "win_rate": 39.7,
-   "avg_r": 0.116,
-   "total_r": 48.81,
+   "n": 423,
+   "wins": 169,
+   "win_rate": 40.0,
+   "avg_r": 0.127,
+   "total_r": 53.74,
    "max_dd_r": 59.47,
-   "cur_loss_run": 10,
+   "cur_loss_run": 0,
    "max_loss_run": 30,
-   "sd": 1.45
+   "sd": 1.456
   },
   "yours": {
    "n": 57,
@@ -23,21 +23,21 @@
    "sd": 1.408
   },
   "silent": {
-   "n": 221,
-   "wins": 72,
-   "win_rate": 32.6,
-   "avg_r": -0.077,
-   "total_r": -16.94,
+   "n": 223,
+   "wins": 74,
+   "win_rate": 33.2,
+   "avg_r": -0.054,
+   "total_r": -12.01,
    "max_dd_r": 42.06,
-   "cur_loss_run": 9,
+   "cur_loss_run": 0,
    "max_loss_run": 17,
-   "sd": 1.429
+   "sd": 1.443
   },
   "alerts_known": true,
   "paused": []
  },
  "week": "2026-W49",
- "utc": "2026-12-04 18:11",
+ "utc": "2026-12-04 19:11",
  "final": false,
  "rows": [
   {
@@ -1828,33 +1828,33 @@
    "version": "V2",
    "tf": "30m",
    "live": {
-    "n": 2,
+    "n": 3,
     "win_rate": 100.0,
-    "avg_r": 1.653,
-    "total_r": 3.31,
-    "sd": 1.1349063838044087
+    "avg_r": 1.925,
+    "total_r": 5.77,
+    "sd": 0.9298388749312073
    },
    "week": {
-    "n": 0,
-    "win_rate": 0.0,
-    "avg_r": 0.0,
-    "total_r": 0.0,
+    "n": 1,
+    "win_rate": 100.0,
+    "avg_r": 2.467,
+    "total_r": 2.47,
     "sd": 0.0
    },
    "gross": {
-    "n": 2,
+    "n": 3,
     "win_rate": 100.0,
-    "avg_r": 1.746,
-    "total_r": 3.49,
-    "sd": 1.0670241328105001
+    "avg_r": 1.997,
+    "total_r": 5.99,
+    "sd": 0.8712215562071451
    },
    "by_market": {
     "DOWN": {
-     "n": 2,
+     "n": 3,
      "win_rate": 100.0,
-     "avg_r": 1.653,
-     "total_r": 3.31,
-     "sd": 1.1349063838044087
+     "avg_r": 1.925,
+     "total_r": 5.77,
+     "sd": 0.9298388749312073
     }
    },
    "backtest": {
@@ -1862,7 +1862,7 @@
     "avg_r": 0.151,
     "win_rate": 39.7
    },
-   "confidence": "+1.65R over 2 trades: too early to say anything",
+   "confidence": "+1.93R over 3 trades: too early to say anything",
    "sent": false
   },
   {
@@ -2019,25 +2019,25 @@
    "version": "V5",
    "tf": "30m",
    "live": {
-    "n": 13,
-    "win_rate": 30.8,
-    "avg_r": -0.077,
-    "total_r": -1.0,
-    "sd": 1.5343354905091315
+    "n": 14,
+    "win_rate": 35.7,
+    "avg_r": 0.104,
+    "total_r": 1.46,
+    "sd": 1.6234183646901335
    },
    "week": {
-    "n": 2,
-    "win_rate": 50.0,
-    "avg_r": 0.691,
-    "total_r": 1.38,
-    "sd": 2.465681345997491
+    "n": 3,
+    "win_rate": 66.7,
+    "avg_r": 1.283,
+    "total_r": 3.85,
+    "sd": 2.022813964093914
    },
    "gross": {
-    "n": 13,
-    "win_rate": 30.8,
-    "avg_r": 0.01,
-    "total_r": 0.13,
-    "sd": 1.527652883783922
+    "n": 14,
+    "win_rate": 35.7,
+    "avg_r": 0.188,
+    "total_r": 2.63,
+    "sd": 1.611542875495542
    },
    "by_market": {
     "CHOPPY": {
@@ -2048,11 +2048,11 @@
      "sd": 1.5903982205724452
     },
     "DOWN": {
-     "n": 8,
-     "win_rate": 37.5,
-     "avg_r": 0.147,
-     "total_r": 1.18,
-     "sd": 1.5623880474178897
+     "n": 9,
+     "win_rate": 44.4,
+     "avg_r": 0.405,
+     "total_r": 3.64,
+     "sd": 1.6534912306994554
     }
    },
    "backtest": {
@@ -2060,7 +2060,7 @@
     "avg_r": 0.015,
     "win_rate": 36.4
    },
-   "confidence": "-0.08R over 13 trades: not working so far",
+   "confidence": "+0.10R over 14 trades: still uncertain - could be luck",
    "sent": false
   },
   {
@@ -3359,7 +3359,30 @@
    "sent": false
   }
  ],
- "promote": [],
+ "promote": [
+  {
+   "key": "P04-MACD-SUPERTREND-V5@1.0|30m",
+   "coin": "XRP",
+   "strategy": 4,
+   "name": "Trend momentum (MACD + Supertrend)",
+   "version": "V5",
+   "tf": "30m",
+   "live": {
+    "n": 14,
+    "win_rate": 35.7,
+    "avg_r": 0.104,
+    "total_r": 1.46,
+    "sd": 1.6234183646901335
+   },
+   "backtest": {
+    "n": 503,
+    "avg_r": 0.015,
+    "win_rate": 36.4
+   },
+   "confidence": "+0.10R over 14 trades: still uncertain - could be luck",
+   "why": "14 live TEST setups, +0.10R a trade after fees (36% won); 5-year backtest on XRP +0.01R over 503 trades"
+  }
+ ],
  "paper": [
   {
    "key": "P01-BREAKOUT-V2@1.0|30m",
@@ -3387,8 +3410,8 @@
  "five_min": {
   "confirmed_n": 17,
   "confirmed_r": 1.091,
-  "all_n": 279,
-  "all_gross_r": 0.062,
+  "all_n": 281,
+  "all_gross_r": 0.08,
   "by_strategy": [
    {
     "strategy": "P01-BREAKOUT-V1",
@@ -3415,8 +3438,8 @@
     "strategy": "P04-MACD-SUPERTREND-V5",
     "confirmed_n": 1,
     "confirmed_r": -1.0,
-    "all_n": 18,
-    "all_gross_r": 0.225
+    "all_n": 19,
+    "all_gross_r": 0.345
    },
    {
     "strategy": "P05-RANGE-REVERSAL-V4",
@@ -3491,7 +3514,7 @@
   },
   {
    "ok": true,
-   "text": "hourly scan: last run 2026-12-04 18:11 UTC"
+   "text": "hourly scan: last run 2026-12-04 19:11 UTC"
   },
   {
    "ok": true,
@@ -3499,20 +3522,20 @@
   },
   {
    "ok": true,
-   "text": "live watcher: last heartbeat 2026-12-04 16:05 UTC (68 min ago)"
+   "text": "live watcher: last heartbeat 2026-12-04 17:15 UTC (57 min ago)"
   },
   {
    "ok": true,
-   "text": "TEST setups closed this week (GitHub record): 16"
+   "text": "TEST setups closed this week (GitHub record): 18"
   }
  ],
  "totals": {
   "TEST": {
-   "n": 279,
-   "total_r": 3.29,
-   "avg_r": 0.012,
-   "week_n": 16,
-   "week_total_r": -11.58
+   "n": 281,
+   "total_r": 8.21,
+   "avg_r": 0.029,
+   "week_n": 18,
+   "week_total_r": -6.64
   },
   "PAPER": {
    "n": 6,
@@ -3529,11 +3552,11 @@
    "week_total_r": -2.05
   },
   "SILENT": {
-   "n": 221,
-   "total_r": -16.92,
-   "avg_r": -0.077,
-   "week_n": 15,
-   "week_total_r": -10.56
+   "n": 223,
+   "total_r": -12.0,
+   "avg_r": -0.054,
+   "week_n": 17,
+   "week_total_r": -5.62
   },
   "known": true
  },
@@ -3616,7 +3639,7 @@
     "caught": false
    }
   ],
-  "checked_utc": "2026-12-04 17:13",
+  "checked_utc": "2026-12-04 18:12",
   "lines": [
    "40 shock(s) this week, 28 sent to Telegram (the rest: over the daily cap, paused or /shock off)",
    "by kind: fast move 14, broke yesterday's high 4, broke yesterday's low 6, volume spike 27",
@@ -3655,9 +3678,9 @@
   {
    "verdict": "outside",
    "text": "outside the 4H range (breakout)",
-   "n": 241,
-   "avg_r": -0.006,
-   "wins": 84
+   "n": 243,
+   "avg_r": 0.014,
+   "wins": 86
   }
  ],
  "settings": {
@@ -3671,5 +3694,5 @@
   "idea_fee_gap_r": 0.15,
   "idea_5m_gap_r": 0.2
  },
- "telegram": "\ud83d\udcca <b>Weekly review \u00b7 2026-W49</b>\n\ud83d\udd35 <b>Your TEST alerts</b>: 2 closed this week (-2.0R) \u00b7 64 since the start (+0.34R a trade, after fees)\nSilent research records (not sent to you): 15 this week (-10.6R)\n\ud83d\udfe1 PAPER: 1 this week (-1.0R)\n\nNothing ready for PAPER yet: each needs 10+ live TEST setups, positive after fees.\n\nSystem check: \u2705 all parts ran\n\n\ud83d\udd27 Failure Lab: 24 repair(s) judged - 20 beat their parent, 2 reached VALIDATION; 0 waiting for a test\n\n\u26a1 Shocks: 40 this week (28 sent) \u00b7 4h later 19 kept going, 21 reversed \u00b7 a strategy alert followed 3\n\n\ud83d\udcc8 Track record (your alerts, after fees): 57 closed \u00b7 +0.37R a trade \u00b7 +21.3R \u00b7 worst drawdown 8.6R (/track)\n\n\ud83d\udd2c 4h with vs without the 5m check: passed - (0) \u00b7 rejected -1.00R (2) - same setups, before fees\n\n\ud83e\udded By 4H location: good 5 (-0.28R) \u00b7 middle 5 (+0.04R) \u00b7 against 167 (+0.33R) \u00b7 outside 241 (-0.01R)\n\n<i>PAPER is practice. Real-money (LIVE) signals still need 20 good paper signals and your approval.</i>"
+ "telegram": "\ud83d\udcca <b>Weekly review \u00b7 2026-W49</b>\n\ud83d\udd35 <b>Your TEST alerts</b>: 2 closed this week (-2.0R) \u00b7 64 since the start (+0.34R a trade, after fees)\nSilent research records (not sent to you): 17 this week (-5.6R)\n\ud83d\udfe1 PAPER: 1 this week (-1.0R)\n\n<b>Ready for \ud83d\udfe1 PAPER</b> (tap to promote):\n1. Trend momentum (MACD + Supertrend) V5 30m \u00b7 XRP\n   +0.10R over 14 trades: still uncertain - could be luck\n\nSystem check: \u2705 all parts ran\n\n\ud83d\udd27 Failure Lab: 24 repair(s) judged - 20 beat their parent, 2 reached VALIDATION; 0 waiting for a test\n\n\u26a1 Shocks: 40 this week (28 sent) \u00b7 4h later 19 kept going, 21 reversed \u00b7 a strategy alert followed 3\n\n\ud83d\udcc8 Track record (your alerts, after fees): 57 closed \u00b7 +0.37R a trade \u00b7 +21.3R \u00b7 worst drawdown 8.6R (/track)\n\n\ud83d\udd2c 4h with vs without the 5m check: passed - (0) \u00b7 rejected -1.00R (2) - same setups, before fees\n\n\ud83e\udded By 4H location: good 5 (-0.28R) \u00b7 middle 5 (+0.04R) \u00b7 against 167 (+0.33R) \u00b7 outside 243 (+0.01R)\n\n<i>PAPER is practice. Real-money (LIVE) signals still need 20 good paper signals and your approval.</i>"
 }

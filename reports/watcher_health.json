@@ -1,10 +1,10 @@
 {
  "state": "OK",
- "checked_utc": "2026-12-04 18:12",
- "last_utc": "2026-12-04 17:15",
- "age_min": 57,
+ "checked_utc": "2026-12-04 19:13",
+ "last_utc": "2026-12-04 18:15",
+ "age_min": 58,
  "heartbeat": {
-  "utc": "2026-12-04 17:15",
+  "utc": "2026-12-04 18:15",
   "started_utc": "2026-12-03 15:29",
   "feed": "OKX USDT perpetuals",
   "coins": [
@@ -13,7 +13,7 @@
    "SOL",
    "XRP"
   ],
-  "last_check_utc": "2026-12-04 17:15",
+  "last_check_utc": "2026-12-04 18:15",
   "last_check_ok": true,
   "fails": 0,
   "watching": {
@@ -28,5 +28,5 @@
   "shock_on": true,
   "commands": "read 0 min ago"
  },
- "text": "live watcher: last heartbeat 2026-12-04 17:15 UTC (57 min ago)"
+ "text": "live watcher: last heartbeat 2026-12-04 18:15 UTC (58 min ago)"
 }
