@@ -45908,3 +45908,18 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-04 15:00,XRP,15m,SWEEP,bull,0.8111,,,0.266,NY AM,1h,STRONG_BEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
 2026-12-04 15:00,XRP,15m,BREAKER_RETEST,bear,,0.8146,0.8202,,NY AM,1h,STRONG_BEAR,failed order block retested from the other side,smc-1.0,Binance
 2026-12-04 15:00,XRP,15m,FVG,bear,,0.8184,0.8219,0.437,NY AM,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-04 15:30,BTC,15m,OB_INVALID,bull,,50982.4,51290.84,,Silver Bullet,1h,STRONG_BEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-04 15:45,BTC,15m,BREAKER_RETEST,bear,,50982.4,51290.84,,Silver Bullet,1h,STRONG_BEAR,failed order block retested from the other side,smc-1.0,Binance
+2026-12-04 16:00,ETH,1h,FVG_FILLED,bull,,1554.48,1562.44,,Silver Bullet,4h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-04 15:30,ETH,30m,FVG_FILLED,bull,,1553.47,1565.3,,Silver Bullet,1h,HIGH_VOL_RANGE,,smc-1.0,Binance
+2026-12-04 15:30,ETH,30m,FVG,bear,,1570.12,1575.32,0.254,Silver Bullet,1h,HIGH_VOL_RANGE,,smc-1.0,Binance
+2026-12-04 15:15,ETH,15m,OB_INVALID,bull,,1565.07,1571.31,,Silver Bullet,1h,HIGH_VOL_RANGE,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-04 15:30,ETH,15m,BREAKER_RETEST,bear,,1565.07,1571.31,,Silver Bullet,1h,HIGH_VOL_RANGE,failed order block retested from the other side,smc-1.0,Binance
+2026-12-04 16:00,SOL,1h,FVG_FILLED,bull,,64.25,65.32,,Silver Bullet,4h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-04 16:00,SOL,1h,FVG,bear,,64.95,65.31,0.277,Silver Bullet,4h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-04 15:30,SOL,30m,FVG_FILLED,bull,,64.28,65.32,,Silver Bullet,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-04 15:30,SOL,30m,FVG,bear,,64.95,65.32,0.379,Silver Bullet,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-04 16:00,XRP,4h,FVG_RETRACE,bear,,0.8341,0.8481,,,1d,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-04 16:00,XRP,1h,FVG,bear,,0.8162,0.8204,0.262,Silver Bullet,4h,TRANSITION,,smc-1.0,Binance
+2026-12-04 15:30,XRP,30m,BOS,bear,0.8111,,,0.52,Silver Bullet,1h,STRONG_BEAR,no displacement,smc-1.0,Binance
+2026-12-04 15:30,XRP,30m,FVG,bear,,0.8162,0.8219,0.482,Silver Bullet,1h,STRONG_BEAR,,smc-1.0,Binance

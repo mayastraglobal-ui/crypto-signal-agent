@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-04 15:07",
+ "utc": "2026-12-04 16:11",
  "verdict": {
   "code": "TREND_DOWN",
   "icon": "\ud83c\udf27",
@@ -35,8 +35,8 @@
    },
    "adx": {
     "1d": 49.0,
-    "4h": 38.0,
-    "1h": 29.0
+    "4h": 39.0,
+    "1h": 28.0
    },
    "vol": {
     "atr_pct": 6.56,
@@ -64,11 +64,11 @@
     "price": 52853.16
    },
    "crowd": {
-    "funding_pct": 0.0036,
-    "oi_24h_pct": -2.0,
+    "funding_pct": 0.0075,
+    "oi_24h_pct": -6.8,
     "label": "neutral"
    },
-   "change_24h": -2.5
+   "change_24h": -5.76
   },
   {
    "coin": "ETH",
@@ -85,7 +85,7 @@
    "adx": {
     "1d": 45.0,
     "4h": 23.0,
-    "1h": 18.0
+    "1h": 17.0
    },
    "vol": {
     "atr_pct": 6.41,
@@ -113,11 +113,11 @@
     "price": 1614.46
    },
    "crowd": {
-    "funding_pct": 0.0022,
-    "oi_24h_pct": -2.8,
+    "funding_pct": 0.0019,
+    "oi_24h_pct": -7.3,
     "label": "neutral"
    },
-   "change_24h": -0.58
+   "change_24h": -3.23
   },
   {
    "coin": "SOL",
@@ -133,7 +133,7 @@
    },
    "adx": {
     "1d": 40.0,
-    "4h": 28.0,
+    "4h": 29.0,
     "1h": 17.0
    },
    "vol": {
@@ -163,10 +163,10 @@
    },
    "crowd": {
     "funding_pct": 0.01,
-    "oi_24h_pct": -1.4,
+    "oi_24h_pct": -1.5,
     "label": "neutral"
    },
-   "change_24h": -2.21
+   "change_24h": -5.57
   },
   {
    "coin": "XRP",
@@ -182,7 +182,7 @@
    },
    "adx": {
     "1d": 33.0,
-    "4h": 40.0,
+    "4h": 42.0,
     "1h": 33.0
    },
    "vol": {
@@ -211,36 +211,36 @@
     "price": 0.8506
    },
    "crowd": {
-    "funding_pct": 0.004,
-    "oi_24h_pct": -0.6,
+    "funding_pct": 0.0005,
+    "oi_24h_pct": -1.3,
     "label": "neutral"
    },
-   "change_24h": -7.43
+   "change_24h": -8.98
   }
  ],
- "alts_vs_btc_24h": 0.29,
+ "alts_vs_btc_24h": 0.19,
  "fear_greed": {
   "value": 6,
   "label": "Extreme Fear",
   "yesterday": 13
  },
  "btc_dominance": {
-  "pct": 55.395,
-  "utc": "2026-12-04 14:11",
-  "ch24": -0.19,
-  "ch7": -2.2,
-  "read": "BTC.D flat - no clear rotation between BTC and the altcoins"
+  "pct": 55.203,
+  "utc": "2026-12-04 16:11",
+  "ch24": -0.92,
+  "ch7": -2.54,
+  "read": "BTC down + BTC.D down: altcoins falling less than BTC"
  },
  "events": [
   {
    "start_utc": "2026-12-09 19:00",
    "name": "FOMC decision (Dec 8-9 meeting) + press conference",
-   "hours": 123.9
+   "hours": 122.8
   },
   {
    "start_utc": "2026-12-10 13:30",
    "name": "US CPI (Nov data)",
-   "hours": 142.4
+   "hours": 141.3
   }
  ],
  "blackout_now": [],
@@ -255,5 +255,5 @@
   "min_similar": 30
  },
  "note": "Explains the market. It never creates a signal and never changes a rule, a size or an approval.",
- "telegram": "\ud83c\udf27 <b>Market weather \u00b7 12-04 23:07 Beijing</b>\nVerdict: <b>Trend day \u2193</b>\nBTC and most coins point down on 1D / 4H / 1H.\n\nBTC price trend (daily chart): <b>DOWN \u00b7 -31.8% in 30 days \u00b7 lower highs and lower lows</b>\nStrategy alerts (need 4H and 1H to agree): 1D WEAK_BEAR \u00b7 4H STRONG_BEAR \u00b7 1H STRONG_BEAR\nVolatility: extreme (daily range 6.6%, higher than 96% of the last year)\nUsual range: BTC usually moves \u00b11.6% in 24h; on 8 of 10 similar days it closed within \u00b13.2% (51,163 \u2013 54,544) - measured from the past, not a forecast\nCrowding: neutral (funding +0.0036%/8h, open interest -2.0% in 24h)\nAltcoins vs BTC (24h): +0.3%\nBTC dominance: 55.4% \u00b7 24h -0.19 pt \u00b7 7d -2.20 pt\n   BTC.D flat - no clear rotation between BTC and the altcoins\nMood (Fear & Greed): Extreme Fear 6\n\n<b>Coins</b>\n\ud83d\udd34 BTC: trend down\n\ud83d\udd34 ETH: trend down\n\ud83d\udd34 SOL: trend down\n\ud83d\udd34 XRP: trend down\n\n<b>Events</b>\n\u2022 FOMC decision (Dec 8-9 meeting) + press conference 12-10 03:00 Beijing\n\u2022 US CPI (Nov data) 12-10 21:30 Beijing\n\n\u26a0\ufe0f BTC&#x27;s daily range is extreme (top 4% of the year): stops need room - the alerts&#x27; size at your fixed % risk already gets smaller when the stop is wider.\n\nFits today: shorts with the trend, on bounces; only coins marked trend down\nAvoid: longs / buying the dip; chasing a candle that already fell\n\n<i>Explains the market only - it never creates a signal or changes your risk rules.</i>"
+ "telegram": "\ud83c\udf27 <b>Market weather \u00b7 12-05 00:11 Beijing</b>\nVerdict: <b>Trend day \u2193</b>\nBTC and most coins point down on 1D / 4H / 1H.\n\nBTC price trend (daily chart): <b>DOWN \u00b7 -31.8% in 30 days \u00b7 lower highs and lower lows</b>\nStrategy alerts (need 4H and 1H to agree): 1D WEAK_BEAR \u00b7 4H STRONG_BEAR \u00b7 1H STRONG_BEAR\nVolatility: extreme (daily range 6.6%, higher than 96% of the last year)\nUsual range: BTC usually moves \u00b11.6% in 24h; on 8 of 10 similar days it closed within \u00b13.2% (51,163 \u2013 54,544) - measured from the past, not a forecast\nCrowding: neutral (funding +0.0075%/8h, open interest -6.8% in 24h)\nAltcoins vs BTC (24h): +0.2%\nBTC dominance: 55.2% \u00b7 24h -0.92 pt \u00b7 7d -2.54 pt\n   BTC down + BTC.D down: altcoins falling less than BTC\nMood (Fear & Greed): Extreme Fear 6\n\n<b>Coins</b>\n\ud83d\udd34 BTC: trend down\n\ud83d\udd34 ETH: trend down\n\ud83d\udd34 SOL: trend down\n\ud83d\udd34 XRP: trend down\n\n<b>Events</b>\n\u2022 FOMC decision (Dec 8-9 meeting) + press conference 12-10 03:00 Beijing\n\u2022 US CPI (Nov data) 12-10 21:30 Beijing\n\n\u26a0\ufe0f BTC&#x27;s daily range is extreme (top 4% of the year): stops need room - the alerts&#x27; size at your fixed % risk already gets smaller when the stop is wider.\n\nFits today: shorts with the trend, on bounces; only coins marked trend down\nAvoid: longs / buying the dip; chasing a candle that already fell\n\n<i>Explains the market only - it never creates a signal or changes your risk rules.</i>"
 }
