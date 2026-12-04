@@ -1702,3 +1702,8 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 
 ## 2026-12-04 05:11 UTC
 - **EXCLUDED** ENA - 7-day average volume $21M < $50M; spread 0.100% > 0.1%
+
+## 2026-12-04 07:11 UTC
+- **ELIGIBLE** BTC - passes every rule again
+- **EXCLUDED** ZEC - 24h move +25.9% is beyond ±25% - suspended for the rest of the UTC day
+- **LEAVE** ZEC - not eligible: 24h move +25.9% is beyond ±25% - suspended for the rest of the UTC day

@@ -2,21 +2,23 @@
  "members": [
   "ETH",
   "SOL",
-  "XRP",
-  "ZEC"
+  "XRP"
  ],
- "in_streak": {},
+ "in_streak": {
+  "BTC": 1
+ },
  "out_streak": {},
  "suspended": {
-  "STRK": "2026-12-04"
+  "STRK": "2026-12-04",
+  "ZEC": "2026-12-04"
  },
- "runs": 1520,
+ "runs": 1521,
  "last_eligibility": {
-  "BTC": [
-   "volume_spike"
-  ],
+  "BTC": [],
   "ETH": [],
-  "ZEC": [],
+  "ZEC": [
+   "big_move"
+  ],
   "XRP": [],
   "SOL": [],
   "PROVE": [

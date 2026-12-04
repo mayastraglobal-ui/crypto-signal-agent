@@ -2,14 +2,13 @@
 
 What kind of day it is, from the hourly scan's own numbers (engine/weather.py). Explains the market only: it never creates a signal or changes a rule.
 
-- verdict (2026-12-04 06:11 UTC): **Choppy - stay out** - The timeframes disagree (for example 1D up, 1H down). Longs and shorts both get stopped out.
-- coins: ETH trend down, SOL downtrend on the daily chart (not confirmed), XRP trend down, ZEC turning up (not confirmed)
+- verdict (2026-12-04 07:11 UTC): **Choppy - stay out** - The timeframes disagree (for example 1D up, 1H down). Longs and shorts both get stopped out.
+- coins: ETH trend down, SOL downtrend on the daily chart (not confirmed), XRP trend down
 - fits: waiting until 1D, 4H and 1H agree - no trade is the right trade · avoid: any trade; trading on feeling or headlines
-- ETH: daily price trend DOWN · -29.0% in 30 days · lower highs and lower lows; 1D STRONG_BEAR / 4H WEAK_BEAR / 1H UNCLEAR (1D/4H bearish, 1W UNCLEAR); volatility high (higher than 90% of the last year); usual 24h move ±1.8%, 8 of 10 similar days within ±3.9%; crowding neutral (funding +0.0082%/8h, OI -0.7% 24h)
-- SOL: daily price trend DOWN · -25.9% in 30 days · lower highs and lower lows; 1D WEAK_BEAR / 4H TRANSITION / 1H UNCLEAR (timeframes disagree (1D WEAK_BEAR, 4H TRANSITION, 1H UNCLEAR)); volatility high (higher than 82% of the last year); usual 24h move ±2.4%, 8 of 10 similar days within ±4.7%; crowding neutral (funding +0.0100%/8h, OI -0.5% 24h)
-- XRP: daily price trend DOWN · -33.4% in 30 days · lower highs and lower lows; 1D WEAK_BEAR / 4H EXPANSION / 1H STRONG_BEAR (1D/4H/1H bearish, 1W UNCLEAR); volatility high (higher than 85% of the last year); usual 24h move ±1.8%, 8 of 10 similar days within ±4.4%; crowding neutral (funding +0.0048%/8h, OI +6.1% 24h)
-- ZEC: daily price trend SIDEWAYS · -22.5% in 30 days; 1D TRANSITION / 4H UNCLEAR / 1H WEAK_BULL (timeframes disagree (1D TRANSITION, 4H UNCLEAR, 1H WEAK_BULL)); volatility normal (higher than 79% of the last year); usual 24h move ±3.6%, 8 of 10 similar days within ±7.5%; crowding neutral (funding -0.0094%/8h, OI +33.4% 24h)
-- BTC dominance (CoinGecko): 55.35%, 24h -1.76 pt, 7d -2.66 pt - no 24h comparison yet (it needs a day of readings)
+- ETH: daily price trend DOWN · -29.0% in 30 days · lower highs and lower lows; 1D STRONG_BEAR / 4H WEAK_BEAR / 1H UNCLEAR (1D/4H bearish, 1W UNCLEAR); volatility high (higher than 90% of the last year); usual 24h move ±1.8%, 8 of 10 similar days within ±3.9%; crowding neutral (funding +0.0082%/8h, OI -5.9% 24h)
+- SOL: daily price trend DOWN · -25.9% in 30 days · lower highs and lower lows; 1D WEAK_BEAR / 4H TRANSITION / 1H HIGH_VOL_RANGE (timeframes disagree (1D WEAK_BEAR, 4H TRANSITION, 1H HIGH_VOL_RANGE)); volatility high (higher than 82% of the last year); usual 24h move ±2.4%, 8 of 10 similar days within ±4.7%; crowding neutral (funding +0.0100%/8h, OI -3.2% 24h)
+- XRP: daily price trend DOWN · -33.4% in 30 days · lower highs and lower lows; 1D WEAK_BEAR / 4H EXPANSION / 1H STRONG_BEAR (1D/4H/1H bearish, 1W UNCLEAR); volatility high (higher than 85% of the last year); usual 24h move ±1.8%, 8 of 10 similar days within ±4.4%; crowding neutral (funding +0.0048%/8h, OI +3.6% 24h)
+- BTC dominance (CoinGecko): 55.05%, 24h -2.03 pt, 7d -2.94 pt - no 24h comparison yet (it needs a day of readings)
 - event: US jobs report / Employment Situation (Nov data) 2026-12-04 13:30 UTC
 - event: FOMC decision (Dec 8-9 meeting) + press conference 2026-12-09 19:00 UTC
 - event: US CPI (Nov data) 2026-12-10 13:30 UTC
