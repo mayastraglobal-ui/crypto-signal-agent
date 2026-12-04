@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-04 00:13",
+ "generated_utc": "2026-12-04 01:17",
  "book": {
-  "utc": "2026-12-04 00:13",
-  "beijing": "2026-12-04 08:13",
+  "utc": "2026-12-04 01:17",
+  "beijing": "2026-12-04 09:17",
   "active": [
    {
     "id": "XRP-4h-donchian_breakout-VEXIT-FDISP-2026-12-03 19:59",
@@ -192,7 +192,7 @@
   "empty": false
  },
  "text": [
-  "POSITION BOOK \u2014 2026-12-04 00:13 UTC / 2026-12-04 08:13 Beijing",
+  "POSITION BOOK \u2014 2026-12-04 01:17 UTC / 2026-12-04 09:17 Beijing",
   "Active:    XRP \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP v1.0 \u00b7 entry 0.8452 \u00b7 stop 0.891094 \u00b7 open -0.12R \u00b7 HOLD",
   "Awaiting:  none",
   "Paper:     BTC \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-S2 v1.0 \u00b7 entry 52,510.76 \u00b7 stop 55,294.48 \u00b7 open -0.12R \u00b7 HOLD (PAPER_TRADING) | BTC \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST v1.0 \u00b7 entry 53,206.69 \u00b7 stop 55,990.41 \u00b7 open +0.13R \u00b7 HOLD (PAPER_TRADING) | BTC \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-FRETEST v1.0 \u00b7 entry 53,206.69 \u00b7 stop 55,990.41 \u00b7 open +0.13R \u00b7 HOLD (PAPER_TRADING) | BTC \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 52,510.76 \u00b7 stop 55,294.48 \u00b7 open -0.12R \u00b7 HOLD (VALIDATION) | XRP \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-S2 v1.0 \u00b7 entry 0.8452 \u00b7 stop 0.891094 \u00b7 open -0.12R \u00b7 HOLD (PAPER_TRADING) | XRP \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST v1.0 \u00b7 entry 0.856674 \u00b7 stop 0.902568 \u00b7 open +0.13R \u00b7 HOLD (PAPER_TRADING) | XRP \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-FRETEST v1.0 \u00b7 entry 0.856674 \u00b7 stop 0.902568 \u00b7 open +0.13R \u00b7 HOLD (PAPER_TRADING) | XRP \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 0.8452 \u00b7 stop 0.891094 \u00b7 open -0.12R \u00b7 HOLD (VALIDATION) | XRP \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-S2 v1.0 \u00b7 entry 0.8506 \u00b7 stop 0.899044 \u00b7 open -0.00R \u00b7 HOLD (PAPER_TRADING)",
@@ -293,17 +293,6 @@
   },
   {
    "coin": "XRP",
-   "tf": "1h",
-   "strategy": "P03-FIB-PULLBACK-V5",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "SHORT",
-   "state": "SETUP_FORMING",
-   "rules_true": "4/5",
-   "missing": "high >= fib_500"
-  },
-  {
-   "coin": "XRP",
    "tf": "4h",
    "strategy": "donchian_breakout",
    "version": "1.0",
@@ -355,17 +344,6 @@
    "direction": "SHORT",
    "state": "SETUP_FORMING",
    "rules_true": "4/5",
-   "missing": "close < prev(lowest(low,20))"
-  },
-  {
-   "coin": "XRP",
-   "tf": "4h",
-   "strategy": "P01-BREAKOUT-V3",
-   "version": "1.0",
-   "stage": "VALIDATION",
-   "direction": "SHORT",
-   "state": "SETUP_FORMING",
-   "rules_true": "3/4",
    "missing": "close < prev(lowest(low,20))"
   },
   {
@@ -664,6 +642,17 @@
    "state": "WATCH",
    "rules_true": "0/1",
    "missing": "close < 0"
+  },
+  {
+   "coin": "XRP",
+   "tf": "1h",
+   "strategy": "P03-FIB-PULLBACK-V5",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "2/5",
+   "missing": null
   },
   {
    "coin": "XRP",
@@ -985,136 +974,5 @@
    "missing": "close < 0"
   }
  ],
- "events_this_run": [
-  {
-   "time_utc": "2026-12-04 00:13",
-   "id": "XRP-4h-donchian_breakout-VEXIT-FRETEST-2026-12-03 19:59",
-   "coin": "XRP",
-   "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT-FRETEST",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "from_state": "AWAITING_FILL",
-   "to_state": "ENTRY_TRIGGERED",
-   "price": 0.8566735148272545,
-   "note": "limit 0.856674 filled in the 2026-12-03 20:00 UTC candle"
-  },
-  {
-   "time_utc": "2026-12-04 00:13",
-   "id": "XRP-4h-donchian_breakout-VEXIT-FRETEST-2026-12-03 19:59",
-   "coin": "XRP",
-   "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT-FRETEST",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "from_state": "ENTRY_TRIGGERED",
-   "to_state": "POSITION_ACTIVE",
-   "price": 0.8566735148272545,
-   "note": "entry at 2026-12-03 20:00 UTC (limit)"
-  },
-  {
-   "time_utc": "2026-12-04 00:13",
-   "id": "XRP-4h-donchian_breakout-VEXIT-FDISP-FRETEST-2026-12-03 19:59",
-   "coin": "XRP",
-   "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT-FDISP-FRETEST",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "from_state": "AWAITING_FILL",
-   "to_state": "ENTRY_TRIGGERED",
-   "price": 0.8566735148272545,
-   "note": "limit 0.856674 filled in the 2026-12-03 20:00 UTC candle"
-  },
-  {
-   "time_utc": "2026-12-04 00:13",
-   "id": "XRP-4h-donchian_breakout-VEXIT-FDISP-FRETEST-2026-12-03 19:59",
-   "coin": "XRP",
-   "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT-FDISP-FRETEST",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "from_state": "ENTRY_TRIGGERED",
-   "to_state": "POSITION_ACTIVE",
-   "price": 0.8566735148272545,
-   "note": "entry at 2026-12-03 20:00 UTC (limit)"
-  },
-  {
-   "time_utc": "2026-12-04 00:13",
-   "id": "XRP-4h-P01-BREAKOUT-V1-2026-12-03 19:59",
-   "coin": "XRP",
-   "tf": "4h",
-   "strategy": "P01-BREAKOUT-V1",
-   "version": "1.0",
-   "stage": "TEST",
-   "from_state": "AWAITING_FILL",
-   "to_state": "ENTRY_TRIGGERED",
-   "price": 0.8509367574136272,
-   "note": "limit 0.850937 filled in the 2026-12-03 20:00 UTC candle"
-  },
-  {
-   "time_utc": "2026-12-04 00:13",
-   "id": "XRP-4h-P01-BREAKOUT-V1-2026-12-03 19:59",
-   "coin": "XRP",
-   "tf": "4h",
-   "strategy": "P01-BREAKOUT-V1",
-   "version": "1.0",
-   "stage": "TEST",
-   "from_state": "ENTRY_TRIGGERED",
-   "to_state": "POSITION_ACTIVE",
-   "price": 0.8509367574136272,
-   "note": "entry at 2026-12-03 20:00 UTC (limit)"
-  },
-  {
-   "time_utc": "2026-12-04 00:13",
-   "id": "XRP-4h-P01-BREAKOUT-V4-2026-12-03 19:59",
-   "coin": "XRP",
-   "tf": "4h",
-   "strategy": "P01-BREAKOUT-V4",
-   "version": "1.0",
-   "stage": "TEST",
-   "from_state": "AWAITING_FILL",
-   "to_state": "ENTRY_TRIGGERED",
-   "price": 0.8509367574136272,
-   "note": "limit 0.850937 filled in the 2026-12-03 20:00 UTC candle"
-  },
-  {
-   "time_utc": "2026-12-04 00:13",
-   "id": "XRP-4h-P01-BREAKOUT-V4-2026-12-03 19:59",
-   "coin": "XRP",
-   "tf": "4h",
-   "strategy": "P01-BREAKOUT-V4",
-   "version": "1.0",
-   "stage": "TEST",
-   "from_state": "ENTRY_TRIGGERED",
-   "to_state": "POSITION_ACTIVE",
-   "price": 0.8509367574136272,
-   "note": "entry at 2026-12-03 20:00 UTC (limit)"
-  },
-  {
-   "time_utc": "2026-12-04 00:13",
-   "id": "XRP-4h-donchian_breakout-VEXIT-FDISP-S2-2026-12-03 23:59",
-   "coin": "XRP",
-   "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT-FDISP-S2",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "from_state": "",
-   "to_state": "ENTRY_TRIGGERED",
-   "price": 0.8506,
-   "note": "4h signal candle closed"
-  },
-  {
-   "time_utc": "2026-12-04 00:13",
-   "id": "XRP-4h-donchian_breakout-VEXIT-FDISP-S2-2026-12-03 23:59",
-   "coin": "XRP",
-   "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT-FDISP-S2",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "from_state": "ENTRY_TRIGGERED",
-   "to_state": "POSITION_ACTIVE",
-   "price": 0.8506,
-   "note": ""
-  }
- ]
+ "events_this_run": []
 }

@@ -1690,3 +1690,6 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 - **JOIN** SOL - on your coin list and passes every rule
 - **JOIN** XRP - on your coin list and passes every rule
 - **JOIN** ZEC - on your coin list and passes every rule
+
+## 2026-12-04 01:17 UTC
+- **EXCLUDED** UNI - 7-day average volume $28M < $50M
