@@ -11,7 +11,7 @@
   "STRK": "2026-12-04",
   "ZEC": "2026-12-04"
  },
- "runs": 1534,
+ "runs": 1535,
  "last_eligibility": {
   "BTC": [],
   "ETH": [],
@@ -32,7 +32,6 @@
    "volume_7d"
   ],
   "UNI": [
-   "thin_book",
    "volume_7d"
   ],
   "SUI": [
@@ -203,7 +202,9 @@
   "BTC": [
    "wash_volume"
   ],
-  "ETH": [],
+  "ETH": [
+   "wash_volume"
+  ],
   "ZEC": [
    "wash_volume"
   ],

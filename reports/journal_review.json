@@ -1,11 +1,11 @@
 {
- "last_entry_utc": "2026-12-04 20:00",
+ "last_entry_utc": "2026-12-04 20:35",
  "days": 30,
  "all": {
-  "alerts": 81,
+  "alerts": 82,
   "took": 71,
   "skipped": 1,
-  "no_answer": 9,
+  "no_answer": 10,
   "plan_took": {
    "n": 61,
    "total_r": 45.849,
@@ -60,10 +60,10 @@
   "missing_result": 8
  },
  "recent": {
-  "alerts": 74,
+  "alerts": 75,
   "took": 65,
   "skipped": 1,
-  "no_answer": 8,
+  "no_answer": 9,
   "plan_took": {
    "n": 55,
    "total_r": 51.849,
@@ -130,7 +130,7 @@
   },
   {
    "cell": "P01-BREAKOUT-V2 30m",
-   "alerts": 3,
+   "alerts": 4,
    "took": 1,
    "skipped": 1,
    "plan_avg_r": 1.333,
