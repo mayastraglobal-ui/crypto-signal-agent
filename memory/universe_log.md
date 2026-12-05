@@ -1746,3 +1746,11 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 - **EXCLUDED** SOXLB - only 151 days of history (need 180); 7-day average volume $47M < $50M; order book too thin: $92k within 1% (need $250k)
 - **EXCLUDED** TRX - 7-day average volume $31M < $50M
 - **EXCLUDED** ENA - 7-day average volume $25M < $50M; spread 0.120% > 0.1%; order book too thin: $78k within 1% (need $250k)
+
+## 2026-12-05 01:17 UTC
+- **EXCLUDED** NVDAB - only 177 days of history (need 180); 7-day average volume $40M < $50M; order book too thin: $223k within 1% (need $250k)
+- **EXCLUDED** UNI - 7-day average volume $33M < $50M
+- **EXCLUDED** SOXLB - only 151 days of history (need 180); 7-day average volume $47M < $50M; 24h move -26.5% is beyond ±25% - suspended for the rest of the UTC day
+- **JOIN** BNB - on your coin list and passes every rule (2 runs in a row)
+- **JOIN** ZEC - on your coin list and passes every rule (2 runs in a row)
+- **JOIN** SUI - on your coin list and passes every rule (2 runs in a row)
