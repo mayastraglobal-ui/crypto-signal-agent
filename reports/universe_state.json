@@ -5,19 +5,18 @@
   "SOL",
   "XRP"
  ],
- "in_streak": {},
- "out_streak": {},
- "suspended": {
-  "STRK": "2026-12-04",
-  "ZEC": "2026-12-04"
+ "in_streak": {
+  "BNB": 1,
+  "ZEC": 1,
+  "SUI": 1
  },
- "runs": 1537,
+ "out_streak": {},
+ "suspended": {},
+ "runs": 1538,
  "last_eligibility": {
   "BTC": [],
   "ETH": [],
-  "ZEC": [
-   "big_move"
-  ],
+  "ZEC": [],
   "XRP": [],
   "SOL": [],
   "PROVE": [
@@ -28,21 +27,18 @@
    "thin_book",
    "volume_7d"
   ],
-  "BNB": [
-   "volume_7d"
-  ],
+  "BNB": [],
   "UNI": [
-   "volume_7d"
-  ],
-  "SUI": [
    "thin_book",
    "volume_7d"
   ],
+  "SUI": [],
   "AVAX": [
    "volume_7d"
   ],
   "ENA": [
    "spread",
+   "thin_book",
    "volume_7d"
   ],
   "SAGA": [
@@ -129,7 +125,9 @@
    "thin_book",
    "volume_7d"
   ],
-  "TRX": [],
+  "TRX": [
+   "volume_7d"
+  ],
   "WAL": [
    "big_move",
    "spread",
@@ -151,6 +149,7 @@
   ],
   "SOXLB": [
    "history",
+   "thin_book",
    "volume_7d"
   ],
   "BMT": [

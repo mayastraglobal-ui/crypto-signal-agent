@@ -1,9 +1,9 @@
 {
- "last_entry_utc": "2026-12-04 23:10",
+ "last_entry_utc": "2026-12-05 00:02",
  "days": 30,
  "all": {
-  "alerts": 83,
-  "took": 76,
+  "alerts": 91,
+  "took": 84,
   "skipped": 1,
   "no_answer": 6,
   "plan_took": {
@@ -31,15 +31,15 @@
    "wins": 43
   },
   "yours": {
-   "n": 63,
-   "total_r": 69.52,
-   "avg_r": 1.103,
-   "wins": 42
+   "n": 66,
+   "total_r": 77.02,
+   "avg_r": 1.167,
+   "wins": 45
   },
   "gap": {
-   "n": 63,
+   "n": 66,
    "total_r": 17.846,
-   "avg_r": 0.283,
+   "avg_r": 0.27,
    "wins": 9
   },
   "early": {
@@ -57,11 +57,11 @@
     "wins": 0
    }
   },
-  "missing_result": 9
+  "missing_result": 14
  },
  "recent": {
-  "alerts": 76,
-  "took": 70,
+  "alerts": 84,
+  "took": 78,
   "skipped": 1,
   "no_answer": 5,
   "plan_took": {
@@ -89,15 +89,15 @@
    "wins": 43
   },
   "yours": {
-   "n": 57,
-   "total_r": 76.6,
-   "avg_r": 1.344,
-   "wins": 42
+   "n": 60,
+   "total_r": 84.1,
+   "avg_r": 1.402,
+   "wins": 45
   },
   "gap": {
-   "n": 57,
+   "n": 60,
    "total_r": 18.926,
-   "avg_r": 0.332,
+   "avg_r": 0.315,
    "wins": 9
   },
   "early": {
@@ -115,7 +115,7 @@
     "wins": 0
    }
   },
-  "missing_result": 9
+  "missing_result": 14
  },
  "per_strategy": [
   {
@@ -136,7 +136,7 @@
    "plan_avg_r": 1.625,
    "plan_n": 4,
    "your_avg_r": 2.5,
-   "your_n": 1
+   "your_n": 2
   },
   {
    "cell": "P01-BREAKOUT-V5 1h",
@@ -240,13 +240,13 @@
   },
   {
    "cell": "donchian_breakout-VEXIT 4h",
-   "alerts": 12,
-   "took": 10,
+   "alerts": 16,
+   "took": 14,
    "skipped": 0,
    "plan_avg_r": 1.0,
    "plan_n": 11,
-   "your_avg_r": 1.75,
-   "your_n": 8
+   "your_avg_r": 1.833,
+   "your_n": 9
   },
   {
    "cell": "donchian_breakout-VEXIT-FDISP 4h",
@@ -255,8 +255,8 @@
    "skipped": 0,
    "plan_avg_r": 1.694,
    "plan_n": 17,
-   "your_avg_r": 1.988,
-   "your_n": 16
+   "your_avg_r": 2.018,
+   "your_n": 17
   },
   {
    "cell": "donchian_breakout-VEXIT-FDISP-FRETEST 4h",
@@ -280,8 +280,8 @@
   },
   {
    "cell": "donchian_breakout-VEXIT-FRETEST 4h",
-   "alerts": 12,
-   "took": 12,
+   "alerts": 16,
+   "took": 16,
    "skipped": 0,
    "plan_avg_r": 0.0,
    "plan_n": 7,
@@ -370,7 +370,7 @@
   }
  },
  "findings": [
-  "Your real results are +0.28R per trade above the plan (63 trades) - your execution adds to the strategy."
+  "Your real results are +0.27R per trade above the plan (66 trades) - your execution adds to the strategy."
  ],
  "decisions": [
   {

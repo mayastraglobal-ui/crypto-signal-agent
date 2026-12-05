@@ -1737,3 +1737,12 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 
 ## 2026-12-04 23:12 UTC
 - **EXCLUDED** SUI - 7-day average volume $44M < $50M; order book too thin: $139k within 1% (need $250k)
+
+## 2026-12-05 00:12 UTC
+- **ELIGIBLE** BNB - passes every rule again
+- **ELIGIBLE** ZEC - passes every rule again
+- **ELIGIBLE** SUI - passes every rule again
+- **EXCLUDED** UNI - 7-day average volume $33M < $50M; order book too thin: $132k within 1% (need $250k)
+- **EXCLUDED** SOXLB - only 151 days of history (need 180); 7-day average volume $47M < $50M; order book too thin: $92k within 1% (need $250k)
+- **EXCLUDED** TRX - 7-day average volume $31M < $50M
+- **EXCLUDED** ENA - 7-day average volume $25M < $50M; spread 0.120% > 0.1%; order book too thin: $78k within 1% (need $250k)
