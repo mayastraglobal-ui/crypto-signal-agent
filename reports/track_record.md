@@ -1,15 +1,15 @@
 # 📈 Live track record
 
-Updated 2026-12-05 03:11 UTC by the hourly scan (engine/track_record.py). Every TEST / PAPER / LIVE setup the hourly scan recorded (entry at the signal close, after fees). 'Your alerts' = the setups that could reach your Telegram (versions of one setup counted once); the silent research records are the other positive program pairs GitHub keeps for the research. The alerts actually sent and your ✅ / ❌ are in the journal review.
+Updated 2026-12-05 04:15 UTC by the hourly scan (engine/track_record.py). Every TEST / PAPER / LIVE setup the hourly scan recorded (entry at the signal close, after fees). 'Your alerts' = the setups that could reach your Telegram (versions of one setup counted once); the silent research records are the other positive program pairs GitHub keeps for the research. The alerts actually sent and your ✅ / ❌ are in the journal review.
 
 | Stage | Closed | Win % | Average | Total | Worst drawdown | Longest losing run |
 |---|---:|---:|---:|---:|---:|---:|
 | **Your alerts** (could reach your Telegram) | 63 | 59 | +0.57R | +36.19R | 8.57R | 9 |
-| Silent research records (never sent to you) | 240 | 38 | +0.12R | +28.65R | 42.06R | 17 |
-| 🔵 TEST | 299 | 39 | +0.17R | +51.35R | 47.91R | 20 |
+| Silent research records (never sent to you) | 241 | 38 | +0.13R | +30.89R | 42.06R | 17 |
+| 🔵 TEST | 300 | 39 | +0.18R | +53.58R | 47.91R | 20 |
 | 🟡 PAPER | 152 | 53 | +0.46R | +70.39R | 34.80R | 19 |
 | 🟢 LIVE | 1 | 100 | +2.48R | +2.48R | 0.00R | 0 |
-| **All** | 452 | 44 | +0.28R | +124.22R | 59.47R | 30 |
+| **All** | 453 | 44 | +0.28R | +126.46R | 59.47R | 30 |
 
 ## 🚨 Drift monitor
 
@@ -18,14 +18,14 @@ Updated 2026-12-05 03:11 UTC by the hourly scan (engine/track_record.py). Every 
 Warning signs (no pause yet):
 - TRD-H4-BREAKOUT-S3@1.0 1h on ETH: 4 losses in a row - in its backtest (36% won) a run that long shows up in 89% of 15-trade periods
 - P01-BREAKOUT-V2@1.0 1h on BTC: 4 losses in a row - in its backtest (36% won) a run that long shows up in 81% of 12-trade periods
-- donchian_breakout-VEXIT-FDISP@1.0 4h on BTC: 3 losses in a row - in its backtest (47% won) a run that long shows up in 68% of 9-trade periods
-- donchian_breakout-VEXIT@1.0 4h on BTC: 3 losses in a row - in its backtest (47% won) a run that long shows up in 68% of 9-trade periods
-- donchian_breakout-VEXIT-S4@1.0 4h on BTC: 4 losses in a row - in its backtest (45% won) a run that long shows up in 38% of 8-trade periods
+- donchian_breakout-VEXIT-FDISP@1.0 4h on BTC: 3 losses in a row - in its backtest (48% won) a run that long shows up in 67% of 9-trade periods
+- donchian_breakout-VEXIT@1.0 4h on BTC: 3 losses in a row - in its backtest (47% won) a run that long shows up in 67% of 9-trade periods
+- donchian_breakout-VEXIT-S4@1.0 4h on BTC: 4 losses in a row - in its backtest (46% won) a run that long shows up in 37% of 8-trade periods
 - P07-SQUEEZE-RETEST-V2@1.0 30m on ETH: 4 losses in a row - in its backtest (34% won) a run that long shows up in 34% of 5-trade periods
 - P01-BREAKOUT-V5@1.0 1h on ETH: 4 losses in a row - in its backtest (33% won) a run that long shows up in 20% of 4-trade periods
 - P01-BREAKOUT-V2@1.0 1h on SOL: 3 losses in a row - in its backtest (34% won) a run that long shows up in 28% of 3-trade periods
 - P01-BREAKOUT-V2@1.0 30m on SUI: 3 losses in a row - in its backtest (39% won) a run that long shows up in 23% of 3-trade periods
-- P01-BREAKOUT-V3@1.0 4h on BTC: 3 losses in a row - in its backtest (51% won) a run that long shows up in 12% of 3-trade periods
+- P01-BREAKOUT-V3@1.0 4h on BTC: 3 losses in a row - in its backtest (52% won) a run that long shows up in 11% of 3-trade periods
 - P01-BREAKOUT-V3@1.0 4h on ETH: 3 losses in a row - in its backtest (44% won) a run that long shows up in 18% of 3-trade periods
 - donchian_breakout-VEXIT-FDISP-S2@1.0 4h on SUI: 3 losses in a row - in its backtest (38% won) a run that long shows up in 24% of 3-trade periods
 
@@ -33,23 +33,23 @@ Warning signs (no pause yet):
 
 | Strategy | TF | Coin | Stage | Sent to you | Closed | Win % | Live avg | Backtest avg | Total | Worst DD | Check |
 |---|---|---|---|---|---:|---:|---:|---:|---:|---:|---|
-| donchian_breakout-VEXIT-FDISP | 4h | BTC | 🟡 PAPER | ✅ yes | 9 | 56 | +0.93R | +0.53R | +8.35R | 2.80R | ⚠️ watch |
-| donchian_breakout-VEXIT | 4h | BTC | 🟡 PAPER | ✅ yes | 9 | 56 | +0.93R | +0.53R | +8.35R | 2.80R | ⚠️ watch |
-| donchian_breakout-VEXIT-S4 | 4h | BTC | 🟡 PAPER | ✅ yes | 8 | 50 | +0.74R | +0.45R | +5.93R | 3.84R | ⚠️ watch |
-| P01-BREAKOUT-V3 | 4h | BTC | 🔵 TEST | ✅ yes | 3 | 0 | -0.84R | +0.55R | -2.51R | 2.51R | ⚠️ watch |
+| donchian_breakout-VEXIT-FDISP | 4h | BTC | 🟡 PAPER | ✅ yes | 9 | 56 | +0.93R | +0.55R | +8.35R | 2.80R | ⚠️ watch |
+| donchian_breakout-VEXIT | 4h | BTC | 🟡 PAPER | ✅ yes | 9 | 56 | +0.93R | +0.54R | +8.35R | 2.80R | ⚠️ watch |
+| donchian_breakout-VEXIT-S4 | 4h | BTC | 🟡 PAPER | ✅ yes | 8 | 50 | +0.74R | +0.46R | +5.93R | 3.84R | ⚠️ watch |
+| P01-BREAKOUT-V3 | 4h | BTC | 🔵 TEST | ✅ yes | 3 | 0 | -0.84R | +0.58R | -2.51R | 2.51R | ⚠️ watch |
 | P01-BREAKOUT-V3 | 4h | ETH | 🔵 TEST | ✅ yes | 3 | 0 | -1.03R | +0.20R | -3.08R | 3.08R | ⚠️ watch |
 | donchian_breakout-VEXIT-FDISP-S2 | 4h | SUI | 🟡 PAPER | ✅ yes | 3 | 0 | -0.86R | +0.14R | -2.59R | 2.59R | ⚠️ watch |
-| TRD-H4-BREAKOUT-S3 | 1h | BTC | 🟡 PAPER | ✅ yes | 24 | 54 | +0.66R | +0.34R | +15.94R | 5.32R | ✅ |
-| P01-BREAKOUT-V1 | 4h | BTC | 🔵 TEST | ✅ yes | 10 | 50 | +0.79R | +0.38R | +7.87R | 2.51R | ✅ |
-| donchian_breakout-VEXIT | 4h | XRP | 🟡 PAPER | ✅ yes | 10 | 70 | +0.96R | +0.13R | +9.57R | 1.03R | ✅ |
-| donchian_breakout | 4h | BTC | 🟡 PAPER | ✅ yes | 9 | 78 | +0.64R | +0.27R | +5.78R | 1.08R | ✅ |
-| P01-BREAKOUT-V3 | 4h | XRP | 🔵 TEST | ✅ yes | 8 | 62 | +1.17R | +0.26R | +9.39R | 1.02R | ✅ |
+| TRD-H4-BREAKOUT-S3 | 1h | BTC | 🟡 PAPER | ✅ yes | 24 | 54 | +0.66R | +0.35R | +15.94R | 5.32R | ✅ |
+| P01-BREAKOUT-V1 | 4h | BTC | 🔵 TEST | ✅ yes | 10 | 50 | +0.79R | +0.39R | +7.87R | 2.51R | ✅ |
+| donchian_breakout-VEXIT | 4h | XRP | 🟡 PAPER | ✅ yes | 10 | 70 | +0.96R | +0.15R | +9.57R | 1.03R | ✅ |
+| donchian_breakout | 4h | BTC | 🟡 PAPER | ✅ yes | 9 | 78 | +0.64R | +0.28R | +5.78R | 1.08R | ✅ |
+| P01-BREAKOUT-V3 | 4h | XRP | 🔵 TEST | ✅ yes | 8 | 62 | +1.17R | +0.29R | +9.39R | 1.02R | ✅ |
 | donchian_breakout-VEXIT | 4h | ETH | 🟡 PAPER | ✅ yes | 8 | 50 | +0.52R | +0.32R | +4.14R | 3.10R | ✅ |
 | donchian_breakout | 4h | ETH | 🟡 PAPER | ✅ yes | 8 | 62 | +0.18R | +0.19R | +1.42R | 2.06R | ✅ |
 | donchian_breakout-VEXIT-FDISP | 4h | ETH | 🟡 PAPER | ✅ yes | 7 | 43 | +0.24R | +0.38R | +1.68R | 3.10R | ✅ |
-| donchian_breakout-VEXIT-FDISP | 4h | XRP | 🟢 LIVE | ✅ yes | 7 | 86 | +1.65R | +0.23R | +11.51R | 1.03R | ✅ |
+| donchian_breakout-VEXIT-FDISP | 4h | XRP | 🟢 LIVE | ✅ yes | 7 | 86 | +1.65R | +0.26R | +11.51R | 1.03R | ✅ |
 | donchian_breakout-VEXIT | 4h | SOL | 🟡 PAPER | ✅ yes | 7 | 43 | -0.05R | +0.22R | -0.37R | 2.08R | ✅ |
-| donchian_breakout | 4h | SOL | 🟡 PAPER | ✅ yes | 7 | 57 | -0.16R | +0.21R | -1.10R | 2.08R | ✅ |
+| donchian_breakout | 4h | SOL | 🟡 PAPER | ✅ yes | 7 | 57 | -0.16R | +0.22R | -1.10R | 2.08R | ✅ |
 | P01-BREAKOUT-V1 | 4h | ETH | 🔵 TEST | ✅ yes | 6 | 33 | -0.12R | +0.24R | -0.73R | 3.08R | ✅ |
 | donchian_breakout-VEXIT-S4 | 4h | ETH | 🟡 PAPER | ✅ yes | 5 | 40 | +0.06R | +0.38R | +0.28R | 3.10R | ✅ |
 | P01-BREAKOUT-V1 | 4h | SUI | 🔵 TEST | ✅ yes | 4 | 25 | -0.20R | +0.20R | -0.80R | 1.08R | ✅ |
@@ -59,9 +59,9 @@ Warning signs (no pause yet):
 | donchian_breakout-VEXIT | 4h | SUI | 🟡 PAPER | ✅ yes | 4 | 25 | -0.28R | +0.15R | -1.13R | 1.35R | ✅ |
 | P01-BREAKOUT-V4 | 4h | SUI | 🔵 TEST | ✅ yes | 3 | 33 | -0.18R | +0.25R | -0.54R | 2.06R | ✅ |
 | P07-SQUEEZE-RETEST-V1 | 4h | BTC | 🔵 TEST | ✅ yes | 3 | 67 | +1.28R | +0.25R | +3.83R | 1.11R | ✅ |
-| donchian_breakout-VEXIT-FDISP-S2 | 4h | BTC | 🟡 PAPER | ✅ yes | 3 | 33 | +0.14R | +0.48R | +0.41R | 2.07R | ✅ |
+| donchian_breakout-VEXIT-FDISP-S2 | 4h | BTC | 🟡 PAPER | ✅ yes | 3 | 33 | +0.14R | +0.50R | +0.41R | 2.07R | ✅ |
 | donchian_breakout-VEXIT-FDISP | 4h | SOL | 🟡 PAPER | ✅ yes | 3 | 33 | -0.58R | +0.19R | -1.75R | 2.08R | ✅ |
-| donchian_breakout-VEXIT-FRETEST | 4h | BTC | 🟡 PAPER | ✅ yes | 3 | 33 | +0.23R | +0.56R | +0.68R | 1.80R | ✅ |
+| donchian_breakout-VEXIT-FRETEST | 4h | BTC | 🟡 PAPER | ✅ yes | 3 | 33 | +0.23R | +0.58R | +0.68R | 1.80R | ✅ |
 | donchian_breakout-VEXIT-S4 | 4h | SOL | 🟡 PAPER | ✅ yes | 3 | 33 | +0.12R | +0.29R | +0.37R | 2.08R | ✅ |
 | donchian_breakout-VEXIT-S4 | 4h | XRP | 🟡 PAPER | ✅ yes | 3 | 100 | +1.38R | +0.12R | +4.14R | 0.00R | ✅ |
 | P01-BREAKOUT-V1 | 4h | SOL | 🔵 TEST | ✅ yes | 2 | 50 | -0.09R | +0.31R | -0.18R | 0.65R | ✅ |
@@ -69,7 +69,7 @@ Warning signs (no pause yet):
 | P07-SQUEEZE-RETEST-V3 | 4h | BTC | 🔵 TEST | ✅ yes | 2 | 100 | +2.47R | +0.44R | +4.94R | 0.00R | ✅ |
 | P12-LEADER-V1 | 4h | ZEC | 🔵 TEST | ✅ yes | 2 | 0 | -1.02R | +0.40R | -2.05R | 2.05R | ✅ |
 | donchian_breakout-VEXIT-FDISP-S2 | 4h | ETH | 🟡 PAPER | ✅ yes | 2 | 0 | -1.03R | +0.44R | -2.06R | 2.06R | ✅ |
-| donchian_breakout-VEXIT-FDISP-S2 | 4h | XRP | 🟡 PAPER | ✅ yes | 2 | 100 | +2.48R | +0.19R | +4.96R | 0.00R | ✅ |
+| donchian_breakout-VEXIT-FDISP-S2 | 4h | XRP | 🟡 PAPER | ✅ yes | 2 | 100 | +2.48R | +0.21R | +4.96R | 0.00R | ✅ |
 | donchian_breakout-VEXIT-FRETEST | 4h | ETH | 🟡 PAPER | ✅ yes | 2 | 0 | -1.03R | +0.46R | -2.05R | 2.05R | ✅ |
 | donchian_breakout-VEXIT-FRETEST | 4h | SUI | 🟡 PAPER | ✅ yes | 2 | 0 | -0.79R | +0.10R | -1.58R | 1.58R | ✅ |
 | donchian_breakout-VEXIT-S4 | 4h | SOL | 🟡 PAPER | ✅ yes | 2 | 50 | -0.22R | +0.22R | -0.44R | 0.78R | ✅ |
@@ -81,29 +81,29 @@ Warning signs (no pause yet):
 | P07-SQUEEZE-RETEST-V3 | 4h | XRP | 🔵 TEST | ✅ yes | 1 | 100 | +2.47R | +0.18R | +2.47R | 0.00R | ✅ |
 | P07-SQUEEZE-RETEST-V4 | 4h | BNB | 🔵 TEST | ✅ yes | 1 | 100 | +2.07R | +0.15R | +2.07R | 0.00R | ✅ |
 | P07-SQUEEZE-RETEST-V4 | 4h | BTC | 🔵 TEST | ✅ yes | 1 | 0 | -1.11R | +0.43R | -1.11R | 1.11R | ✅ |
-| donchian_breakout-VEXIT-FDISP-FRETEST | 4h | BTC | 🟡 PAPER | ✅ yes | 1 | 100 | +2.48R | +0.68R | +2.48R | 0.00R | ✅ |
-| donchian_breakout-VEXIT-FDISP-FRETEST | 4h | XRP | 🟡 PAPER | ✅ yes | 1 | 100 | +2.49R | +0.37R | +2.49R | 0.00R | ✅ |
+| donchian_breakout-VEXIT-FDISP-FRETEST | 4h | BTC | 🟡 PAPER | ✅ yes | 1 | 100 | +2.48R | +0.70R | +2.48R | 0.00R | ✅ |
+| donchian_breakout-VEXIT-FDISP-FRETEST | 4h | XRP | 🟡 PAPER | ✅ yes | 1 | 100 | +2.49R | +0.40R | +2.49R | 0.00R | ✅ |
 | donchian_breakout-VEXIT-FDISP | 4h | BNB | 🟡 PAPER | ✅ yes | 1 | 100 | +0.93R | +0.16R | +0.93R | 0.00R | ✅ |
-| donchian_breakout-VEXIT-FRETEST | 4h | XRP | 🟡 PAPER | ✅ yes | 1 | 100 | +2.49R | +0.16R | +2.49R | 0.00R | ✅ |
+| donchian_breakout-VEXIT-FRETEST | 4h | XRP | 🟡 PAPER | ✅ yes | 1 | 100 | +2.49R | +0.18R | +2.49R | 0.00R | ✅ |
 | donchian_breakout-VEXIT-S4 | 4h | BNB | 🟡 PAPER | ✅ yes | 1 | 100 | +0.93R | +0.24R | +0.93R | 0.00R | ✅ |
 | donchian_breakout-VEXIT | 4h | BNB | 🟡 PAPER | ✅ yes | 1 | 100 | +0.93R | +0.29R | +0.93R | 0.00R | ✅ |
 | donchian_breakout-VEXIT | 4h | ZEC | 🟡 PAPER | ✅ yes | 1 | 0 | -1.01R | +0.06R | -1.01R | 1.01R | ✅ |
 | donchian_breakout | 4h | BNB | 🟡 PAPER | ✅ yes | 1 | 100 | +1.24R | +0.21R | +1.24R | 0.00R | ✅ |
 | P01-BREAKOUT-V5 | 30m | SUI | 🔵 TEST | silent | 8 | 0 | -0.98R | +0.02R | -7.86R | 7.86R | 🚨 paused |
 | TRD-H4-BREAKOUT-S3 | 1h | ETH | 🔵 TEST | silent | 15 | 33 | +0.11R | +0.07R | +1.61R | 3.17R | ⚠️ watch |
-| P01-BREAKOUT-V2 | 1h | BTC | 🔵 TEST | silent | 12 | 33 | -0.18R | +0.11R | -2.21R | 4.24R | ⚠️ watch |
+| P01-BREAKOUT-V2 | 1h | BTC | 🔵 TEST | silent | 12 | 33 | -0.18R | +0.12R | -2.21R | 4.24R | ⚠️ watch |
 | P07-SQUEEZE-RETEST-V2 | 30m | ETH | 🔵 TEST | silent | 5 | 20 | -0.80R | +0.04R | -3.98R | 4.53R | ⚠️ watch |
 | P01-BREAKOUT-V5 | 1h | ETH | 🔵 TEST | silent | 4 | 0 | -0.89R | +0.01R | -3.57R | 3.57R | ⚠️ watch |
-| P01-BREAKOUT-V2 | 1h | SOL | 🔵 TEST | silent | 3 | 0 | -1.05R | +0.02R | -3.15R | 3.15R | ⚠️ watch |
+| P01-BREAKOUT-V2 | 1h | SOL | 🔵 TEST | silent | 3 | 0 | -1.05R | +0.03R | -3.15R | 3.15R | ⚠️ watch |
 | P01-BREAKOUT-V2 | 30m | SUI | 🔵 TEST | silent | 3 | 0 | -1.06R | +0.12R | -3.20R | 3.20R | ⚠️ watch |
-| TRD-H4-BREAKOUT-S3 | 1h | XRP | 🔵 TEST | silent | 17 | 59 | +0.94R | +0.30R | +16.03R | 4.20R | ✅ |
+| TRD-H4-BREAKOUT-S3 | 1h | XRP | 🔵 TEST | silent | 17 | 59 | +0.94R | +0.32R | +16.03R | 4.20R | ✅ |
 | P04-MACD-SUPERTREND-V5 | 30m | XRP | 🔵 TEST | silent | 15 | 40 | +0.26R | +0.01R | +3.94R | 5.69R | ✅ |
-| P01-BREAKOUT-V2 | 15m | BTC | 🔵 TEST | silent | 14 | 43 | +0.04R | +0.11R | +0.50R | 7.88R | ✅ |
-| P01-BREAKOUT-V2 | 30m | BTC | 🔵 TEST | silent | 12 | 50 | +0.53R | +0.10R | +6.31R | 1.28R | ✅ |
+| P01-BREAKOUT-V2 | 15m | BTC | 🔵 TEST | silent | 14 | 43 | +0.04R | +0.12R | +0.50R | 7.88R | ✅ |
+| P01-BREAKOUT-V2 | 30m | BTC | 🔵 TEST | silent | 12 | 50 | +0.53R | +0.12R | +6.31R | 1.28R | ✅ |
 | P03-FIB-PULLBACK-V5 | 1h | SOL | 🔵 TEST | silent | 10 | 40 | +0.13R | +0.04R | +1.30R | 3.63R | ✅ |
 | P01-BREAKOUT-V2 | 30m | ETH | 🔵 TEST | silent | 9 | 33 | -0.08R | +0.14R | -0.74R | 3.19R | ✅ |
-| P01-BREAKOUT-V2 | 30m | SOL | 🔵 TEST | silent | 9 | 22 | -0.44R | +0.07R | -3.97R | 4.88R | ✅ |
-| TRD-H4-BREAKOUT-S3 | 1h | SOL | 🔵 TEST | silent | 8 | 38 | +0.09R | +0.17R | +0.71R | 2.15R | ✅ |
+| P01-BREAKOUT-V2 | 30m | SOL | 🔵 TEST | silent | 9 | 22 | -0.44R | +0.08R | -3.97R | 4.88R | ✅ |
+| TRD-H4-BREAKOUT-S3 | 1h | SOL | 🔵 TEST | silent | 8 | 38 | +0.09R | +0.19R | +0.71R | 2.15R | ✅ |
 | P01-BREAKOUT-V5 | 1h | SUI | 🔵 TEST | silent | 7 | 14 | -0.57R | +0.07R | -4.01R | 5.05R | ✅ |
 | P03-FIB-PULLBACK-V5 | 1h | SUI | 🔵 TEST | silent | 7 | 43 | +0.23R | +0.03R | +1.57R | 4.31R | ✅ |
 | P04-MACD-SUPERTREND-V2 | 15m | ETH | 🔵 TEST | silent | 7 | 29 | -0.07R | +0.03R | -0.53R | 4.43R | ✅ |
@@ -120,9 +120,10 @@ Warning signs (no pause yet):
 | P04-MACD-SUPERTREND-V1 | 4h | ZEC | 🔵 TEST | silent | 2 | 0 | -1.02R | +0.12R | -2.04R | 2.04R | ✅ |
 | P12-LEADER-V1 | 4h | SUI | 🔵 TEST | silent | 2 | 50 | -0.45R | +0.01R | -0.90R | 1.03R | ✅ |
 | P12-LEADER-V3 | 1h | ZEC | 🔵 TEST | silent | 2 | 0 | -1.04R | +0.28R | -2.08R | 2.08R | ✅ |
-| P01-BREAKOUT-V1 | 4h | XRP | 🔵 TEST | silent | 1 | 100 | +2.49R | +0.08R | +2.49R | 0.00R | ✅ |
+| P01-BREAKOUT-V1 | 4h | XRP | 🔵 TEST | silent | 1 | 100 | +2.49R | +0.09R | +2.49R | 0.00R | ✅ |
 | P01-BREAKOUT-V2 | 15m | SUI | 🔵 TEST | silent | 1 | 0 | -1.19R | +0.01R | -1.19R | 1.19R | ✅ |
 | P01-BREAKOUT-V2 | 15m | XRP | 🔵 TEST | silent | 1 | 0 | -1.19R | -0.01R | -1.19R | 1.19R | ✅ |
+| P01-BREAKOUT-V4 | 4h | XRP | 🔵 TEST | silent | 1 | 100 | +2.23R | +0.06R | +2.23R | 0.00R | ✅ |
 | P01-BREAKOUT-V5 | 1h | BTC | 🔵 TEST | silent | 1 | 0 | -1.15R | +0.02R | -1.15R | 1.15R | ✅ |
 | P02-EMA-PULLBACK-V1 | 4h | ZEC | 🔵 TEST | silent | 1 | 0 | -0.46R | +0.04R | -0.46R | 0.46R | ✅ |
 | P03-FIB-PULLBACK-V2 | 1h | SUI | 🔵 TEST | silent | 1 | 100 | +2.48R | +0.04R | +2.48R | 0.00R | ✅ |
@@ -164,4 +165,4 @@ Warning signs (no pause yet):
 | 2026-12-04 23:44 | +81.96R |
 | 2026-12-04 23:59 | +99.34R |
 | 2026-12-04 23:59 | +116.75R |
-| 2026-12-04 23:59 | +124.22R |
+| 2026-12-05 03:59 | +126.46R |

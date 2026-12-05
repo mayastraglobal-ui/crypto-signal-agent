@@ -13,7 +13,7 @@
  "suspended": {
   "SOXLB": "2026-12-05"
  },
- "runs": 1541,
+ "runs": 1542,
  "last_eligibility": {
   "BTC": [],
   "ETH": [],
@@ -61,7 +61,10 @@
    "thin_book",
    "volume_7d"
   ],
-  "ADA": [],
+  "ADA": [
+   "thin_book",
+   "volume_7d"
+  ],
   "XLM": [
    "volume_7d"
   ],
@@ -174,7 +177,6 @@
   ],
   "NVDAB": [
    "history",
-   "thin_book",
    "volume_7d"
   ],
   "ASTER": [

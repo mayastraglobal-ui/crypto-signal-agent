@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-05 03:11",
+ "utc": "2026-12-05 04:15",
  "settings": {
   "enabled": true,
   "streak_p": 0.05,
@@ -10,15 +10,15 @@
   "curve_points": 60
  },
  "total": {
-  "n": 452,
-  "wins": 198,
-  "win_rate": 43.8,
-  "avg_r": 0.275,
-  "total_r": 124.22,
+  "n": 453,
+  "wins": 199,
+  "win_rate": 43.9,
+  "avg_r": 0.279,
+  "total_r": 126.46,
   "max_dd_r": 59.47,
   "cur_loss_run": 0,
   "max_loss_run": 30,
-  "sd": 1.519
+  "sd": 1.52
  },
  "yours": {
   "n": 63,
@@ -32,29 +32,29 @@
   "sd": 1.476
  },
  "silent": {
-  "n": 240,
-  "wins": 91,
-  "win_rate": 37.9,
-  "avg_r": 0.119,
-  "total_r": 28.65,
+  "n": 241,
+  "wins": 92,
+  "win_rate": 38.2,
+  "avg_r": 0.128,
+  "total_r": 30.89,
   "max_dd_r": 42.06,
   "cur_loss_run": 0,
   "max_loss_run": 17,
-  "sd": 1.529
+  "sd": 1.532
  },
  "alerts_known": true,
  "by_stage": {
   "TEST": {
    "label": "\ud83d\udd35 TEST",
-   "n": 299,
-   "wins": 116,
-   "win_rate": 38.8,
-   "avg_r": 0.172,
-   "total_r": 51.35,
+   "n": 300,
+   "wins": 117,
+   "win_rate": 39.0,
+   "avg_r": 0.179,
+   "total_r": 53.58,
    "max_dd_r": 47.91,
    "cur_loss_run": 0,
    "max_loss_run": 20,
-   "sd": 1.539
+   "sd": 1.541
   },
   "PAPER_TRADING": {
    "label": "\ud83d\udfe1 PAPER",
@@ -155,9 +155,9 @@
     "sd": 1.385
    },
    "backtest": {
-    "n": 363,
-    "avg_r": 0.112,
-    "win_rate": 35.8
+    "n": 364,
+    "avg_r": 0.118,
+    "win_rate": 36.0
    },
    "verdict": "watch",
    "why": [
@@ -183,13 +183,13 @@
     "sd": 1.804
    },
    "backtest": {
-    "n": 117,
-    "avg_r": 0.534,
-    "win_rate": 47.0
+    "n": 118,
+    "avg_r": 0.55,
+    "win_rate": 47.5
    },
    "verdict": "watch",
    "why": [
-    "3 losses in a row - in its backtest (47% won) a run that long shows up in 68% of 9-trade periods"
+    "3 losses in a row - in its backtest (48% won) a run that long shows up in 67% of 9-trade periods"
    ],
    "last_utc": "2026-11-22 11:59",
    "sent": true
@@ -211,13 +211,13 @@
     "sd": 1.804
    },
    "backtest": {
-    "n": 145,
-    "avg_r": 0.526,
-    "win_rate": 46.9
+    "n": 146,
+    "avg_r": 0.539,
+    "win_rate": 47.3
    },
    "verdict": "watch",
    "why": [
-    "3 losses in a row - in its backtest (47% won) a run that long shows up in 68% of 9-trade periods"
+    "3 losses in a row - in its backtest (47% won) a run that long shows up in 67% of 9-trade periods"
    ],
    "last_utc": "2026-11-22 11:59",
    "sent": true
@@ -239,13 +239,13 @@
     "sd": 1.823
    },
    "backtest": {
-    "n": 164,
-    "avg_r": 0.446,
-    "win_rate": 45.1
+    "n": 165,
+    "avg_r": 0.459,
+    "win_rate": 45.5
    },
    "verdict": "watch",
    "why": [
-    "4 losses in a row - in its backtest (45% won) a run that long shows up in 38% of 8-trade periods"
+    "4 losses in a row - in its backtest (46% won) a run that long shows up in 37% of 8-trade periods"
    ],
    "last_utc": "2026-12-01 03:59",
    "sent": true
@@ -323,9 +323,9 @@
     "sd": 0.025
    },
    "backtest": {
-    "n": 251,
-    "avg_r": 0.02,
-    "win_rate": 34.3
+    "n": 252,
+    "avg_r": 0.03,
+    "win_rate": 34.5
    },
    "verdict": "watch",
    "why": [
@@ -379,13 +379,13 @@
     "sd": 0.23
    },
    "backtest": {
-    "n": 61,
-    "avg_r": 0.549,
-    "win_rate": 50.8
+    "n": 62,
+    "avg_r": 0.58,
+    "win_rate": 51.6
    },
    "verdict": "watch",
    "why": [
-    "3 losses in a row - in its backtest (51% won) a run that long shows up in 12% of 3-trade periods"
+    "3 losses in a row - in its backtest (52% won) a run that long shows up in 11% of 3-trade periods"
    ],
    "last_utc": "2026-11-22 11:59",
    "sent": true
@@ -463,9 +463,9 @@
     "sd": 1.691
    },
    "backtest": {
-    "n": 183,
-    "avg_r": 0.338,
-    "win_rate": 45.9
+    "n": 184,
+    "avg_r": 0.349,
+    "win_rate": 46.2
    },
    "verdict": "ok",
    "why": [],
@@ -489,9 +489,9 @@
     "sd": 1.751
    },
    "backtest": {
-    "n": 120,
-    "avg_r": 0.299,
-    "win_rate": 45.0
+    "n": 121,
+    "avg_r": 0.317,
+    "win_rate": 45.5
    },
    "verdict": "ok",
    "why": [],
@@ -541,9 +541,9 @@
     "sd": 1.492
    },
    "backtest": {
-    "n": 267,
-    "avg_r": 0.112,
-    "win_rate": 40.4
+    "n": 270,
+    "avg_r": 0.12,
+    "win_rate": 40.7
    },
    "verdict": "ok",
    "why": [],
@@ -567,9 +567,9 @@
     "sd": 1.605
    },
    "backtest": {
-    "n": 176,
-    "avg_r": 0.101,
-    "win_rate": 38.6
+    "n": 177,
+    "avg_r": 0.115,
+    "win_rate": 39.0
    },
    "verdict": "ok",
    "why": [],
@@ -593,9 +593,9 @@
     "sd": 1.768
    },
    "backtest": {
-    "n": 202,
-    "avg_r": 0.378,
-    "win_rate": 45.0
+    "n": 203,
+    "avg_r": 0.388,
+    "win_rate": 45.3
    },
    "verdict": "ok",
    "why": [],
@@ -645,9 +645,9 @@
     "sd": 1.341
    },
    "backtest": {
-    "n": 124,
-    "avg_r": 0.128,
-    "win_rate": 37.1
+    "n": 125,
+    "avg_r": 0.147,
+    "win_rate": 37.6
    },
    "verdict": "ok",
    "why": [],
@@ -697,9 +697,9 @@
     "sd": 1.286
    },
    "backtest": {
-    "n": 182,
-    "avg_r": 0.068,
-    "win_rate": 37.4
+    "n": 183,
+    "avg_r": 0.081,
+    "win_rate": 37.7
    },
    "verdict": "ok",
    "why": [],
@@ -723,9 +723,9 @@
     "sd": 1.161
    },
    "backtest": {
-    "n": 154,
-    "avg_r": 0.269,
-    "win_rate": 59.1
+    "n": 155,
+    "avg_r": 0.279,
+    "win_rate": 59.4
    },
    "verdict": "ok",
    "why": [],
@@ -749,9 +749,9 @@
     "sd": 1.521
    },
    "backtest": {
-    "n": 66,
-    "avg_r": 0.256,
-    "win_rate": 39.4
+    "n": 67,
+    "avg_r": 0.289,
+    "win_rate": 40.3
    },
    "verdict": "ok",
    "why": [],
@@ -775,9 +775,9 @@
     "sd": 1.634
    },
    "backtest": {
-    "n": 123,
-    "avg_r": 0.173,
-    "win_rate": 39.8
+    "n": 124,
+    "avg_r": 0.192,
+    "win_rate": 40.3
    },
    "verdict": "ok",
    "why": [],
@@ -957,9 +957,9 @@
     "sd": 1.291
    },
    "backtest": {
-    "n": 89,
-    "avg_r": 0.235,
-    "win_rate": 41.6
+    "n": 90,
+    "avg_r": 0.26,
+    "win_rate": 42.2
    },
    "verdict": "ok",
    "why": [],
@@ -1009,9 +1009,9 @@
     "sd": 0.755
    },
    "backtest": {
-    "n": 102,
-    "avg_r": 0.214,
-    "win_rate": 60.8
+    "n": 103,
+    "avg_r": 0.224,
+    "win_rate": 61.2
    },
    "verdict": "ok",
    "why": [],
@@ -1477,9 +1477,9 @@
     "sd": 2.029
    },
    "backtest": {
-    "n": 149,
-    "avg_r": 0.483,
-    "win_rate": 47.0
+    "n": 150,
+    "avg_r": 0.496,
+    "win_rate": 47.3
    },
    "verdict": "ok",
    "why": [],
@@ -1529,9 +1529,9 @@
     "sd": 1.959
    },
    "backtest": {
-    "n": 129,
-    "avg_r": 0.564,
-    "win_rate": 48.8
+    "n": 130,
+    "avg_r": 0.579,
+    "win_rate": 49.2
    },
    "verdict": "ok",
    "why": [],
@@ -1867,9 +1867,9 @@
     "sd": 0.001
    },
    "backtest": {
-    "n": 112,
-    "avg_r": 0.189,
-    "win_rate": 42.0
+    "n": 113,
+    "avg_r": 0.21,
+    "win_rate": 42.5
    },
    "verdict": "ok",
    "why": [],
@@ -1997,9 +1997,9 @@
     "sd": null
    },
    "backtest": {
-    "n": 196,
-    "avg_r": 0.078,
-    "win_rate": 35.7
+    "n": 197,
+    "avg_r": 0.09,
+    "win_rate": 36.0
    },
    "verdict": "ok",
    "why": [],
@@ -2023,9 +2023,9 @@
     "sd": null
    },
    "backtest": {
-    "n": 263,
-    "avg_r": 0.01,
-    "win_rate": 35.0
+    "n": 264,
+    "avg_r": 0.008,
+    "win_rate": 34.8
    },
    "verdict": "ok",
    "why": [],
@@ -2085,6 +2085,32 @@
    "sent": true
   },
   {
+   "key": "P01-BREAKOUT-V4@1.0|4h",
+   "coin": "XRP",
+   "stage": "TEST",
+   "label": "\ud83d\udd35 TEST",
+   "live": {
+    "n": 1,
+    "wins": 1,
+    "win_rate": 100.0,
+    "avg_r": 2.235,
+    "total_r": 2.23,
+    "max_dd_r": 0.0,
+    "cur_loss_run": 0,
+    "max_loss_run": 0,
+    "sd": null
+   },
+   "backtest": {
+    "n": 169,
+    "avg_r": 0.057,
+    "win_rate": 37.9
+   },
+   "verdict": "ok",
+   "why": [],
+   "last_utc": "2026-12-05 03:59",
+   "sent": false
+  },
+  {
    "key": "P01-BREAKOUT-V5@1.0|1h",
    "coin": "BTC",
    "stage": "TEST",
@@ -2101,9 +2127,9 @@
     "sd": null
    },
    "backtest": {
-    "n": 704,
-    "avg_r": 0.019,
-    "win_rate": 34.8
+    "n": 705,
+    "avg_r": 0.022,
+    "win_rate": 34.9
    },
    "verdict": "ok",
    "why": [],
@@ -2699,9 +2725,9 @@
     "sd": null
    },
    "backtest": {
-    "n": 103,
-    "avg_r": 0.679,
-    "win_rate": 52.4
+    "n": 104,
+    "avg_r": 0.697,
+    "win_rate": 52.9
    },
    "verdict": "ok",
    "why": [],
@@ -2725,9 +2751,9 @@
     "sd": null
    },
    "backtest": {
-    "n": 81,
-    "avg_r": 0.369,
-    "win_rate": 39.5
+    "n": 82,
+    "avg_r": 0.395,
+    "win_rate": 40.2
    },
    "verdict": "ok",
    "why": [],
@@ -2777,9 +2803,9 @@
     "sd": null
    },
    "backtest": {
-    "n": 110,
-    "avg_r": 0.163,
-    "win_rate": 33.6
+    "n": 111,
+    "avg_r": 0.184,
+    "win_rate": 34.2
    },
    "verdict": "ok",
    "why": [],
@@ -3155,8 +3181,8 @@
    "r": 116.75
   },
   {
-   "t": "2026-12-04 23:59",
-   "r": 124.22
+   "t": "2026-12-05 03:59",
+   "r": 126.46
   }
  ],
  "note": "Every TEST / PAPER / LIVE setup the hourly scan recorded (entry at the signal close, after fees). 'Your alerts' = the setups that could reach your Telegram (versions of one setup counted once); the silent research records are the other positive program pairs GitHub keeps for the research. The alerts actually sent and your \u2705 / \u274c are in the journal review."

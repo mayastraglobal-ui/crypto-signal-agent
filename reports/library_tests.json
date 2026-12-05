@@ -6,16 +6,16 @@
    "version": "1.0",
    "tf": "1h",
    "status": "PAPER_TRADING",
-   "trades": 968,
-   "avg_r": 0.164,
-   "test_avg_r": 0.281,
-   "tested_utc": "2026-12-04 01:28",
+   "trades": 972,
+   "avg_r": 0.173,
+   "test_avg_r": 0.317,
+   "tested_utc": "2026-12-05 03:31",
    "library": true,
    "coins": {
     "BTC": {
-     "n": 183,
-     "avg_r": 0.338,
-     "win_rate": 45.9,
+     "n": 184,
+     "avg_r": 0.349,
+     "win_rate": 46.2,
      "test_n": 0,
      "test_avg_r": null,
      "positive": true
@@ -29,17 +29,25 @@
      "positive": true
     },
     "SOL": {
-     "n": 123,
-     "avg_r": 0.173,
-     "win_rate": 39.8,
+     "n": 124,
+     "avg_r": 0.192,
+     "win_rate": 40.3,
+     "test_n": 0,
+     "test_avg_r": null,
+     "positive": true
+    },
+    "BNB": {
+     "n": 146,
+     "avg_r": 0.201,
+     "win_rate": 40.4,
      "test_n": 0,
      "test_avg_r": null,
      "positive": true
     },
     "XRP": {
-     "n": 120,
-     "avg_r": 0.299,
-     "win_rate": 45.0,
+     "n": 121,
+     "avg_r": 0.317,
+     "win_rate": 45.5,
      "test_n": 0,
      "test_avg_r": null,
      "positive": true
@@ -51,14 +59,6 @@
      "test_n": 0,
      "test_avg_r": null,
      "positive": false
-    },
-    "BNB": {
-     "n": 145,
-     "avg_r": 0.185,
-     "win_rate": 40.0,
-     "test_n": 0,
-     "test_avg_r": null,
-     "positive": true
     },
     "SUI": {
      "n": 56,
