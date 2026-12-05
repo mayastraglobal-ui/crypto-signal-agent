@@ -11,9 +11,10 @@
  "out_streak": {},
  "suspended": {
   "SOXLB": "2026-12-05",
-  "STRK": "2026-12-05"
+  "STRK": "2026-12-05",
+  "ALGO": "2026-12-05"
  },
- "runs": 1558,
+ "runs": 1559,
  "last_eligibility": {
   "BTC": [],
   "ETH": [],
@@ -205,6 +206,12 @@
    "spread",
    "thin_book",
    "volume_7d"
+  ],
+  "ALGO": [
+   "big_move",
+   "spread",
+   "thin_book",
+   "volume_7d"
   ]
  },
  "last_flags": {
@@ -280,6 +287,7 @@
   "RWUSD": [],
   "PORTAL": [
    "data_degraded"
-  ]
+  ],
+  "ALGO": []
  }
 }
