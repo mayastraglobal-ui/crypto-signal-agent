@@ -1,9 +1,9 @@
 {
- "last_entry_utc": "2026-12-05 08:20",
+ "last_entry_utc": "2026-12-05 13:10",
  "days": 30,
  "all": {
-  "alerts": 92,
-  "took": 85,
+  "alerts": 94,
+  "took": 87,
   "skipped": 1,
   "no_answer": 6,
   "plan_took": {
@@ -57,11 +57,11 @@
     "wins": 0
    }
   },
-  "missing_result": 14
+  "missing_result": 16
  },
  "recent": {
-  "alerts": 85,
-  "took": 79,
+  "alerts": 87,
+  "took": 81,
   "skipped": 1,
   "no_answer": 5,
   "plan_took": {
@@ -115,7 +115,7 @@
     "wins": 0
    }
   },
-  "missing_result": 14
+  "missing_result": 16
  },
  "per_strategy": [
   {
@@ -230,8 +230,8 @@
   },
   {
    "cell": "TRD-H4-BREAKOUT-S3 1h",
-   "alerts": 14,
-   "took": 14,
+   "alerts": 16,
+   "took": 16,
    "skipped": 0,
    "plan_avg_r": 1.09,
    "plan_n": 13,

@@ -2,11 +2,11 @@
 
 From journal/my_trades.csv on the branch `journal` (the live watcher's Telegram buttons, the plan result of every alert and your /result replies). Plan = the backtest rules followed on 5m candles, before fees. Report only: nothing here changes a strategy, a gate or a cost.
 
-Last journal entry: 2026-12-05 08:20 UTC
-- Last 30 days: 85 alerts · took 79 · skipped 1 · no answer 5
+Last journal entry: 2026-12-05 13:10 UTC
+- Last 30 days: 87 alerts · took 81 · skipped 1 · no answer 5
   - plan result: took +1.12R avg over 62 · skipped +2.50R avg over 1 · no answer +0.40R avg over 5
   - your real results: +1.40R avg over 60 · gap to the plan +0.32R per trade (60)
-- All time: 92 alerts · took 85 · skipped 1 · no answer 6
+- All time: 94 alerts · took 87 · skipped 1 · no answer 6
   - plan result: took +0.93R avg over 68 · skipped +2.50R avg over 1 · no answer +0.17R avg over 6
   - your real results: +1.17R avg over 66 · gap to the plan +0.27R per trade (66)
 - Per strategy (all time): cell · alerts · took · plan avg · your avg
@@ -21,7 +21,7 @@ Last journal entry: 2026-12-05 08:20 UTC
   - P07-SQUEEZE-RETEST-V3 4h · 2 · 2 · +2.50R (1) · +2.50R (1)
   - P12-LEADER-V1 4h · 1 · 1 · -1.00R (1) · -1.20R (1)
   - P12-LEADER-V2 4h · 1 · 1 · -1.00R (1) · -1.00R (1)
-  - TRD-H4-BREAKOUT-S3 1h · 14 · 14 · +1.09R (13) · +1.29R (11)
+  - TRD-H4-BREAKOUT-S3 1h · 16 · 16 · +1.09R (13) · +1.29R (11)
   - donchian_breakout-VEXIT 4h · 16 · 14 · +1.00R (11) · +1.83R (9)
   - donchian_breakout-VEXIT-FDISP 4h · 17 · 17 · +1.69R (17) · +2.02R (17)
   - donchian_breakout-VEXIT-FDISP-FRETEST 4h · 2 · 2 · +2.50R (2) · +2.50R (2)
