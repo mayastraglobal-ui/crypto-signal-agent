@@ -1793,3 +1793,9 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 - **EXCLUDED** NVDAB - only 177 days of history (need 180); 7-day average volume $40M < $50M; order book too thin: $151k within 1% (need $250k)
 - **EXCLUDED** ENA - 7-day average volume $25M < $50M; spread 0.116% > 0.1%
 - **LEAVE** BNB - not eligible: one-day volume spike: 24h $160M is 3.1x the 7-day average
+
+## 2026-12-05 17:03 UTC
+- **EXCLUDED** UNI - 7-day average volume $33M < $50M
+- **EXCLUDED** LINK - 7-day average volume $22M < $50M; order book too thin: $194k within 1% (need $250k)
+- **EXCLUDED** ADA - 7-day average volume $22M < $50M
+- **EXCLUDED** LTC - 7-day average volume $19M < $50M; order book too thin: $238k within 1% (need $250k)

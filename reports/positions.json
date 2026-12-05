@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-05 15:12",
+ "generated_utc": "2026-12-05 17:03",
  "book": {
-  "utc": "2026-12-05 15:12",
-  "beijing": "2026-12-05 23:12",
+  "utc": "2026-12-05 17:03",
+  "beijing": "2026-12-06 01:03",
   "active": [
    {
     "id": "BTC-4h-donchian_breakout-VEXIT-2026-12-04 23:59",
@@ -18,7 +18,7 @@
     "tp1": 36186.27172667884,
     "sim_tf": "4h",
     "since": "2026-12-04 23:59",
-    "open_r": 0.44,
+    "open_r": 0.69,
     "next_action": "HOLD \u00b7 watch: regime changed EXPANSION -> STRONG_BEAR"
    }
   ],
@@ -38,7 +38,7 @@
     "tp1": 43970.88465794554,
     "sim_tf": "4h",
     "since": "2026-12-04 08:00",
-    "open_r": 2.13,
+    "open_r": 2.45,
     "next_action": "HOLD - stop at breakeven \u00b7 watch: regime changed EXPANSION -> STRONG_BEAR"
    },
    {
@@ -55,7 +55,7 @@
     "tp1": 43020.31675193776,
     "sim_tf": "4h",
     "since": "2026-12-04 07:59",
-    "open_r": 1.88,
+    "open_r": 2.2,
     "next_action": "HOLD - stop at breakeven \u00b7 watch: regime changed EXPANSION -> STRONG_BEAR"
    },
    {
@@ -66,14 +66,14 @@
     "strategy": "P01-BREAKOUT-V3",
     "version": "1.0",
     "stage": "VALIDATION",
-    "state": "POSITION_ACTIVE",
+    "state": "TP1_HIT",
     "entry": 48786.33,
-    "stop": 52727.568301019084,
+    "stop": 48786.33,
     "tp1": 40903.85339796183,
     "sim_tf": "4h",
     "since": "2026-12-04 19:59",
-    "open_r": 1.35,
-    "next_action": "HOLD"
+    "open_r": 1.65,
+    "next_action": "HOLD - stop at breakeven"
    },
    {
     "id": "SOL-4h-P01-BREAKOUT-V3-2026-12-04 19:59",
@@ -89,7 +89,7 @@
     "tp1": 52.658859337045584,
     "sim_tf": "4h",
     "since": "2026-12-04 19:59",
-    "open_r": 1.2,
+    "open_r": 1.68,
     "next_action": "HOLD - stop at breakeven \u00b7 watch: regime changed WEAK_BEAR -> STRONG_BEAR"
    },
    {
@@ -106,7 +106,7 @@
     "tp1": 40650.71274203174,
     "sim_tf": "1h",
     "since": "2026-12-04 23:00",
-    "open_r": 1.14,
+    "open_r": 0.99,
     "next_action": "HOLD \u00b7 watch: regime changed WEAK_BEAR -> STRONG_BEAR"
    },
    {
@@ -123,7 +123,7 @@
     "tp1": 36186.27172667884,
     "sim_tf": "4h",
     "since": "2026-12-04 23:59",
-    "open_r": 0.44,
+    "open_r": 0.69,
     "next_action": "HOLD \u00b7 watch: regime changed EXPANSION -> STRONG_BEAR"
    },
    {
@@ -140,8 +140,8 @@
     "tp1": 1156.8930586680844,
     "sim_tf": "4h",
     "since": "2026-12-04 23:59",
-    "open_r": 0.28,
-    "next_action": "HOLD \u00b7 watch: regime changed EXPANSION -> WEAK_BEAR"
+    "open_r": 0.98,
+    "next_action": "HOLD"
    },
    {
     "id": "XRP-4h-donchian_breakout-VEXIT-FRETEST-2026-12-04 23:59",
@@ -157,7 +157,7 @@
     "tp1": 0.6165002785637965,
     "sim_tf": "4h",
     "since": "2026-12-05 08:00",
-    "open_r": 0.25,
+    "open_r": 0.63,
     "next_action": "HOLD \u00b7 watch: regime changed EXPANSION -> WEAK_BEAR"
    },
    {
@@ -174,7 +174,7 @@
     "tp1": 0.5994860326443388,
     "sim_tf": "4h",
     "since": "2026-12-04 23:59",
-    "open_r": 0.0,
+    "open_r": 0.38,
     "next_action": "HOLD \u00b7 watch: regime changed EXPANSION -> WEAK_BEAR"
    },
    {
@@ -191,7 +191,7 @@
     "tp1": 351.7629736971451,
     "sim_tf": "4h",
     "since": "2026-12-04 23:59",
-    "open_r": -0.04,
+    "open_r": 0.43,
     "next_action": "HOLD"
    },
    {
@@ -208,7 +208,7 @@
     "tp1": 361.601351985002,
     "sim_tf": "4h",
     "since": "2026-12-05 04:00",
-    "open_r": 0.21,
+    "open_r": 0.68,
     "next_action": "HOLD"
    },
    {
@@ -225,7 +225,7 @@
     "tp1": 361.601351985002,
     "sim_tf": "4h",
     "since": "2026-12-05 04:00",
-    "open_r": 0.21,
+    "open_r": 0.68,
     "next_action": "HOLD"
    },
    {
@@ -242,7 +242,7 @@
     "tp1": 351.7629736971451,
     "sim_tf": "4h",
     "since": "2026-12-04 23:59",
-    "open_r": -0.04,
+    "open_r": 0.43,
     "next_action": "HOLD"
    },
    {
@@ -259,7 +259,7 @@
     "tp1": 0.4486246560290936,
     "sim_tf": "4h",
     "since": "2026-12-05 04:00",
-    "open_r": 0.3,
+    "open_r": 0.69,
     "next_action": "HOLD"
    },
    {
@@ -276,7 +276,7 @@
     "tp1": 0.43334246403324983,
     "sim_tf": "4h",
     "since": "2026-12-04 23:59",
-    "open_r": 0.05,
+    "open_r": 0.44,
     "next_action": "HOLD"
    },
    {
@@ -293,7 +293,7 @@
     "tp1": 352.0006184330633,
     "sim_tf": "4h",
     "since": "2026-12-05 03:59",
-    "open_r": -0.07,
+    "open_r": 0.41,
     "next_action": "HOLD"
    },
    {
@@ -310,7 +310,7 @@
     "tp1": 36186.27172667884,
     "sim_tf": "4h",
     "since": "2026-12-04 23:59",
-    "open_r": 0.44,
+    "open_r": 0.69,
     "next_action": "HOLD \u00b7 watch: regime changed EXPANSION -> STRONG_BEAR"
    },
    {
@@ -327,8 +327,8 @@
     "tp1": 1156.8930586680844,
     "sim_tf": "4h",
     "since": "2026-12-04 23:59",
-    "open_r": 0.28,
-    "next_action": "HOLD \u00b7 watch: regime changed EXPANSION -> WEAK_BEAR"
+    "open_r": 0.98,
+    "next_action": "HOLD"
    },
    {
     "id": "SOL-4h-donchian_breakout-VEXIT-S4-2026-12-04 23:59",
@@ -344,7 +344,7 @@
     "tp1": 45.801083670113755,
     "sim_tf": "4h",
     "since": "2026-12-04 23:59",
-    "open_r": 0.2,
+    "open_r": 0.58,
     "next_action": "HOLD \u00b7 watch: regime changed EXPANSION -> STRONG_BEAR"
    },
    {
@@ -361,7 +361,7 @@
     "tp1": 351.7729736971451,
     "sim_tf": "4h",
     "since": "2026-12-04 23:59",
-    "open_r": -0.04,
+    "open_r": 0.43,
     "next_action": "HOLD"
    },
    {
@@ -378,7 +378,7 @@
     "tp1": 0.5995860326443387,
     "sim_tf": "4h",
     "since": "2026-12-04 23:59",
-    "open_r": 0.0,
+    "open_r": 0.38,
     "next_action": "HOLD \u00b7 watch: regime changed EXPANSION -> WEAK_BEAR"
    },
    {
@@ -395,7 +395,7 @@
     "tp1": 0.4334424640332498,
     "sim_tf": "4h",
     "since": "2026-12-04 23:59",
-    "open_r": 0.05,
+    "open_r": 0.44,
     "next_action": "HOLD"
    },
    {
@@ -412,11 +412,88 @@
     "tp1": 35317.81873222132,
     "sim_tf": "1h",
     "since": "2026-12-05 13:00",
-    "open_r": -0.54,
+    "open_r": -0.68,
+    "next_action": "HOLD"
+   },
+   {
+    "id": "ETH-4h-donchian_breakout-VEXIT-S4-2026-12-05 15:59",
+    "coin": "ETH",
+    "direction": "SHORT",
+    "tf": "4h",
+    "strategy": "donchian_breakout-VEXIT-S4",
+    "version": "1.0",
+    "stage": "PAPER_TRADING",
+    "state": "POSITION_ACTIVE",
+    "entry": 1288.06,
+    "stop": 1423.7904448846944,
+    "tp1": 1016.5991102306111,
+    "sim_tf": "4h",
+    "since": "2026-12-05 15:59",
+    "open_r": -0.0,
+    "next_action": "HOLD"
+   },
+   {
+    "id": "ETH-4h-donchian_breakout-VEXIT-FDISP-S2-2026-12-05 15:59",
+    "coin": "ETH",
+    "direction": "SHORT",
+    "tf": "4h",
+    "strategy": "donchian_breakout-VEXIT-FDISP-S2",
+    "version": "1.0",
+    "stage": "PAPER_TRADING",
+    "state": "POSITION_ACTIVE",
+    "entry": 1288.06,
+    "stop": 1423.7904448846944,
+    "tp1": 1016.5991102306111,
+    "sim_tf": "4h",
+    "since": "2026-12-05 15:59",
+    "open_r": -0.0,
+    "next_action": "HOLD"
+   },
+   {
+    "id": "ETH-4h-P01-BREAKOUT-V3-2026-12-05 15:59",
+    "coin": "ETH",
+    "direction": "SHORT",
+    "tf": "4h",
+    "strategy": "P01-BREAKOUT-V3",
+    "version": "1.0",
+    "stage": "VALIDATION",
+    "state": "POSITION_ACTIVE",
+    "entry": 1288.06,
+    "stop": 1423.7904448846944,
+    "tp1": 1016.5991102306111,
+    "sim_tf": "4h",
+    "since": "2026-12-05 15:59",
+    "open_r": -0.0,
     "next_action": "HOLD"
    }
   ],
   "closed_today": [
+   {
+    "id": "BTC-4h-donchian_breakout-VEXIT-FRETEST-2026-12-04 19:59",
+    "coin": "BTC",
+    "direction": "SHORT",
+    "tf": "4h",
+    "strategy": "donchian_breakout-VEXIT-FRETEST",
+    "version": "1.0",
+    "stage": "PAPER_TRADING",
+    "state": "EXPIRED",
+    "reason": "EXPIRED",
+    "result_r": null,
+    "live": false
+   },
+   {
+    "id": "SOL-4h-donchian_breakout-VEXIT-FRETEST-2026-12-04 19:59",
+    "coin": "SOL",
+    "direction": "SHORT",
+    "tf": "4h",
+    "strategy": "donchian_breakout-VEXIT-FRETEST",
+    "version": "1.0",
+    "stage": "PAPER_TRADING",
+    "state": "EXPIRED",
+    "reason": "EXPIRED",
+    "result_r": null,
+    "live": false
+   },
    {
     "id": "BTC-30m-P01-BREAKOUT-V2-2026-12-05 12:59",
     "coin": "BTC",
@@ -433,36 +510,6 @@
   ],
   "limit_orders": [
    {
-    "id": "BTC-4h-donchian_breakout-VEXIT-FRETEST-2026-12-04 19:59",
-    "coin": "BTC",
-    "direction": "SHORT",
-    "tf": "4h",
-    "strategy": "donchian_breakout-VEXIT-FRETEST",
-    "version": "1.0",
-    "stage": "PAPER_TRADING",
-    "state": "AWAITING_FILL",
-    "limit": 49771.639575254776,
-    "stop": 53712.87787627386,
-    "signal": "2026-12-04 19:59",
-    "valid_bars": 5,
-    "bars": 4
-   },
-   {
-    "id": "SOL-4h-donchian_breakout-VEXIT-FRETEST-2026-12-04 19:59",
-    "coin": "SOL",
-    "direction": "SHORT",
-    "tf": "4h",
-    "strategy": "donchian_breakout-VEXIT-FRETEST",
-    "version": "1.0",
-    "stage": "PAPER_TRADING",
-    "state": "AWAITING_FILL",
-    "limit": 63.31389258286931,
-    "stop": 68.04946291434652,
-    "signal": "2026-12-04 19:59",
-    "valid_bars": 5,
-    "bars": 4
-   },
-   {
     "id": "BTC-4h-donchian_breakout-VEXIT-FRETEST-2026-12-04 23:59",
     "coin": "BTC",
     "direction": "SHORT",
@@ -475,7 +522,7 @@
     "stop": 51321.08017082573,
     "signal": "2026-12-04 23:59",
     "valid_bars": 5,
-    "bars": 3
+    "bars": 4
    },
    {
     "id": "ETH-4h-donchian_breakout-VEXIT-FRETEST-2026-12-04 23:59",
@@ -490,7 +537,7 @@
     "stop": 1575.3905883324471,
     "signal": "2026-12-04 23:59",
     "valid_bars": 5,
-    "bars": 3
+    "bars": 4
    },
    {
     "id": "SOL-4h-donchian_breakout-VEXIT-FRETEST-2026-12-04 23:59",
@@ -505,7 +552,37 @@
     "stop": 64.99057270617891,
     "signal": "2026-12-04 23:59",
     "valid_bars": 5,
-    "bars": 3
+    "bars": 4
+   },
+   {
+    "id": "ETH-4h-donchian_breakout-VEXIT-FRETEST-2026-12-05 15:59",
+    "coin": "ETH",
+    "direction": "SHORT",
+    "tf": "4h",
+    "strategy": "donchian_breakout-VEXIT-FRETEST",
+    "version": "1.0",
+    "stage": "PAPER_TRADING",
+    "state": "AWAITING_FILL",
+    "limit": 1321.9926112211735,
+    "stop": 1457.723056105868,
+    "signal": "2026-12-05 15:59",
+    "valid_bars": 5,
+    "bars": 0
+   },
+   {
+    "id": "ETH-4h-donchian_breakout-VEXIT-FDISP-FRETEST-2026-12-05 15:59",
+    "coin": "ETH",
+    "direction": "SHORT",
+    "tf": "4h",
+    "strategy": "donchian_breakout-VEXIT-FDISP-FRETEST",
+    "version": "1.0",
+    "stage": "PAPER_TRADING",
+    "state": "AWAITING_FILL",
+    "limit": 1321.9926112211735,
+    "stop": 1457.723056105868,
+    "signal": "2026-12-05 15:59",
+    "valid_bars": 5,
+    "bars": 0
    }
   ],
   "day_r": 0.0,
@@ -520,12 +597,12 @@
   "empty": false
  },
  "text": [
-  "POSITION BOOK \u2014 2026-12-05 15:12 UTC / 2026-12-05 23:12 Beijing",
-  "Active:    BTC \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT v1.0 \u00b7 entry 45,500.00 \u00b7 stop 50,156.86 \u00b7 open +0.44R \u00b7 HOLD \u00b7 watch: regime changed EXPANSION -> STRONG_BEAR",
+  "POSITION BOOK \u2014 2026-12-05 17:03 UTC / 2026-12-06 01:03 Beijing",
+  "Active:    BTC \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT v1.0 \u00b7 entry 45,500.00 \u00b7 stop 50,156.86 \u00b7 open +0.69R \u00b7 HOLD \u00b7 watch: regime changed EXPANSION -> STRONG_BEAR",
   "Awaiting:  none",
-  "Limit:     BTC \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST (PAPER_TRADING) \u00b7 limit 49,771.64 \u00b7 4/5 candles waited | SOL \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST (PAPER_TRADING) \u00b7 limit 63.3139 \u00b7 4/5 candles waited | BTC \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST (PAPER_TRADING) \u00b7 limit 46,664.22 \u00b7 3/5 candles waited | ETH \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST (PAPER_TRADING) \u00b7 limit 1,446.62 \u00b7 3/5 candles waited | SOL \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST (PAPER_TRADING) \u00b7 limit 59.0861 \u00b7 3/5 candles waited",
-  "Paper:     BTC \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST v1.0 \u00b7 entry 51,575.43 \u00b7 stop 51,575.43 \u00b7 open +2.13R \u00b7 HOLD - stop at breakeven \u00b7 watch: regime changed EXPANSION -> STRONG_BEAR (PAPER_TRADING) | BTC \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 50,624.86 \u00b7 stop 50,624.86 \u00b7 open +1.88R \u00b7 HOLD - stop at breakeven \u00b7 watch: regime changed EXPANSION -> STRONG_BEAR (VALIDATION) | BTC \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 48,786.33 \u00b7 stop 52,727.57 \u00b7 open +1.35R \u00b7 HOLD (VALIDATION) | SOL \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 62.1300 \u00b7 stop 62.1300 \u00b7 open +1.20R \u00b7 HOLD - stop at breakeven \u00b7 watch: regime changed WEAK_BEAR -> STRONG_BEAR (VALIDATION) | BTC \u00b7 SHORT \u00b7 1h \u00b7 TRD-H4-BREAKOUT-S3 v1.0 \u00b7 entry 46,018.56 \u00b7 stop 48,702.48 \u00b7 open +1.14R \u00b7 HOLD \u00b7 watch: regime changed WEAK_BEAR -> STRONG_BEAR (PAPER_TRADING) | BTC \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 45,500.00 \u00b7 stop 50,156.86 \u00b7 open +0.44R \u00b7 HOLD \u00b7 watch: regime changed EXPANSION -> STRONG_BEAR (VALIDATION) | ETH \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 1,414.43 \u00b7 stop 1,543.20 \u00b7 open +0.28R \u00b7 HOLD \u00b7 watch: regime changed EXPANSION -> WEAK_BEAR (VALIDATION) | XRP \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST v1.0 \u00b7 entry 0.752614 \u00b7 stop 0.820671 \u00b7 open +0.25R \u00b7 HOLD \u00b7 watch: regime changed EXPANSION -> WEAK_BEAR (PAPER_TRADING) | XRP \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 0.7356 \u00b7 stop 0.803657 \u00b7 open +0.00R \u00b7 HOLD \u00b7 watch: regime changed EXPANSION -> WEAK_BEAR (VALIDATION) | BNB \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-S2 v1.0 \u00b7 entry 430.4700 \u00b7 stop 469.8235 \u00b7 open -0.04R \u00b7 HOLD (PAPER_TRADING) | BNB \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST v1.0 \u00b7 entry 440.3084 \u00b7 stop 479.6619 \u00b7 open +0.21R \u00b7 HOLD (PAPER_TRADING) | BNB \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-FRETEST v1.0 \u00b7 entry 440.3084 \u00b7 stop 479.6619 \u00b7 open +0.21R \u00b7 HOLD (PAPER_TRADING) | BNB \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 430.4700 \u00b7 stop 469.8235 \u00b7 open -0.04R \u00b7 HOLD (VALIDATION) | SUI \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST v1.0 \u00b7 entry 0.570882 \u00b7 stop 0.632011 \u00b7 open +0.30R \u00b7 HOLD (PAPER_TRADING) | SUI \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 0.5556 \u00b7 stop 0.616729 \u00b7 open +0.05R \u00b7 HOLD (VALIDATION) | BNB \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-S2 v1.0 \u00b7 entry 429.4800 \u00b7 stop 468.2197 \u00b7 open -0.07R \u00b7 HOLD (PAPER_TRADING) | BTC \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-S4 v1.0 \u00b7 entry 45,500.00 \u00b7 stop 50,156.86 \u00b7 open +0.44R \u00b7 HOLD \u00b7 watch: regime changed EXPANSION -> STRONG_BEAR (PAPER_TRADING) | ETH \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-S4 v1.0 \u00b7 entry 1,414.43 \u00b7 stop 1,543.20 \u00b7 open +0.28R \u00b7 HOLD \u00b7 watch: regime changed EXPANSION -> WEAK_BEAR (PAPER_TRADING) | SOL \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-S4 v1.0 \u00b7 entry 57.6100 \u00b7 stop 63.5145 \u00b7 open +0.20R \u00b7 HOLD \u00b7 watch: regime changed EXPANSION -> STRONG_BEAR (PAPER_TRADING) | BNB \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-S4 v1.0 \u00b7 entry 430.4800 \u00b7 stop 469.8335 \u00b7 open -0.04R \u00b7 HOLD (PAPER_TRADING) | XRP \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-S4 v1.0 \u00b7 entry 0.7357 \u00b7 stop 0.803757 \u00b7 open +0.00R \u00b7 HOLD \u00b7 watch: regime changed EXPANSION -> WEAK_BEAR (PAPER_TRADING) | SUI \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-S4 v1.0 \u00b7 entry 0.5557 \u00b7 stop 0.616829 \u00b7 open +0.05R \u00b7 HOLD (PAPER_TRADING) | BTC \u00b7 SHORT \u00b7 1h \u00b7 TRD-H4-BREAKOUT-S3 v1.0 \u00b7 entry 41,328.11 \u00b7 stop 44,333.26 \u00b7 open -0.54R \u00b7 HOLD (PAPER_TRADING)",
-  "Closed:    BTC SHORT 30m P01-BREAKOUT-V2 SL -1.03R (paper)",
+  "Limit:     BTC \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST (PAPER_TRADING) \u00b7 limit 46,664.22 \u00b7 4/5 candles waited | ETH \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST (PAPER_TRADING) \u00b7 limit 1,446.62 \u00b7 4/5 candles waited | SOL \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST (PAPER_TRADING) \u00b7 limit 59.0861 \u00b7 4/5 candles waited | ETH \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST (PAPER_TRADING) \u00b7 limit 1,321.99 \u00b7 0/5 candles waited | ETH \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-FRETEST (PAPER_TRADING) \u00b7 limit 1,321.99 \u00b7 0/5 candles waited",
+  "Paper:     BTC \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST v1.0 \u00b7 entry 51,575.43 \u00b7 stop 51,575.43 \u00b7 open +2.45R \u00b7 HOLD - stop at breakeven \u00b7 watch: regime changed EXPANSION -> STRONG_BEAR (PAPER_TRADING) | BTC \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 50,624.86 \u00b7 stop 50,624.86 \u00b7 open +2.20R \u00b7 HOLD - stop at breakeven \u00b7 watch: regime changed EXPANSION -> STRONG_BEAR (VALIDATION) | BTC \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 48,786.33 \u00b7 stop 48,786.33 \u00b7 open +1.65R \u00b7 HOLD - stop at breakeven (VALIDATION) | SOL \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 62.1300 \u00b7 stop 62.1300 \u00b7 open +1.68R \u00b7 HOLD - stop at breakeven \u00b7 watch: regime changed WEAK_BEAR -> STRONG_BEAR (VALIDATION) | BTC \u00b7 SHORT \u00b7 1h \u00b7 TRD-H4-BREAKOUT-S3 v1.0 \u00b7 entry 46,018.56 \u00b7 stop 48,702.48 \u00b7 open +0.99R \u00b7 HOLD \u00b7 watch: regime changed WEAK_BEAR -> STRONG_BEAR (PAPER_TRADING) | BTC \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 45,500.00 \u00b7 stop 50,156.86 \u00b7 open +0.69R \u00b7 HOLD \u00b7 watch: regime changed EXPANSION -> STRONG_BEAR (VALIDATION) | ETH \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 1,414.43 \u00b7 stop 1,543.20 \u00b7 open +0.98R \u00b7 HOLD (VALIDATION) | XRP \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST v1.0 \u00b7 entry 0.752614 \u00b7 stop 0.820671 \u00b7 open +0.63R \u00b7 HOLD \u00b7 watch: regime changed EXPANSION -> WEAK_BEAR (PAPER_TRADING) | XRP \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 0.7356 \u00b7 stop 0.803657 \u00b7 open +0.38R \u00b7 HOLD \u00b7 watch: regime changed EXPANSION -> WEAK_BEAR (VALIDATION) | BNB \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-S2 v1.0 \u00b7 entry 430.4700 \u00b7 stop 469.8235 \u00b7 open +0.43R \u00b7 HOLD (PAPER_TRADING) | BNB \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST v1.0 \u00b7 entry 440.3084 \u00b7 stop 479.6619 \u00b7 open +0.68R \u00b7 HOLD (PAPER_TRADING) | BNB \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-FRETEST v1.0 \u00b7 entry 440.3084 \u00b7 stop 479.6619 \u00b7 open +0.68R \u00b7 HOLD (PAPER_TRADING) | BNB \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 430.4700 \u00b7 stop 469.8235 \u00b7 open +0.43R \u00b7 HOLD (VALIDATION) | SUI \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST v1.0 \u00b7 entry 0.570882 \u00b7 stop 0.632011 \u00b7 open +0.69R \u00b7 HOLD (PAPER_TRADING) | SUI \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 0.5556 \u00b7 stop 0.616729 \u00b7 open +0.44R \u00b7 HOLD (VALIDATION) | BNB \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-S2 v1.0 \u00b7 entry 429.4800 \u00b7 stop 468.2197 \u00b7 open +0.41R \u00b7 HOLD (PAPER_TRADING) | BTC \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-S4 v1.0 \u00b7 entry 45,500.00 \u00b7 stop 50,156.86 \u00b7 open +0.69R \u00b7 HOLD \u00b7 watch: regime changed EXPANSION -> STRONG_BEAR (PAPER_TRADING) | ETH \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-S4 v1.0 \u00b7 entry 1,414.43 \u00b7 stop 1,543.20 \u00b7 open +0.98R \u00b7 HOLD (PAPER_TRADING) | SOL \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-S4 v1.0 \u00b7 entry 57.6100 \u00b7 stop 63.5145 \u00b7 open +0.58R \u00b7 HOLD \u00b7 watch: regime changed EXPANSION -> STRONG_BEAR (PAPER_TRADING) | BNB \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-S4 v1.0 \u00b7 entry 430.4800 \u00b7 stop 469.8335 \u00b7 open +0.43R \u00b7 HOLD (PAPER_TRADING) | XRP \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-S4 v1.0 \u00b7 entry 0.7357 \u00b7 stop 0.803757 \u00b7 open +0.38R \u00b7 HOLD \u00b7 watch: regime changed EXPANSION -> WEAK_BEAR (PAPER_TRADING) | SUI \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-S4 v1.0 \u00b7 entry 0.5557 \u00b7 stop 0.616829 \u00b7 open +0.44R \u00b7 HOLD (PAPER_TRADING) | BTC \u00b7 SHORT \u00b7 1h \u00b7 TRD-H4-BREAKOUT-S3 v1.0 \u00b7 entry 41,328.11 \u00b7 stop 44,333.26 \u00b7 open -0.68R \u00b7 HOLD (PAPER_TRADING) | ETH \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-S4 v1.0 \u00b7 entry 1,288.06 \u00b7 stop 1,423.79 \u00b7 open -0.00R \u00b7 HOLD (PAPER_TRADING) | ETH \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-S2 v1.0 \u00b7 entry 1,288.06 \u00b7 stop 1,423.79 \u00b7 open -0.00R \u00b7 HOLD (PAPER_TRADING) | ETH \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 1,288.06 \u00b7 stop 1,423.79 \u00b7 open -0.00R \u00b7 HOLD (VALIDATION)",
+  "Closed:    BTC SHORT 4h donchian_breakout-VEXIT-FRETEST EXPIRED (paper) | SOL SHORT 4h donchian_breakout-VEXIT-FRETEST EXPIRED (paper) | BTC SHORT 30m P01-BREAKOUT-V2 SL -1.03R (paper)",
   "Day: +0.00R (limit -3R) \u00b7 Week: +2.48R (limit -6R) \u00b7 Heat: 1/3 \u00b7 paper today -1.03R",
   "Risk:      no halt \u00b7 risk per trade 0.5% \u00b7 NEXT EVENT FOMC decision (Dec 8-9 meeting) + press conference 2026-12-09 19:00 UTC"
  ],
@@ -561,7 +638,36 @@
   "next_event": "FOMC decision (Dec 8-9 meeting) + press conference 2026-12-09 19:00 UTC",
   "calendar_warning": null,
   "transitions": [],
-  "no_trade": [],
+  "no_trade": [
+   {
+    "coin": "ETH",
+    "tf": "4h",
+    "strategy": "donchian_breakout",
+    "direction": "SHORT",
+    "steps": [
+     "14.12 already exposed in the same direction through a correlated coin",
+     "14.9 reward to TP1 below 2R"
+    ]
+   },
+   {
+    "coin": "ETH",
+    "tf": "4h",
+    "strategy": "donchian_breakout-VEXIT",
+    "direction": "SHORT",
+    "steps": [
+     "14.12 already exposed in the same direction through a correlated coin"
+    ]
+   },
+   {
+    "coin": "ETH",
+    "tf": "4h",
+    "strategy": "donchian_breakout-VEXIT-FDISP",
+    "direction": "SHORT",
+    "steps": [
+     "14.12 already exposed in the same direction through a correlated coin"
+    ]
+   }
+  ],
   "limits": {
    "day_r": -3,
    "week_r": -6,
@@ -588,6 +694,17 @@
   },
   {
    "coin": "BTC",
+   "tf": "1h",
+   "strategy": "P03-FIB-PULLBACK-V5",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "SETUP_FORMING",
+   "rules_true": "4/5",
+   "missing": "close < open"
+  },
+  {
+   "coin": "BTC",
    "tf": "4h",
    "strategy": "donchian_breakout",
    "version": "1.0",
@@ -666,68 +783,57 @@
   {
    "coin": "ETH",
    "tf": "4h",
-   "strategy": "donchian_breakout",
-   "version": "1.0",
-   "stage": "APPROVED",
-   "direction": "SHORT",
-   "state": "SETUP_FORMING",
-   "rules_true": "3/4",
-   "missing": "close < prev(lowest(low,20))"
-  },
-  {
-   "coin": "ETH",
-   "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT",
-   "version": "1.0",
-   "stage": "APPROVED",
-   "direction": "SHORT",
-   "state": "SETUP_FORMING",
-   "rules_true": "3/4",
-   "missing": "close < prev(lowest(low,20))"
-  },
-  {
-   "coin": "ETH",
-   "tf": "4h",
    "strategy": "donchian_breakout-VEXIT-S4",
+   "version": "1.1",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "SETUP_FORMING",
+   "rules_true": "3/4",
+   "missing": "(close / shift(close,126) - 1) * 100 < btc_ret(126)"
+  },
+  {
+   "coin": "ETH",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT-S4-FDISP",
+   "version": "1.0",
+   "stage": "VALIDATION",
+   "direction": "SHORT",
+   "state": "SETUP_FORMING",
+   "rules_true": "4/5",
+   "missing": "(close / shift(close,126) - 1) * 100 < btc_ret(126)"
+  },
+  {
+   "coin": "ETH",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT-S4-FRETEST",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "SETUP_FORMING",
+   "rules_true": "3/4",
+   "missing": "(close / shift(close,126) - 1) * 100 < btc_ret(126)"
+  },
+  {
+   "coin": "ETH",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT-S4-FRETEST-S3",
    "version": "1.0",
    "stage": "PAPER_TRADING",
    "direction": "SHORT",
    "state": "SETUP_FORMING",
    "rules_true": "2/3",
-   "missing": "close < prev(lowest(low,20))"
+   "missing": "(close / shift(close,126) - 1) * 100 < btc_ret(126)"
   },
   {
    "coin": "ETH",
    "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT-FDISP-S2",
+   "strategy": "donchian_breakout-VEXIT-S4-FDISP-FRETEST",
    "version": "1.0",
    "stage": "PAPER_TRADING",
    "direction": "SHORT",
    "state": "SETUP_FORMING",
-   "rules_true": "3/4",
-   "missing": "within(displacement_down, 3)"
-  },
-  {
-   "coin": "ETH",
-   "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT-FRETEST",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "SHORT",
-   "state": "SETUP_FORMING",
-   "rules_true": "3/4",
-   "missing": "close < prev(lowest(low,20))"
-  },
-  {
-   "coin": "ETH",
-   "tf": "4h",
-   "strategy": "P01-BREAKOUT-V3",
-   "version": "1.0",
-   "stage": "VALIDATION",
-   "direction": "SHORT",
-   "state": "SETUP_FORMING",
-   "rules_true": "3/4",
-   "missing": "close < prev(lowest(low,20))"
+   "rules_true": "4/5",
+   "missing": "(close / shift(close,126) - 1) * 100 < btc_ret(126)"
   },
   {
    "coin": "SOL",
@@ -738,6 +844,72 @@
    "direction": "SHORT",
    "state": "SETUP_FORMING",
    "rules_true": "1/2",
+   "missing": "close < prev(lowest(low,20))"
+  },
+  {
+   "coin": "SOL",
+   "tf": "1h",
+   "strategy": "P03-FIB-PULLBACK-V5",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "SETUP_FORMING",
+   "rules_true": "4/5",
+   "missing": "close < open"
+  },
+  {
+   "coin": "SOL",
+   "tf": "4h",
+   "strategy": "donchian_breakout",
+   "version": "1.0",
+   "stage": "APPROVED",
+   "direction": "SHORT",
+   "state": "SETUP_FORMING",
+   "rules_true": "3/4",
+   "missing": "close < prev(lowest(low,20))"
+  },
+  {
+   "coin": "SOL",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT",
+   "version": "1.0",
+   "stage": "APPROVED",
+   "direction": "SHORT",
+   "state": "SETUP_FORMING",
+   "rules_true": "3/4",
+   "missing": "close < prev(lowest(low,20))"
+  },
+  {
+   "coin": "SOL",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT-S4",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "SETUP_FORMING",
+   "rules_true": "2/3",
+   "missing": "close < prev(lowest(low,20))"
+  },
+  {
+   "coin": "SOL",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT-FDISP-S2",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "SETUP_FORMING",
+   "rules_true": "3/4",
+   "missing": "within(displacement_down, 3)"
+  },
+  {
+   "coin": "SOL",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT-FRETEST",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "SETUP_FORMING",
+   "rules_true": "3/4",
    "missing": "close < prev(lowest(low,20))"
   },
   {
@@ -752,6 +924,83 @@
    "missing": "close < prev(lowest(low,20))"
   },
   {
+   "coin": "SUI",
+   "tf": "1h",
+   "strategy": "P03-FIB-PULLBACK-V5",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "SETUP_FORMING",
+   "rules_true": "4/5",
+   "missing": "close < open"
+  },
+  {
+   "coin": "SUI",
+   "tf": "4h",
+   "strategy": "donchian_breakout",
+   "version": "1.0",
+   "stage": "APPROVED",
+   "direction": "SHORT",
+   "state": "SETUP_FORMING",
+   "rules_true": "3/4",
+   "missing": "close < prev(lowest(low,20))"
+  },
+  {
+   "coin": "SUI",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT",
+   "version": "1.0",
+   "stage": "APPROVED",
+   "direction": "SHORT",
+   "state": "SETUP_FORMING",
+   "rules_true": "3/4",
+   "missing": "close < prev(lowest(low,20))"
+  },
+  {
+   "coin": "SUI",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT-S4",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "SETUP_FORMING",
+   "rules_true": "2/3",
+   "missing": "close < prev(lowest(low,20))"
+  },
+  {
+   "coin": "SUI",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT-FDISP-S2",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "SETUP_FORMING",
+   "rules_true": "3/4",
+   "missing": "within(displacement_down, 3)"
+  },
+  {
+   "coin": "SUI",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT-FRETEST",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "SETUP_FORMING",
+   "rules_true": "3/4",
+   "missing": "close < prev(lowest(low,20))"
+  },
+  {
+   "coin": "SUI",
+   "tf": "4h",
+   "strategy": "P01-BREAKOUT-V3",
+   "version": "1.0",
+   "stage": "VALIDATION",
+   "direction": "SHORT",
+   "state": "SETUP_FORMING",
+   "rules_true": "3/4",
+   "missing": "close < prev(lowest(low,20))"
+  },
+  {
    "coin": "XRP",
    "tf": "1h",
    "strategy": "TRD-H4-BREAKOUT-S3",
@@ -764,8 +1013,30 @@
   },
   {
    "coin": "XRP",
-   "tf": "30m",
-   "strategy": "P01-BREAKOUT-V2",
+   "tf": "4h",
+   "strategy": "donchian_breakout",
+   "version": "1.0",
+   "stage": "APPROVED",
+   "direction": "SHORT",
+   "state": "SETUP_FORMING",
+   "rules_true": "3/4",
+   "missing": "close < prev(lowest(low,20))"
+  },
+  {
+   "coin": "XRP",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT",
+   "version": "1.0",
+   "stage": "APPROVED",
+   "direction": "SHORT",
+   "state": "SETUP_FORMING",
+   "rules_true": "3/4",
+   "missing": "close < prev(lowest(low,20))"
+  },
+  {
+   "coin": "XRP",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT-S4",
    "version": "1.0",
    "stage": "PAPER_TRADING",
    "direction": "SHORT",
@@ -774,15 +1045,48 @@
    "missing": "close < prev(lowest(low,20))"
   },
   {
-   "coin": "BTC",
-   "tf": "1h",
-   "strategy": "P03-FIB-PULLBACK-V5",
+   "coin": "XRP",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT-FDISP-S2",
    "version": "1.0",
    "stage": "PAPER_TRADING",
    "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "3/5",
-   "missing": null
+   "state": "SETUP_FORMING",
+   "rules_true": "3/4",
+   "missing": "within(displacement_down, 3)"
+  },
+  {
+   "coin": "XRP",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT-FRETEST",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "SETUP_FORMING",
+   "rules_true": "3/4",
+   "missing": "close < prev(lowest(low,20))"
+  },
+  {
+   "coin": "XRP",
+   "tf": "4h",
+   "strategy": "P01-BREAKOUT-V3",
+   "version": "1.0",
+   "stage": "VALIDATION",
+   "direction": "SHORT",
+   "state": "SETUP_FORMING",
+   "rules_true": "3/4",
+   "missing": "close < prev(lowest(low,20))"
+  },
+  {
+   "coin": "XRP",
+   "tf": "4h",
+   "strategy": "P12-LEADER-V2",
+   "version": "1.0",
+   "stage": "VALIDATION",
+   "direction": "LONG",
+   "state": "SETUP_FORMING",
+   "rules_true": "2/3",
+   "missing": "btc_ret(3) >= 3"
   },
   {
    "coin": "BTC",
@@ -979,7 +1283,7 @@
    "stage": "PAPER_TRADING",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "2/5",
+   "rules_true": "3/5",
    "missing": null
   },
   {
@@ -1018,50 +1322,6 @@
   {
    "coin": "ETH",
    "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT-FDISP",
-   "version": "1.0",
-   "stage": "APPROVED",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "3/5",
-   "missing": null
-  },
-  {
-   "coin": "ETH",
-   "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT-S4",
-   "version": "1.1",
-   "stage": "PAPER_TRADING",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "2/4",
-   "missing": null
-  },
-  {
-   "coin": "ETH",
-   "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT-S4-FDISP",
-   "version": "1.0",
-   "stage": "VALIDATION",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "2/5",
-   "missing": null
-  },
-  {
-   "coin": "ETH",
-   "tf": "4h",
-   "strategy": "R4-HLHB",
-   "version": "1.0",
-   "stage": "VALIDATION",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "1/3",
-   "missing": null
-  },
-  {
-   "coin": "ETH",
-   "tf": "4h",
    "strategy": "P13-TURTLE-V3-S2",
    "version": "1.0",
    "stage": "VALIDATION",
@@ -1080,50 +1340,6 @@
    "state": "WATCH",
    "rules_true": "0/1",
    "missing": "close < 0"
-  },
-  {
-   "coin": "ETH",
-   "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT-S4-FRETEST",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "2/4",
-   "missing": null
-  },
-  {
-   "coin": "ETH",
-   "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT-S4-FRETEST-S3",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "1/3",
-   "missing": null
-  },
-  {
-   "coin": "ETH",
-   "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT-S4-FDISP-FRETEST",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "2/5",
-   "missing": null
-  },
-  {
-   "coin": "ETH",
-   "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT-FDISP-FRETEST",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "3/5",
-   "missing": null
   },
   {
    "coin": "ETH",
@@ -1237,17 +1453,6 @@
   },
   {
    "coin": "SOL",
-   "tf": "1h",
-   "strategy": "P03-FIB-PULLBACK-V5",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "2/5",
-   "missing": null
-  },
-  {
-   "coin": "SOL",
    "tf": "30m",
    "strategy": "TRD-H4-BREAKOUT-FDISP-FNOTEXT",
    "version": "1.0",
@@ -1282,45 +1487,12 @@
   {
    "coin": "SOL",
    "tf": "4h",
-   "strategy": "donchian_breakout",
-   "version": "1.0",
-   "stage": "APPROVED",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "2/4",
-   "missing": null
-  },
-  {
-   "coin": "SOL",
-   "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT",
-   "version": "1.0",
-   "stage": "APPROVED",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "2/4",
-   "missing": null
-  },
-  {
-   "coin": "SOL",
-   "tf": "4h",
    "strategy": "donchian_breakout-VEXIT-FDISP",
    "version": "1.0",
    "stage": "APPROVED",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "2/5",
-   "missing": null
-  },
-  {
-   "coin": "SOL",
-   "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT-S4",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "1/3",
+   "rules_true": "3/5",
    "missing": null
   },
   {
@@ -1331,7 +1503,7 @@
    "stage": "PAPER_TRADING",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "1/4",
+   "rules_true": "2/4",
    "missing": null
   },
   {
@@ -1342,7 +1514,7 @@
    "stage": "VALIDATION",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "1/5",
+   "rules_true": "2/5",
    "missing": null
   },
   {
@@ -1370,34 +1542,12 @@
   {
    "coin": "SOL",
    "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT-FDISP-S2",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "2/4",
-   "missing": null
-  },
-  {
-   "coin": "SOL",
-   "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT-FRETEST",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "2/4",
-   "missing": null
-  },
-  {
-   "coin": "SOL",
-   "tf": "4h",
    "strategy": "donchian_breakout-VEXIT-S4-FRETEST",
    "version": "1.0",
    "stage": "PAPER_TRADING",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "1/4",
+   "rules_true": "2/4",
    "missing": null
   },
   {
@@ -1419,7 +1569,7 @@
    "stage": "PAPER_TRADING",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "1/5",
+   "rules_true": "2/5",
    "missing": null
   },
   {
@@ -1430,7 +1580,7 @@
    "stage": "PAPER_TRADING",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "2/5",
+   "rules_true": "3/5",
    "missing": null
   },
   {
@@ -1441,7 +1591,7 @@
    "stage": "VALIDATION",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "1/4",
+   "rules_true": "2/4",
    "missing": null
   },
   {
@@ -1501,17 +1651,6 @@
   },
   {
    "coin": "SUI",
-   "tf": "1h",
-   "strategy": "P03-FIB-PULLBACK-V5",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "2/5",
-   "missing": null
-  },
-  {
-   "coin": "SUI",
    "tf": "30m",
    "strategy": "TRD-H4-BREAKOUT-FDISP-FNOTEXT",
    "version": "1.0",
@@ -1546,45 +1685,12 @@
   {
    "coin": "SUI",
    "tf": "4h",
-   "strategy": "donchian_breakout",
-   "version": "1.0",
-   "stage": "APPROVED",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "2/4",
-   "missing": null
-  },
-  {
-   "coin": "SUI",
-   "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT",
-   "version": "1.0",
-   "stage": "APPROVED",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "2/4",
-   "missing": null
-  },
-  {
-   "coin": "SUI",
-   "tf": "4h",
    "strategy": "donchian_breakout-VEXIT-FDISP",
    "version": "1.0",
    "stage": "APPROVED",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "2/5",
-   "missing": null
-  },
-  {
-   "coin": "SUI",
-   "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT-S4",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "1/3",
+   "rules_true": "3/5",
    "missing": null
   },
   {
@@ -1595,7 +1701,7 @@
    "stage": "PAPER_TRADING",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "1/4",
+   "rules_true": "2/4",
    "missing": null
   },
   {
@@ -1606,7 +1712,7 @@
    "stage": "VALIDATION",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "1/5",
+   "rules_true": "2/5",
    "missing": null
   },
   {
@@ -1645,34 +1751,12 @@
   {
    "coin": "SUI",
    "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT-FDISP-S2",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "2/4",
-   "missing": null
-  },
-  {
-   "coin": "SUI",
-   "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT-FRETEST",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "2/4",
-   "missing": null
-  },
-  {
-   "coin": "SUI",
-   "tf": "4h",
    "strategy": "donchian_breakout-VEXIT-S4-FRETEST",
    "version": "1.0",
    "stage": "PAPER_TRADING",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "1/4",
+   "rules_true": "2/4",
    "missing": null
   },
   {
@@ -1694,7 +1778,7 @@
    "stage": "PAPER_TRADING",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "1/5",
+   "rules_true": "2/5",
    "missing": null
   },
   {
@@ -1705,18 +1789,7 @@
    "stage": "PAPER_TRADING",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "2/5",
-   "missing": null
-  },
-  {
-   "coin": "SUI",
-   "tf": "4h",
-   "strategy": "P01-BREAKOUT-V3",
-   "version": "1.0",
-   "stage": "VALIDATION",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "2/4",
+   "rules_true": "3/5",
    "missing": null
   },
   {
@@ -1848,7 +1921,7 @@
    "stage": "VALIDATION",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "3/5",
+   "rules_true": "2/5",
    "missing": null
   },
   {
@@ -1864,41 +1937,8 @@
   },
   {
    "coin": "XRP",
-   "tf": "4h",
-   "strategy": "donchian_breakout",
-   "version": "1.0",
-   "stage": "APPROVED",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "2/4",
-   "missing": null
-  },
-  {
-   "coin": "XRP",
-   "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT",
-   "version": "1.0",
-   "stage": "APPROVED",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "2/4",
-   "missing": null
-  },
-  {
-   "coin": "XRP",
-   "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT-FDISP",
-   "version": "1.0",
-   "stage": "APPROVED",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "2/5",
-   "missing": null
-  },
-  {
-   "coin": "XRP",
-   "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT-S4",
+   "tf": "30m",
+   "strategy": "P01-BREAKOUT-V2",
    "version": "1.0",
    "stage": "PAPER_TRADING",
    "direction": "SHORT",
@@ -1909,12 +1949,23 @@
   {
    "coin": "XRP",
    "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT-FDISP",
+   "version": "1.0",
+   "stage": "APPROVED",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "3/5",
+   "missing": null
+  },
+  {
+   "coin": "XRP",
+   "tf": "4h",
    "strategy": "donchian_breakout-VEXIT-S4",
    "version": "1.1",
    "stage": "PAPER_TRADING",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "1/4",
+   "rules_true": "2/4",
    "missing": null
   },
   {
@@ -1925,7 +1976,7 @@
    "stage": "VALIDATION",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "1/5",
+   "rules_true": "2/5",
    "missing": null
   },
   {
@@ -1964,34 +2015,12 @@
   {
    "coin": "XRP",
    "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT-FDISP-S2",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "2/4",
-   "missing": null
-  },
-  {
-   "coin": "XRP",
-   "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT-FRETEST",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "2/4",
-   "missing": null
-  },
-  {
-   "coin": "XRP",
-   "tf": "4h",
    "strategy": "donchian_breakout-VEXIT-S4-FRETEST",
    "version": "1.0",
    "stage": "PAPER_TRADING",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "1/4",
+   "rules_true": "2/4",
    "missing": null
   },
   {
@@ -2013,7 +2042,7 @@
    "stage": "PAPER_TRADING",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "1/5",
+   "rules_true": "2/5",
    "missing": null
   },
   {
@@ -2024,29 +2053,7 @@
    "stage": "PAPER_TRADING",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "2/5",
-   "missing": null
-  },
-  {
-   "coin": "XRP",
-   "tf": "4h",
-   "strategy": "P01-BREAKOUT-V3",
-   "version": "1.0",
-   "stage": "VALIDATION",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "2/4",
-   "missing": null
-  },
-  {
-   "coin": "XRP",
-   "tf": "4h",
-   "strategy": "P12-LEADER-V2",
-   "version": "1.0",
-   "stage": "VALIDATION",
-   "direction": "LONG",
-   "state": "WATCH",
-   "rules_true": "1/3",
+   "rules_true": "3/5",
    "missing": null
   },
   {
@@ -2283,94 +2290,198 @@
  ],
  "events_this_run": [
   {
-   "time_utc": "2026-12-05 15:12",
-   "id": "BTC-30m-P01-BREAKOUT-V2-2026-12-05 12:59",
+   "time_utc": "2026-12-05 17:03",
+   "id": "BTC-4h-donchian_breakout-VEXIT-FRETEST-2026-12-04 19:59",
    "coin": "BTC",
-   "tf": "30m",
-   "strategy": "P01-BREAKOUT-V2",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT-FRETEST",
    "version": "1.0",
    "stage": "PAPER_TRADING",
-   "from_state": "POSITION_ACTIVE",
-   "to_state": "CLOSED",
+   "from_state": "AWAITING_FILL",
+   "to_state": "EXPIRED",
    "price": null,
-   "note": "SL -1.03R"
+   "note": "limit 49771.6 not filled within 5 4h candles - no trade"
   },
   {
-   "time_utc": "2026-12-05 15:12",
-   "id": "SOL-30m-P01-BREAKOUT-V2-2026-12-05 12:59",
+   "time_utc": "2026-12-05 17:03",
+   "id": "SOL-4h-donchian_breakout-VEXIT-FRETEST-2026-12-04 19:59",
    "coin": "SOL",
-   "tf": "30m",
-   "strategy": "P01-BREAKOUT-V2",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT-FRETEST",
    "version": "1.0",
-   "stage": "TEST",
-   "from_state": "POSITION_ACTIVE",
-   "to_state": "CLOSED",
+   "stage": "PAPER_TRADING",
+   "from_state": "AWAITING_FILL",
+   "to_state": "EXPIRED",
    "price": null,
-   "note": "SL -1.03R"
+   "note": "limit 63.3139 not filled within 5 4h candles - no trade"
   },
   {
-   "time_utc": "2026-12-05 15:12",
-   "id": "SOL-30m-P08-SESSION-BREAKOUT-V2-2026-12-05 12:59",
-   "coin": "SOL",
-   "tf": "30m",
-   "strategy": "P08-SESSION-BREAKOUT-V2",
+   "time_utc": "2026-12-05 17:03",
+   "id": "BTC-4h-P01-BREAKOUT-V3-2026-12-04 19:59",
+   "coin": "BTC",
+   "tf": "4h",
+   "strategy": "P01-BREAKOUT-V3",
    "version": "1.0",
-   "stage": "TEST",
+   "stage": "VALIDATION",
    "from_state": "POSITION_ACTIVE",
-   "to_state": "CLOSED",
-   "price": null,
-   "note": "SL -1.04R"
+   "to_state": "TP1_HIT",
+   "price": 48786.33,
+   "note": "TP1 reached - stop moved to breakeven"
   },
   {
-   "time_utc": "2026-12-05 15:12",
-   "id": "SUI-30m-P01-BREAKOUT-V2-2026-12-05 12:59",
-   "coin": "SUI",
-   "tf": "30m",
-   "strategy": "P01-BREAKOUT-V2",
-   "version": "1.0",
-   "stage": "TEST",
-   "from_state": "POSITION_ACTIVE",
-   "to_state": "CLOSED",
-   "price": null,
-   "note": "SL -1.03R"
-  },
-  {
-   "time_utc": "2026-12-05 15:12",
-   "id": "SUI-30m-P08-SESSION-BREAKOUT-V2-2026-12-05 12:59",
-   "coin": "SUI",
-   "tf": "30m",
-   "strategy": "P08-SESSION-BREAKOUT-V2",
-   "version": "1.0",
-   "stage": "TEST",
-   "from_state": "POSITION_ACTIVE",
-   "to_state": "CLOSED",
-   "price": null,
-   "note": "SL -1.04R"
-  },
-  {
-   "time_utc": "2026-12-05 15:12",
-   "id": "ETH-30m-P07-SQUEEZE-RETEST-V2-2026-12-05 14:59",
+   "time_utc": "2026-12-05 17:03",
+   "id": "ETH-4h-donchian_breakout-2026-12-05 15:59",
    "coin": "ETH",
-   "tf": "30m",
-   "strategy": "P07-SQUEEZE-RETEST-V2",
+   "tf": "4h",
+   "strategy": "donchian_breakout",
+   "version": "1.0",
+   "stage": "APPROVED",
+   "from_state": "",
+   "to_state": "NO_TRADE",
+   "price": 1288.06,
+   "note": "14.12 already exposed in the same direction through a correlated coin; 14.9 reward to TP1 below 2R"
+  },
+  {
+   "time_utc": "2026-12-05 17:03",
+   "id": "ETH-4h-donchian_breakout-VEXIT-2026-12-05 15:59",
+   "coin": "ETH",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT",
+   "version": "1.0",
+   "stage": "APPROVED",
+   "from_state": "",
+   "to_state": "NO_TRADE",
+   "price": 1288.06,
+   "note": "14.12 already exposed in the same direction through a correlated coin"
+  },
+  {
+   "time_utc": "2026-12-05 17:03",
+   "id": "ETH-4h-donchian_breakout-VEXIT-FDISP-2026-12-05 15:59",
+   "coin": "ETH",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT-FDISP",
+   "version": "1.0",
+   "stage": "APPROVED",
+   "from_state": "",
+   "to_state": "NO_TRADE",
+   "price": 1288.06,
+   "note": "14.12 already exposed in the same direction through a correlated coin"
+  },
+  {
+   "time_utc": "2026-12-05 17:03",
+   "id": "ETH-4h-donchian_breakout-VEXIT-S4-2026-12-05 15:59",
+   "coin": "ETH",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT-S4",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "from_state": "",
+   "to_state": "ENTRY_TRIGGERED",
+   "price": 1288.06,
+   "note": "4h signal candle closed"
+  },
+  {
+   "time_utc": "2026-12-05 17:03",
+   "id": "ETH-4h-donchian_breakout-VEXIT-S4-2026-12-05 15:59",
+   "coin": "ETH",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT-S4",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "from_state": "ENTRY_TRIGGERED",
+   "to_state": "POSITION_ACTIVE",
+   "price": 1288.06,
+   "note": ""
+  },
+  {
+   "time_utc": "2026-12-05 17:03",
+   "id": "ETH-4h-donchian_breakout-VEXIT-FDISP-S2-2026-12-05 15:59",
+   "coin": "ETH",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT-FDISP-S2",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "from_state": "",
+   "to_state": "ENTRY_TRIGGERED",
+   "price": 1288.06,
+   "note": "4h signal candle closed"
+  },
+  {
+   "time_utc": "2026-12-05 17:03",
+   "id": "ETH-4h-donchian_breakout-VEXIT-FDISP-S2-2026-12-05 15:59",
+   "coin": "ETH",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT-FDISP-S2",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "from_state": "ENTRY_TRIGGERED",
+   "to_state": "POSITION_ACTIVE",
+   "price": 1288.06,
+   "note": ""
+  },
+  {
+   "time_utc": "2026-12-05 17:03",
+   "id": "ETH-4h-donchian_breakout-VEXIT-FRETEST-2026-12-05 15:59",
+   "coin": "ETH",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT-FRETEST",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "from_state": "",
+   "to_state": "AWAITING_FILL",
+   "price": 1321.9926112211735,
+   "note": "4h signal closed - limit order placed"
+  },
+  {
+   "time_utc": "2026-12-05 17:03",
+   "id": "ETH-4h-donchian_breakout-VEXIT-FDISP-FRETEST-2026-12-05 15:59",
+   "coin": "ETH",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT-FDISP-FRETEST",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "from_state": "",
+   "to_state": "AWAITING_FILL",
+   "price": 1321.9926112211735,
+   "note": "4h signal closed - limit order placed"
+  },
+  {
+   "time_utc": "2026-12-05 17:03",
+   "id": "ETH-4h-P01-BREAKOUT-V1-2026-12-05 15:59",
+   "coin": "ETH",
+   "tf": "4h",
+   "strategy": "P01-BREAKOUT-V1",
    "version": "1.0",
    "stage": "TEST",
    "from_state": "",
-   "to_state": "ENTRY_TRIGGERED",
-   "price": 1311.0,
-   "note": "30m signal candle closed"
+   "to_state": "AWAITING_FILL",
+   "price": 1305.0263056105866,
+   "note": "4h signal closed - limit order placed"
   },
   {
-   "time_utc": "2026-12-05 15:12",
-   "id": "ETH-30m-P07-SQUEEZE-RETEST-V2-2026-12-05 14:59",
+   "time_utc": "2026-12-05 17:03",
+   "id": "ETH-4h-P01-BREAKOUT-V3-2026-12-05 15:59",
    "coin": "ETH",
-   "tf": "30m",
-   "strategy": "P07-SQUEEZE-RETEST-V2",
+   "tf": "4h",
+   "strategy": "P01-BREAKOUT-V3",
    "version": "1.0",
-   "stage": "TEST",
+   "stage": "VALIDATION",
+   "from_state": "",
+   "to_state": "ENTRY_TRIGGERED",
+   "price": 1288.06,
+   "note": "4h signal candle closed"
+  },
+  {
+   "time_utc": "2026-12-05 17:03",
+   "id": "ETH-4h-P01-BREAKOUT-V3-2026-12-05 15:59",
+   "coin": "ETH",
+   "tf": "4h",
+   "strategy": "P01-BREAKOUT-V3",
+   "version": "1.0",
+   "stage": "VALIDATION",
    "from_state": "ENTRY_TRIGGERED",
    "to_state": "POSITION_ACTIVE",
-   "price": 1311.0,
+   "price": 1288.06,
    "note": ""
   }
  ]

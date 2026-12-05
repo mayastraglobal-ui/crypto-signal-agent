@@ -10,9 +10,10 @@
  "in_streak": {},
  "out_streak": {},
  "suspended": {
-  "SOXLB": "2026-12-05"
+  "SOXLB": "2026-12-05",
+  "STRK": "2026-12-05"
  },
- "runs": 1554,
+ "runs": 1555,
  "last_eligibility": {
   "BTC": [],
   "ETH": [],
@@ -22,7 +23,10 @@
   "PROVE": [
    "thin_book"
   ],
-  "LTC": [],
+  "LTC": [
+   "thin_book",
+   "volume_7d"
+  ],
   "ONDO": [
    "thin_book",
    "volume_7d"
@@ -31,7 +35,6 @@
    "volume_spike"
   ],
   "UNI": [
-   "thin_book",
    "volume_7d"
   ],
   "SUI": [],
@@ -48,6 +51,7 @@
    "volume_7d"
   ],
   "LINK": [
+   "thin_book",
    "volume_7d"
   ],
   "XPL": [
@@ -63,7 +67,6 @@
    "volume_7d"
   ],
   "ADA": [
-   "thin_book",
    "volume_7d"
   ],
   "XLM": [
