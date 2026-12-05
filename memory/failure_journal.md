@@ -2130,3 +2130,11 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
   - at entry: session London, conditions: no_displacement
   - what happened: false_breakout
   - root cause / fix: (review)
+
+### ETH SHORT 15m P04-MACD-SUPERTREND-V2 v1.0 - SL -1.08R
+- timestamp: 2026-12-05 11:12 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: TEST result -1.08R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P04-MACD-SUPERTREND-V2 v1.0 · asset: ETH · timeframe: 15m · regime: STRONG_BEAR · review: 2026-12-12
+  - signal 2026-12-05 09:59 UTC, closed 2026-12-05 10:29 UTC, stage TEST
+  - MAE -1.07R / MFE +0.05R
+  - at entry: session London, conditions: no_displacement
+  - what happened: false_breakout, indicator_lag
+  - root cause / fix: (review)
