@@ -1767,3 +1767,6 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 - **EXCLUDED** NVDAB - only 177 days of history (need 180); 7-day average volume $40M < $50M
 - **EXCLUDED** UNI - 7-day average volume $33M < $50M
 - **EXCLUDED** ADA - 7-day average volume $22M < $50M
+
+## 2026-12-05 08:11 UTC
+- **EXCLUDED** UNI - 7-day average volume $33M < $50M; order book too thin: $249k within 1% (need $250k)
