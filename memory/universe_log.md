@@ -1809,3 +1809,7 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 
 ## 2026-12-05 22:11 UTC
 - **EXCLUDED** ALGO - 7-day average volume $11M < $50M; 24h move +39.9% is beyond ±25% - suspended for the rest of the UTC day; spread 0.151% > 0.1%; order book too thin: $92k within 1% (need $250k)
+
+## 2026-12-05 23:03 UTC
+- **ELIGIBLE** BNB - passes every rule again
+- **EXCLUDED** ALGO - 7-day average volume $11M < $50M; 24h move +36.5% is beyond ±25% - suspended for the rest of the UTC day; order book too thin: $109k within 1% (need $250k)

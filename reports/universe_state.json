@@ -7,14 +7,16 @@
   "ZEC",
   "SUI"
  ],
- "in_streak": {},
+ "in_streak": {
+  "BNB": 1
+ },
  "out_streak": {},
  "suspended": {
   "SOXLB": "2026-12-05",
   "STRK": "2026-12-05",
   "ALGO": "2026-12-05"
  },
- "runs": 1559,
+ "runs": 1560,
  "last_eligibility": {
   "BTC": [],
   "ETH": [],
@@ -32,9 +34,7 @@
    "thin_book",
    "volume_7d"
   ],
-  "BNB": [
-   "volume_spike"
-  ],
+  "BNB": [],
   "UNI": [
    "thin_book",
    "volume_7d"
@@ -209,7 +209,6 @@
   ],
   "ALGO": [
    "big_move",
-   "spread",
    "thin_book",
    "volume_7d"
   ]
