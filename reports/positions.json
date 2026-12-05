@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-05 02:12",
+ "generated_utc": "2026-12-05 03:11",
  "book": {
-  "utc": "2026-12-05 02:12",
-  "beijing": "2026-12-05 10:12",
+  "utc": "2026-12-05 03:11",
+  "beijing": "2026-12-05 11:11",
   "active": [
    {
     "id": "BTC-4h-donchian_breakout-VEXIT-2026-12-04 23:59",
@@ -106,7 +106,7 @@
     "tp1": 40650.71274203174,
     "sim_tf": "1h",
     "since": "2026-12-04 23:00",
-    "open_r": 0.99,
+    "open_r": 0.75,
     "next_action": "HOLD"
    },
    {
@@ -362,11 +362,11 @@
   "empty": false
  },
  "text": [
-  "POSITION BOOK \u2014 2026-12-05 02:12 UTC / 2026-12-05 10:12 Beijing",
+  "POSITION BOOK \u2014 2026-12-05 03:11 UTC / 2026-12-05 11:11 Beijing",
   "Active:    BTC \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT v1.0 \u00b7 entry 45,500.00 \u00b7 stop 50,156.86 \u00b7 open -0.00R \u00b7 HOLD",
   "Awaiting:  none",
   "Limit:     BTC \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST (PAPER_TRADING) \u00b7 limit 49,771.64 \u00b7 1/5 candles waited | SOL \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST (PAPER_TRADING) \u00b7 limit 63.3139 \u00b7 1/5 candles waited | BTC \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST (PAPER_TRADING) \u00b7 limit 46,664.22 \u00b7 0/5 candles waited | ETH \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST (PAPER_TRADING) \u00b7 limit 1,446.62 \u00b7 0/5 candles waited | SOL \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST (PAPER_TRADING) \u00b7 limit 59.0861 \u00b7 0/5 candles waited | XRP \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST (PAPER_TRADING) \u00b7 limit 0.752614 \u00b7 0/5 candles waited | BNB \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST (PAPER_TRADING) \u00b7 limit 440.3084 \u00b7 0/5 candles waited | BNB \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-FRETEST (PAPER_TRADING) \u00b7 limit 440.3084 \u00b7 0/5 candles waited | SUI \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST (PAPER_TRADING) \u00b7 limit 0.570882 \u00b7 0/5 candles waited",
-  "Paper:     BTC \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST v1.0 \u00b7 entry 51,575.43 \u00b7 stop 51,575.43 \u00b7 open +1.60R \u00b7 HOLD - stop at breakeven (PAPER_TRADING) | BTC \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 50,624.86 \u00b7 stop 50,624.86 \u00b7 open +1.35R \u00b7 HOLD - stop at breakeven (VALIDATION) | BTC \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 48,786.33 \u00b7 stop 52,727.57 \u00b7 open +0.83R \u00b7 HOLD \u00b7 watch: regime changed STRONG_BEAR -> EXPANSION (VALIDATION) | SOL \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 62.1300 \u00b7 stop 62.1300 \u00b7 open +0.95R \u00b7 HOLD - stop at breakeven \u00b7 watch: regime changed WEAK_BEAR -> EXPANSION (VALIDATION) | BTC \u00b7 SHORT \u00b7 1h \u00b7 TRD-H4-BREAKOUT-S3 v1.0 \u00b7 entry 46,018.56 \u00b7 stop 48,702.48 \u00b7 open +0.99R \u00b7 HOLD (PAPER_TRADING) | BTC \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 45,500.00 \u00b7 stop 50,156.86 \u00b7 open -0.00R \u00b7 HOLD (VALIDATION) | ETH \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 1,414.43 \u00b7 stop 1,543.20 \u00b7 open -0.00R \u00b7 HOLD (VALIDATION) | XRP \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 0.7356 \u00b7 stop 0.803657 \u00b7 open -0.00R \u00b7 HOLD (VALIDATION) | BNB \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-S2 v1.0 \u00b7 entry 430.4700 \u00b7 stop 469.8235 \u00b7 open -0.00R \u00b7 HOLD (PAPER_TRADING) | BNB \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 430.4700 \u00b7 stop 469.8235 \u00b7 open -0.00R \u00b7 HOLD (VALIDATION) | SUI \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 0.5556 \u00b7 stop 0.616729 \u00b7 open -0.00R \u00b7 HOLD (VALIDATION)",
+  "Paper:     BTC \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST v1.0 \u00b7 entry 51,575.43 \u00b7 stop 51,575.43 \u00b7 open +1.60R \u00b7 HOLD - stop at breakeven (PAPER_TRADING) | BTC \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 50,624.86 \u00b7 stop 50,624.86 \u00b7 open +1.35R \u00b7 HOLD - stop at breakeven (VALIDATION) | BTC \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 48,786.33 \u00b7 stop 52,727.57 \u00b7 open +0.83R \u00b7 HOLD \u00b7 watch: regime changed STRONG_BEAR -> EXPANSION (VALIDATION) | SOL \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 62.1300 \u00b7 stop 62.1300 \u00b7 open +0.95R \u00b7 HOLD - stop at breakeven \u00b7 watch: regime changed WEAK_BEAR -> EXPANSION (VALIDATION) | BTC \u00b7 SHORT \u00b7 1h \u00b7 TRD-H4-BREAKOUT-S3 v1.0 \u00b7 entry 46,018.56 \u00b7 stop 48,702.48 \u00b7 open +0.75R \u00b7 HOLD (PAPER_TRADING) | BTC \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 45,500.00 \u00b7 stop 50,156.86 \u00b7 open -0.00R \u00b7 HOLD (VALIDATION) | ETH \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 1,414.43 \u00b7 stop 1,543.20 \u00b7 open -0.00R \u00b7 HOLD (VALIDATION) | XRP \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 0.7356 \u00b7 stop 0.803657 \u00b7 open -0.00R \u00b7 HOLD (VALIDATION) | BNB \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-S2 v1.0 \u00b7 entry 430.4700 \u00b7 stop 469.8235 \u00b7 open -0.00R \u00b7 HOLD (PAPER_TRADING) | BNB \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 430.4700 \u00b7 stop 469.8235 \u00b7 open -0.00R \u00b7 HOLD (VALIDATION) | SUI \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 0.5556 \u00b7 stop 0.616729 \u00b7 open -0.00R \u00b7 HOLD (VALIDATION)",
   "Closed:    none",
   "Day: +0.00R (limit -3R) \u00b7 Week: +2.48R (limit -6R) \u00b7 Heat: 1/3",
   "Risk:      no halt \u00b7 risk per trade 0.5% \u00b7 NEXT EVENT FOMC decision (Dec 8-9 meeting) + press conference 2026-12-09 19:00 UTC"
@@ -1211,7 +1211,7 @@
    "stage": "VALIDATION",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "1/5",
+   "rules_true": "2/5",
    "missing": null
   },
   {
@@ -1222,7 +1222,7 @@
    "stage": "VALIDATION",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "1/4",
+   "rules_true": "2/4",
    "missing": null
   },
   {
@@ -1409,7 +1409,7 @@
    "stage": "VALIDATION",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "1/5",
+   "rules_true": "2/5",
    "missing": null
   },
   {
@@ -1420,7 +1420,7 @@
    "stage": "VALIDATION",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "1/4",
+   "rules_true": "2/4",
    "missing": null
   },
   {
@@ -1607,7 +1607,7 @@
    "stage": "VALIDATION",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "1/5",
+   "rules_true": "2/5",
    "missing": null
   },
   {
@@ -1618,7 +1618,7 @@
    "stage": "VALIDATION",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "1/4",
+   "rules_true": "2/4",
    "missing": null
   },
   {
@@ -1788,13 +1788,24 @@
   },
   {
    "coin": "SUI",
+   "tf": "1h",
+   "strategy": "P03-FIB-PULLBACK-V5",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "3/5",
+   "missing": null
+  },
+  {
+   "coin": "SUI",
    "tf": "30m",
    "strategy": "TRD-H4-BREAKOUT-FDISP-FNOTEXT",
    "version": "1.0",
    "stage": "VALIDATION",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "1/5",
+   "rules_true": "2/5",
    "missing": null
   },
   {
@@ -1805,7 +1816,18 @@
    "stage": "VALIDATION",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "1/4",
+   "rules_true": "2/4",
+   "missing": null
+  },
+  {
+   "coin": "SUI",
+   "tf": "30m",
+   "strategy": "P01-BREAKOUT-V2",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "1/3",
    "missing": null
   },
   {
@@ -1992,7 +2014,7 @@
    "stage": "VALIDATION",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "1/5",
+   "rules_true": "2/5",
    "missing": null
   },
   {
@@ -2003,7 +2025,7 @@
    "stage": "VALIDATION",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "1/4",
+   "rules_true": "2/4",
    "missing": null
   },
   {
