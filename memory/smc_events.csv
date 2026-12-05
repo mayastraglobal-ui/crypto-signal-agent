@@ -48814,3 +48814,28 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-05 12:30,SUI,15m,SWEEP,bull,0.5391,,,0.241,NY AM,1h,STRONG_BEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
 2026-12-05 13:00,SUI,15m,BOS,bear,0.5391,,,1.762,NY AM,1h,STRONG_BEAR,with displacement,smc-1.0,Binance
 2026-12-05 13:00,SUI,15m,ORDER_BLOCK,bear,,0.5343,0.5425,,NY AM,1h,STRONG_BEAR,last bullish candle before the displacement,smc-1.0,Binance
+2026-12-05 13:15,BTC,15m,OB_RETEST,bear,,41777.0,42737.97,,NY AM,1h,STRONG_BEAR,first return into the order block,smc-1.0,Binance
+2026-12-05 14:15,BTC,15m,OB_INVALID,bear,,41777.0,42737.97,,NY AM,1h,STRONG_BEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-05 14:00,ETH,1h,FVG,bear,,1310.0,1360.83,1.113,NY AM,4h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-05 13:30,ETH,30m,FVG,bear,,1296.27,1320.0,0.698,NY AM,1h,EXPANSION,,smc-1.0,Binance
+2026-12-05 14:00,ETH,30m,FVG_RETRACE,bear,,1296.27,1320.0,,NY AM,1h,EXPANSION,first retrace into the gap,smc-1.0,Binance
+2026-12-05 13:15,ETH,15m,FVG,bear,,1284.97,1312.66,1.03,NY AM,1h,EXPANSION,,smc-1.0,Binance
+2026-12-05 13:30,ETH,15m,FVG_RETRACE,bear,,1284.97,1312.66,,NY AM,1h,EXPANSION,first retrace into the gap,smc-1.0,Binance
+2026-12-05 14:15,ETH,15m,FVG_FILLED,bear,,1284.97,1312.66,,NY AM,1h,EXPANSION,,smc-1.0,Binance
+2026-12-05 14:00,SOL,1h,FVG,bear,,55.39,55.97,0.312,NY AM,4h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-05 13:30,SOL,30m,FVG,bear,,54.58,55.05,0.361,NY AM,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-05 14:00,SOL,30m,FVG_RETRACE,bear,,54.58,55.05,,NY AM,1h,STRONG_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-05 14:00,SOL,30m,FVG_FILLED,bear,,54.58,55.05,,NY AM,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-05 13:15,SOL,15m,FVG,bear,,54.25,54.67,0.441,NY AM,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-05 13:30,SOL,15m,FVG_RETRACE,bear,,54.25,54.67,,NY AM,1h,STRONG_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-05 13:45,SOL,15m,FVG_FILLED,bear,,54.25,54.67,,NY AM,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-05 13:30,XRP,30m,SWEEP,bull,0.7056,,,0.378,NY AM,1h,STRONG_BEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-05 13:15,XRP,15m,SWEEP,bull,0.7056,,,0.534,NY AM,1h,STRONG_BEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-05 14:00,ZEC,15m,OB_RETEST,bear,,810.43,832.35,,NY AM,1h,TRANSITION,first return into the order block,smc-1.0,Binance
+2026-12-05 14:00,ZEC,15m,FVG,bull,,773.15,780.91,0.332,NY AM,1h,TRANSITION,,smc-1.0,Binance
+2026-12-05 14:15,ZEC,15m,FVG,bull,,783.62,800.96,0.757,NY AM,1h,TRANSITION,,smc-1.0,Binance
+2026-12-05 13:15,SUI,15m,FVG,bear,,0.5287,0.5343,0.564,NY AM,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-05 13:30,SUI,15m,OB_RETEST,bear,,0.5343,0.5425,,NY AM,1h,STRONG_BEAR,first return into the order block,smc-1.0,Binance
+2026-12-05 13:30,SUI,15m,FVG_RETRACE,bear,,0.5287,0.5343,,NY AM,1h,STRONG_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-05 13:30,SUI,15m,FVG_FILLED,bear,,0.5287,0.5343,,NY AM,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-05 14:15,SUI,15m,OB_INVALID,bear,,0.5343,0.5425,,NY AM,1h,STRONG_BEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance

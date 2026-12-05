@@ -1,15 +1,15 @@
 # 📈 Live track record
 
-Updated 2026-12-05 13:12 UTC by the hourly scan (engine/track_record.py). Every TEST / PAPER / LIVE setup the hourly scan recorded (entry at the signal close, after fees). 'Your alerts' = the setups that could reach your Telegram (versions of one setup counted once); the silent research records are the other positive program pairs GitHub keeps for the research. The alerts actually sent and your ✅ / ❌ are in the journal review.
+Updated 2026-12-05 14:17 UTC by the hourly scan (engine/track_record.py). Every TEST / PAPER / LIVE setup the hourly scan recorded (entry at the signal close, after fees). 'Your alerts' = the setups that could reach your Telegram (versions of one setup counted once); the silent research records are the other positive program pairs GitHub keeps for the research. The alerts actually sent and your ✅ / ❌ are in the journal review.
 
 | Stage | Closed | Win % | Average | Total | Worst drawdown | Longest losing run |
 |---|---:|---:|---:|---:|---:|---:|
 | **Your alerts** (could reach your Telegram) | 63 | 59 | +0.57R | +36.19R | 8.57R | 9 |
-| Silent research records (never sent to you) | 242 | 38 | +0.12R | +29.81R | 42.06R | 17 |
-| 🔵 TEST | 301 | 39 | +0.17R | +52.50R | 47.91R | 20 |
+| Silent research records (never sent to you) | 246 | 38 | +0.12R | +29.15R | 42.06R | 17 |
+| 🔵 TEST | 305 | 39 | +0.17R | +51.84R | 47.91R | 20 |
 | 🟡 PAPER | 152 | 53 | +0.46R | +70.39R | 34.80R | 19 |
 | 🟢 LIVE | 1 | 100 | +2.48R | +2.48R | 0.00R | 0 |
-| **All** | 454 | 44 | +0.28R | +125.38R | 59.47R | 30 |
+| **All** | 458 | 44 | +0.27R | +124.72R | 59.47R | 30 |
 
 ## 🚨 Drift monitor
 
@@ -97,13 +97,13 @@ Warning signs (no pause yet):
 | P01-BREAKOUT-V2 | 1h | SOL | 🔵 TEST | silent | 3 | 0 | -1.05R | +0.03R | -3.15R | 3.15R | ⚠️ watch |
 | P01-BREAKOUT-V2 | 30m | SUI | 🔵 TEST | silent | 3 | 0 | -1.06R | +0.12R | -3.20R | 3.20R | ⚠️ watch |
 | TRD-H4-BREAKOUT-S3 | 1h | XRP | 🔵 TEST | silent | 17 | 59 | +0.94R | +0.32R | +16.03R | 4.20R | ✅ |
+| P01-BREAKOUT-V2 | 15m | BTC | 🔵 TEST | silent | 15 | 40 | -0.04R | +0.12R | -0.54R | 7.88R | ✅ |
 | P04-MACD-SUPERTREND-V5 | 30m | XRP | 🔵 TEST | silent | 15 | 40 | +0.26R | +0.01R | +3.94R | 5.69R | ✅ |
-| P01-BREAKOUT-V2 | 15m | BTC | 🔵 TEST | silent | 14 | 43 | +0.04R | +0.12R | +0.50R | 7.88R | ✅ |
 | P01-BREAKOUT-V2 | 30m | BTC | 🔵 TEST | silent | 12 | 50 | +0.53R | +0.12R | +6.31R | 1.28R | ✅ |
 | P03-FIB-PULLBACK-V5 | 1h | SOL | 🔵 TEST | silent | 10 | 40 | +0.13R | +0.04R | +1.30R | 3.63R | ✅ |
 | P01-BREAKOUT-V2 | 30m | ETH | 🔵 TEST | silent | 9 | 33 | -0.08R | +0.14R | -0.74R | 3.19R | ✅ |
 | P01-BREAKOUT-V2 | 30m | SOL | 🔵 TEST | silent | 9 | 22 | -0.44R | +0.08R | -3.97R | 4.88R | ✅ |
-| P04-MACD-SUPERTREND-V2 | 15m | ETH | 🔵 TEST | silent | 8 | 25 | -0.20R | +0.03R | -1.61R | 4.43R | ✅ |
+| P04-MACD-SUPERTREND-V2 | 15m | ETH | 🔵 TEST | silent | 9 | 33 | +0.10R | +0.03R | +0.87R | 4.43R | ✅ |
 | TRD-H4-BREAKOUT-S3 | 1h | SOL | 🔵 TEST | silent | 8 | 38 | +0.09R | +0.19R | +0.71R | 2.15R | ✅ |
 | P01-BREAKOUT-V5 | 1h | SUI | 🔵 TEST | silent | 7 | 14 | -0.57R | +0.07R | -4.01R | 5.05R | ✅ |
 | P03-FIB-PULLBACK-V5 | 1h | SUI | 🔵 TEST | silent | 7 | 43 | +0.23R | +0.03R | +1.57R | 4.31R | ✅ |
@@ -115,13 +115,13 @@ Warning signs (no pause yet):
 | P04-MACD-SUPERTREND-V2 | 1h | SOL | 🔵 TEST | silent | 3 | 33 | +0.10R | +0.04R | +0.31R | 1.07R | ✅ |
 | P04-MACD-SUPERTREND-V2 | 30m | SUI | 🔵 TEST | silent | 3 | 67 | +0.82R | +0.19R | +2.45R | 0.90R | ✅ |
 | P04-MACD-SUPERTREND-V2 | 30m | XRP | 🔵 TEST | silent | 3 | 100 | +1.93R | +0.15R | +5.77R | 0.00R | ✅ |
+| P01-BREAKOUT-V2 | 15m | SUI | 🔵 TEST | silent | 2 | 0 | -1.12R | +0.01R | -2.24R | 2.24R | ✅ |
 | P01-BREAKOUT-V2 | 1h | SUI | 🔵 TEST | silent | 2 | 50 | +0.01R | +0.15R | +0.02R | 1.03R | ✅ |
 | P04-MACD-SUPERTREND-V1 | 4h | ETH | 🔵 TEST | silent | 2 | 50 | +0.72R | +0.17R | +1.44R | 1.03R | ✅ |
 | P04-MACD-SUPERTREND-V1 | 4h | ZEC | 🔵 TEST | silent | 2 | 0 | -1.02R | +0.12R | -2.04R | 2.04R | ✅ |
 | P12-LEADER-V1 | 4h | SUI | 🔵 TEST | silent | 2 | 50 | -0.45R | +0.01R | -0.90R | 1.03R | ✅ |
 | P12-LEADER-V3 | 1h | ZEC | 🔵 TEST | silent | 2 | 0 | -1.04R | +0.28R | -2.08R | 2.08R | ✅ |
 | P01-BREAKOUT-V1 | 4h | XRP | 🔵 TEST | silent | 1 | 100 | +2.49R | +0.09R | +2.49R | 0.00R | ✅ |
-| P01-BREAKOUT-V2 | 15m | SUI | 🔵 TEST | silent | 1 | 0 | -1.19R | +0.01R | -1.19R | 1.19R | ✅ |
 | P01-BREAKOUT-V2 | 15m | XRP | 🔵 TEST | silent | 1 | 0 | -1.19R | -0.01R | -1.19R | 1.19R | ✅ |
 | P01-BREAKOUT-V4 | 4h | XRP | 🔵 TEST | silent | 1 | 100 | +2.23R | +0.07R | +2.23R | 0.00R | ✅ |
 | P01-BREAKOUT-V5 | 1h | BTC | 🔵 TEST | silent | 1 | 0 | -1.15R | +0.02R | -1.15R | 1.15R | ✅ |
@@ -136,6 +136,7 @@ Warning signs (no pause yet):
 | P07-SQUEEZE-RETEST-V2 | 1h | BTC | 🔵 TEST | silent | 1 | 0 | -1.05R | +0.06R | -1.05R | 1.05R | ✅ |
 | P07-SQUEEZE-RETEST-V2 | 1h | XRP | 🔵 TEST | silent | 1 | 0 | -1.05R | +0.04R | -1.05R | 1.05R | ✅ |
 | P07-SQUEEZE-RETEST-V5 | 1h | ZEC | 🔵 TEST | silent | 1 | 0 | -0.49R | +0.01R | -0.49R | 0.49R | ✅ |
+| P08-SESSION-BREAKOUT-V2 | 15m | SUI | 🔵 TEST | silent | 1 | 0 | -1.06R | +0.06R | -1.06R | 1.06R | ✅ |
 | P08-SESSION-BREAKOUT-V2 | 30m | SOL | 🔵 TEST | silent | 1 | 100 | +2.44R | +0.07R | +2.44R | 0.00R | ✅ |
 | P08-SESSION-BREAKOUT-V2 | 30m | SUI | 🔵 TEST | silent | 1 | 100 | +2.46R | +0.12R | +2.46R | 0.00R | ✅ |
 | P08-SESSION-BREAKOUT-V2 | 30m | XRP | 🔵 TEST | silent | 1 | 100 | +2.44R | +0.06R | +2.44R | 0.00R | ✅ |
@@ -146,7 +147,6 @@ Warning signs (no pause yet):
 
 | Closed | Running total |
 |---|---:|
-| 2026-11-21 15:59 | +104.55R |
 | 2026-11-21 15:59 | +97.32R |
 | 2026-11-21 15:59 | +90.12R |
 | 2026-11-22 11:59 | +84.66R |
@@ -165,4 +165,5 @@ Warning signs (no pause yet):
 | 2026-12-04 23:44 | +81.96R |
 | 2026-12-04 23:59 | +99.34R |
 | 2026-12-04 23:59 | +116.75R |
-| 2026-12-05 10:29 | +125.38R |
+| 2026-12-05 13:59 | +126.80R |
+| 2026-12-05 14:14 | +124.72R |

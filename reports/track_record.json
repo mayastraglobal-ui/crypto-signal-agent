@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-05 13:12",
+ "utc": "2026-12-05 14:17",
  "settings": {
   "enabled": true,
   "streak_p": 0.05,
@@ -10,13 +10,13 @@
   "curve_points": 60
  },
  "total": {
-  "n": 454,
-  "wins": 199,
-  "win_rate": 43.8,
-  "avg_r": 0.276,
-  "total_r": 125.38,
+  "n": 458,
+  "wins": 200,
+  "win_rate": 43.7,
+  "avg_r": 0.272,
+  "total_r": 124.72,
   "max_dd_r": 59.47,
-  "cur_loss_run": 1,
+  "cur_loss_run": 3,
   "max_loss_run": 30,
   "sd": 1.52
  },
@@ -32,13 +32,13 @@
   "sd": 1.476
  },
  "silent": {
-  "n": 242,
-  "wins": 92,
-  "win_rate": 38.0,
-  "avg_r": 0.123,
-  "total_r": 29.81,
+  "n": 246,
+  "wins": 93,
+  "win_rate": 37.8,
+  "avg_r": 0.118,
+  "total_r": 29.15,
   "max_dd_r": 42.06,
-  "cur_loss_run": 1,
+  "cur_loss_run": 3,
   "max_loss_run": 17,
   "sd": 1.531
  },
@@ -46,13 +46,13 @@
  "by_stage": {
   "TEST": {
    "label": "\ud83d\udd35 TEST",
-   "n": 301,
-   "wins": 117,
-   "win_rate": 38.9,
-   "avg_r": 0.174,
-   "total_r": 52.5,
+   "n": 305,
+   "wins": 118,
+   "win_rate": 38.7,
+   "avg_r": 0.17,
+   "total_r": 51.84,
    "max_dd_r": 47.91,
-   "cur_loss_run": 1,
+   "cur_loss_run": 3,
    "max_loss_run": 20,
    "sd": 1.54
   },
@@ -499,6 +499,32 @@
    "sent": false
   },
   {
+   "key": "P01-BREAKOUT-V2@1.0|15m",
+   "coin": "BTC",
+   "stage": "TEST",
+   "label": "\ud83d\udd35 TEST",
+   "live": {
+    "n": 15,
+    "wins": 6,
+    "win_rate": 40.0,
+    "avg_r": -0.036,
+    "total_r": -0.54,
+    "max_dd_r": 7.88,
+    "cur_loss_run": 1,
+    "max_loss_run": 6,
+    "sd": 1.464
+   },
+   "backtest": {
+    "n": 270,
+    "avg_r": 0.12,
+    "win_rate": 40.7
+   },
+   "verdict": "ok",
+   "why": [],
+   "last_utc": "2026-12-05 14:14",
+   "sent": false
+  },
+  {
    "key": "P04-MACD-SUPERTREND-V5@1.0|30m",
    "coin": "XRP",
    "stage": "TEST",
@@ -522,32 +548,6 @@
    "verdict": "ok",
    "why": [],
    "last_utc": "2026-12-04 22:59",
-   "sent": false
-  },
-  {
-   "key": "P01-BREAKOUT-V2@1.0|15m",
-   "coin": "BTC",
-   "stage": "TEST",
-   "label": "\ud83d\udd35 TEST",
-   "live": {
-    "n": 14,
-    "wins": 6,
-    "win_rate": 42.9,
-    "avg_r": 0.035,
-    "total_r": 0.5,
-    "max_dd_r": 7.88,
-    "cur_loss_run": 0,
-    "max_loss_run": 6,
-    "sd": 1.492
-   },
-   "backtest": {
-    "n": 270,
-    "avg_r": 0.12,
-    "win_rate": 40.7
-   },
-   "verdict": "ok",
-   "why": [],
-   "last_utc": "2026-12-04 23:44",
    "sent": false
   },
   {
@@ -707,6 +707,32 @@
    "sent": false
   },
   {
+   "key": "P04-MACD-SUPERTREND-V2@1.0|15m",
+   "coin": "ETH",
+   "stage": "TEST",
+   "label": "\ud83d\udd35 TEST",
+   "live": {
+    "n": 9,
+    "wins": 3,
+    "win_rate": 33.3,
+    "avg_r": 0.097,
+    "total_r": 0.87,
+    "max_dd_r": 4.43,
+    "cur_loss_run": 0,
+    "max_loss_run": 4,
+    "sd": 1.764
+   },
+   "backtest": {
+    "n": 365,
+    "avg_r": 0.03,
+    "win_rate": 38.4
+   },
+   "verdict": "ok",
+   "why": [],
+   "last_utc": "2026-12-05 13:14",
+   "sent": false
+  },
+  {
    "key": "donchian_breakout@1.0|4h",
    "coin": "BTC",
    "stage": "PAPER_TRADING",
@@ -757,32 +783,6 @@
    "why": [],
    "last_utc": "2026-11-17 23:59",
    "sent": true
-  },
-  {
-   "key": "P04-MACD-SUPERTREND-V2@1.0|15m",
-   "coin": "ETH",
-   "stage": "TEST",
-   "label": "\ud83d\udd35 TEST",
-   "live": {
-    "n": 8,
-    "wins": 2,
-    "win_rate": 25.0,
-    "avg_r": -0.201,
-    "total_r": -1.61,
-    "max_dd_r": 4.43,
-    "cur_loss_run": 1,
-    "max_loss_run": 4,
-    "sd": 1.626
-   },
-   "backtest": {
-    "n": 365,
-    "avg_r": 0.03,
-    "win_rate": 38.4
-   },
-   "verdict": "ok",
-   "why": [],
-   "last_utc": "2026-12-05 10:29",
-   "sent": false
   },
   {
    "key": "TRD-H4-BREAKOUT-S3@1.0|1h",
@@ -1617,6 +1617,32 @@
    "sent": true
   },
   {
+   "key": "P01-BREAKOUT-V2@1.0|15m",
+   "coin": "SUI",
+   "stage": "TEST",
+   "label": "\ud83d\udd35 TEST",
+   "live": {
+    "n": 2,
+    "wins": 0,
+    "win_rate": 0.0,
+    "avg_r": -1.118,
+    "total_r": -2.24,
+    "max_dd_r": 2.24,
+    "cur_loss_run": 2,
+    "max_loss_run": 2,
+    "sd": 0.106
+   },
+   "backtest": {
+    "n": 264,
+    "avg_r": 0.008,
+    "win_rate": 34.8
+   },
+   "verdict": "ok",
+   "why": [],
+   "last_utc": "2026-12-05 14:14",
+   "sent": false
+  },
+  {
    "key": "P01-BREAKOUT-V2@1.0|1h",
    "coin": "SUI",
    "stage": "TEST",
@@ -2004,32 +2030,6 @@
    "verdict": "ok",
    "why": [],
    "last_utc": "2026-12-04 23:59",
-   "sent": false
-  },
-  {
-   "key": "P01-BREAKOUT-V2@1.0|15m",
-   "coin": "SUI",
-   "stage": "TEST",
-   "label": "\ud83d\udd35 TEST",
-   "live": {
-    "n": 1,
-    "wins": 0,
-    "win_rate": 0.0,
-    "avg_r": -1.193,
-    "total_r": -1.19,
-    "max_dd_r": 1.19,
-    "cur_loss_run": 1,
-    "max_loss_run": 1,
-    "sd": null
-   },
-   "backtest": {
-    "n": 264,
-    "avg_r": 0.008,
-    "win_rate": 34.8
-   },
-   "verdict": "ok",
-   "why": [],
-   "last_utc": "2026-11-22 08:14",
    "sent": false
   },
   {
@@ -2576,6 +2576,32 @@
    "verdict": "ok",
    "why": [],
    "last_utc": "2026-11-03 10:59",
+   "sent": false
+  },
+  {
+   "key": "P08-SESSION-BREAKOUT-V2@1.0|15m",
+   "coin": "SUI",
+   "stage": "TEST",
+   "label": "\ud83d\udd35 TEST",
+   "live": {
+    "n": 1,
+    "wins": 0,
+    "win_rate": 0.0,
+    "avg_r": -1.056,
+    "total_r": -1.06,
+    "max_dd_r": 1.06,
+    "cur_loss_run": 1,
+    "max_loss_run": 1,
+    "sd": null
+   },
+   "backtest": {
+    "n": 112,
+    "avg_r": 0.063,
+    "win_rate": 40.2
+   },
+   "verdict": "ok",
+   "why": [],
+   "last_utc": "2026-12-05 13:59",
    "sent": false
   },
   {
@@ -3181,8 +3207,12 @@
    "r": 116.75
   },
   {
-   "t": "2026-12-05 10:29",
-   "r": 125.38
+   "t": "2026-12-05 13:59",
+   "r": 126.8
+  },
+  {
+   "t": "2026-12-05 14:14",
+   "r": 124.72
   }
  ],
  "note": "Every TEST / PAPER / LIVE setup the hourly scan recorded (entry at the signal close, after fees). 'Your alerts' = the setups that could reach your Telegram (versions of one setup counted once); the silent research records are the other positive program pairs GitHub keeps for the research. The alerts actually sent and your \u2705 / \u274c are in the journal review."

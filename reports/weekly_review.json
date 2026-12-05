@@ -1,13 +1,13 @@
 {
  "track": {
   "total": {
-   "n": 454,
-   "wins": 199,
-   "win_rate": 43.8,
-   "avg_r": 0.276,
-   "total_r": 125.38,
+   "n": 458,
+   "wins": 200,
+   "win_rate": 43.7,
+   "avg_r": 0.272,
+   "total_r": 124.72,
    "max_dd_r": 59.47,
-   "cur_loss_run": 1,
+   "cur_loss_run": 3,
    "max_loss_run": 30,
    "sd": 1.52
   },
@@ -23,13 +23,13 @@
    "sd": 1.476
   },
   "silent": {
-   "n": 242,
-   "wins": 92,
-   "win_rate": 38.0,
-   "avg_r": 0.123,
-   "total_r": 29.81,
+   "n": 246,
+   "wins": 93,
+   "win_rate": 37.8,
+   "avg_r": 0.118,
+   "total_r": 29.15,
    "max_dd_r": 42.06,
-   "cur_loss_run": 1,
+   "cur_loss_run": 3,
    "max_loss_run": 17,
    "sd": 1.531
   },
@@ -37,7 +37,7 @@
   "paused": []
  },
  "week": "2026-W49",
- "utc": "2026-12-05 13:12",
+ "utc": "2026-12-05 14:17",
  "final": false,
  "rows": [
   {
@@ -293,25 +293,25 @@
    "version": "V2",
    "tf": "15m",
    "live": {
-    "n": 14,
-    "win_rate": 42.9,
-    "avg_r": 0.035,
-    "total_r": 0.5,
-    "sd": 1.4922928979950931
+    "n": 15,
+    "win_rate": 40.0,
+    "avg_r": -0.036,
+    "total_r": -0.54,
+    "sd": 1.464422892993622
    },
    "week": {
-    "n": 8,
-    "win_rate": 50.0,
-    "avg_r": 0.508,
-    "total_r": 4.06,
-    "sd": 1.7648335210843138
+    "n": 9,
+    "win_rate": 44.4,
+    "avg_r": 0.336,
+    "total_r": 3.03,
+    "sd": 1.7292908549781645
    },
    "gross": {
-    "n": 14,
-    "win_rate": 42.9,
-    "avg_r": 0.131,
-    "total_r": 1.84,
-    "sd": 1.4781073229781925
+    "n": 15,
+    "win_rate": 40.0,
+    "avg_r": 0.055,
+    "total_r": 0.82,
+    "sd": 1.4546041680520116
    },
    "by_market": {
     "CHOPPY": {
@@ -322,11 +322,11 @@
      "sd": 0.0
     },
     "DOWN": {
-     "n": 11,
-     "win_rate": 45.5,
-     "avg_r": 0.174,
-     "total_r": 1.91,
-     "sd": 1.6107271875545135
+     "n": 12,
+     "win_rate": 41.7,
+     "avg_r": 0.073,
+     "total_r": 0.87,
+     "sd": 1.5750244634944757
     },
     "UP": {
      "n": 2,
@@ -341,7 +341,7 @@
     "avg_r": 0.12,
     "win_rate": 40.7
    },
-   "confidence": "+0.04R over 14 trades: still uncertain - could be luck",
+   "confidence": "-0.04R over 15 trades: not working so far",
    "sent": false
   },
   {
@@ -353,33 +353,33 @@
    "version": "V2",
    "tf": "15m",
    "live": {
-    "n": 1,
+    "n": 2,
     "win_rate": 0.0,
-    "avg_r": -1.193,
-    "total_r": -1.19,
-    "sd": 0.0
+    "avg_r": -1.118,
+    "total_r": -2.24,
+    "sd": 0.10606601717798222
    },
    "week": {
-    "n": 0,
+    "n": 1,
     "win_rate": 0.0,
-    "avg_r": 0.0,
-    "total_r": 0.0,
+    "avg_r": -1.043,
+    "total_r": -1.04,
     "sd": 0.0
    },
    "gross": {
-    "n": 1,
+    "n": 2,
     "win_rate": 0.0,
-    "avg_r": -1.062,
-    "total_r": -1.06,
-    "sd": 0.0
+    "avg_r": -1.038,
+    "total_r": -2.08,
+    "sd": 0.033234018715767845
    },
    "by_market": {
     "DOWN": {
-     "n": 1,
+     "n": 2,
      "win_rate": 0.0,
-     "avg_r": -1.193,
-     "total_r": -1.19,
-     "sd": 0.0
+     "avg_r": -1.118,
+     "total_r": -2.24,
+     "sd": 0.10606601717798222
     }
    },
    "backtest": {
@@ -387,7 +387,7 @@
     "avg_r": 0.008,
     "win_rate": 34.8
    },
-   "confidence": "-1.19R over 1 trade: too early to say anything",
+   "confidence": "-1.12R over 2 trades: too early to say anything",
    "sent": false
   },
   {
@@ -1736,33 +1736,33 @@
    "version": "V2",
    "tf": "15m",
    "live": {
-    "n": 8,
-    "win_rate": 25.0,
-    "avg_r": -0.201,
-    "total_r": -1.61,
-    "sd": 1.6264963879455743
+    "n": 9,
+    "win_rate": 33.3,
+    "avg_r": 0.097,
+    "total_r": 0.87,
+    "sd": 1.7637784016139895
    },
    "week": {
-    "n": 2,
-    "win_rate": 50.0,
-    "avg_r": 0.69,
-    "total_r": 1.38,
-    "sd": 2.504572218962751
+    "n": 3,
+    "win_rate": 66.7,
+    "avg_r": 1.285,
+    "total_r": 3.86,
+    "sd": 2.0493185046091136
    },
    "gross": {
-    "n": 8,
-    "win_rate": 25.0,
-    "avg_r": -0.128,
-    "total_r": -1.03,
-    "sd": 1.6232914314529512
+    "n": 9,
+    "win_rate": 33.3,
+    "avg_r": 0.164,
+    "total_r": 1.47,
+    "sd": 1.753058097851992
    },
    "by_market": {
     "DOWN": {
-     "n": 8,
-     "win_rate": 25.0,
-     "avg_r": -0.201,
-     "total_r": -1.61,
-     "sd": 1.6264963879455743
+     "n": 9,
+     "win_rate": 33.3,
+     "avg_r": 0.097,
+     "total_r": 0.87,
+     "sd": 1.7637784016139895
     }
    },
    "backtest": {
@@ -1770,7 +1770,7 @@
     "avg_r": 0.03,
     "win_rate": 38.4
    },
-   "confidence": "-0.20R over 8 trades: too early to say anything",
+   "confidence": "+0.10R over 9 trades: too early to say anything",
    "sent": false
   },
   {
@@ -2853,6 +2853,52 @@
    "sent": false
   },
   {
+   "key": "P08-SESSION-BREAKOUT-V2@1.0|15m",
+   "coin": "SUI",
+   "stage": "TEST",
+   "strategy": 8,
+   "name": "Session open breakout (Asia range -> London / New York)",
+   "version": "V2",
+   "tf": "15m",
+   "live": {
+    "n": 1,
+    "win_rate": 0.0,
+    "avg_r": -1.056,
+    "total_r": -1.06,
+    "sd": 0.0
+   },
+   "week": {
+    "n": 1,
+    "win_rate": 0.0,
+    "avg_r": -1.056,
+    "total_r": -1.06,
+    "sd": 0.0
+   },
+   "gross": {
+    "n": 1,
+    "win_rate": 0.0,
+    "avg_r": -1.018,
+    "total_r": -1.02,
+    "sd": 0.0
+   },
+   "by_market": {
+    "DOWN": {
+     "n": 1,
+     "win_rate": 0.0,
+     "avg_r": -1.056,
+     "total_r": -1.06,
+     "sd": 0.0
+    }
+   },
+   "backtest": {
+    "n": 112,
+    "avg_r": 0.063,
+    "win_rate": 40.2
+   },
+   "confidence": "-1.06R over 1 trade: too early to say anything",
+   "sent": false
+  },
+  {
    "key": "P08-SESSION-BREAKOUT-V2@1.0|30m",
    "coin": "SOL",
    "stage": "TEST",
@@ -3594,8 +3640,8 @@
  "five_min": {
   "confirmed_n": 17,
   "confirmed_r": 1.091,
-  "all_n": 301,
-  "all_gross_r": 0.223,
+  "all_n": 305,
+  "all_gross_r": 0.218,
   "by_strategy": [
    {
     "strategy": "P01-BREAKOUT-V1",
@@ -3698,7 +3744,7 @@
   },
   {
    "ok": true,
-   "text": "hourly scan: last run 2026-12-05 13:12 UTC"
+   "text": "hourly scan: last run 2026-12-05 14:17 UTC"
   },
   {
    "ok": true,
@@ -3706,20 +3752,20 @@
   },
   {
    "ok": true,
-   "text": "live watcher: last heartbeat 2026-12-05 12:10 UTC (3 min ago)"
+   "text": "live watcher: last heartbeat 2026-12-05 13:10 UTC (4 min ago)"
   },
   {
    "ok": true,
-   "text": "TEST setups closed this week (GitHub record): 37"
+   "text": "TEST setups closed this week (GitHub record): 41"
   }
  ],
  "totals": {
   "TEST": {
-   "n": 301,
-   "total_r": 52.54,
-   "avg_r": 0.175,
-   "week_n": 37,
-   "week_total_r": 37.53
+   "n": 305,
+   "total_r": 51.87,
+   "avg_r": 0.17,
+   "week_n": 41,
+   "week_total_r": 36.88
   },
   "PAPER": {
    "n": 9,
@@ -3736,11 +3782,11 @@
    "week_total_r": 7.89
   },
   "SILENT": {
-   "n": 242,
-   "total_r": 29.84,
-   "avg_r": 0.123,
-   "week_n": 35,
-   "week_total_r": 36.07
+   "n": 246,
+   "total_r": 29.17,
+   "avg_r": 0.119,
+   "week_n": 39,
+   "week_total_r": 35.42
   },
   "known": true
  },
@@ -3823,7 +3869,7 @@
     "caught": false
    }
   ],
-  "checked_utc": "2026-12-05 12:13",
+  "checked_utc": "2026-12-05 13:14",
   "lines": [
    "48 shock(s) this week, 32 sent to Telegram (the rest: over the daily cap, paused or /shock off)",
    "by kind: fast move 22, broke yesterday's high 4, broke yesterday's low 7, volume spike 28",
@@ -3855,15 +3901,15 @@
   {
    "verdict": "against",
    "text": "at a zone or edge against the direction",
-   "n": 168,
-   "avg_r": 0.343,
-   "wins": 81
+   "n": 171,
+   "avg_r": 0.339,
+   "wins": 82
   },
   {
    "verdict": "outside",
    "text": "outside the 4H range (breakout)",
-   "n": 272,
-   "avg_r": 0.258,
+   "n": 273,
+   "avg_r": 0.253,
    "wins": 114
   }
  ],
@@ -3878,5 +3924,5 @@
   "idea_fee_gap_r": 0.15,
   "idea_5m_gap_r": 0.2
  },
- "telegram": "\ud83d\udcca <b>Weekly review \u00b7 2026-W49</b>\n\ud83d\udd35 <b>Your TEST alerts</b>: 6 closed this week (+7.9R) \u00b7 68 since the start (+0.46R a trade, after fees)\nSilent research records (not sent to you): 35 this week (+36.1R)\n\ud83d\udfe1 PAPER: 4 this week (+6.4R)\n\n<b>Ready for \ud83d\udfe1 PAPER</b> (tap to promote):\n1. TRD-H4-BREAKOUT-S3 1.0 1h \u00b7 XRP\n   +0.94R over 17 trades: strong so far (live results can still change)\n\nSystem check: \u2705 all parts ran\n\n\ud83d\udd27 Failure Lab: 24 repair(s) judged - 20 beat their parent, 2 reached VALIDATION; 0 waiting for a test\n\n\u26a1 Shocks: 48 this week (32 sent) \u00b7 4h later 23 kept going, 25 reversed \u00b7 a strategy alert followed 9\n\n\ud83d\udcc8 Track record (your alerts, after fees): 63 closed \u00b7 +0.57R a trade \u00b7 +36.2R \u00b7 worst drawdown 8.6R (/track)\n\n\ud83d\udd2c 4h with vs without the 5m check: passed - (0) \u00b7 rejected -1.00R (2) - same setups, before fees\n\n\ud83e\udded By 4H location: good 5 (-0.28R) \u00b7 middle 5 (+0.04R) \u00b7 against 168 (+0.34R) \u00b7 outside 272 (+0.26R)\n\n<i>PAPER is practice. Real-money (LIVE) signals still need 20 good paper signals and your approval.</i>"
+ "telegram": "\ud83d\udcca <b>Weekly review \u00b7 2026-W49</b>\n\ud83d\udd35 <b>Your TEST alerts</b>: 6 closed this week (+7.9R) \u00b7 68 since the start (+0.46R a trade, after fees)\nSilent research records (not sent to you): 39 this week (+35.4R)\n\ud83d\udfe1 PAPER: 4 this week (+6.4R)\n\n<b>Ready for \ud83d\udfe1 PAPER</b> (tap to promote):\n1. TRD-H4-BREAKOUT-S3 1.0 1h \u00b7 XRP\n   +0.94R over 17 trades: strong so far (live results can still change)\n\nSystem check: \u2705 all parts ran\n\n\ud83d\udd27 Failure Lab: 24 repair(s) judged - 20 beat their parent, 2 reached VALIDATION; 0 waiting for a test\n\n\u26a1 Shocks: 48 this week (32 sent) \u00b7 4h later 23 kept going, 25 reversed \u00b7 a strategy alert followed 9\n\n\ud83d\udcc8 Track record (your alerts, after fees): 63 closed \u00b7 +0.57R a trade \u00b7 +36.2R \u00b7 worst drawdown 8.6R (/track)\n\n\ud83d\udd2c 4h with vs without the 5m check: passed - (0) \u00b7 rejected -1.00R (2) - same setups, before fees\n\n\ud83e\udded By 4H location: good 5 (-0.28R) \u00b7 middle 5 (+0.04R) \u00b7 against 171 (+0.34R) \u00b7 outside 273 (+0.25R)\n\n<i>PAPER is practice. Real-money (LIVE) signals still need 20 good paper signals and your approval.</i>"
 }
