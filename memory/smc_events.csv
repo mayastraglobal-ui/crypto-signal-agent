@@ -48839,3 +48839,38 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-05 13:30,SUI,15m,FVG_RETRACE,bear,,0.5287,0.5343,,NY AM,1h,STRONG_BEAR,first retrace into the gap,smc-1.0,Binance
 2026-12-05 13:30,SUI,15m,FVG_FILLED,bear,,0.5287,0.5343,,NY AM,1h,STRONG_BEAR,,smc-1.0,Binance
 2026-12-05 14:15,SUI,15m,OB_INVALID,bear,,0.5343,0.5425,,NY AM,1h,STRONG_BEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-05 14:30,BTC,15m,FVG_RETRACE,bear,,43467.33,43778.01,,NY AM,1h,STRONG_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-05 14:30,BTC,15m,FVG_FILLED,bear,,43467.33,43778.01,,NY AM,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-05 14:30,BTC,15m,FVG,bull,,42665.97,42942.63,0.309,NY AM,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-05 14:45,BTC,15m,FVG_RETRACE,bull,,42665.97,42942.63,,NY AM,1h,STRONG_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-05 15:00,BTC,15m,BREAKER_RETEST,bull,,41777.0,42737.97,,NY AM,1h,STRONG_BEAR,failed order block retested from the other side,smc-1.0,Binance
+2026-12-05 15:00,ETH,1h,FVG_RETRACE,bear,,1310.0,1360.83,,NY AM,4h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-05 14:30,ETH,30m,FVG_RETRACE,bear,,1338.58,1360.83,,NY AM,1h,EXPANSION,first retrace into the gap,smc-1.0,Binance
+2026-12-05 14:30,ETH,30m,FVG_FILLED,bear,,1296.27,1320.0,,NY AM,1h,EXPANSION,,smc-1.0,Binance
+2026-12-05 14:30,ETH,15m,FVG_RETRACE,bear,,1338.58,1351.07,,NY AM,1h,EXPANSION,first retrace into the gap,smc-1.0,Binance
+2026-12-05 15:00,SOL,1h,FVG_RETRACE,bear,,55.39,55.97,,NY AM,4h,STRONG_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-05 15:00,SOL,1h,FVG_FILLED,bear,,55.39,55.97,,NY AM,4h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-05 14:30,SOL,30m,FVG_RETRACE,bear,,55.63,55.97,,NY AM,1h,STRONG_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-05 14:30,SOL,30m,FVG_FILLED,bear,,55.63,55.97,,NY AM,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-05 14:30,SOL,30m,FVG,bull,,54.58,55.01,0.318,NY AM,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-05 14:30,SOL,15m,FVG_RETRACE,bear,,56.43,56.68,,NY AM,1h,STRONG_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-05 14:30,SOL,15m,FVG_FILLED,bear,,56.43,56.68,,NY AM,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-05 14:30,SOL,15m,FVG,bull,,55.39,55.95,0.577,NY AM,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-05 14:45,SOL,15m,FVG_RETRACE,bull,,55.39,55.95,,NY AM,1h,STRONG_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-05 15:00,SOL,15m,FVG_FILLED,bull,,55.39,55.95,,NY AM,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-05 14:30,XRP,30m,FVG,bull,,0.7188,0.7248,0.361,NY AM,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-05 15:00,XRP,30m,FVG_RETRACE,bull,,0.7188,0.7248,,NY AM,1h,STRONG_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-05 14:30,XRP,15m,FVG,bull,,0.7295,0.7329,0.293,NY AM,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-05 14:45,XRP,15m,FVG_RETRACE,bull,,0.7295,0.7329,,NY AM,1h,STRONG_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-05 14:45,XRP,15m,FVG_FILLED,bull,,0.7295,0.7329,,NY AM,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-05 15:00,XRP,15m,FVG,bear,,0.7281,0.7329,0.419,NY AM,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-05 14:30,ZEC,30m,FVG,bull,,773.15,800.96,0.872,NY AM,1h,TRANSITION,,smc-1.0,Binance
+2026-12-05 15:00,ZEC,30m,FVG_RETRACE,bull,,773.15,800.96,,NY AM,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-05 14:45,ZEC,15m,FVG_RETRACE,bull,,783.62,800.96,,NY AM,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-05 14:30,SUI,30m,OB_RETEST,bear,,0.553,0.5593,,NY AM,1h,STRONG_BEAR,first return into the order block,smc-1.0,Binance
+2026-12-05 14:30,SUI,30m,FVG_RETRACE,bear,,0.5425,0.5462,,NY AM,1h,STRONG_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-05 14:30,SUI,30m,FVG_FILLED,bear,,0.5425,0.5462,,NY AM,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-05 14:30,SUI,15m,FVG,bull,,0.542,0.5456,0.362,NY AM,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-05 15:00,SUI,15m,BREAKER_RETEST,bull,,0.5343,0.5425,,NY AM,1h,STRONG_BEAR,failed order block retested from the other side,smc-1.0,Binance
+2026-12-05 15:00,SUI,15m,FVG_RETRACE,bull,,0.542,0.5456,,NY AM,1h,STRONG_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-05 15:00,SUI,15m,FVG_FILLED,bull,,0.542,0.5456,,NY AM,1h,STRONG_BEAR,,smc-1.0,Binance

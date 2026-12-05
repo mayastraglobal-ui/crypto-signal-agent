@@ -2162,3 +2162,43 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
   - at entry: session NY AM, conditions: overextended_entry, late_entry
   - what happened: false_breakout
   - root cause / fix: (review)
+
+### BTC SHORT 30m P01-BREAKOUT-V2 v1.0 - SL -1.03R
+- timestamp: 2026-12-05 15:12 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: PAPER_TRADING result -1.03R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P01-BREAKOUT-V2 v1.0 · asset: BTC · timeframe: 30m · regime: STRONG_BEAR · review: 2026-12-12
+  - signal 2026-12-05 12:59 UTC, closed 2026-12-05 14:29 UTC, stage PAPER_TRADING
+  - MAE -1.16R / MFE +0.22R
+  - at entry: session NY AM, conditions: overextended_entry, late_entry, no_displacement
+  - what happened: false_breakout
+  - root cause / fix: (review)
+
+### SOL SHORT 30m P01-BREAKOUT-V2 v1.0 - SL -1.03R
+- timestamp: 2026-12-05 15:12 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: TEST result -1.03R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P01-BREAKOUT-V2 v1.0 · asset: SOL · timeframe: 30m · regime: STRONG_BEAR · review: 2026-12-12
+  - signal 2026-12-05 12:59 UTC, closed 2026-12-05 14:29 UTC, stage TEST
+  - MAE -1.10R / MFE +0.35R
+  - at entry: session NY AM, conditions: overextended_entry, late_entry, no_displacement
+  - what happened: false_breakout
+  - root cause / fix: (review)
+
+### SOL SHORT 30m P08-SESSION-BREAKOUT-V2 v1.0 - SL -1.04R
+- timestamp: 2026-12-05 15:12 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: TEST result -1.04R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P08-SESSION-BREAKOUT-V2 v1.0 · asset: SOL · timeframe: 30m · regime: STRONG_BEAR · review: 2026-12-12
+  - signal 2026-12-05 12:59 UTC, closed 2026-12-05 14:29 UTC, stage TEST
+  - MAE -1.47R / MFE +0.47R
+  - at entry: session NY AM, conditions: overextended_entry, late_entry, no_displacement
+  - what happened: false_breakout
+  - root cause / fix: (review)
+
+### SUI SHORT 30m P01-BREAKOUT-V2 v1.0 - SL -1.03R
+- timestamp: 2026-12-05 15:12 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: TEST result -1.03R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P01-BREAKOUT-V2 v1.0 · asset: SUI · timeframe: 30m · regime: STRONG_BEAR · review: 2026-12-12
+  - signal 2026-12-05 12:59 UTC, closed 2026-12-05 14:29 UTC, stage TEST
+  - MAE -1.18R / MFE +0.37R
+  - at entry: session NY AM, conditions: overextended_entry
+  - what happened: false_breakout
+  - root cause / fix: (review)
+
+### SUI SHORT 30m P08-SESSION-BREAKOUT-V2 v1.0 - SL -1.04R
+- timestamp: 2026-12-05 15:12 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: TEST result -1.04R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P08-SESSION-BREAKOUT-V2 v1.0 · asset: SUI · timeframe: 30m · regime: STRONG_BEAR · review: 2026-12-12
+  - signal 2026-12-05 12:59 UTC, closed 2026-12-05 14:29 UTC, stage TEST
+  - MAE -1.57R / MFE +0.49R
+  - at entry: session NY AM, conditions: overextended_entry
+  - what happened: false_breakout
+  - root cause / fix: (review)

@@ -1,43 +1,43 @@
 {
  "track": {
   "total": {
-   "n": 458,
+   "n": 463,
    "wins": 200,
-   "win_rate": 43.7,
-   "avg_r": 0.272,
-   "total_r": 124.72,
+   "win_rate": 43.2,
+   "avg_r": 0.258,
+   "total_r": 119.54,
    "max_dd_r": 59.47,
-   "cur_loss_run": 3,
+   "cur_loss_run": 8,
    "max_loss_run": 30,
-   "sd": 1.52
+   "sd": 1.518
   },
   "yours": {
-   "n": 63,
+   "n": 64,
    "wins": 37,
-   "win_rate": 58.7,
-   "avg_r": 0.575,
-   "total_r": 36.19,
+   "win_rate": 57.8,
+   "avg_r": 0.549,
+   "total_r": 35.16,
    "max_dd_r": 8.57,
-   "cur_loss_run": 0,
+   "cur_loss_run": 1,
    "max_loss_run": 9,
-   "sd": 1.476
+   "sd": 1.478
   },
   "silent": {
-   "n": 246,
+   "n": 250,
    "wins": 93,
-   "win_rate": 37.8,
-   "avg_r": 0.118,
-   "total_r": 29.15,
+   "win_rate": 37.2,
+   "avg_r": 0.1,
+   "total_r": 25.0,
    "max_dd_r": 42.06,
-   "cur_loss_run": 3,
+   "cur_loss_run": 7,
    "max_loss_run": 17,
-   "sd": 1.531
+   "sd": 1.526
   },
   "alerts_known": true,
   "paused": []
  },
  "week": "2026-W49",
- "utc": "2026-12-05 14:17",
+ "utc": "2026-12-05 15:12",
  "final": false,
  "rows": [
   {
@@ -584,6 +584,52 @@
   {
    "key": "P01-BREAKOUT-V2@1.0|30m",
    "coin": "BTC",
+   "stage": "PAPER",
+   "strategy": 1,
+   "name": "Breakout (Donchian + volume + ADX)",
+   "version": "V2",
+   "tf": "30m",
+   "live": {
+    "n": 1,
+    "win_rate": 0.0,
+    "avg_r": -1.029,
+    "total_r": -1.03,
+    "sd": 0.0
+   },
+   "week": {
+    "n": 1,
+    "win_rate": 0.0,
+    "avg_r": -1.029,
+    "total_r": -1.03,
+    "sd": 0.0
+   },
+   "gross": {
+    "n": 1,
+    "win_rate": 0.0,
+    "avg_r": -1.01,
+    "total_r": -1.01,
+    "sd": 0.0
+   },
+   "by_market": {
+    "DOWN": {
+     "n": 1,
+     "win_rate": 0.0,
+     "avg_r": -1.029,
+     "total_r": -1.03,
+     "sd": 0.0
+    }
+   },
+   "backtest": {
+    "n": 177,
+    "avg_r": 0.115,
+    "win_rate": 39.0
+   },
+   "confidence": "-1.03R over 1 trade: too early to say anything",
+   "sent": true
+  },
+  {
+   "key": "P01-BREAKOUT-V2@1.0|30m",
+   "coin": "BTC",
    "stage": "TEST",
    "strategy": 1,
    "name": "Breakout (Donchian + volume + ADX)",
@@ -689,33 +735,33 @@
    "version": "V2",
    "tf": "30m",
    "live": {
-    "n": 9,
-    "win_rate": 22.2,
-    "avg_r": -0.441,
-    "total_r": -3.97,
-    "sd": 1.286138125466226
+    "n": 10,
+    "win_rate": 20.0,
+    "avg_r": -0.501,
+    "total_r": -5.01,
+    "sd": 1.2269272549295207
    },
    "week": {
-    "n": 0,
+    "n": 1,
     "win_rate": 0.0,
-    "avg_r": 0.0,
-    "total_r": 0.0,
+    "avg_r": -1.033,
+    "total_r": -1.03,
     "sd": 0.0
    },
    "gross": {
-    "n": 9,
-    "win_rate": 22.2,
-    "avg_r": -0.361,
-    "total_r": -3.25,
-    "sd": 1.2655253849686303
+    "n": 10,
+    "win_rate": 20.0,
+    "avg_r": -0.426,
+    "total_r": -4.26,
+    "sd": 1.2107066852783865
    },
    "by_market": {
     "DOWN": {
-     "n": 9,
-     "win_rate": 22.2,
-     "avg_r": -0.441,
-     "total_r": -3.97,
-     "sd": 1.286138125466226
+     "n": 10,
+     "win_rate": 20.0,
+     "avg_r": -0.501,
+     "total_r": -5.01,
+     "sd": 1.2269272549295207
     }
    },
    "backtest": {
@@ -723,7 +769,7 @@
     "avg_r": 0.081,
     "win_rate": 37.7
    },
-   "confidence": "-0.44R over 9 trades: too early to say anything",
+   "confidence": "-0.50R over 10 trades: not working so far",
    "sent": false
   },
   {
@@ -735,33 +781,33 @@
    "version": "V2",
    "tf": "30m",
    "live": {
-    "n": 3,
+    "n": 4,
     "win_rate": 0.0,
-    "avg_r": -1.065,
-    "total_r": -3.19,
-    "sd": 0.02193171219946137
+    "avg_r": -1.056,
+    "total_r": -4.22,
+    "sd": 0.025038303989421255
    },
    "week": {
-    "n": 0,
+    "n": 1,
     "win_rate": 0.0,
-    "avg_r": 0.0,
-    "total_r": 0.0,
+    "avg_r": -1.03,
+    "total_r": -1.03,
     "sd": 0.0
    },
    "gross": {
-    "n": 3,
+    "n": 4,
     "win_rate": 0.0,
-    "avg_r": -1.021,
-    "total_r": -3.06,
-    "sd": 0.007571877794400371
+    "avg_r": -1.018,
+    "total_r": -4.07,
+    "sd": 0.00838649708360609
    },
    "by_market": {
     "DOWN": {
-     "n": 3,
+     "n": 4,
      "win_rate": 0.0,
-     "avg_r": -1.065,
-     "total_r": -3.19,
-     "sd": 0.02193171219946137
+     "avg_r": -1.056,
+     "total_r": -4.22,
+     "sd": 0.025038303989421255
     }
    },
    "backtest": {
@@ -769,7 +815,7 @@
     "avg_r": 0.122,
     "win_rate": 38.3
    },
-   "confidence": "-1.06R over 3 trades: too early to say anything",
+   "confidence": "-1.06R over 4 trades: too early to say anything",
    "sent": false
   },
   {
@@ -2907,33 +2953,33 @@
    "version": "V2",
    "tf": "30m",
    "live": {
-    "n": 1,
-    "win_rate": 100.0,
-    "avg_r": 2.442,
-    "total_r": 2.44,
-    "sd": 0.0
+    "n": 2,
+    "win_rate": 50.0,
+    "avg_r": 0.699,
+    "total_r": 1.4,
+    "sd": 2.4649742392163048
    },
    "week": {
-    "n": 0,
+    "n": 1,
     "win_rate": 0.0,
-    "avg_r": 0.0,
-    "total_r": 0.0,
+    "avg_r": -1.044,
+    "total_r": -1.04,
     "sd": 0.0
    },
    "gross": {
-    "n": 1,
-    "win_rate": 100.0,
-    "avg_r": 2.5,
-    "total_r": 2.5,
-    "sd": 0.0
+    "n": 2,
+    "win_rate": 50.0,
+    "avg_r": 0.742,
+    "total_r": 1.48,
+    "sd": 2.4854803358707147
    },
    "by_market": {
     "DOWN": {
-     "n": 1,
-     "win_rate": 100.0,
-     "avg_r": 2.442,
-     "total_r": 2.44,
-     "sd": 0.0
+     "n": 2,
+     "win_rate": 50.0,
+     "avg_r": 0.699,
+     "total_r": 1.4,
+     "sd": 2.4649742392163048
     }
    },
    "backtest": {
@@ -2941,7 +2987,7 @@
     "avg_r": 0.074,
     "win_rate": 40.4
    },
-   "confidence": "+2.44R over 1 trade: too early to say anything",
+   "confidence": "+0.70R over 2 trades: too early to say anything",
    "sent": false
   },
   {
@@ -2953,33 +2999,33 @@
    "version": "V2",
    "tf": "30m",
    "live": {
-    "n": 1,
-    "win_rate": 100.0,
-    "avg_r": 2.455,
-    "total_r": 2.46,
-    "sd": 0.0
+    "n": 2,
+    "win_rate": 50.0,
+    "avg_r": 0.708,
+    "total_r": 1.42,
+    "sd": 2.470631093465797
    },
    "week": {
-    "n": 0,
+    "n": 1,
     "win_rate": 0.0,
-    "avg_r": 0.0,
-    "total_r": 0.0,
+    "avg_r": -1.039,
+    "total_r": -1.04,
     "sd": 0.0
    },
    "gross": {
-    "n": 1,
-    "win_rate": 100.0,
-    "avg_r": 2.5,
-    "total_r": 2.5,
-    "sd": 0.0
+    "n": 2,
+    "win_rate": 50.0,
+    "avg_r": 0.744,
+    "total_r": 1.49,
+    "sd": 2.4840661223083416
    },
    "by_market": {
     "DOWN": {
-     "n": 1,
-     "win_rate": 100.0,
-     "avg_r": 2.455,
-     "total_r": 2.46,
-     "sd": 0.0
+     "n": 2,
+     "win_rate": 50.0,
+     "avg_r": 0.708,
+     "total_r": 1.42,
+     "sd": 2.470631093465797
     }
    },
    "backtest": {
@@ -2987,7 +3033,7 @@
     "avg_r": 0.119,
     "win_rate": 46.5
    },
-   "confidence": "+2.46R over 1 trade: too early to say anything",
+   "confidence": "+0.71R over 2 trades: too early to say anything",
    "sent": false
   },
   {
@@ -3636,12 +3682,14 @@
  ],
  "demoted": [],
  "refused": [],
- "ideas": [],
+ "ideas": [
+  "P01-BREAKOUT-V2 30m on SOL: loses in DOWN markets (-0.50R over 10) - test a version that stands down when the coin is DOWN"
+ ],
  "five_min": {
   "confirmed_n": 17,
   "confirmed_r": 1.091,
-  "all_n": 305,
-  "all_gross_r": 0.218,
+  "all_n": 309,
+  "all_gross_r": 0.202,
   "by_strategy": [
    {
     "strategy": "P01-BREAKOUT-V1",
@@ -3744,7 +3792,7 @@
   },
   {
    "ok": true,
-   "text": "hourly scan: last run 2026-12-05 14:17 UTC"
+   "text": "hourly scan: last run 2026-12-05 15:12 UTC"
   },
   {
    "ok": true,
@@ -3752,41 +3800,41 @@
   },
   {
    "ok": true,
-   "text": "live watcher: last heartbeat 2026-12-05 13:10 UTC (4 min ago)"
+   "text": "live watcher: last heartbeat 2026-12-05 14:15 UTC (3 min ago)"
   },
   {
    "ok": true,
-   "text": "TEST setups closed this week (GitHub record): 41"
+   "text": "TEST setups closed this week (GitHub record): 45"
   }
  ],
  "totals": {
   "TEST": {
-   "n": 305,
-   "total_r": 51.87,
-   "avg_r": 0.17,
-   "week_n": 41,
-   "week_total_r": 36.88
+   "n": 309,
+   "total_r": 47.72,
+   "avg_r": 0.154,
+   "week_n": 45,
+   "week_total_r": 32.74
   },
   "PAPER": {
-   "n": 9,
-   "total_r": 8.74,
-   "avg_r": 0.971,
-   "week_n": 4,
-   "week_total_r": 6.43
+   "n": 10,
+   "total_r": 7.71,
+   "avg_r": 0.771,
+   "week_n": 5,
+   "week_total_r": 5.4
   },
   "YOURS": {
-   "n": 68,
-   "total_r": 31.44,
-   "avg_r": 0.462,
-   "week_n": 6,
-   "week_total_r": 7.89
+   "n": 69,
+   "total_r": 30.41,
+   "avg_r": 0.441,
+   "week_n": 7,
+   "week_total_r": 6.86
   },
   "SILENT": {
-   "n": 246,
-   "total_r": 29.17,
-   "avg_r": 0.119,
-   "week_n": 39,
-   "week_total_r": 35.42
+   "n": 250,
+   "total_r": 25.02,
+   "avg_r": 0.1,
+   "week_n": 43,
+   "week_total_r": 31.28
   },
   "known": true
  },
@@ -3869,7 +3917,7 @@
     "caught": false
    }
   ],
-  "checked_utc": "2026-12-05 13:14",
+  "checked_utc": "2026-12-05 14:18",
   "lines": [
    "48 shock(s) this week, 32 sent to Telegram (the rest: over the daily cap, paused or /shock off)",
    "by kind: fast move 22, broke yesterday's high 4, broke yesterday's low 7, volume spike 28",
@@ -3901,15 +3949,15 @@
   {
    "verdict": "against",
    "text": "at a zone or edge against the direction",
-   "n": 171,
-   "avg_r": 0.339,
+   "n": 175,
+   "avg_r": 0.308,
    "wins": 82
   },
   {
    "verdict": "outside",
    "text": "outside the 4H range (breakout)",
-   "n": 273,
-   "avg_r": 0.253,
+   "n": 274,
+   "avg_r": 0.248,
    "wins": 114
   }
  ],
@@ -3924,5 +3972,5 @@
   "idea_fee_gap_r": 0.15,
   "idea_5m_gap_r": 0.2
  },
- "telegram": "\ud83d\udcca <b>Weekly review \u00b7 2026-W49</b>\n\ud83d\udd35 <b>Your TEST alerts</b>: 6 closed this week (+7.9R) \u00b7 68 since the start (+0.46R a trade, after fees)\nSilent research records (not sent to you): 39 this week (+35.4R)\n\ud83d\udfe1 PAPER: 4 this week (+6.4R)\n\n<b>Ready for \ud83d\udfe1 PAPER</b> (tap to promote):\n1. TRD-H4-BREAKOUT-S3 1.0 1h \u00b7 XRP\n   +0.94R over 17 trades: strong so far (live results can still change)\n\nSystem check: \u2705 all parts ran\n\n\ud83d\udd27 Failure Lab: 24 repair(s) judged - 20 beat their parent, 2 reached VALIDATION; 0 waiting for a test\n\n\u26a1 Shocks: 48 this week (32 sent) \u00b7 4h later 23 kept going, 25 reversed \u00b7 a strategy alert followed 9\n\n\ud83d\udcc8 Track record (your alerts, after fees): 63 closed \u00b7 +0.57R a trade \u00b7 +36.2R \u00b7 worst drawdown 8.6R (/track)\n\n\ud83d\udd2c 4h with vs without the 5m check: passed - (0) \u00b7 rejected -1.00R (2) - same setups, before fees\n\n\ud83e\udded By 4H location: good 5 (-0.28R) \u00b7 middle 5 (+0.04R) \u00b7 against 171 (+0.34R) \u00b7 outside 273 (+0.25R)\n\n<i>PAPER is practice. Real-money (LIVE) signals still need 20 good paper signals and your approval.</i>"
+ "telegram": "\ud83d\udcca <b>Weekly review \u00b7 2026-W49</b>\n\ud83d\udd35 <b>Your TEST alerts</b>: 7 closed this week (+6.9R) \u00b7 69 since the start (+0.44R a trade, after fees)\nSilent research records (not sent to you): 43 this week (+31.3R)\n\ud83d\udfe1 PAPER: 5 this week (+5.4R)\n\n<b>Ready for \ud83d\udfe1 PAPER</b> (tap to promote):\n1. TRD-H4-BREAKOUT-S3 1.0 1h \u00b7 XRP\n   +0.94R over 17 trades: strong so far (live results can still change)\n\nSystem check: \u2705 all parts ran\n\n\ud83d\udca1 1 idea(s) for new versions - in the weekly email and reports/weekly_review.md\n\n\ud83d\udd27 Failure Lab: 24 repair(s) judged - 20 beat their parent, 2 reached VALIDATION; 0 waiting for a test\n\n\u26a1 Shocks: 48 this week (32 sent) \u00b7 4h later 23 kept going, 25 reversed \u00b7 a strategy alert followed 9\n\n\ud83d\udcc8 Track record (your alerts, after fees): 64 closed \u00b7 +0.55R a trade \u00b7 +35.2R \u00b7 worst drawdown 8.6R (/track)\n\n\ud83d\udd2c 4h with vs without the 5m check: passed - (0) \u00b7 rejected -1.00R (2) - same setups, before fees\n\n\ud83e\udded By 4H location: good 5 (-0.28R) \u00b7 middle 5 (+0.04R) \u00b7 against 175 (+0.31R) \u00b7 outside 274 (+0.25R)\n\n<i>PAPER is practice. Real-money (LIVE) signals still need 20 good paper signals and your approval.</i>"
 }
