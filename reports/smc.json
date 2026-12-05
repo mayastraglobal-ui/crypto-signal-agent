@@ -1,0 +1,8912 @@
+{
+ "checked_utc": "2026-12-05 11:12",
+ "version": "smc-1.0",
+ "note": "SMC = hypotheses to test, not doctrine. Strategies S5-S8 use these rules and are tested against control twins without SMC.",
+ "killzone_now": null,
+ "coins": {
+  "BTC": {
+   "4h": {
+    "state": {
+     "trend": "down",
+     "last_break": {
+      "kind": "BOS",
+      "dir": -1,
+      "level": 50855.0,
+      "candles_ago": 6
+     },
+     "dealing_range": {
+      "high": 60751.05,
+      "low": 50855.0,
+      "position": -0.6079587310088366,
+      "zone": "below the range"
+     },
+     "ote": {
+      "dir": -1,
+      "low": 56396.5136,
+      "high": 58097.7512,
+      "candles_ago": 6
+     },
+     "liquidity_above": [
+      {
+       "kind": "PDH",
+       "level": 53637.54,
+       "dist_atr": 3.84
+      },
+      {
+       "kind": "swing high",
+       "level": 60751.05,
+       "dist_atr": 6.94
+      },
+      {
+       "kind": "swing high",
+       "level": 61500.0,
+       "dist_atr": 7.26
+      }
+     ],
+     "liquidity_below": [
+      {
+       "kind": "PDL",
+       "level": 42000.0,
+       "dist_atr": 1.24
+      }
+     ],
+     "open_fvgs": [
+      {
+       "dir": -1,
+       "low": 66189.88,
+       "high": 66966.79,
+       "retraced": false,
+       "candles_ago": 123
+      },
+      {
+       "dir": -1,
+       "low": 56476.92,
+       "high": 58934.83,
+       "retraced": false,
+       "candles_ago": 11
+      },
+      {
+       "dir": -1,
+       "low": 54790.65,
+       "high": 55866.0,
+       "retraced": true,
+       "candles_ago": 10
+      },
+      {
+       "dir": -1,
+       "low": 48980.0,
+       "high": 50738.63,
+       "retraced": false,
+       "candles_ago": 2
+      },
+      {
+       "dir": -1,
+       "low": 45937.5,
+       "high": 48611.1,
+       "retraced": false,
+       "candles_ago": 1
+      }
+     ],
+     "order_blocks": [
+      {
+       "dir": -1,
+       "low": 79916.0,
+       "high": 81900.0,
+       "state": "active",
+       "candles_ago": 218
+      },
+      {
+       "dir": -1,
+       "low": 74543.62,
+       "high": 74996.01,
+       "state": "active",
+       "candles_ago": 148
+      },
+      {
+       "dir": -1,
+       "low": 73920.0,
+       "high": 74780.0,
+       "state": "active",
+       "candles_ago": 136
+      },
+      {
+       "dir": -1,
+       "low": 68383.99,
+       "high": 69134.01,
+       "state": "active",
+       "candles_ago": 127
+      },
+      {
+       "dir": -1,
+       "low": 58934.83,
+       "high": 59639.82,
+       "state": "active",
+       "candles_ago": 12
+      }
+     ],
+     "last_sweep": {
+      "bull": 35,
+      "bear": 49
+     },
+     "killzone_now": null
+    },
+    "recent_events": [
+     {
+      "t": 2676,
+      "time": 1796140799999,
+      "event": "FVG_RETRACE",
+      "dir": 1,
+      "level": null,
+      "zone_low": 59807.99,
+      "zone_high": 60243.5,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 2678,
+      "time": 1796169599999,
+      "event": "FVG_FILLED",
+      "dir": 1,
+      "level": null,
+      "zone_low": 59807.99,
+      "zone_high": 60243.5,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 2686,
+      "time": 1796284799999,
+      "event": "BOS",
+      "dir": -1,
+      "level": 57873.0,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 1.728,
+      "killzone": null,
+      "info": "with displacement"
+     },
+     {
+      "t": 2686,
+      "time": 1796284799999,
+      "event": "ORDER_BLOCK",
+      "dir": -1,
+      "level": null,
+      "zone_low": 58934.83,
+      "zone_high": 59639.82,
+      "size_atr": null,
+      "killzone": null,
+      "info": "last bullish candle before the displacement"
+     },
+     {
+      "t": 2687,
+      "time": 1796299199999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 56476.92,
+      "zone_high": 58934.83,
+      "size_atr": 1.766,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 2688,
+      "time": 1796313599999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 54790.65,
+      "zone_high": 55866.0,
+      "size_atr": 0.683,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 2689,
+      "time": 1796327999999,
+      "event": "FVG_RETRACE",
+      "dir": -1,
+      "level": null,
+      "zone_low": 54790.65,
+      "zone_high": 55866.0,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 2692,
+      "time": 1796371199999,
+      "event": "BOS",
+      "dir": -1,
+      "level": 50855.0,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.124,
+      "killzone": null,
+      "info": "no displacement"
+     },
+     {
+      "t": 2696,
+      "time": 1796428799999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 48980.0,
+      "zone_high": 50738.63,
+      "size_atr": 0.755,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 2697,
+      "time": 1796443199999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 45937.5,
+      "zone_high": 48611.1,
+      "size_atr": 1.129,
+      "killzone": null,
+      "info": ""
+     }
+    ]
+   },
+   "1h": {
+    "state": {
+     "trend": "down",
+     "last_break": {
+      "kind": "BOS",
+      "dir": -1,
+      "level": 50100.0,
+      "candles_ago": 16
+     },
+     "dealing_range": {
+      "high": 52762.34,
+      "low": 42000.0,
+      "position": 0.19714207133392922,
+      "zone": "discount"
+     },
+     "ote": {
+      "dir": -1,
+      "low": 51302.3534,
+      "high": 51955.5053,
+      "candles_ago": 16
+     },
+     "liquidity_above": [
+      {
+       "kind": "swing high",
+       "level": 52680.8,
+       "dist_atr": 5.96
+      },
+      {
+       "kind": "swing high",
+       "level": 52762.34,
+       "dist_atr": 6.02
+      },
+      {
+       "kind": "PDH",
+       "level": 53637.54,
+       "dist_atr": 6.63
+      }
+     ],
+     "liquidity_below": [
+      {
+       "kind": "PDL",
+       "level": 42000.0,
+       "dist_atr": 1.48
+      },
+      {
+       "kind": "swing low",
+       "level": 42000.0,
+       "dist_atr": 1.48
+      }
+     ],
+     "open_fvgs": [
+      {
+       "dir": -1,
+       "low": 58776.63,
+       "high": 59264.97,
+       "retraced": false,
+       "candles_ago": 53
+      },
+      {
+       "dir": -1,
+       "low": 57633.1,
+       "high": 58666.0,
+       "retraced": false,
+       "candles_ago": 52
+      },
+      {
+       "dir": -1,
+       "low": 54036.51,
+       "high": 55902.53,
+       "retraced": true,
+       "candles_ago": 48
+      },
+      {
+       "dir": -1,
+       "low": 49726.0,
+       "high": 50100.0,
+       "retraced": false,
+       "candles_ago": 15
+      },
+      {
+       "dir": -1,
+       "low": 46147.92,
+       "high": 47812.67,
+       "retraced": false,
+       "candles_ago": 11
+      }
+     ],
+     "order_blocks": [
+      {
+       "dir": -1,
+       "low": 65363.04,
+       "high": 65858.01,
+       "state": "active",
+       "candles_ago": 494
+      },
+      {
+       "dir": 1,
+       "low": 57989.73,
+       "high": 58922.16,
+       "state": "breaker",
+       "candles_ago": 233
+      },
+      {
+       "dir": -1,
+       "low": 61586.0,
+       "high": 61747.99,
+       "state": "active",
+       "candles_ago": 188
+      },
+      {
+       "dir": -1,
+       "low": 59398.65,
+       "high": 59851.86,
+       "state": "active",
+       "candles_ago": 61
+      },
+      {
+       "dir": -1,
+       "low": 59264.97,
+       "high": 59452.41,
+       "state": "active",
+       "candles_ago": 54
+      }
+     ],
+     "last_sweep": {
+      "bull": 68,
+      "bear": 74
+     },
+     "killzone_now": null
+    },
+    "recent_events": [
+     {
+      "t": 1960,
+      "time": 1796331599999,
+      "event": "FVG_RETRACE",
+      "dir": -1,
+      "level": null,
+      "zone_low": 52089.36,
+      "zone_high": 52800.0,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 1960,
+      "time": 1796331599999,
+      "event": "FVG_FILLED",
+      "dir": -1,
+      "level": null,
+      "zone_low": 52089.36,
+      "zone_high": 52800.0,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 1961,
+      "time": 1796335199999,
+      "event": "FVG_FILLED",
+      "dir": -1,
+      "level": null,
+      "zone_low": 52862.22,
+      "zone_high": 53998.94,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 1971,
+      "time": 1796371199999,
+      "event": "BOS",
+      "dir": -1,
+      "level": 51169.48,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.484,
+      "killzone": "London",
+      "info": "no displacement"
+     },
+     {
+      "t": 1977,
+      "time": 1796392799999,
+      "event": "FVG",
+      "dir": 1,
+      "level": null,
+      "zone_low": 51426.12,
+      "zone_high": 51755.0,
+      "size_atr": 0.288,
+      "killzone": "NY AM",
+      "info": ""
+     },
+     {
+      "t": 1978,
+      "time": 1796396399999,
+      "event": "FVG_RETRACE",
+      "dir": 1,
+      "level": null,
+      "zone_low": 51426.12,
+      "zone_high": 51755.0,
+      "size_atr": null,
+      "killzone": "NY AM",
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 1978,
+      "time": 1796396399999,
+      "event": "FVG_FILLED",
+      "dir": 1,
+      "level": null,
+      "zone_low": 51426.12,
+      "zone_high": 51755.0,
+      "size_atr": null,
+      "killzone": "NY AM",
+      "info": ""
+     },
+     {
+      "t": 1982,
+      "time": 1796410799999,
+      "event": "BOS",
+      "dir": -1,
+      "level": 50100.0,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.997,
+      "killzone": null,
+      "info": "no displacement"
+     },
+     {
+      "t": 1983,
+      "time": 1796414399999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 49726.0,
+      "zone_high": 50100.0,
+      "size_atr": 0.335,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 1987,
+      "time": 1796428799999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 46147.92,
+      "zone_high": 47812.67,
+      "size_atr": 1.079,
+      "killzone": null,
+      "info": ""
+     }
+    ]
+   },
+   "30m": {
+    "state": {
+     "trend": "down",
+     "last_break": {
+      "kind": "BOS",
+      "dir": -1,
+      "level": 47500.0,
+      "candles_ago": 24
+     },
+     "dealing_range": {
+      "high": 45427.81,
+      "low": 43060.15,
+      "position": 0.44835829468758154,
+      "zone": "discount"
+     },
+     "ote": {
+      "dir": -1,
+      "low": 48404.804,
+      "high": 49393.218,
+      "candles_ago": 24
+     },
+     "liquidity_above": [
+      {
+       "kind": "swing high",
+       "level": 45427.81,
+       "dist_atr": 1.25
+      },
+      {
+       "kind": "swing high",
+       "level": 52762.34,
+       "dist_atr": 8.27
+      },
+      {
+       "kind": "swing high",
+       "level": 53637.54,
+       "dist_atr": 9.11
+      }
+     ],
+     "liquidity_below": [
+      {
+       "kind": "PDL",
+       "level": 42000.0,
+       "dist_atr": 2.03
+      },
+      {
+       "kind": "swing low",
+       "level": 42000.0,
+       "dist_atr": 2.03
+      }
+     ],
+     "open_fvgs": [
+      {
+       "dir": -1,
+       "low": 56512.0,
+       "high": 56908.01,
+       "retraced": false,
+       "candles_ago": 102
+      },
+      {
+       "dir": -1,
+       "low": 55435.75,
+       "high": 55902.53,
+       "retraced": false,
+       "candles_ago": 98
+      },
+      {
+       "dir": -1,
+       "low": 54036.51,
+       "high": 55170.0,
+       "retraced": true,
+       "candles_ago": 97
+      },
+      {
+       "dir": -1,
+       "low": 46147.92,
+       "high": 47889.7,
+       "retraced": false,
+       "candles_ago": 23
+      },
+      {
+       "dir": -1,
+       "low": 44680.0,
+       "high": 44983.11,
+       "retraced": true,
+       "candles_ago": 2
+      }
+     ],
+     "order_blocks": [
+      {
+       "dir": -1,
+       "low": 68122.0,
+       "high": 68428.0,
+       "state": "active",
+       "candles_ago": 1025
+      },
+      {
+       "dir": -1,
+       "low": 65532.4,
+       "high": 65858.01,
+       "state": "active",
+       "candles_ago": 988
+      },
+      {
+       "dir": -1,
+       "low": 59724.0,
+       "high": 59851.86,
+       "state": "active",
+       "candles_ago": 122
+      },
+      {
+       "dir": -1,
+       "low": 59264.97,
+       "high": 59434.64,
+       "state": "active",
+       "candles_ago": 108
+      },
+      {
+       "dir": -1,
+       "low": 47889.7,
+       "high": 48779.33,
+       "state": "active",
+       "candles_ago": 24
+      }
+     ],
+     "last_sweep": {
+      "bull": 0,
+      "bear": 4
+     },
+     "killzone_now": null
+    },
+    "recent_events": [
+     {
+      "t": 1956,
+      "time": 1796392799999,
+      "event": "SWEEP",
+      "dir": -1,
+      "level": 52680.8,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.1,
+      "killzone": "NY AM",
+      "info": "buy-side liquidity swept (swing high)"
+     },
+     {
+      "t": 1958,
+      "time": 1796396399999,
+      "event": "FVG_FILLED",
+      "dir": 1,
+      "level": null,
+      "zone_low": 51296.78,
+      "zone_high": 51900.01,
+      "size_atr": null,
+      "killzone": "NY AM",
+      "info": ""
+     },
+     {
+      "t": 1965,
+      "time": 1796408999999,
+      "event": "BOS",
+      "dir": -1,
+      "level": 50100.0,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.469,
+      "killzone": null,
+      "info": "no displacement"
+     },
+     {
+      "t": 1974,
+      "time": 1796425199999,
+      "event": "BOS",
+      "dir": -1,
+      "level": 47500.0,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 1.696,
+      "killzone": null,
+      "info": "with displacement"
+     },
+     {
+      "t": 1974,
+      "time": 1796425199999,
+      "event": "ORDER_BLOCK",
+      "dir": -1,
+      "level": null,
+      "zone_low": 47889.7,
+      "zone_high": 48779.33,
+      "size_atr": null,
+      "killzone": null,
+      "info": "last bullish candle before the displacement"
+     },
+     {
+      "t": 1975,
+      "time": 1796426999999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 46147.92,
+      "zone_high": 47889.7,
+      "size_atr": 1.356,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 1994,
+      "time": 1796461199999,
+      "event": "SWEEP",
+      "dir": -1,
+      "level": 45266.66,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.17,
+      "killzone": "London",
+      "info": "buy-side liquidity swept (swing high)"
+     },
+     {
+      "t": 1996,
+      "time": 1796464799999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 44680.0,
+      "zone_high": 44983.11,
+      "size_atr": 0.347,
+      "killzone": "London",
+      "info": ""
+     },
+     {
+      "t": 1997,
+      "time": 1796466599999,
+      "event": "FVG_RETRACE",
+      "dir": -1,
+      "level": null,
+      "zone_low": 44680.0,
+      "zone_high": 44983.11,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 1998,
+      "time": 1796468399999,
+      "event": "SWEEP",
+      "dir": 1,
+      "level": 43060.15,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 1.15,
+      "killzone": null,
+      "info": "sell-side liquidity swept (swing low)"
+     }
+    ]
+   },
+   "15m": {
+    "state": {
+     "trend": "up",
+     "last_break": {
+      "kind": "BOS",
+      "dir": 1,
+      "level": 45000.0,
+      "candles_ago": 22
+     },
+     "dealing_range": {
+      "high": 45427.81,
+      "low": 44647.6,
+      "position": -0.6740364773586599,
+      "zone": "below the range"
+     },
+     "ote": {
+      "dir": 1,
+      "low": 43817.0258,
+      "high": 44128.9724,
+      "candles_ago": 22
+     },
+     "liquidity_above": [
+      {
+       "kind": "swing high",
+       "level": 45427.81,
+       "dist_atr": 1.63
+      },
+      {
+       "kind": "swing high",
+       "level": 48779.33,
+       "dist_atr": 5.82
+      },
+      {
+       "kind": "swing high",
+       "level": 52762.34,
+       "dist_atr": 10.79
+      }
+     ],
+     "liquidity_below": [
+      {
+       "kind": "swing low",
+       "level": 42000.0,
+       "dist_atr": 2.65
+      },
+      {
+       "kind": "PDL",
+       "level": 42000.0,
+       "dist_atr": 2.65
+      }
+     ],
+     "open_fvgs": [
+      {
+       "dir": -1,
+       "low": 54404.01,
+       "high": 55170.0,
+       "retraced": true,
+       "candles_ago": 196
+      },
+      {
+       "dir": -1,
+       "low": 48868.56,
+       "high": 49100.0,
+       "retraced": true,
+       "candles_ago": 59
+      },
+      {
+       "dir": -1,
+       "low": 47449.25,
+       "high": 48019.26,
+       "retraced": false,
+       "candles_ago": 48
+      },
+      {
+       "dir": -1,
+       "low": 46147.92,
+       "high": 47000.0,
+       "retraced": false,
+       "candles_ago": 47
+      },
+      {
+       "dir": -1,
+       "low": 44680.0,
+       "high": 45000.11,
+       "retraced": true,
+       "candles_ago": 5
+      }
+     ],
+     "order_blocks": [
+      {
+       "dir": -1,
+       "low": 59829.31,
+       "high": 60034.52,
+       "state": "active",
+       "candles_ago": 275
+      },
+      {
+       "dir": -1,
+       "low": 59736.7,
+       "high": 59854.59,
+       "state": "active",
+       "candles_ago": 245
+      },
+      {
+       "dir": -1,
+       "low": 59264.97,
+       "high": 59434.64,
+       "state": "active",
+       "candles_ago": 217
+      },
+      {
+       "dir": -1,
+       "low": 55620.02,
+       "high": 56006.17,
+       "state": "active",
+       "candles_ago": 198
+      },
+      {
+       "dir": -1,
+       "low": 51892.73,
+       "high": 52680.8,
+       "state": "active",
+       "candles_ago": 111
+      }
+     ],
+     "last_sweep": {
+      "bull": 1,
+      "bear": 8
+     },
+     "killzone_now": null
+    },
+    "recent_events": [
+     {
+      "t": 1949,
+      "time": 1796424299999,
+      "event": "WEAK_BREAK",
+      "dir": -1,
+      "level": 47500.0,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.118,
+      "killzone": null,
+      "info": "no displacement"
+     },
+     {
+      "t": 1950,
+      "time": 1796425199999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 47449.25,
+      "zone_high": 48019.26,
+      "size_atr": 0.677,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 1951,
+      "time": 1796426099999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 46147.92,
+      "zone_high": 47000.0,
+      "size_atr": 0.791,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 1976,
+      "time": 1796448599999,
+      "event": "BOS",
+      "dir": 1,
+      "level": 45000.0,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.095,
+      "killzone": null,
+      "info": "no displacement"
+     },
+     {
+      "t": 1985,
+      "time": 1796456699999,
+      "event": "SWEEP",
+      "dir": -1,
+      "level": 45266.66,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.108,
+      "killzone": "London",
+      "info": "buy-side liquidity swept (swing high)"
+     },
+     {
+      "t": 1990,
+      "time": 1796461199999,
+      "event": "SWEEP",
+      "dir": -1,
+      "level": 45335.02,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.171,
+      "killzone": "London",
+      "info": "buy-side liquidity swept (swing high)"
+     },
+     {
+      "t": 1992,
+      "time": 1796462999999,
+      "event": "WEAK_BREAK",
+      "dir": -1,
+      "level": 44647.6,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.138,
+      "killzone": "London",
+      "info": "no displacement"
+     },
+     {
+      "t": 1993,
+      "time": 1796463899999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 44680.0,
+      "zone_high": 45000.11,
+      "size_atr": 0.636,
+      "killzone": "London",
+      "info": ""
+     },
+     {
+      "t": 1995,
+      "time": 1796465699999,
+      "event": "FVG_RETRACE",
+      "dir": -1,
+      "level": null,
+      "zone_low": 44680.0,
+      "zone_high": 45000.11,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 1997,
+      "time": 1796467499999,
+      "event": "SWEEP",
+      "dir": 1,
+      "level": 43060.15,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 1.875,
+      "killzone": null,
+      "info": "sell-side liquidity swept (swing low)"
+     }
+    ]
+   },
+   "5m": {
+    "state": {
+     "trend": "down",
+     "last_break": {
+      "kind": "BOS",
+      "dir": -1,
+      "level": 44244.69,
+      "candles_ago": 8
+     },
+     "dealing_range": {
+      "high": 44909.43,
+      "low": 42021.81,
+      "position": 0.6034138840983228,
+      "zone": "premium"
+     },
+     "ote": {
+      "dir": -1,
+      "low": 44452.681800000006,
+      "high": 44672.983100000005,
+      "candles_ago": 8
+     },
+     "liquidity_above": [
+      {
+       "kind": "equal highs",
+       "level": 44945.12,
+       "dist_atr": 1.91
+      },
+      {
+       "kind": "swing high",
+       "level": 45427.81,
+       "dist_atr": 2.69
+      },
+      {
+       "kind": "swing high",
+       "level": 45546.43,
+       "dist_atr": 2.88
+      }
+     ],
+     "liquidity_below": [
+      {
+       "kind": "equal lows",
+       "level": 42000.0,
+       "dist_atr": 2.85
+      },
+      {
+       "kind": "PDL",
+       "level": 42000.0,
+       "dist_atr": 2.85
+      }
+     ],
+     "open_fvgs": [
+      {
+       "dir": -1,
+       "low": 51132.64,
+       "high": 51260.3,
+       "retraced": false,
+       "candles_ago": 224
+      },
+      {
+       "dir": -1,
+       "low": 47767.72,
+       "high": 48100.0,
+       "retraced": false,
+       "candles_ago": 149
+      },
+      {
+       "dir": -1,
+       "low": 47449.25,
+       "high": 47732.01,
+       "retraced": false,
+       "candles_ago": 148
+      },
+      {
+       "dir": -1,
+       "low": 46463.81,
+       "high": 47000.0,
+       "retraced": false,
+       "candles_ago": 147
+      },
+      {
+       "dir": -1,
+       "low": 44792.52,
+       "high": 45000.11,
+       "retraced": true,
+       "candles_ago": 21
+      }
+     ],
+     "order_blocks": [
+      {
+       "dir": -1,
+       "low": 52942.46,
+       "high": 53142.72,
+       "state": "active",
+       "candles_ago": 403
+      },
+      {
+       "dir": -1,
+       "low": 49552.35,
+       "high": 49764.79,
+       "state": "active",
+       "candles_ago": 195
+      },
+      {
+       "dir": -1,
+       "low": 45739.76,
+       "high": 46143.52,
+       "state": "active",
+       "candles_ago": 144
+      },
+      {
+       "dir": -1,
+       "low": 45017.88,
+       "high": 45168.38,
+       "state": "active",
+       "candles_ago": 21
+      },
+      {
+       "dir": -1,
+       "low": 44685.75,
+       "high": 44945.12,
+       "state": "active",
+       "candles_ago": 8
+      }
+     ],
+     "last_sweep": {
+      "bull": 113,
+      "bear": 28
+     },
+     "killzone_now": null
+    },
+    "recent_events": [
+     {
+      "t": 4990,
+      "time": 1796466599999,
+      "event": "BOS",
+      "dir": -1,
+      "level": 44244.69,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 2.642,
+      "killzone": null,
+      "info": "with displacement"
+     },
+     {
+      "t": 4990,
+      "time": 1796466599999,
+      "event": "ORDER_BLOCK",
+      "dir": -1,
+      "level": null,
+      "zone_low": 44685.75,
+      "zone_high": 44945.12,
+      "size_atr": null,
+      "killzone": null,
+      "info": "last bullish candle before the displacement"
+     },
+     {
+      "t": 4990,
+      "time": 1796466599999,
+      "event": "FVG_FILLED",
+      "dir": 1,
+      "level": null,
+      "zone_low": 44519.27,
+      "zone_high": 44662.77,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 4991,
+      "time": 1796466899999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 43829.37,
+      "zone_high": 44589.43,
+      "size_atr": 1.986,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 4992,
+      "time": 1796467199999,
+      "event": "OB_RETEST",
+      "dir": -1,
+      "level": null,
+      "zone_low": 44685.75,
+      "zone_high": 44945.12,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first return into the order block"
+     },
+     {
+      "t": 4992,
+      "time": 1796467199999,
+      "event": "FVG_RETRACE",
+      "dir": -1,
+      "level": null,
+      "zone_low": 43829.37,
+      "zone_high": 44589.43,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 4992,
+      "time": 1796467199999,
+      "event": "FVG_FILLED",
+      "dir": -1,
+      "level": null,
+      "zone_low": 43829.37,
+      "zone_high": 44589.43,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 4993,
+      "time": 1796467499999,
+      "event": "FVG",
+      "dir": 1,
+      "level": null,
+      "zone_low": 43829.37,
+      "zone_high": 44354.5,
+      "size_atr": 1.022,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 4994,
+      "time": 1796467799999,
+      "event": "FVG_RETRACE",
+      "dir": 1,
+      "level": null,
+      "zone_low": 43829.37,
+      "zone_high": 44354.5,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 4994,
+      "time": 1796467799999,
+      "event": "FVG_FILLED",
+      "dir": 1,
+      "level": null,
+      "zone_low": 43829.37,
+      "zone_high": 44354.5,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     }
+    ]
+   }
+  },
+  "ETH": {
+   "4h": {
+    "state": {
+     "trend": "up",
+     "last_break": {
+      "kind": "CHOCH",
+      "dir": 1,
+      "level": 1691.27,
+      "candles_ago": 25
+     },
+     "dealing_range": {
+      "high": 1665.0,
+      "low": 1480.0,
+      "position": -0.3799999999999997,
+      "zone": "below the range"
+     },
+     "ote": {
+      "dir": 1,
+      "low": 1625.4543,
+      "high": 1643.4454,
+      "candles_ago": 25
+     },
+     "liquidity_above": [
+      {
+       "kind": "PDH",
+       "level": 1627.41,
+       "dist_atr": 3.48
+      },
+      {
+       "kind": "swing high",
+       "level": 1665.0,
+       "dist_atr": 4.08
+      },
+      {
+       "kind": "swing high",
+       "level": 1698.48,
+       "dist_atr": 4.61
+      }
+     ],
+     "liquidity_below": [
+      {
+       "kind": "PDL",
+       "level": 1300.0,
+       "dist_atr": 1.75
+      }
+     ],
+     "open_fvgs": [
+      {
+       "dir": -1,
+       "low": 2160.5,
+       "high": 2225.0,
+       "retraced": false,
+       "candles_ago": 157
+      },
+      {
+       "dir": -1,
+       "low": 2030.5,
+       "high": 2040.2,
+       "retraced": false,
+       "candles_ago": 136
+      },
+      {
+       "dir": -1,
+       "low": 1947.69,
+       "high": 2008.92,
+       "retraced": true,
+       "candles_ago": 132
+      },
+      {
+       "dir": -1,
+       "low": 1858.25,
+       "high": 1894.46,
+       "retraced": true,
+       "candles_ago": 123
+      },
+      {
+       "dir": -1,
+       "low": 1429.44,
+       "high": 1529.51,
+       "retraced": false,
+       "candles_ago": 1
+      }
+     ],
+     "order_blocks": [
+      {
+       "dir": -1,
+       "low": 2542.5,
+       "high": 2579.88,
+       "state": "active",
+       "candles_ago": 320
+      },
+      {
+       "dir": 1,
+       "low": 2226.44,
+       "high": 2281.15,
+       "state": "breaker",
+       "candles_ago": 185
+      },
+      {
+       "dir": -1,
+       "low": 2235.66,
+       "high": 2246.0,
+       "state": "active",
+       "candles_ago": 158
+      },
+      {
+       "dir": -1,
+       "low": 2113.35,
+       "high": 2132.07,
+       "state": "active",
+       "candles_ago": 148
+      },
+      {
+       "dir": -1,
+       "low": 2008.92,
+       "high": 2023.33,
+       "state": "active",
+       "candles_ago": 133
+      }
+     ],
+     "last_sweep": {
+      "bull": 10,
+      "bear": 30
+     },
+     "killzone_now": null
+    },
+    "recent_events": [
+     {
+      "t": 2684,
+      "time": 1796255999999,
+      "event": "WEAK_BREAK",
+      "dir": -1,
+      "level": 1650.0,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.09,
+      "killzone": null,
+      "info": "no displacement"
+     },
+     {
+      "t": 2686,
+      "time": 1796284799999,
+      "event": "OB_INVALID",
+      "dir": 1,
+      "level": null,
+      "zone_low": 1622.2,
+      "zone_high": 1652.02,
+      "size_atr": null,
+      "killzone": null,
+      "info": "closed through the order block - it becomes a breaker"
+     },
+     {
+      "t": 2687,
+      "time": 1796299199999,
+      "event": "SWEEP",
+      "dir": 1,
+      "level": 1512.0,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.168,
+      "killzone": null,
+      "info": "sell-side liquidity swept (swing low)"
+     },
+     {
+      "t": 2687,
+      "time": 1796299199999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 1586.14,
+      "zone_high": 1646.73,
+      "size_atr": 1.527,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 2688,
+      "time": 1796313599999,
+      "event": "SWEEP",
+      "dir": 1,
+      "level": 1505.68,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.647,
+      "killzone": null,
+      "info": "sell-side liquidity swept (swing low)"
+     },
+     {
+      "t": 2688,
+      "time": 1796313599999,
+      "event": "FVG_RETRACE",
+      "dir": -1,
+      "level": null,
+      "zone_low": 1586.14,
+      "zone_high": 1646.73,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 2689,
+      "time": 1796327999999,
+      "event": "BREAKER_RETEST",
+      "dir": -1,
+      "level": null,
+      "zone_low": 1622.2,
+      "zone_high": 1652.02,
+      "size_atr": null,
+      "killzone": null,
+      "info": "failed order block retested from the other side"
+     },
+     {
+      "t": 2690,
+      "time": 1796342399999,
+      "event": "FVG_FILLED",
+      "dir": -1,
+      "level": null,
+      "zone_low": 1586.14,
+      "zone_high": 1646.73,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 2696,
+      "time": 1796428799999,
+      "event": "WEAK_BREAK",
+      "dir": -1,
+      "level": 1480.0,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 1.309,
+      "killzone": null,
+      "info": "no displacement"
+     },
+     {
+      "t": 2697,
+      "time": 1796443199999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 1429.44,
+      "zone_high": 1529.51,
+      "size_atr": 1.542,
+      "killzone": null,
+      "info": ""
+     }
+    ]
+   },
+   "1h": {
+    "state": {
+     "trend": "down",
+     "last_break": {
+      "kind": "BOS",
+      "dir": -1,
+      "level": 1534.68,
+      "candles_ago": 13
+     },
+     "dealing_range": {
+      "high": 1597.87,
+      "low": 1300.0,
+      "position": 0.3339040521032668,
+      "zone": "discount"
+     },
+     "ote": {
+      "dir": -1,
+      "low": 1558.8326,
+      "high": 1576.2966999999999,
+      "candles_ago": 13
+     },
+     "liquidity_above": [
+      {
+       "kind": "swing high",
+       "level": 1597.87,
+       "dist_atr": 5.24
+      },
+      {
+       "kind": "PDH",
+       "level": 1627.41,
+       "dist_atr": 6.02
+      },
+      {
+       "kind": "swing high",
+       "level": 1665.0,
+       "dist_atr": 7.01
+      }
+     ],
+     "liquidity_below": [
+      {
+       "kind": "PDL",
+       "level": 1300.0,
+       "dist_atr": 2.62
+      },
+      {
+       "kind": "swing low",
+       "level": 1300.0,
+       "dist_atr": 2.62
+      }
+     ],
+     "open_fvgs": [
+      {
+       "dir": -1,
+       "low": 1933.01,
+       "high": 1944.9,
+       "retraced": true,
+       "candles_ago": 516
+      },
+      {
+       "dir": -1,
+       "low": 1915.78,
+       "high": 1926.17,
+       "retraced": true,
+       "candles_ago": 511
+      },
+      {
+       "dir": -1,
+       "low": 1858.75,
+       "high": 1882.97,
+       "retraced": true,
+       "candles_ago": 499
+      },
+      {
+       "dir": -1,
+       "low": 1664.78,
+       "high": 1673.53,
+       "retraced": true,
+       "candles_ago": 60
+      },
+      {
+       "dir": -1,
+       "low": 1435.0,
+       "high": 1495.14,
+       "retraced": false,
+       "candles_ago": 11
+      }
+     ],
+     "order_blocks": [
+      {
+       "dir": -1,
+       "low": 1903.43,
+       "high": 1911.56,
+       "state": "active",
+       "candles_ago": 500
+      },
+      {
+       "dir": -1,
+       "low": 1825.84,
+       "high": 1833.07,
+       "state": "active",
+       "candles_ago": 432
+      },
+      {
+       "dir": -1,
+       "low": 1717.97,
+       "high": 1725.19,
+       "state": "active",
+       "candles_ago": 188
+      },
+      {
+       "dir": -1,
+       "low": 1658.5,
+       "high": 1665.87,
+       "state": "active",
+       "candles_ago": 53
+      },
+      {
+       "dir": -1,
+       "low": 1538.0,
+       "high": 1564.19,
+       "state": "active",
+       "candles_ago": 13
+      }
+     ],
+     "last_sweep": {
+      "bull": 16,
+      "bear": 98
+     },
+     "killzone_now": null
+    },
+    "recent_events": [
+     {
+      "t": 1974,
+      "time": 1796381999999,
+      "event": "FVG_RETRACE",
+      "dir": -1,
+      "level": null,
+      "zone_low": 1579.77,
+      "zone_high": 1589.08,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 1974,
+      "time": 1796381999999,
+      "event": "FVG_FILLED",
+      "dir": -1,
+      "level": null,
+      "zone_low": 1579.77,
+      "zone_high": 1589.08,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 1975,
+      "time": 1796385599999,
+      "event": "FVG",
+      "dir": 1,
+      "level": null,
+      "zone_low": 1554.48,
+      "zone_high": 1562.44,
+      "size_atr": 0.288,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 1978,
+      "time": 1796396399999,
+      "event": "FVG_RETRACE",
+      "dir": 1,
+      "level": null,
+      "zone_low": 1554.48,
+      "zone_high": 1562.44,
+      "size_atr": null,
+      "killzone": "NY AM",
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 1979,
+      "time": 1796399999999,
+      "event": "FVG_FILLED",
+      "dir": 1,
+      "level": null,
+      "zone_low": 1554.48,
+      "zone_high": 1562.44,
+      "size_atr": null,
+      "killzone": "Silver Bullet",
+      "info": ""
+     },
+     {
+      "t": 1982,
+      "time": 1796410799999,
+      "event": "SWEEP",
+      "dir": 1,
+      "level": 1534.68,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.198,
+      "killzone": null,
+      "info": "sell-side liquidity swept (swing low)"
+     },
+     {
+      "t": 1984,
+      "time": 1796417999999,
+      "event": "FVG_FILLED",
+      "dir": 1,
+      "level": null,
+      "zone_low": 1523.86,
+      "zone_high": 1547.63,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 1985,
+      "time": 1796421599999,
+      "event": "BOS",
+      "dir": -1,
+      "level": 1534.68,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 1.137,
+      "killzone": null,
+      "info": "with displacement"
+     },
+     {
+      "t": 1985,
+      "time": 1796421599999,
+      "event": "ORDER_BLOCK",
+      "dir": -1,
+      "level": null,
+      "zone_low": 1538.0,
+      "zone_high": 1564.19,
+      "size_atr": null,
+      "killzone": null,
+      "info": "last bullish candle before the displacement"
+     },
+     {
+      "t": 1987,
+      "time": 1796428799999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 1435.0,
+      "zone_high": 1495.14,
+      "size_atr": 1.317,
+      "killzone": null,
+      "info": ""
+     }
+    ]
+   },
+   "30m": {
+    "state": {
+     "trend": "down",
+     "last_break": {
+      "kind": "BOS",
+      "dir": -1,
+      "level": 1394.02,
+      "candles_ago": 3
+     },
+     "dealing_range": {
+      "high": 1419.6,
+      "low": 1394.02,
+      "position": 0.2126661454261169,
+      "zone": "discount"
+     },
+     "ote": {
+      "dir": -1,
+      "low": 1403.8832,
+      "high": 1410.9144,
+      "candles_ago": 3
+     },
+     "liquidity_above": [
+      {
+       "kind": "swing high",
+       "level": 1564.19,
+       "dist_atr": 6.3
+      },
+      {
+       "kind": "swing high",
+       "level": 1597.87,
+       "dist_atr": 7.59
+      },
+      {
+       "kind": "PDH",
+       "level": 1627.41,
+       "dist_atr": 8.72
+      }
+     ],
+     "liquidity_below": [
+      {
+       "kind": "swing low",
+       "level": 1357.64,
+       "dist_atr": 1.6
+      },
+      {
+       "kind": "PDL",
+       "level": 1300.0,
+       "dist_atr": 3.8
+      },
+      {
+       "kind": "swing low",
+       "level": 1300.0,
+       "dist_atr": 3.8
+      }
+     ],
+     "open_fvgs": [
+      {
+       "dir": -1,
+       "low": 1900.07,
+       "high": 1904.68,
+       "retraced": false,
+       "candles_ago": 1003
+      },
+      {
+       "dir": -1,
+       "low": 1863.68,
+       "high": 1886.73,
+       "retraced": true,
+       "candles_ago": 1000
+      },
+      {
+       "dir": -1,
+       "low": 1669.64,
+       "high": 1673.53,
+       "retraced": true,
+       "candles_ago": 122
+      },
+      {
+       "dir": -1,
+       "low": 1570.12,
+       "high": 1575.32,
+       "retraced": false,
+       "candles_ago": 39
+      },
+      {
+       "dir": -1,
+       "low": 1423.36,
+       "high": 1494.9,
+       "retraced": true,
+       "candles_ago": 23
+      }
+     ],
+     "order_blocks": [
+      {
+       "dir": -1,
+       "low": 2240.27,
+       "high": 2242.14,
+       "state": "active",
+       "candles_ago": 1284
+      },
+      {
+       "dir": -1,
+       "low": 2041.88,
+       "high": 2053.28,
+       "state": "active",
+       "candles_ago": 1102
+      },
+      {
+       "dir": -1,
+       "low": 1929.71,
+       "high": 1936.49,
+       "state": "active",
+       "candles_ago": 1025
+      },
+      {
+       "dir": -1,
+       "low": 1660.0,
+       "high": 1665.87,
+       "state": "active",
+       "candles_ago": 107
+      },
+      {
+       "dir": -1,
+       "low": 1538.0,
+       "high": 1564.19,
+       "state": "active",
+       "candles_ago": 29
+      }
+     ],
+     "last_sweep": {
+      "bull": 33,
+      "bear": 0
+     },
+     "killzone_now": null
+    },
+    "recent_events": [
+     {
+      "t": 1969,
+      "time": 1796416199999,
+      "event": "FVG_RETRACE",
+      "dir": 1,
+      "level": null,
+      "zone_low": 1519.53,
+      "zone_high": 1527.0,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 1969,
+      "time": 1796416199999,
+      "event": "FVG_FILLED",
+      "dir": 1,
+      "level": null,
+      "zone_low": 1519.53,
+      "zone_high": 1527.0,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 1970,
+      "time": 1796417999999,
+      "event": "OB_RETEST",
+      "dir": -1,
+      "level": null,
+      "zone_low": 1538.0,
+      "zone_high": 1564.19,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first return into the order block"
+     },
+     {
+      "t": 1975,
+      "time": 1796426999999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 1423.36,
+      "zone_high": 1494.9,
+      "size_atr": 1.845,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 1976,
+      "time": 1796428799999,
+      "event": "FVG_RETRACE",
+      "dir": -1,
+      "level": null,
+      "zone_low": 1423.36,
+      "zone_high": 1494.9,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 1995,
+      "time": 1796462999999,
+      "event": "BOS",
+      "dir": -1,
+      "level": 1394.02,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.049,
+      "killzone": "London",
+      "info": "no displacement"
+     },
+     {
+      "t": 1996,
+      "time": 1796464799999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 1397.29,
+      "zone_high": 1407.44,
+      "size_atr": 0.439,
+      "killzone": "London",
+      "info": ""
+     },
+     {
+      "t": 1997,
+      "time": 1796466599999,
+      "event": "FVG_RETRACE",
+      "dir": -1,
+      "level": null,
+      "zone_low": 1397.29,
+      "zone_high": 1407.44,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 1997,
+      "time": 1796466599999,
+      "event": "FVG_FILLED",
+      "dir": -1,
+      "level": null,
+      "zone_low": 1397.29,
+      "zone_high": 1407.44,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 1998,
+      "time": 1796468399999,
+      "event": "SWEEP",
+      "dir": -1,
+      "level": 1419.6,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.191,
+      "killzone": null,
+      "info": "buy-side liquidity swept (equal highs)"
+     }
+    ]
+   },
+   "15m": {
+    "state": {
+     "trend": "down",
+     "last_break": {
+      "kind": "BOS",
+      "dir": -1,
+      "level": 1400.4,
+      "candles_ago": 6
+     },
+     "dealing_range": {
+      "high": 1417.41,
+      "low": 1378.24,
+      "position": 0.5417411284146028,
+      "zone": "premium"
+     },
+     "ote": {
+      "dir": -1,
+      "low": 1403.8832,
+      "high": 1410.9144,
+      "candles_ago": 6
+     },
+     "liquidity_above": [
+      {
+       "kind": "swing high",
+       "level": 1544.4,
+       "dist_atr": 7.48
+      },
+      {
+       "kind": "swing high",
+       "level": 1564.19,
+       "dist_atr": 8.5
+      },
+      {
+       "kind": "swing high",
+       "level": 1567.7,
+       "dist_atr": 8.68
+      }
+     ],
+     "liquidity_below": [
+      {
+       "kind": "swing low",
+       "level": 1357.64,
+       "dist_atr": 2.16
+      },
+      {
+       "kind": "swing low",
+       "level": 1300.0,
+       "dist_atr": 5.13
+      },
+      {
+       "kind": "PDL",
+       "level": 1300.0,
+       "dist_atr": 5.13
+      }
+     ],
+     "open_fvgs": [
+      {
+       "dir": -1,
+       "low": 1674.03,
+       "high": 1676.04,
+       "retraced": false,
+       "candles_ago": 247
+      },
+      {
+       "dir": -1,
+       "low": 1669.46,
+       "high": 1673.53,
+       "retraced": true,
+       "candles_ago": 246
+      },
+      {
+       "dir": -1,
+       "low": 1540.4,
+       "high": 1545.58,
+       "retraced": true,
+       "candles_ago": 58
+      },
+      {
+       "dir": -1,
+       "low": 1474.43,
+       "high": 1496.39,
+       "retraced": false,
+       "candles_ago": 48
+      },
+      {
+       "dir": -1,
+       "low": 1409.09,
+       "high": 1466.71,
+       "retraced": true,
+       "candles_ago": 47
+      }
+     ],
+     "order_blocks": [
+      {
+       "dir": -1,
+       "low": 1722.0,
+       "high": 1726.63,
+       "state": "active",
+       "candles_ago": 753
+      },
+      {
+       "dir": -1,
+       "low": 1676.52,
+       "high": 1682.87,
+       "state": "active",
+       "candles_ago": 275
+      },
+      {
+       "dir": -1,
+       "low": 1675.95,
+       "high": 1681.1,
+       "state": "active",
+       "candles_ago": 245
+      },
+      {
+       "dir": -1,
+       "low": 1575.32,
+       "high": 1589.36,
+       "state": "active",
+       "candles_ago": 81
+      },
+      {
+       "dir": -1,
+       "low": 1538.0,
+       "high": 1564.19,
+       "state": "active",
+       "candles_ago": 58
+      }
+     ],
+     "last_sweep": {
+      "bull": 1,
+      "bear": 1
+     },
+     "killzone_now": null
+    },
+    "recent_events": [
+     {
+      "t": 1965,
+      "time": 1796438699999,
+      "event": "FVG_RETRACE",
+      "dir": 1,
+      "level": null,
+      "zone_low": 1376.43,
+      "zone_high": 1388.23,
+      "size_atr": null,
+      "killzone": "Asia",
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 1965,
+      "time": 1796438699999,
+      "event": "FVG_FILLED",
+      "dir": 1,
+      "level": null,
+      "zone_low": 1376.43,
+      "zone_high": 1388.23,
+      "size_atr": null,
+      "killzone": "Asia",
+      "info": ""
+     },
+     {
+      "t": 1972,
+      "time": 1796444999999,
+      "event": "WEAK_BREAK",
+      "dir": 1,
+      "level": 1407.4,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.053,
+      "killzone": "Asia",
+      "info": "no displacement"
+     },
+     {
+      "t": 1992,
+      "time": 1796462999999,
+      "event": "BOS",
+      "dir": -1,
+      "level": 1400.4,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.591,
+      "killzone": "London",
+      "info": "no displacement"
+     },
+     {
+      "t": 1993,
+      "time": 1796463899999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 1397.29,
+      "zone_high": 1406.26,
+      "size_atr": 0.663,
+      "killzone": "London",
+      "info": ""
+     },
+     {
+      "t": 1995,
+      "time": 1796465699999,
+      "event": "FVG_RETRACE",
+      "dir": -1,
+      "level": null,
+      "zone_low": 1397.29,
+      "zone_high": 1406.26,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 1995,
+      "time": 1796465699999,
+      "event": "FVG_FILLED",
+      "dir": -1,
+      "level": null,
+      "zone_low": 1397.29,
+      "zone_high": 1406.26,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 1996,
+      "time": 1796466599999,
+      "event": "SWEEP",
+      "dir": -1,
+      "level": 1417.41,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.113,
+      "killzone": null,
+      "info": "buy-side liquidity swept (swing high)"
+     },
+     {
+      "t": 1997,
+      "time": 1796467499999,
+      "event": "SWEEP",
+      "dir": -1,
+      "level": 1419.6,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.305,
+      "killzone": null,
+      "info": "buy-side liquidity swept (equal highs)"
+     },
+     {
+      "t": 1997,
+      "time": 1796467499999,
+      "event": "SWEEP",
+      "dir": 1,
+      "level": 1378.24,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.939,
+      "killzone": null,
+      "info": "sell-side liquidity swept (swing low)"
+     }
+    ]
+   },
+   "5m": {
+    "state": {
+     "trend": "down",
+     "last_break": {
+      "kind": "BOS",
+      "dir": -1,
+      "level": 1388.21,
+      "candles_ago": 7
+     },
+     "dealing_range": {
+      "high": 1424.1,
+      "low": 1377.92,
+      "position": 0.39389346037245326,
+      "zone": "discount"
+     },
+     "ote": {
+      "dir": -1,
+      "low": 1398.2372,
+      "high": 1407.5124,
+      "candles_ago": 7
+     },
+     "liquidity_above": [
+      {
+       "kind": "equal highs",
+       "level": 1425.45,
+       "dist_atr": 2.17
+      },
+      {
+       "kind": "swing high",
+       "level": 1435.0,
+       "dist_atr": 2.87
+      },
+      {
+       "kind": "swing high",
+       "level": 1516.35,
+       "dist_atr": 8.88
+      }
+     ],
+     "liquidity_below": [
+      {
+       "kind": "swing low",
+       "level": 1377.92,
+       "dist_atr": 1.34
+      },
+      {
+       "kind": "equal lows",
+       "level": 1363.8,
+       "dist_atr": 2.39
+      },
+      {
+       "kind": "swing low",
+       "level": 1357.64,
+       "dist_atr": 2.84
+      }
+     ],
+     "open_fvgs": [
+      {
+       "dir": -1,
+       "low": 1578.03,
+       "high": 1584.46,
+       "retraced": false,
+       "candles_ago": 245
+      },
+      {
+       "dir": -1,
+       "low": 1538.65,
+       "high": 1546.35,
+       "retraced": true,
+       "candles_ago": 180
+      },
+      {
+       "dir": -1,
+       "low": 1517.14,
+       "high": 1521.23,
+       "retraced": true,
+       "candles_ago": 164
+      },
+      {
+       "dir": -1,
+       "low": 1474.43,
+       "high": 1492.62,
+       "retraced": false,
+       "candles_ago": 148
+      },
+      {
+       "dir": -1,
+       "low": 1423.87,
+       "high": 1466.71,
+       "retraced": true,
+       "candles_ago": 147
+      }
+     ],
+     "order_blocks": [
+      {
+       "dir": -1,
+       "low": 1715.31,
+       "high": 1718.59,
+       "state": "active",
+       "candles_ago": 1125
+      },
+      {
+       "dir": -1,
+       "low": 1684.55,
+       "high": 1688.77,
+       "state": "active",
+       "candles_ago": 891
+      },
+      {
+       "dir": -1,
+       "low": 1586.6,
+       "high": 1589.36,
+       "state": "active",
+       "candles_ago": 246
+      },
+      {
+       "dir": -1,
+       "low": 1498.87,
+       "high": 1506.51,
+       "state": "active",
+       "candles_ago": 149
+      },
+      {
+       "dir": -1,
+       "low": 1408.97,
+       "high": 1418.97,
+       "state": "active",
+       "candles_ago": 7
+      }
+     ],
+     "last_sweep": {
+      "bull": 7,
+      "bear": 6
+     },
+     "killzone_now": null
+    },
+    "recent_events": [
+     {
+      "t": 4991,
+      "time": 1796466899999,
+      "event": "BOS",
+      "dir": -1,
+      "level": 1388.21,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 1.017,
+      "killzone": null,
+      "info": "with displacement"
+     },
+     {
+      "t": 4991,
+      "time": 1796466899999,
+      "event": "ORDER_BLOCK",
+      "dir": -1,
+      "level": null,
+      "zone_low": 1408.97,
+      "zone_high": 1418.97,
+      "size_atr": null,
+      "killzone": null,
+      "info": "last bullish candle before the displacement"
+     },
+     {
+      "t": 4991,
+      "time": 1796466899999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 1394.51,
+      "zone_high": 1409.5,
+      "size_atr": 1.666,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 4992,
+      "time": 1796467199999,
+      "event": "SWEEP",
+      "dir": -1,
+      "level": 1419.6,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.5,
+      "killzone": null,
+      "info": "buy-side liquidity swept (equal highs)"
+     },
+     {
+      "t": 4992,
+      "time": 1796467199999,
+      "event": "OB_RETEST",
+      "dir": -1,
+      "level": null,
+      "zone_low": 1408.97,
+      "zone_high": 1418.97,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first return into the order block"
+     },
+     {
+      "t": 4992,
+      "time": 1796467199999,
+      "event": "FVG_RETRACE",
+      "dir": -1,
+      "level": null,
+      "zone_low": 1394.51,
+      "zone_high": 1409.5,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 4992,
+      "time": 1796467199999,
+      "event": "FVG_FILLED",
+      "dir": -1,
+      "level": null,
+      "zone_low": 1394.51,
+      "zone_high": 1409.5,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 4993,
+      "time": 1796467499999,
+      "event": "FVG",
+      "dir": 1,
+      "level": null,
+      "zone_low": 1394.51,
+      "zone_high": 1403.08,
+      "size_atr": 0.714,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 4994,
+      "time": 1796467799999,
+      "event": "FVG_RETRACE",
+      "dir": 1,
+      "level": null,
+      "zone_low": 1394.51,
+      "zone_high": 1403.08,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 4994,
+      "time": 1796467799999,
+      "event": "FVG_FILLED",
+      "dir": 1,
+      "level": null,
+      "zone_low": 1394.51,
+      "zone_high": 1403.08,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     }
+    ]
+   }
+  },
+  "SOL": {
+   "4h": {
+    "state": {
+     "trend": "down",
+     "last_break": {
+      "kind": "BOS",
+      "dir": -1,
+      "level": 62.35,
+      "candles_ago": 3
+     },
+     "dealing_range": {
+      "high": 70.9,
+      "low": 62.35,
+      "position": -0.5321637426900587,
+      "zone": "below the range"
+     },
+     "ote": {
+      "dir": -1,
+      "low": 67.9314,
+      "high": 69.5413,
+      "candles_ago": 3
+     },
+     "liquidity_above": [
+      {
+       "kind": "PDH",
+       "level": 69.9,
+       "dist_atr": 4.17
+      },
+      {
+       "kind": "swing high",
+       "level": 70.9,
+       "dist_atr": 4.51
+      },
+      {
+       "kind": "swing high",
+       "level": 74.25,
+       "dist_atr": 5.67
+      }
+     ],
+     "liquidity_below": [
+      {
+       "kind": "PDL",
+       "level": 52.0,
+       "dist_atr": 2.0
+      }
+     ],
+     "open_fvgs": [
+      {
+       "dir": -1,
+       "low": 83.92,
+       "high": 84.5,
+       "retraced": false,
+       "candles_ago": 139
+      },
+      {
+       "dir": -1,
+       "low": 78.5,
+       "high": 79.29,
+       "retraced": false,
+       "candles_ago": 127
+      },
+      {
+       "dir": -1,
+       "low": 64.81,
+       "high": 66.09,
+       "retraced": false,
+       "candles_ago": 3
+      },
+      {
+       "dir": -1,
+       "low": 62.55,
+       "high": 64.03,
+       "retraced": false,
+       "candles_ago": 2
+      },
+      {
+       "dir": -1,
+       "low": 57.88,
+       "high": 62.06,
+       "retraced": true,
+       "candles_ago": 1
+      }
+     ],
+     "order_blocks": [
+      {
+       "dir": -1,
+       "low": 95.79,
+       "high": 97.08,
+       "state": "active",
+       "candles_ago": 176
+      },
+      {
+       "dir": -1,
+       "low": 89.09,
+       "high": 89.93,
+       "state": "active",
+       "candles_ago": 158
+      },
+      {
+       "dir": -1,
+       "low": 81.13,
+       "high": 81.82,
+       "state": "active",
+       "candles_ago": 133
+      },
+      {
+       "dir": -1,
+       "low": 79.29,
+       "high": 80.58,
+       "state": "active",
+       "candles_ago": 127
+      },
+      {
+       "dir": -1,
+       "low": 71.8,
+       "high": 72.94,
+       "state": "active",
+       "candles_ago": 12
+      }
+     ],
+     "last_sweep": {
+      "bull": 10,
+      "bear": 33
+     },
+     "killzone_now": null
+    },
+    "recent_events": [
+     {
+      "t": 2688,
+      "time": 1796313599999,
+      "event": "BREAKER_RETEST",
+      "dir": -1,
+      "level": null,
+      "zone_low": 65.65,
+      "zone_high": 67.35,
+      "size_atr": null,
+      "killzone": null,
+      "info": "failed order block retested from the other side"
+     },
+     {
+      "t": 2688,
+      "time": 1796313599999,
+      "event": "FVG_FILLED",
+      "dir": 1,
+      "level": null,
+      "zone_low": 63.66,
+      "zone_high": 64.77,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 2688,
+      "time": 1796313599999,
+      "event": "FVG_RETRACE",
+      "dir": -1,
+      "level": null,
+      "zone_low": 67.38,
+      "zone_high": 70.42,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 2690,
+      "time": 1796342399999,
+      "event": "BREAKER_RETEST",
+      "dir": -1,
+      "level": null,
+      "zone_low": 70.23,
+      "zone_high": 71.55,
+      "size_atr": null,
+      "killzone": null,
+      "info": "failed order block retested from the other side"
+     },
+     {
+      "t": 2690,
+      "time": 1796342399999,
+      "event": "FVG_FILLED",
+      "dir": -1,
+      "level": null,
+      "zone_low": 67.38,
+      "zone_high": 70.42,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 2695,
+      "time": 1796414399999,
+      "event": "BOS",
+      "dir": -1,
+      "level": 62.35,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.094,
+      "killzone": null,
+      "info": "no displacement"
+     },
+     {
+      "t": 2695,
+      "time": 1796414399999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 64.81,
+      "zone_high": 66.09,
+      "size_atr": 0.541,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 2696,
+      "time": 1796428799999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 62.55,
+      "zone_high": 64.03,
+      "size_atr": 0.501,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 2697,
+      "time": 1796443199999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 57.88,
+      "zone_high": 62.06,
+      "size_atr": 1.408,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 2698,
+      "time": 1796457599999,
+      "event": "FVG_RETRACE",
+      "dir": -1,
+      "level": null,
+      "zone_low": 57.88,
+      "zone_high": 62.06,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     }
+    ]
+   },
+   "1h": {
+    "state": {
+     "trend": "down",
+     "last_break": {
+      "kind": "BOS",
+      "dir": -1,
+      "level": 66.09,
+      "candles_ago": 22
+     },
+     "dealing_range": {
+      "high": 58.14,
+      "low": 52.0,
+      "position": 0.7671009771986972,
+      "zone": "premium"
+     },
+     "ote": {
+      "dir": -1,
+      "low": 67.79360000000001,
+      "high": 68.3512,
+      "candles_ago": 22
+     },
+     "liquidity_above": [
+      {
+       "kind": "swing high",
+       "level": 58.14,
+       "dist_atr": 0.81
+      },
+      {
+       "kind": "swing high",
+       "level": 68.51,
+       "dist_atr": 6.68
+      },
+      {
+       "kind": "PDH",
+       "level": 69.9,
+       "dist_atr": 7.47
+      }
+     ],
+     "liquidity_below": [
+      {
+       "kind": "PDL",
+       "level": 52.0,
+       "dist_atr": 2.67
+      },
+      {
+       "kind": "swing low",
+       "level": 52.0,
+       "dist_atr": 2.67
+      }
+     ],
+     "open_fvgs": [
+      {
+       "dir": -1,
+       "low": 71.8,
+       "high": 72.45,
+       "retraced": false,
+       "candles_ago": 60
+      },
+      {
+       "dir": -1,
+       "low": 70.7,
+       "high": 70.93,
+       "retraced": true,
+       "candles_ago": 53
+      },
+      {
+       "dir": -1,
+       "low": 64.95,
+       "high": 65.31,
+       "retraced": false,
+       "candles_ago": 19
+      },
+      {
+       "dir": -1,
+       "low": 63.32,
+       "high": 63.81,
+       "retraced": false,
+       "candles_ago": 15
+      },
+      {
+       "dir": -1,
+       "low": 58.28,
+       "high": 60.55,
+       "retraced": false,
+       "candles_ago": 11
+      }
+     ],
+     "order_blocks": [
+      {
+       "dir": -1,
+       "low": 89.26,
+       "high": 89.72,
+       "state": "active",
+       "candles_ago": 637
+      },
+      {
+       "dir": -1,
+       "low": 86.0,
+       "high": 86.61,
+       "state": "active",
+       "candles_ago": 600
+      },
+      {
+       "dir": -1,
+       "low": 81.35,
+       "high": 81.82,
+       "state": "active",
+       "candles_ago": 536
+      },
+      {
+       "dir": -1,
+       "low": 72.02,
+       "high": 72.85,
+       "state": "active",
+       "candles_ago": 61
+      },
+      {
+       "dir": -1,
+       "low": 70.93,
+       "high": 71.38,
+       "state": "active",
+       "candles_ago": 53
+      }
+     ],
+     "last_sweep": {
+      "bull": 26,
+      "bear": 74
+     },
+     "killzone_now": null
+    },
+    "recent_events": [
+     {
+      "t": 1969,
+      "time": 1796363999999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 67.61,
+      "zone_high": 68.08,
+      "size_atr": 0.367,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 1970,
+      "time": 1796367599999,
+      "event": "FVG_RETRACE",
+      "dir": -1,
+      "level": null,
+      "zone_low": 67.61,
+      "zone_high": 68.08,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 1970,
+      "time": 1796367599999,
+      "event": "FVG_FILLED",
+      "dir": -1,
+      "level": null,
+      "zone_low": 67.61,
+      "zone_high": 68.08,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 1972,
+      "time": 1796374799999,
+      "event": "SWEEP",
+      "dir": 1,
+      "level": 66.24,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.114,
+      "killzone": "London",
+      "info": "sell-side liquidity swept (swing low)"
+     },
+     {
+      "t": 1976,
+      "time": 1796389199999,
+      "event": "BOS",
+      "dir": -1,
+      "level": 66.09,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.008,
+      "killzone": "NY AM",
+      "info": "no displacement"
+     },
+     {
+      "t": 1977,
+      "time": 1796392799999,
+      "event": "FVG_RETRACE",
+      "dir": 1,
+      "level": null,
+      "zone_low": 64.25,
+      "zone_high": 65.32,
+      "size_atr": null,
+      "killzone": "NY AM",
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 1979,
+      "time": 1796399999999,
+      "event": "FVG_FILLED",
+      "dir": 1,
+      "level": null,
+      "zone_low": 64.25,
+      "zone_high": 65.32,
+      "size_atr": null,
+      "killzone": "Silver Bullet",
+      "info": ""
+     },
+     {
+      "t": 1979,
+      "time": 1796399999999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 64.95,
+      "zone_high": 65.31,
+      "size_atr": 0.277,
+      "killzone": "Silver Bullet",
+      "info": ""
+     },
+     {
+      "t": 1983,
+      "time": 1796414399999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 63.32,
+      "zone_high": 63.81,
+      "size_atr": 0.385,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 1987,
+      "time": 1796428799999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 58.28,
+      "zone_high": 60.55,
+      "size_atr": 1.042,
+      "killzone": null,
+      "info": ""
+     }
+    ]
+   },
+   "30m": {
+    "state": {
+     "trend": "down",
+     "last_break": {
+      "kind": "BOS",
+      "dir": -1,
+      "level": 66.09,
+      "candles_ago": 44
+     },
+     "dealing_range": {
+      "high": 58.14,
+      "low": 54.7,
+      "position": 0.5843023255813952,
+      "zone": "premium"
+     },
+     "ote": {
+      "dir": -1,
+      "low": 67.465,
+      "high": 67.9325,
+      "candles_ago": 44
+     },
+     "liquidity_above": [
+      {
+       "kind": "swing high",
+       "level": 58.14,
+       "dist_atr": 1.16
+      },
+      {
+       "kind": "swing high",
+       "level": 68.51,
+       "dist_atr": 9.59
+      },
+      {
+       "kind": "swing high",
+       "level": 69.04,
+       "dist_atr": 10.02
+      }
+     ],
+     "liquidity_below": [
+      {
+       "kind": "swing low",
+       "level": 54.7,
+       "dist_atr": 1.63
+      },
+      {
+       "kind": "PDL",
+       "level": 52.0,
+       "dist_atr": 3.83
+      },
+      {
+       "kind": "swing low",
+       "level": 52.0,
+       "dist_atr": 3.83
+      }
+     ],
+     "open_fvgs": [
+      {
+       "dir": -1,
+       "low": 72.28,
+       "high": 72.45,
+       "retraced": false,
+       "candles_ago": 122
+      },
+      {
+       "dir": -1,
+       "low": 71.8,
+       "high": 72.21,
+       "retraced": false,
+       "candles_ago": 121
+      },
+      {
+       "dir": -1,
+       "low": 70.7,
+       "high": 70.91,
+       "retraced": true,
+       "candles_ago": 107
+      },
+      {
+       "dir": -1,
+       "low": 64.95,
+       "high": 65.32,
+       "retraced": false,
+       "candles_ago": 39
+      },
+      {
+       "dir": -1,
+       "low": 57.75,
+       "high": 60.3,
+       "retraced": true,
+       "candles_ago": 23
+      }
+     ],
+     "order_blocks": [
+      {
+       "dir": -1,
+       "low": 89.52,
+       "high": 89.77,
+       "state": "active",
+       "candles_ago": 1284
+      },
+      {
+       "dir": -1,
+       "low": 89.53,
+       "high": 89.72,
+       "state": "active",
+       "candles_ago": 1274
+      },
+      {
+       "dir": -1,
+       "low": 81.03,
+       "high": 81.64,
+       "state": "active",
+       "candles_ago": 1073
+      },
+      {
+       "dir": -1,
+       "low": 72.56,
+       "high": 72.89,
+       "state": "active",
+       "candles_ago": 122
+      },
+      {
+       "dir": -1,
+       "low": 71.02,
+       "high": 71.38,
+       "state": "active",
+       "candles_ago": 107
+      }
+     ],
+     "last_sweep": {
+      "bull": 31,
+      "bear": 49
+     },
+     "killzone_now": null
+    },
+    "recent_events": [
+     {
+      "t": 1955,
+      "time": 1796390999999,
+      "event": "FVG_RETRACE",
+      "dir": 1,
+      "level": null,
+      "zone_low": 64.28,
+      "zone_high": 65.32,
+      "size_atr": null,
+      "killzone": "NY AM",
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 1955,
+      "time": 1796390999999,
+      "event": "FVG_FILLED",
+      "dir": 1,
+      "level": null,
+      "zone_low": 65.54,
+      "zone_high": 65.9,
+      "size_atr": null,
+      "killzone": "NY AM",
+      "info": ""
+     },
+     {
+      "t": 1959,
+      "time": 1796398199999,
+      "event": "FVG_FILLED",
+      "dir": 1,
+      "level": null,
+      "zone_low": 64.28,
+      "zone_high": 65.32,
+      "size_atr": null,
+      "killzone": "Silver Bullet",
+      "info": ""
+     },
+     {
+      "t": 1959,
+      "time": 1796398199999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 64.95,
+      "zone_high": 65.32,
+      "size_atr": 0.379,
+      "killzone": "Silver Bullet",
+      "info": ""
+     },
+     {
+      "t": 1967,
+      "time": 1796412599999,
+      "event": "SWEEP",
+      "dir": 1,
+      "level": 62.35,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.313,
+      "killzone": null,
+      "info": "sell-side liquidity swept (PDL, swing low)"
+     },
+     {
+      "t": 1975,
+      "time": 1796426999999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 57.75,
+      "zone_high": 60.3,
+      "size_atr": 1.352,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 1976,
+      "time": 1796428799999,
+      "event": "FVG_RETRACE",
+      "dir": -1,
+      "level": null,
+      "zone_low": 57.75,
+      "zone_high": 60.3,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 1996,
+      "time": 1796464799999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 57.21,
+      "zone_high": 57.5,
+      "size_atr": 0.253,
+      "killzone": "London",
+      "info": ""
+     },
+     {
+      "t": 1997,
+      "time": 1796466599999,
+      "event": "FVG_RETRACE",
+      "dir": -1,
+      "level": null,
+      "zone_low": 57.21,
+      "zone_high": 57.5,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 1998,
+      "time": 1796468399999,
+      "event": "FVG_FILLED",
+      "dir": -1,
+      "level": null,
+      "zone_low": 57.21,
+      "zone_high": 57.5,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     }
+    ]
+   },
+   "15m": {
+    "state": {
+     "trend": "up",
+     "last_break": {
+      "kind": "BOS",
+      "dir": 1,
+      "level": 57.24,
+      "candles_ago": 26
+     },
+     "dealing_range": {
+      "high": 58.01,
+      "low": 56.55,
+      "position": 0.10958904109589288,
+      "zone": "discount"
+     },
+     "ote": {
+      "dir": 1,
+      "low": 55.2607,
+      "high": 55.714600000000004,
+      "candles_ago": 26
+     },
+     "liquidity_above": [
+      {
+       "kind": "swing high",
+       "level": 58.01,
+       "dist_atr": 1.54
+      },
+      {
+       "kind": "equal highs",
+       "level": 58.14,
+       "dist_atr": 1.69
+      },
+      {
+       "kind": "swing high",
+       "level": 58.28,
+       "dist_atr": 1.85
+      }
+     ],
+     "liquidity_below": [
+      {
+       "kind": "swing low",
+       "level": 54.7,
+       "dist_atr": 2.37
+      },
+      {
+       "kind": "swing low",
+       "level": 52.0,
+       "dist_atr": 5.56
+      },
+      {
+       "kind": "PDL",
+       "level": 52.0,
+       "dist_atr": 5.56
+      }
+     ],
+     "open_fvgs": [
+      {
+       "dir": -1,
+       "low": 71.74,
+       "high": 72.21,
+       "retraced": true,
+       "candles_ago": 244
+      },
+      {
+       "dir": -1,
+       "low": 69.86,
+       "high": 70.15,
+       "retraced": true,
+       "candles_ago": 143
+      },
+      {
+       "dir": -1,
+       "low": 68.2,
+       "high": 68.69,
+       "retraced": true,
+       "candles_ago": 123
+      },
+      {
+       "dir": -1,
+       "low": 64.19,
+       "high": 64.38,
+       "retraced": false,
+       "candles_ago": 68
+      },
+      {
+       "dir": -1,
+       "low": 57.12,
+       "high": 59.84,
+       "retraced": true,
+       "candles_ago": 47
+      }
+     ],
+     "order_blocks": [
+      {
+       "dir": -1,
+       "low": 73.84,
+       "high": 74.25,
+       "state": "active",
+       "candles_ago": 374
+      },
+      {
+       "dir": -1,
+       "low": 72.62,
+       "high": 72.89,
+       "state": "active",
+       "candles_ago": 245
+      }
+     ],
+     "last_sweep": {
+      "bull": 1,
+      "bear": 18
+     },
+     "killzone_now": null
+    },
+    "recent_events": [
+     {
+      "t": 1968,
+      "time": 1796441399999,
+      "event": "BOS",
+      "dir": 1,
+      "level": 56.91,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.16,
+      "killzone": "Asia",
+      "info": "no displacement"
+     },
+     {
+      "t": 1972,
+      "time": 1796444999999,
+      "event": "BOS",
+      "dir": 1,
+      "level": 57.24,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.025,
+      "killzone": "Asia",
+      "info": "no displacement"
+     },
+     {
+      "t": 1980,
+      "time": 1796452199999,
+      "event": "SWEEP",
+      "dir": -1,
+      "level": 57.9,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.199,
+      "killzone": null,
+      "info": "buy-side liquidity swept (swing high)"
+     },
+     {
+      "t": 1991,
+      "time": 1796462099999,
+      "event": "WEAK_BREAK",
+      "dir": -1,
+      "level": 57.26,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.147,
+      "killzone": "London",
+      "info": "no displacement"
+     },
+     {
+      "t": 1992,
+      "time": 1796462999999,
+      "event": "SWEEP",
+      "dir": 1,
+      "level": 56.85,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.449,
+      "killzone": "London",
+      "info": "sell-side liquidity swept (swing low)"
+     },
+     {
+      "t": 1992,
+      "time": 1796462999999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 57.19,
+      "zone_high": 57.6,
+      "size_atr": 0.615,
+      "killzone": "London",
+      "info": ""
+     },
+     {
+      "t": 1993,
+      "time": 1796463899999,
+      "event": "FVG_RETRACE",
+      "dir": -1,
+      "level": null,
+      "zone_low": 57.19,
+      "zone_high": 57.6,
+      "size_atr": null,
+      "killzone": "London",
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 1996,
+      "time": 1796466599999,
+      "event": "WEAK_BREAK",
+      "dir": -1,
+      "level": 56.55,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.046,
+      "killzone": null,
+      "info": "no displacement"
+     },
+     {
+      "t": 1997,
+      "time": 1796467499999,
+      "event": "SWEEP",
+      "dir": 1,
+      "level": 56.08,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 1.329,
+      "killzone": null,
+      "info": "sell-side liquidity swept (swing low)"
+     },
+     {
+      "t": 1997,
+      "time": 1796467499999,
+      "event": "FVG_FILLED",
+      "dir": -1,
+      "level": null,
+      "zone_low": 57.19,
+      "zone_high": 57.6,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     }
+    ]
+   },
+   "5m": {
+    "state": {
+     "trend": "up",
+     "last_break": {
+      "kind": "CHOCH",
+      "dir": 1,
+      "level": 57.44,
+      "candles_ago": 6
+     },
+     "dealing_range": {
+      "high": 57.71,
+      "low": 55.19,
+      "position": 0.511904761904761,
+      "zone": "premium"
+     },
+     "ote": {
+      "dir": 1,
+      "low": 55.7108,
+      "high": 56.1324,
+      "candles_ago": 6
+     },
+     "liquidity_above": [
+      {
+       "kind": "swing high",
+       "level": 57.71,
+       "dist_atr": 2.19
+      },
+      {
+       "kind": "swing high",
+       "level": 58.01,
+       "dist_atr": 2.72
+      },
+      {
+       "kind": "swing high",
+       "level": 58.14,
+       "dist_atr": 2.95
+      }
+     ],
+     "liquidity_below": [
+      {
+       "kind": "swing low",
+       "level": 55.19,
+       "dist_atr": 2.29
+      },
+      {
+       "kind": "swing low",
+       "level": 55.03,
+       "dist_atr": 2.58
+      },
+      {
+       "kind": "swing low",
+       "level": 54.7,
+       "dist_atr": 3.16
+      }
+     ],
+     "open_fvgs": [
+      {
+       "dir": -1,
+       "low": 67.54,
+       "high": 67.75,
+       "retraced": false,
+       "candles_ago": 293
+      },
+      {
+       "dir": -1,
+       "low": 65.37,
+       "high": 65.49,
+       "retraced": false,
+       "candles_ago": 245
+      },
+      {
+       "dir": -1,
+       "low": 61.86,
+       "high": 62.03,
+       "retraced": false,
+       "candles_ago": 167
+      },
+      {
+       "dir": -1,
+       "low": 61.1,
+       "high": 61.31,
+       "retraced": true,
+       "candles_ago": 159
+      },
+      {
+       "dir": -1,
+       "low": 56.7,
+       "high": 59.84,
+       "retraced": true,
+       "candles_ago": 147
+      }
+     ],
+     "order_blocks": [
+      {
+       "dir": 1,
+       "low": 72.0,
+       "high": 72.09,
+       "state": "breaker",
+       "candles_ago": 769
+      },
+      {
+       "dir": -1,
+       "low": 72.63,
+       "high": 72.74,
+       "state": "active",
+       "candles_ago": 746
+      },
+      {
+       "dir": -1,
+       "low": 66.95,
+       "high": 67.14,
+       "state": "active",
+       "candles_ago": 278
+      },
+      {
+       "dir": -1,
+       "low": 65.49,
+       "high": 66.14,
+       "state": "active",
+       "candles_ago": 246
+      },
+      {
+       "dir": 1,
+       "low": 55.19,
+       "high": 56.65,
+       "state": "active",
+       "candles_ago": 6
+      }
+     ],
+     "last_sweep": {
+      "bull": 22,
+      "bear": 28
+     },
+     "killzone_now": null
+    },
+    "recent_events": [
+     {
+      "t": 4992,
+      "time": 1796467199999,
+      "event": "ORDER_BLOCK",
+      "dir": 1,
+      "level": null,
+      "zone_low": 55.19,
+      "zone_high": 56.65,
+      "size_atr": null,
+      "killzone": null,
+      "info": "last bearish candle before the displacement"
+     },
+     {
+      "t": 4992,
+      "time": 1796467199999,
+      "event": "OB_INVALID",
+      "dir": -1,
+      "level": null,
+      "zone_low": 57.13,
+      "zone_high": 57.25,
+      "size_atr": null,
+      "killzone": null,
+      "info": "closed through the order block - it becomes a breaker"
+     },
+     {
+      "t": 4992,
+      "time": 1796467199999,
+      "event": "FVG_FILLED",
+      "dir": -1,
+      "level": null,
+      "zone_low": 57.39,
+      "zone_high": 57.6,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 4992,
+      "time": 1796467199999,
+      "event": "FVG_RETRACE",
+      "dir": -1,
+      "level": null,
+      "zone_low": 56.65,
+      "zone_high": 57.13,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 4992,
+      "time": 1796467199999,
+      "event": "FVG_FILLED",
+      "dir": -1,
+      "level": null,
+      "zone_low": 56.65,
+      "zone_high": 57.13,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 4993,
+      "time": 1796467499999,
+      "event": "BREAKER_RETEST",
+      "dir": 1,
+      "level": null,
+      "zone_low": 57.13,
+      "zone_high": 57.25,
+      "size_atr": null,
+      "killzone": null,
+      "info": "failed order block retested from the other side"
+     },
+     {
+      "t": 4993,
+      "time": 1796467499999,
+      "event": "FVG",
+      "dir": 1,
+      "level": null,
+      "zone_low": 56.65,
+      "zone_high": 56.88,
+      "size_atr": 0.444,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 4994,
+      "time": 1796467799999,
+      "event": "OB_RETEST",
+      "dir": 1,
+      "level": null,
+      "zone_low": 55.19,
+      "zone_high": 56.65,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first return into the order block"
+     },
+     {
+      "t": 4994,
+      "time": 1796467799999,
+      "event": "FVG_RETRACE",
+      "dir": 1,
+      "level": null,
+      "zone_low": 56.65,
+      "zone_high": 56.88,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 4994,
+      "time": 1796467799999,
+      "event": "FVG_FILLED",
+      "dir": 1,
+      "level": null,
+      "zone_low": 56.65,
+      "zone_high": 56.88,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     }
+    ]
+   }
+  },
+  "BNB": {
+   "4h": {
+    "state": {
+     "trend": "down",
+     "last_break": {
+      "kind": "BOS",
+      "dir": -1,
+      "level": 500.01,
+      "candles_ago": 4
+     },
+     "dealing_range": {
+      "high": 574.35,
+      "low": 500.01,
+      "position": -0.7601560398170564,
+      "zone": "below the range"
+     },
+     "ote": {
+      "dir": -1,
+      "low": 540.266,
+      "high": 552.132,
+      "candles_ago": 4
+     },
+     "liquidity_above": [
+      {
+       "kind": "PDH",
+       "level": 526.71,
+       "dist_atr": 4.35
+      },
+      {
+       "kind": "swing high",
+       "level": 574.35,
+       "dist_atr": 6.84
+      },
+      {
+       "kind": "swing high",
+       "level": 587.36,
+       "dist_atr": 7.52
+      }
+     ],
+     "liquidity_below": [
+      {
+       "kind": "PDL",
+       "level": 398.65,
+       "dist_atr": 2.34
+      }
+     ],
+     "open_fvgs": [
+      {
+       "dir": -1,
+       "low": 598.77,
+       "high": 613.72,
+       "retraced": true,
+       "candles_ago": 123
+      },
+      {
+       "dir": -1,
+       "low": 538.19,
+       "high": 558.82,
+       "retraced": false,
+       "candles_ago": 11
+      },
+      {
+       "dir": -1,
+       "low": 526.39,
+       "high": 534.11,
+       "retraced": true,
+       "candles_ago": 10
+      },
+      {
+       "dir": -1,
+       "low": 483.66,
+       "high": 496.99,
+       "retraced": false,
+       "candles_ago": 2
+      },
+      {
+       "dir": -1,
+       "low": 434.64,
+       "high": 480.45,
+       "retraced": true,
+       "candles_ago": 1
+      }
+     ],
+     "order_blocks": [
+      {
+       "dir": -1,
+       "low": 695.82,
+       "high": 702.0,
+       "state": "active",
+       "candles_ago": 156
+      },
+      {
+       "dir": -1,
+       "low": 683.49,
+       "high": 689.3,
+       "state": "active",
+       "candles_ago": 137
+      },
+      {
+       "dir": -1,
+       "low": 629.22,
+       "high": 639.2,
+       "state": "active",
+       "candles_ago": 127
+      },
+      {
+       "dir": 1,
+       "low": 545.5,
+       "high": 555.18,
+       "state": "breaker",
+       "candles_ago": 25
+      },
+      {
+       "dir": -1,
+       "low": 558.82,
+       "high": 564.36,
+       "state": "active",
+       "candles_ago": 12
+      }
+     ],
+     "last_sweep": {
+      "bull": 5,
+      "bear": 17
+     },
+     "killzone_now": null
+    },
+    "recent_events": [
+     {
+      "t": 2688,
+      "time": 1796313599999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 526.39,
+      "zone_high": 534.11,
+      "size_atr": 0.642,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 2689,
+      "time": 1796327999999,
+      "event": "FVG_RETRACE",
+      "dir": -1,
+      "level": null,
+      "zone_low": 526.39,
+      "zone_high": 534.11,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 2693,
+      "time": 1796385599999,
+      "event": "SWEEP",
+      "dir": 1,
+      "level": 500.01,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.417,
+      "killzone": null,
+      "info": "sell-side liquidity swept (PDL, swing low)"
+     },
+     {
+      "t": 2693,
+      "time": 1796385599999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 506.51,
+      "zone_high": 511.94,
+      "size_atr": 0.386,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 2694,
+      "time": 1796399999999,
+      "event": "BOS",
+      "dir": -1,
+      "level": 500.01,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.121,
+      "killzone": null,
+      "info": "no displacement"
+     },
+     {
+      "t": 2694,
+      "time": 1796399999999,
+      "event": "FVG_RETRACE",
+      "dir": -1,
+      "level": null,
+      "zone_low": 506.51,
+      "zone_high": 511.94,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 2694,
+      "time": 1796399999999,
+      "event": "FVG_FILLED",
+      "dir": -1,
+      "level": null,
+      "zone_low": 506.51,
+      "zone_high": 511.94,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 2696,
+      "time": 1796428799999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 483.66,
+      "zone_high": 496.99,
+      "size_atr": 0.677,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 2697,
+      "time": 1796443199999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 434.64,
+      "zone_high": 480.45,
+      "size_atr": 2.365,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 2698,
+      "time": 1796457599999,
+      "event": "FVG_RETRACE",
+      "dir": -1,
+      "level": null,
+      "zone_low": 434.64,
+      "zone_high": 480.45,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     }
+    ]
+   },
+   "1h": {
+    "state": {
+     "trend": "down",
+     "last_break": {
+      "kind": "BOS",
+      "dir": -1,
+      "level": 494.1,
+      "candles_ago": 17
+     },
+     "dealing_range": {
+      "high": 512.5,
+      "low": 398.65,
+      "position": 0.33087395696091354,
+      "zone": "discount"
+     },
+     "ote": {
+      "dir": -1,
+      "low": 503.7372,
+      "high": 507.6574,
+      "candles_ago": 17
+     },
+     "liquidity_above": [
+      {
+       "kind": "swing high",
+       "level": 512.5,
+       "dist_atr": 6.38
+      },
+      {
+       "kind": "PDH",
+       "level": 526.71,
+       "dist_atr": 7.57
+      },
+      {
+       "kind": "swing high",
+       "level": 528.56,
+       "dist_atr": 7.72
+      }
+     ],
+     "liquidity_below": [
+      {
+       "kind": "PDL",
+       "level": 398.65,
+       "dist_atr": 3.15
+      },
+      {
+       "kind": "swing low",
+       "level": 398.65,
+       "dist_atr": 3.15
+      }
+     ],
+     "open_fvgs": [
+      {
+       "dir": -1,
+       "low": 558.27,
+       "high": 561.28,
+       "retraced": false,
+       "candles_ago": 53
+      },
+      {
+       "dir": -1,
+       "low": 547.94,
+       "high": 557.2,
+       "retraced": false,
+       "candles_ago": 52
+      },
+      {
+       "dir": -1,
+       "low": 522.37,
+       "high": 534.22,
+       "retraced": true,
+       "candles_ago": 48
+      },
+      {
+       "dir": -1,
+       "low": 490.95,
+       "high": 494.19,
+       "retraced": false,
+       "candles_ago": 16
+      },
+      {
+       "dir": -1,
+       "low": 435.08,
+       "high": 471.48,
+       "retraced": true,
+       "candles_ago": 11
+      }
+     ],
+     "order_blocks": [
+      {
+       "dir": -1,
+       "low": 653.46,
+       "high": 657.26,
+       "state": "active",
+       "candles_ago": 536
+      },
+      {
+       "dir": -1,
+       "low": 614.0,
+       "high": 620.3,
+       "state": "active",
+       "candles_ago": 501
+      },
+      {
+       "dir": 1,
+       "low": 532.97,
+       "high": 541.41,
+       "state": "breaker",
+       "candles_ago": 233
+      },
+      {
+       "dir": 1,
+       "low": 552.57,
+       "high": 554.71,
+       "state": "breaker",
+       "candles_ago": 104
+      },
+      {
+       "dir": -1,
+       "low": 561.28,
+       "high": 563.42,
+       "state": "active",
+       "candles_ago": 53
+      }
+     ],
+     "last_sweep": {
+      "bull": 26,
+      "bear": 74
+     },
+     "killzone_now": null
+    },
+    "recent_events": [
+     {
+      "t": 1971,
+      "time": 1796371199999,
+      "event": "SWEEP",
+      "dir": 1,
+      "level": 502.01,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.231,
+      "killzone": "London",
+      "info": "sell-side liquidity swept (swing low)"
+     },
+     {
+      "t": 1972,
+      "time": 1796374799999,
+      "event": "SWEEP",
+      "dir": 1,
+      "level": 500.01,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.702,
+      "killzone": "London",
+      "info": "sell-side liquidity swept (PDL, swing low)"
+     },
+     {
+      "t": 1972,
+      "time": 1796374799999,
+      "event": "BOS",
+      "dir": -1,
+      "level": 502.01,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.173,
+      "killzone": "London",
+      "info": "no displacement"
+     },
+     {
+      "t": 1977,
+      "time": 1796392799999,
+      "event": "FVG",
+      "dir": 1,
+      "level": null,
+      "zone_low": 501.24,
+      "zone_high": 505.4,
+      "size_atr": 0.497,
+      "killzone": "NY AM",
+      "info": ""
+     },
+     {
+      "t": 1978,
+      "time": 1796396399999,
+      "event": "FVG_RETRACE",
+      "dir": 1,
+      "level": null,
+      "zone_low": 501.24,
+      "zone_high": 505.4,
+      "size_atr": null,
+      "killzone": "NY AM",
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 1978,
+      "time": 1796396399999,
+      "event": "FVG_FILLED",
+      "dir": 1,
+      "level": null,
+      "zone_low": 501.24,
+      "zone_high": 505.4,
+      "size_atr": null,
+      "killzone": "NY AM",
+      "info": ""
+     },
+     {
+      "t": 1981,
+      "time": 1796407199999,
+      "event": "BOS",
+      "dir": -1,
+      "level": 494.1,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.463,
+      "killzone": null,
+      "info": "no displacement"
+     },
+     {
+      "t": 1982,
+      "time": 1796410799999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 490.95,
+      "zone_high": 494.19,
+      "size_atr": 0.385,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 1987,
+      "time": 1796428799999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 435.08,
+      "zone_high": 471.48,
+      "size_atr": 2.496,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 1992,
+      "time": 1796446799999,
+      "event": "FVG_RETRACE",
+      "dir": -1,
+      "level": null,
+      "zone_low": 435.08,
+      "zone_high": 471.48,
+      "size_atr": null,
+      "killzone": "Asia",
+      "info": "first retrace into the gap"
+     }
+    ]
+   },
+   "30m": {
+    "state": {
+     "trend": "down",
+     "last_break": {
+      "kind": "BOS",
+      "dir": -1,
+      "level": 470.72,
+      "candles_ago": 24
+     },
+     "dealing_range": {
+      "high": 447.72,
+      "low": 419.26,
+      "position": 0.5994378074490506,
+      "zone": "premium"
+     },
+     "ote": {
+      "dir": -1,
+      "low": 462.26980000000003,
+      "high": 476.4291,
+      "candles_ago": 24
+     },
+     "liquidity_above": [
+      {
+       "kind": "swing high",
+       "level": 447.72,
+       "dist_atr": 1.37
+      },
+      {
+       "kind": "swing high",
+       "level": 512.5,
+       "dist_atr": 9.16
+      },
+      {
+       "kind": "swing high",
+       "level": 516.47,
+       "dist_atr": 9.64
+      }
+     ],
+     "liquidity_below": [
+      {
+       "kind": "swing low",
+       "level": 419.26,
+       "dist_atr": 2.05
+      },
+      {
+       "kind": "PDL",
+       "level": 398.65,
+       "dist_atr": 4.53
+      },
+      {
+       "kind": "swing low",
+       "level": 398.65,
+       "dist_atr": 4.53
+      }
+     ],
+     "open_fvgs": [
+      {
+       "dir": -1,
+       "low": 551.3,
+       "high": 557.2,
+       "retraced": false,
+       "candles_ago": 106
+      },
+      {
+       "dir": -1,
+       "low": 538.17,
+       "high": 542.94,
+       "retraced": true,
+       "candles_ago": 102
+      },
+      {
+       "dir": -1,
+       "low": 530.45,
+       "high": 534.22,
+       "retraced": false,
+       "candles_ago": 98
+      },
+      {
+       "dir": -1,
+       "low": 490.95,
+       "high": 493.02,
+       "retraced": false,
+       "candles_ago": 33
+      },
+      {
+       "dir": -1,
+       "low": 435.08,
+       "high": 471.0,
+       "retraced": true,
+       "candles_ago": 23
+      }
+     ],
+     "order_blocks": [
+      {
+       "dir": -1,
+       "low": 629.8,
+       "high": 632.26,
+       "state": "active",
+       "candles_ago": 1025
+      },
+      {
+       "dir": -1,
+       "low": 617.82,
+       "high": 620.84,
+       "state": "active",
+       "candles_ago": 1003
+      },
+      {
+       "dir": 1,
+       "low": 552.91,
+       "high": 554.71,
+       "state": "breaker",
+       "candles_ago": 209
+      },
+      {
+       "dir": -1,
+       "low": 561.56,
+       "high": 563.42,
+       "state": "active",
+       "candles_ago": 107
+      },
+      {
+       "dir": -1,
+       "low": 470.72,
+       "high": 480.86,
+       "state": "active",
+       "candles_ago": 24
+      }
+     ],
+     "last_sweep": {
+      "bull": 54,
+      "bear": 6
+     },
+     "killzone_now": null
+    },
+    "recent_events": [
+     {
+      "t": 1974,
+      "time": 1796425199999,
+      "event": "BOS",
+      "dir": -1,
+      "level": 470.72,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 5.675,
+      "killzone": null,
+      "info": "with displacement"
+     },
+     {
+      "t": 1974,
+      "time": 1796425199999,
+      "event": "ORDER_BLOCK",
+      "dir": -1,
+      "level": null,
+      "zone_low": 470.72,
+      "zone_high": 480.86,
+      "size_atr": null,
+      "killzone": null,
+      "info": "last bullish candle before the displacement"
+     },
+     {
+      "t": 1975,
+      "time": 1796426999999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 435.08,
+      "zone_high": 471.0,
+      "size_atr": 2.812,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 1986,
+      "time": 1796446799999,
+      "event": "WEAK_BREAK",
+      "dir": 1,
+      "level": 434.64,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.138,
+      "killzone": "Asia",
+      "info": "no displacement"
+     },
+     {
+      "t": 1986,
+      "time": 1796446799999,
+      "event": "FVG_RETRACE",
+      "dir": -1,
+      "level": null,
+      "zone_low": 435.08,
+      "zone_high": 471.0,
+      "size_atr": null,
+      "killzone": "Asia",
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 1992,
+      "time": 1796457599999,
+      "event": "SWEEP",
+      "dir": -1,
+      "level": 443.57,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.162,
+      "killzone": "London",
+      "info": "buy-side liquidity swept (swing high)"
+     },
+     {
+      "t": 1993,
+      "time": 1796459399999,
+      "event": "WEAK_BREAK",
+      "dir": 1,
+      "level": 443.57,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.273,
+      "killzone": "London",
+      "info": "no displacement"
+     },
+     {
+      "t": 1996,
+      "time": 1796464799999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 442.36,
+      "zone_high": 444.53,
+      "size_atr": 0.292,
+      "killzone": "London",
+      "info": ""
+     },
+     {
+      "t": 1997,
+      "time": 1796466599999,
+      "event": "FVG_RETRACE",
+      "dir": -1,
+      "level": null,
+      "zone_low": 442.36,
+      "zone_high": 444.53,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 1997,
+      "time": 1796466599999,
+      "event": "FVG_FILLED",
+      "dir": -1,
+      "level": null,
+      "zone_low": 442.36,
+      "zone_high": 444.53,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     }
+    ]
+   },
+   "15m": {
+    "state": {
+     "trend": "down",
+     "last_break": {
+      "kind": "BOS",
+      "dir": -1,
+      "level": 437.83,
+      "candles_ago": 2
+     },
+     "dealing_range": {
+      "high": 445.43,
+      "low": 437.83,
+      "position": -0.198684210526314,
+      "zone": "below the range"
+     },
+     "ote": {
+      "dir": -1,
+      "low": 443.0878,
+      "high": 445.1601,
+      "candles_ago": 2
+     },
+     "liquidity_above": [
+      {
+       "kind": "swing high",
+       "level": 445.43,
+       "dist_atr": 1.52
+      },
+      {
+       "kind": "swing high",
+       "level": 447.72,
+       "dist_atr": 1.91
+      },
+      {
+       "kind": "swing high",
+       "level": 501.48,
+       "dist_atr": 10.9
+      }
+     ],
+     "liquidity_below": [
+      {
+       "kind": "swing low",
+       "level": 419.26,
+       "dist_atr": 2.85
+      },
+      {
+       "kind": "swing low",
+       "level": 398.65,
+       "dist_atr": 6.3
+      },
+      {
+       "kind": "PDL",
+       "level": 398.65,
+       "dist_atr": 6.3
+      }
+     ],
+     "open_fvgs": [
+      {
+       "dir": -1,
+       "low": 530.45,
+       "high": 531.58,
+       "retraced": false,
+       "candles_ago": 197
+      },
+      {
+       "dir": -1,
+       "low": 492.04,
+       "high": 493.02,
+       "retraced": false,
+       "candles_ago": 68
+      },
+      {
+       "dir": -1,
+       "low": 480.07,
+       "high": 481.35,
+       "retraced": true,
+       "candles_ago": 58
+      },
+      {
+       "dir": -1,
+       "low": 463.85,
+       "high": 471.37,
+       "retraced": false,
+       "candles_ago": 48
+      },
+      {
+       "dir": -1,
+       "low": 435.08,
+       "high": 460.2,
+       "retraced": true,
+       "candles_ago": 47
+      }
+     ],
+     "order_blocks": [
+      {
+       "dir": -1,
+       "low": 591.83,
+       "high": 593.4,
+       "state": "active",
+       "candles_ago": 1517
+      },
+      {
+       "dir": 1,
+       "low": 552.9,
+       "high": 554.15,
+       "state": "breaker",
+       "candles_ago": 418
+      },
+      {
+       "dir": -1,
+       "low": 537.0,
+       "high": 547.63,
+       "state": "active",
+       "candles_ago": 206
+      },
+      {
+       "dir": -1,
+       "low": 471.0,
+       "high": 477.33,
+       "state": "active",
+       "candles_ago": 49
+      },
+      {
+       "dir": -1,
+       "low": 439.4,
+       "high": 445.43,
+       "state": "active",
+       "candles_ago": 2
+      }
+     ],
+     "last_sweep": {
+      "bull": 1,
+      "bear": 13
+     },
+     "killzone_now": null
+    },
+    "recent_events": [
+     {
+      "t": 1978,
+      "time": 1796450399999,
+      "event": "FVG_FILLED",
+      "dir": 1,
+      "level": null,
+      "zone_low": 436.49,
+      "zone_high": 438.28,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 1985,
+      "time": 1796456699999,
+      "event": "SWEEP",
+      "dir": -1,
+      "level": 443.57,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.266,
+      "killzone": "London",
+      "info": "buy-side liquidity swept (swing high)"
+     },
+     {
+      "t": 1987,
+      "time": 1796458499999,
+      "event": "WEAK_BREAK",
+      "dir": 1,
+      "level": 443.57,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.138,
+      "killzone": "London",
+      "info": "no displacement"
+     },
+     {
+      "t": 1993,
+      "time": 1796463899999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 442.36,
+      "zone_high": 444.12,
+      "size_atr": 0.411,
+      "killzone": "London",
+      "info": ""
+     },
+     {
+      "t": 1995,
+      "time": 1796465699999,
+      "event": "FVG_RETRACE",
+      "dir": -1,
+      "level": null,
+      "zone_low": 442.36,
+      "zone_high": 444.12,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 1995,
+      "time": 1796465699999,
+      "event": "FVG_FILLED",
+      "dir": -1,
+      "level": null,
+      "zone_low": 442.36,
+      "zone_high": 444.12,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 1996,
+      "time": 1796466599999,
+      "event": "BOS",
+      "dir": -1,
+      "level": 437.83,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.466,
+      "killzone": null,
+      "info": "with displacement"
+     },
+     {
+      "t": 1996,
+      "time": 1796466599999,
+      "event": "ORDER_BLOCK",
+      "dir": -1,
+      "level": null,
+      "zone_low": 439.4,
+      "zone_high": 445.43,
+      "size_atr": null,
+      "killzone": null,
+      "info": "last bullish candle before the displacement"
+     },
+     {
+      "t": 1997,
+      "time": 1796467499999,
+      "event": "SWEEP",
+      "dir": 1,
+      "level": 434.91,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 2.315,
+      "killzone": null,
+      "info": "sell-side liquidity swept (swing low)"
+     },
+     {
+      "t": 1997,
+      "time": 1796467499999,
+      "event": "OB_RETEST",
+      "dir": -1,
+      "level": null,
+      "zone_low": 439.4,
+      "zone_high": 445.43,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first return into the order block"
+     }
+    ]
+   },
+   "5m": {
+    "state": {
+     "trend": "down",
+     "last_break": {
+      "kind": "CHOCH",
+      "dir": -1,
+      "level": 438.84,
+      "candles_ago": 8
+     },
+     "dealing_range": {
+      "high": 445.43,
+      "low": 424.0,
+      "position": 0.5006999533364449,
+      "zone": "premium"
+     },
+     "ote": {
+      "dir": -1,
+      "low": 441.668,
+      "high": 443.351,
+      "candles_ago": 8
+     },
+     "liquidity_above": [
+      {
+       "kind": "swing high",
+       "level": 445.43,
+       "dist_atr": 2.53
+      },
+      {
+       "kind": "swing high",
+       "level": 447.72,
+       "dist_atr": 3.07
+      },
+      {
+       "kind": "swing high",
+       "level": 477.33,
+       "dist_atr": 10.05
+      }
+     ],
+     "liquidity_below": [
+      {
+       "kind": "swing low",
+       "level": 424.0,
+       "dist_atr": 2.53
+      },
+      {
+       "kind": "swing low",
+       "level": 421.02,
+       "dist_atr": 3.24
+      },
+      {
+       "kind": "swing low",
+       "level": 419.26,
+       "dist_atr": 3.65
+      }
+     ],
+     "open_fvgs": [
+      {
+       "dir": -1,
+       "low": 492.04,
+       "high": 492.74,
+       "retraced": true,
+       "candles_ago": 209
+      },
+      {
+       "dir": -1,
+       "low": 469.84,
+       "high": 472.06,
+       "retraced": false,
+       "candles_ago": 149
+      },
+      {
+       "dir": -1,
+       "low": 463.85,
+       "high": 469.38,
+       "retraced": false,
+       "candles_ago": 148
+      },
+      {
+       "dir": -1,
+       "low": 436.2,
+       "high": 460.2,
+       "retraced": true,
+       "candles_ago": 147
+      },
+      {
+       "dir": -1,
+       "low": 436.9,
+       "high": 442.4,
+       "retraced": true,
+       "candles_ago": 7
+      }
+     ],
+     "order_blocks": [
+      {
+       "dir": -1,
+       "low": 505.99,
+       "high": 509.04,
+       "state": "active",
+       "candles_ago": 246
+      },
+      {
+       "dir": -1,
+       "low": 499.37,
+       "high": 501.48,
+       "state": "active",
+       "candles_ago": 223
+      },
+      {
+       "dir": 1,
+       "low": 420.36,
+       "high": 425.2,
+       "state": "active",
+       "candles_ago": 107
+      },
+      {
+       "dir": -1,
+       "low": 444.12,
+       "high": 445.73,
+       "state": "active",
+       "candles_ago": 21
+      },
+      {
+       "dir": -1,
+       "low": 442.81,
+       "high": 444.77,
+       "state": "active",
+       "candles_ago": 8
+      }
+     ],
+     "last_sweep": {
+      "bull": 7,
+      "bear": 33
+     },
+     "killzone_now": null
+    },
+    "recent_events": [
+     {
+      "t": 4986,
+      "time": 1796465399999,
+      "event": "FVG",
+      "dir": 1,
+      "level": null,
+      "zone_low": 441.08,
+      "zone_high": 442.81,
+      "size_atr": 0.859,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 4989,
+      "time": 1796466299999,
+      "event": "FVG_RETRACE",
+      "dir": 1,
+      "level": null,
+      "zone_low": 441.08,
+      "zone_high": 442.81,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 4990,
+      "time": 1796466599999,
+      "event": "CHOCH",
+      "dir": -1,
+      "level": 438.84,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 1.524,
+      "killzone": null,
+      "info": "with displacement"
+     },
+     {
+      "t": 4990,
+      "time": 1796466599999,
+      "event": "ORDER_BLOCK",
+      "dir": -1,
+      "level": null,
+      "zone_low": 442.81,
+      "zone_high": 444.77,
+      "size_atr": null,
+      "killzone": null,
+      "info": "last bullish candle before the displacement"
+     },
+     {
+      "t": 4990,
+      "time": 1796466599999,
+      "event": "OB_INVALID",
+      "dir": 1,
+      "level": null,
+      "zone_low": 438.84,
+      "zone_high": 441.08,
+      "size_atr": null,
+      "killzone": null,
+      "info": "closed through the order block - it becomes a breaker"
+     },
+     {
+      "t": 4990,
+      "time": 1796466599999,
+      "event": "FVG_FILLED",
+      "dir": 1,
+      "level": null,
+      "zone_low": 441.08,
+      "zone_high": 442.81,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 4991,
+      "time": 1796466899999,
+      "event": "SWEEP",
+      "dir": 1,
+      "level": 428.81,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 2.061,
+      "killzone": null,
+      "info": "sell-side liquidity swept (equal lows, swing low)"
+     },
+     {
+      "t": 4991,
+      "time": 1796466899999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 436.9,
+      "zone_high": 442.4,
+      "size_atr": 1.781,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 4992,
+      "time": 1796467199999,
+      "event": "BREAKER_RETEST",
+      "dir": -1,
+      "level": null,
+      "zone_low": 438.84,
+      "zone_high": 441.08,
+      "size_atr": null,
+      "killzone": null,
+      "info": "failed order block retested from the other side"
+     },
+     {
+      "t": 4992,
+      "time": 1796467199999,
+      "event": "FVG_RETRACE",
+      "dir": -1,
+      "level": null,
+      "zone_low": 436.9,
+      "zone_high": 442.4,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     }
+    ]
+   }
+  },
+  "XRP": {
+   "4h": {
+    "state": {
+     "trend": "down",
+     "last_break": {
+      "kind": "CHOCH",
+      "dir": -1,
+      "level": 0.9222,
+      "candles_ago": 12
+     },
+     "dealing_range": {
+      "high": 0.9642,
+      "low": 0.9222,
+      "position": -4.154761904761912,
+      "zone": "below the range"
+     },
+     "ote": {
+      "dir": -1,
+      "low": 0.93531,
+      "high": 0.947295,
+      "candles_ago": 12
+     },
+     "liquidity_above": [
+      {
+       "kind": "PDH",
+       "level": 0.8732,
+       "dist_atr": 3.67
+      },
+      {
+       "kind": "swing high",
+       "level": 0.9642,
+       "dist_atr": 6.33
+      },
+      {
+       "kind": "swing high",
+       "level": 0.9874,
+       "dist_atr": 7.01
+      }
+     ],
+     "liquidity_below": [
+      {
+       "kind": "PDL",
+       "level": 0.6461,
+       "dist_atr": 2.97
+      }
+     ],
+     "open_fvgs": [
+      {
+       "dir": -1,
+       "low": 0.9543,
+       "high": 0.9735,
+       "retraced": true,
+       "candles_ago": 45
+      },
+      {
+       "dir": -1,
+       "low": 0.9061,
+       "high": 0.9267,
+       "retraced": false,
+       "candles_ago": 11
+      },
+      {
+       "dir": -1,
+       "low": 0.8341,
+       "high": 0.8481,
+       "retraced": true,
+       "candles_ago": 5
+      },
+      {
+       "dir": -1,
+       "low": 0.7828,
+       "high": 0.8012,
+       "retraced": false,
+       "candles_ago": 2
+      },
+      {
+       "dir": -1,
+       "low": 0.7414,
+       "high": 0.7737,
+       "retraced": true,
+       "candles_ago": 1
+      }
+     ],
+     "order_blocks": [
+      {
+       "dir": -1,
+       "low": 1.3132,
+       "high": 1.3271,
+       "state": "active",
+       "candles_ago": 176
+      },
+      {
+       "dir": -1,
+       "low": 1.1588,
+       "high": 1.168,
+       "state": "active",
+       "candles_ago": 158
+      },
+      {
+       "dir": -1,
+       "low": 1.0901,
+       "high": 1.1063,
+       "state": "active",
+       "candles_ago": 148
+      },
+      {
+       "dir": 1,
+       "low": 0.923,
+       "high": 0.9354,
+       "state": "breaker",
+       "candles_ago": 25
+      },
+      {
+       "dir": -1,
+       "low": 0.9267,
+       "high": 0.9349,
+       "state": "active",
+       "candles_ago": 12
+      }
+     ],
+     "last_sweep": {
+      "bull": 10,
+      "bear": 49
+     },
+     "killzone_now": null
+    },
+    "recent_events": [
+     {
+      "t": 2686,
+      "time": 1796284799999,
+      "event": "ORDER_BLOCK",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.9267,
+      "zone_high": 0.9349,
+      "size_atr": null,
+      "killzone": null,
+      "info": "last bullish candle before the displacement"
+     },
+     {
+      "t": 2686,
+      "time": 1796284799999,
+      "event": "OB_INVALID",
+      "dir": 1,
+      "level": null,
+      "zone_low": 0.923,
+      "zone_high": 0.9354,
+      "size_atr": null,
+      "killzone": null,
+      "info": "closed through the order block - it becomes a breaker"
+     },
+     {
+      "t": 2686,
+      "time": 1796284799999,
+      "event": "FVG_FILLED",
+      "dir": 1,
+      "level": null,
+      "zone_low": 0.9137,
+      "zone_high": 0.9325,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 2687,
+      "time": 1796299199999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.9061,
+      "zone_high": 0.9267,
+      "size_atr": 1.124,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 2688,
+      "time": 1796313599999,
+      "event": "SWEEP",
+      "dir": 1,
+      "level": 0.86,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.486,
+      "killzone": null,
+      "info": "sell-side liquidity swept (swing low)"
+     },
+     {
+      "t": 2693,
+      "time": 1796385599999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.8341,
+      "zone_high": 0.8481,
+      "size_atr": 0.568,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 2694,
+      "time": 1796399999999,
+      "event": "FVG_RETRACE",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.8341,
+      "zone_high": 0.8481,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 2696,
+      "time": 1796428799999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.7828,
+      "zone_high": 0.8012,
+      "size_atr": 0.541,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 2697,
+      "time": 1796443199999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.7414,
+      "zone_high": 0.7737,
+      "size_atr": 0.946,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 2698,
+      "time": 1796457599999,
+      "event": "FVG_RETRACE",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.7414,
+      "zone_high": 0.7737,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     }
+    ]
+   },
+   "1h": {
+    "state": {
+     "trend": "down",
+     "last_break": {
+      "kind": "BOS",
+      "dir": -1,
+      "level": 0.8359,
+      "candles_ago": 29
+     },
+     "dealing_range": {
+      "high": 0.8347,
+      "low": 0.6461,
+      "position": 0.5408271474019087,
+      "zone": "premium"
+     },
+     "ote": {
+      "dir": -1,
+      "low": 0.8626480000000001,
+      "high": 0.871216,
+      "candles_ago": 29
+     },
+     "liquidity_above": [
+      {
+       "kind": "swing high",
+       "level": 0.8347,
+       "dist_atr": 3.91
+      },
+      {
+       "kind": "PDH",
+       "level": 0.8732,
+       "dist_atr": 5.65
+      },
+      {
+       "kind": "swing high",
+       "level": 0.8818,
+       "dist_atr": 6.04
+      }
+     ],
+     "liquidity_below": [
+      {
+       "kind": "PDL",
+       "level": 0.6461,
+       "dist_atr": 4.61
+      },
+      {
+       "kind": "swing low",
+       "level": 0.6461,
+       "dist_atr": 4.61
+      }
+     ],
+     "open_fvgs": [
+      {
+       "dir": -1,
+       "low": 0.9102,
+       "high": 0.9223,
+       "retraced": false,
+       "candles_ago": 52
+      },
+      {
+       "dir": -1,
+       "low": 0.8941,
+       "high": 0.8987,
+       "retraced": true,
+       "candles_ago": 48
+      },
+      {
+       "dir": -1,
+       "low": 0.8162,
+       "high": 0.8204,
+       "retraced": false,
+       "candles_ago": 19
+      },
+      {
+       "dir": -1,
+       "low": 0.7921,
+       "high": 0.8,
+       "retraced": false,
+       "candles_ago": 16
+      },
+      {
+       "dir": -1,
+       "low": 0.7399,
+       "high": 0.7664,
+       "retraced": true,
+       "candles_ago": 11
+      }
+     ],
+     "order_blocks": [
+      {
+       "dir": -1,
+       "low": 1.1473,
+       "high": 1.1543,
+       "state": "active",
+       "candles_ago": 637
+      },
+      {
+       "dir": -1,
+       "low": 1.035,
+       "high": 1.0422,
+       "state": "active",
+       "candles_ago": 535
+      },
+      {
+       "dir": -1,
+       "low": 0.977,
+       "high": 0.9858,
+       "state": "active",
+       "candles_ago": 188
+      },
+      {
+       "dir": 1,
+       "low": 0.9148,
+       "high": 0.9208,
+       "state": "breaker",
+       "candles_ago": 141
+      },
+      {
+       "dir": -1,
+       "low": 0.8733,
+       "high": 0.8946,
+       "state": "active",
+       "candles_ago": 40
+      }
+     ],
+     "last_sweep": {
+      "bull": 61,
+      "bear": 74
+     },
+     "killzone_now": null
+    },
+    "recent_events": [
+     {
+      "t": 1961,
+      "time": 1796335199999,
+      "event": "OB_RETEST",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.8733,
+      "zone_high": 0.8946,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first return into the order block"
+     },
+     {
+      "t": 1961,
+      "time": 1796335199999,
+      "event": "FVG_FILLED",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.8608,
+      "zone_high": 0.8764,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 1969,
+      "time": 1796363999999,
+      "event": "BOS",
+      "dir": -1,
+      "level": 0.8359,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.126,
+      "killzone": null,
+      "info": "no displacement"
+     },
+     {
+      "t": 1969,
+      "time": 1796363999999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.8453,
+      "zone_high": 0.8495,
+      "size_atr": 0.28,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 1970,
+      "time": 1796367599999,
+      "event": "FVG_RETRACE",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.8453,
+      "zone_high": 0.8495,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 1970,
+      "time": 1796367599999,
+      "event": "FVG_FILLED",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.8453,
+      "zone_high": 0.8495,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 1979,
+      "time": 1796399999999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.8162,
+      "zone_high": 0.8204,
+      "size_atr": 0.262,
+      "killzone": "Silver Bullet",
+      "info": ""
+     },
+     {
+      "t": 1982,
+      "time": 1796410799999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.7921,
+      "zone_high": 0.8,
+      "size_atr": 0.489,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 1987,
+      "time": 1796428799999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.7399,
+      "zone_high": 0.7664,
+      "size_atr": 1.017,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 1988,
+      "time": 1796432399999,
+      "event": "FVG_RETRACE",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.7399,
+      "zone_high": 0.7664,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     }
+    ]
+   },
+   "30m": {
+    "state": {
+     "trend": "down",
+     "last_break": {
+      "kind": "BOS",
+      "dir": -1,
+      "level": 0.761,
+      "candles_ago": 24
+     },
+     "dealing_range": {
+      "high": 0.7515,
+      "low": 0.7056,
+      "position": 0.9259259259259267,
+      "zone": "premium"
+     },
+     "ote": {
+      "dir": -1,
+      "low": 0.757792,
+      "high": 0.774214,
+      "candles_ago": 24
+     },
+     "liquidity_above": [
+      {
+       "kind": "swing high",
+       "level": 0.8347,
+       "dist_atr": 5.51
+      },
+      {
+       "kind": "swing high",
+       "level": 0.8542,
+       "dist_atr": 6.75
+      },
+      {
+       "kind": "swing high",
+       "level": 0.8608,
+       "dist_atr": 7.17
+      }
+     ],
+     "liquidity_below": [
+      {
+       "kind": "swing low",
+       "level": 0.7056,
+       "dist_atr": 2.7
+      },
+      {
+       "kind": "PDL",
+       "level": 0.6461,
+       "dist_atr": 6.49
+      },
+      {
+       "kind": "swing low",
+       "level": 0.6461,
+       "dist_atr": 6.49
+      }
+     ],
+     "open_fvgs": [
+      {
+       "dir": -1,
+       "low": 0.8579,
+       "high": 0.8616,
+       "retraced": true,
+       "candles_ago": 65
+      },
+      {
+       "dir": -1,
+       "low": 0.8315,
+       "high": 0.8358,
+       "retraced": true,
+       "candles_ago": 53
+      },
+      {
+       "dir": -1,
+       "low": 0.8162,
+       "high": 0.8219,
+       "retraced": false,
+       "candles_ago": 39
+      },
+      {
+       "dir": -1,
+       "low": 0.7945,
+       "high": 0.8,
+       "retraced": false,
+       "candles_ago": 34
+      },
+      {
+       "dir": -1,
+       "low": 0.7286,
+       "high": 0.7666,
+       "retraced": true,
+       "candles_ago": 23
+      }
+     ],
+     "order_blocks": [
+      {
+       "dir": -1,
+       "low": 1.0372,
+       "high": 1.0422,
+       "state": "active",
+       "candles_ago": 1071
+      },
+      {
+       "dir": -1,
+       "low": 0.9699,
+       "high": 0.9741,
+       "state": "active",
+       "candles_ago": 376
+      },
+      {
+       "dir": 1,
+       "low": 0.9213,
+       "high": 0.9272,
+       "state": "breaker",
+       "candles_ago": 283
+      },
+      {
+       "dir": -1,
+       "low": 0.927,
+       "high": 0.9321,
+       "state": "active",
+       "candles_ago": 108
+      },
+      {
+       "dir": -1,
+       "low": 0.8852,
+       "high": 0.8946,
+       "state": "active",
+       "candles_ago": 81
+      }
+     ],
+     "last_sweep": {
+      "bull": 40,
+      "bear": 176
+     },
+     "killzone_now": null
+    },
+    "recent_events": [
+     {
+      "t": 1946,
+      "time": 1796374799999,
+      "event": "FVG_RETRACE",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.8315,
+      "zone_high": 0.8358,
+      "size_atr": null,
+      "killzone": "London",
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 1958,
+      "time": 1796396399999,
+      "event": "SWEEP",
+      "dir": 1,
+      "level": 0.8111,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.186,
+      "killzone": "NY AM",
+      "info": "sell-side liquidity swept (swing low)"
+     },
+     {
+      "t": 1959,
+      "time": 1796398199999,
+      "event": "BOS",
+      "dir": -1,
+      "level": 0.8111,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.52,
+      "killzone": "Silver Bullet",
+      "info": "no displacement"
+     },
+     {
+      "t": 1959,
+      "time": 1796398199999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.8162,
+      "zone_high": 0.8219,
+      "size_atr": 0.482,
+      "killzone": "Silver Bullet",
+      "info": ""
+     },
+     {
+      "t": 1964,
+      "time": 1796407199999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.7945,
+      "zone_high": 0.8,
+      "size_atr": 0.501,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 1974,
+      "time": 1796425199999,
+      "event": "BOS",
+      "dir": -1,
+      "level": 0.761,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 2.742,
+      "killzone": null,
+      "info": "no displacement"
+     },
+     {
+      "t": 1975,
+      "time": 1796426999999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.7286,
+      "zone_high": 0.7666,
+      "size_atr": 1.79,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 1976,
+      "time": 1796428799999,
+      "event": "FVG_RETRACE",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.7286,
+      "zone_high": 0.7666,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 1987,
+      "time": 1796448599999,
+      "event": "WEAK_BREAK",
+      "dir": 1,
+      "level": 0.7348,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.674,
+      "killzone": null,
+      "info": "no displacement"
+     },
+     {
+      "t": 1993,
+      "time": 1796459399999,
+      "event": "WEAK_BREAK",
+      "dir": 1,
+      "level": 0.7515,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.055,
+      "killzone": "London",
+      "info": "no displacement"
+     }
+    ]
+   },
+   "15m": {
+    "state": {
+     "trend": "down",
+     "last_break": {
+      "kind": "BOS",
+      "dir": -1,
+      "level": 0.761,
+      "candles_ago": 49
+     },
+     "dealing_range": {
+      "high": 0.7586,
+      "low": 0.7466,
+      "position": 0.12499999999999538,
+      "zone": "discount"
+     },
+     "ote": {
+      "dir": -1,
+      "low": 0.771248,
+      "high": 0.776416,
+      "candles_ago": 49
+     },
+     "liquidity_above": [
+      {
+       "kind": "swing high",
+       "level": 0.7794,
+       "dist_atr": 2.83
+      },
+      {
+       "kind": "swing high",
+       "level": 0.7828,
+       "dist_atr": 3.13
+      },
+      {
+       "kind": "swing high",
+       "level": 0.811,
+       "dist_atr": 5.68
+      }
+     ],
+     "liquidity_below": [
+      {
+       "kind": "swing low",
+       "level": 0.7168,
+       "dist_atr": 2.83
+      },
+      {
+       "kind": "swing low",
+       "level": 0.7056,
+       "dist_atr": 3.84
+      },
+      {
+       "kind": "swing low",
+       "level": 0.6461,
+       "dist_atr": 9.21
+      }
+     ],
+     "open_fvgs": [
+      {
+       "dir": -1,
+       "low": 0.8509,
+       "high": 0.8562,
+       "retraced": true,
+       "candles_ago": 123
+      },
+      {
+       "dir": -1,
+       "low": 0.8315,
+       "high": 0.8372,
+       "retraced": true,
+       "candles_ago": 107
+      },
+      {
+       "dir": -1,
+       "low": 0.8184,
+       "high": 0.8219,
+       "retraced": false,
+       "candles_ago": 80
+      },
+      {
+       "dir": -1,
+       "low": 0.7862,
+       "high": 0.7941,
+       "retraced": true,
+       "candles_ago": 68
+      },
+      {
+       "dir": -1,
+       "low": 0.7606,
+       "high": 0.7666,
+       "retraced": true,
+       "candles_ago": 48
+      }
+     ],
+     "order_blocks": [
+      {
+       "dir": 1,
+       "low": 0.9459,
+       "high": 0.9481,
+       "state": "breaker",
+       "candles_ago": 299
+      },
+      {
+       "dir": -1,
+       "low": 0.9374,
+       "high": 0.944,
+       "state": "active",
+       "candles_ago": 269
+      },
+      {
+       "dir": -1,
+       "low": 0.9262,
+       "high": 0.9305,
+       "state": "active",
+       "candles_ago": 217
+      },
+      {
+       "dir": -1,
+       "low": 0.9017,
+       "high": 0.906,
+       "state": "active",
+       "candles_ago": 197
+      },
+      {
+       "dir": -1,
+       "low": 0.8226,
+       "high": 0.83,
+       "state": "active",
+       "candles_ago": 81
+      }
+     ],
+     "last_sweep": {
+      "bull": 1,
+      "bear": 13
+     },
+     "killzone_now": null
+    },
+    "recent_events": [
+     {
+      "t": 1975,
+      "time": 1796447699999,
+      "event": "SWEEP",
+      "dir": -1,
+      "level": 0.7414,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.177,
+      "killzone": null,
+      "info": "buy-side liquidity swept (swing high)"
+     },
+     {
+      "t": 1976,
+      "time": 1796448599999,
+      "event": "FVG",
+      "dir": 1,
+      "level": null,
+      "zone_low": 0.7348,
+      "zone_high": 0.7403,
+      "size_atr": 0.433,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 1977,
+      "time": 1796449499999,
+      "event": "FVG_RETRACE",
+      "dir": 1,
+      "level": null,
+      "zone_low": 0.7348,
+      "zone_high": 0.7403,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 1978,
+      "time": 1796450399999,
+      "event": "FVG_FILLED",
+      "dir": 1,
+      "level": null,
+      "zone_low": 0.7348,
+      "zone_high": 0.7403,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 1985,
+      "time": 1796456699999,
+      "event": "SWEEP",
+      "dir": -1,
+      "level": 0.7493,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.204,
+      "killzone": "London",
+      "info": "buy-side liquidity swept (swing high)"
+     },
+     {
+      "t": 1987,
+      "time": 1796458499999,
+      "event": "WEAK_BREAK",
+      "dir": 1,
+      "level": 0.7493,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.203,
+      "killzone": "London",
+      "info": "no displacement"
+     },
+     {
+      "t": 1988,
+      "time": 1796459399999,
+      "event": "FVG_FILLED",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.7286,
+      "zone_high": 0.7524,
+      "size_atr": null,
+      "killzone": "London",
+      "info": ""
+     },
+     {
+      "t": 1995,
+      "time": 1796465699999,
+      "event": "WEAK_BREAK",
+      "dir": 1,
+      "level": 0.7586,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.144,
+      "killzone": null,
+      "info": "no displacement"
+     },
+     {
+      "t": 1995,
+      "time": 1796465699999,
+      "event": "FVG_RETRACE",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.7606,
+      "zone_high": 0.7666,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 1997,
+      "time": 1796467499999,
+      "event": "SWEEP",
+      "dir": 1,
+      "level": 0.7317,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.101,
+      "killzone": null,
+      "info": "sell-side liquidity swept (swing low)"
+     }
+    ]
+   },
+   "5m": {
+    "state": {
+     "trend": "down",
+     "last_break": {
+      "kind": "CHOCH",
+      "dir": -1,
+      "level": 0.7466,
+      "candles_ago": 7
+     },
+     "dealing_range": {
+      "high": 0.7641,
+      "low": 0.7308,
+      "position": 0.2972972972972979,
+      "zone": "discount"
+     },
+     "ote": {
+      "dir": -1,
+      "low": 0.751012,
+      "high": 0.756554,
+      "candles_ago": 7
+     },
+     "liquidity_above": [
+      {
+       "kind": "swing high",
+       "level": 0.7641,
+       "dist_atr": 3.06
+      },
+      {
+       "kind": "swing high",
+       "level": 0.7794,
+       "dist_atr": 5.05
+      },
+      {
+       "kind": "swing high",
+       "level": 0.7828,
+       "dist_atr": 5.5
+      }
+     ],
+     "liquidity_below": [
+      {
+       "kind": "swing low",
+       "level": 0.7308,
+       "dist_atr": 1.29
+      },
+      {
+       "kind": "swing low",
+       "level": 0.7168,
+       "dist_atr": 3.12
+      },
+      {
+       "kind": "swing low",
+       "level": 0.708,
+       "dist_atr": 4.27
+      }
+     ],
+     "open_fvgs": [
+      {
+       "dir": -1,
+       "low": 0.8064,
+       "high": 0.8075,
+       "retraced": false,
+       "candles_ago": 224
+      },
+      {
+       "dir": -1,
+       "low": 0.7945,
+       "high": 0.7964,
+       "retraced": false,
+       "candles_ago": 211
+      },
+      {
+       "dir": -1,
+       "low": 0.784,
+       "high": 0.7928,
+       "retraced": true,
+       "candles_ago": 209
+      },
+      {
+       "dir": -1,
+       "low": 0.7626,
+       "high": 0.7674,
+       "retraced": true,
+       "candles_ago": 149
+      },
+      {
+       "dir": 1,
+       "low": 0.7267,
+       "high": 0.7292,
+       "retraced": false,
+       "candles_ago": 79
+      }
+     ],
+     "order_blocks": [
+      {
+       "dir": -1,
+       "low": 0.9378,
+       "high": 0.9386,
+       "state": "active",
+       "candles_ago": 739
+      },
+      {
+       "dir": -1,
+       "low": 0.8219,
+       "high": 0.8278,
+       "state": "active",
+       "candles_ago": 246
+      },
+      {
+       "dir": -1,
+       "low": 0.8076,
+       "high": 0.8132,
+       "state": "active",
+       "candles_ago": 237
+      },
+      {
+       "dir": 1,
+       "low": 0.7087,
+       "high": 0.7165,
+       "state": "active",
+       "candles_ago": 107
+      },
+      {
+       "dir": -1,
+       "low": 0.7586,
+       "high": 0.7634,
+       "state": "active",
+       "candles_ago": 7
+      }
+     ],
+     "last_sweep": {
+      "bull": 7,
+      "bear": 6
+     },
+     "killzone_now": null
+    },
+    "recent_events": [
+     {
+      "t": 4991,
+      "time": 1796466899999,
+      "event": "CHOCH",
+      "dir": -1,
+      "level": 0.7466,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 1.555,
+      "killzone": null,
+      "info": "with displacement"
+     },
+     {
+      "t": 4991,
+      "time": 1796466899999,
+      "event": "ORDER_BLOCK",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.7586,
+      "zone_high": 0.7634,
+      "size_atr": null,
+      "killzone": null,
+      "info": "last bullish candle before the displacement"
+     },
+     {
+      "t": 4991,
+      "time": 1796466899999,
+      "event": "OB_INVALID",
+      "dir": 1,
+      "level": null,
+      "zone_low": 0.7496,
+      "zone_high": 0.753,
+      "size_atr": null,
+      "killzone": null,
+      "info": "closed through the order block - it becomes a breaker"
+     },
+     {
+      "t": 4991,
+      "time": 1796466899999,
+      "event": "FVG_FILLED",
+      "dir": 1,
+      "level": null,
+      "zone_low": 0.7375,
+      "zone_high": 0.7406,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 4991,
+      "time": 1796466899999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.7518,
+      "zone_high": 0.7578,
+      "size_atr": 1.079,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 4992,
+      "time": 1796467199999,
+      "event": "SWEEP",
+      "dir": -1,
+      "level": 0.7634,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.126,
+      "killzone": null,
+      "info": "buy-side liquidity swept (swing high)"
+     },
+     {
+      "t": 4992,
+      "time": 1796467199999,
+      "event": "BREAKER_RETEST",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.7496,
+      "zone_high": 0.753,
+      "size_atr": null,
+      "killzone": null,
+      "info": "failed order block retested from the other side"
+     },
+     {
+      "t": 4992,
+      "time": 1796467199999,
+      "event": "OB_RETEST",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.7586,
+      "zone_high": 0.7634,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first return into the order block"
+     },
+     {
+      "t": 4992,
+      "time": 1796467199999,
+      "event": "FVG_RETRACE",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.7518,
+      "zone_high": 0.7578,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 4992,
+      "time": 1796467199999,
+      "event": "FVG_FILLED",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.7518,
+      "zone_high": 0.7578,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     }
+    ]
+   }
+  },
+  "ZEC": {
+   "4h": {
+    "state": {
+     "trend": "up",
+     "last_break": {
+      "kind": "CHOCH",
+      "dir": 1,
+      "level": 883.48,
+      "candles_ago": 10
+     },
+     "dealing_range": {
+      "high": 979.78,
+      "low": 683.12,
+      "position": 0.5437200835973841,
+      "zone": "premium"
+     },
+     "ote": {
+      "dir": 1,
+      "low": 729.1856,
+      "high": 766.4768,
+      "candles_ago": 10
+     },
+     "liquidity_above": [
+      {
+       "kind": "swing high",
+       "level": 979.78,
+       "dist_atr": 2.03
+      },
+      {
+       "kind": "PDH",
+       "level": 984.18,
+       "dist_atr": 2.1
+      },
+      {
+       "kind": "swing high",
+       "level": 992.98,
+       "dist_atr": 2.23
+      }
+     ],
+     "liquidity_below": [
+      {
+       "kind": "swing low",
+       "level": 683.12,
+       "dist_atr": 2.42
+      },
+      {
+       "kind": "swing low",
+       "level": 662.62,
+       "dist_atr": 2.73
+      },
+      {
+       "kind": "PWL",
+       "level": 662.62,
+       "dist_atr": 2.73
+      }
+     ],
+     "open_fvgs": [
+      {
+       "dir": -1,
+       "low": 1615.13,
+       "high": 1647.22,
+       "retraced": false,
+       "candles_ago": 411
+      },
+      {
+       "dir": -1,
+       "low": 1489.14,
+       "high": 1521.2,
+       "retraced": true,
+       "candles_ago": 404
+      },
+      {
+       "dir": -1,
+       "low": 1186.65,
+       "high": 1205.85,
+       "retraced": true,
+       "candles_ago": 152
+      },
+      {
+       "dir": -1,
+       "low": 1101.37,
+       "high": 1131.83,
+       "retraced": false,
+       "candles_ago": 147
+      },
+      {
+       "dir": 1,
+       "low": 736.6,
+       "high": 862.05,
+       "retraced": true,
+       "candles_ago": 9
+      }
+     ],
+     "order_blocks": [
+      {
+       "dir": -1,
+       "low": 1540.16,
+       "high": 1569.23,
+       "state": "active",
+       "candles_ago": 405
+      },
+      {
+       "dir": -1,
+       "low": 1397.89,
+       "high": 1447.6,
+       "state": "active",
+       "candles_ago": 387
+      },
+      {
+       "dir": -1,
+       "low": 1261.63,
+       "high": 1363.0,
+       "state": "active",
+       "candles_ago": 218
+      },
+      {
+       "dir": -1,
+       "low": 1205.85,
+       "high": 1235.99,
+       "state": "active",
+       "candles_ago": 153
+      },
+      {
+       "dir": 1,
+       "low": 694.4,
+       "high": 736.6,
+       "state": "active",
+       "candles_ago": 10
+      }
+     ],
+     "last_sweep": {
+      "bull": 10,
+      "bear": 8
+     },
+     "killzone_now": null
+    },
+    "recent_events": [
+     {
+      "t": 2688,
+      "time": 1796313599999,
+      "event": "FVG_FILLED",
+      "dir": -1,
+      "level": null,
+      "zone_low": 736.6,
+      "zone_high": 768.0,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 2689,
+      "time": 1796327999999,
+      "event": "SWEEP",
+      "dir": -1,
+      "level": 903.48,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.868,
+      "killzone": null,
+      "info": "buy-side liquidity swept (PWH, swing high)"
+     },
+     {
+      "t": 2689,
+      "time": 1796327999999,
+      "event": "FVG_RETRACE",
+      "dir": -1,
+      "level": null,
+      "zone_low": 929.28,
+      "zone_high": 938.5,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 2689,
+      "time": 1796327999999,
+      "event": "FVG_FILLED",
+      "dir": -1,
+      "level": null,
+      "zone_low": 929.28,
+      "zone_high": 938.5,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 2689,
+      "time": 1796327999999,
+      "event": "FVG_RETRACE",
+      "dir": -1,
+      "level": null,
+      "zone_low": 904.08,
+      "zone_high": 918.37,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 2689,
+      "time": 1796327999999,
+      "event": "FVG_FILLED",
+      "dir": -1,
+      "level": null,
+      "zone_low": 904.08,
+      "zone_high": 918.37,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 2689,
+      "time": 1796327999999,
+      "event": "FVG",
+      "dir": 1,
+      "level": null,
+      "zone_low": 736.6,
+      "zone_high": 862.05,
+      "size_atr": 2.459,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 2690,
+      "time": 1796342399999,
+      "event": "SWEEP",
+      "dir": -1,
+      "level": 973.87,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.116,
+      "killzone": null,
+      "info": "buy-side liquidity swept (swing high)"
+     },
+     {
+      "t": 2696,
+      "time": 1796428799999,
+      "event": "FVG_RETRACE",
+      "dir": 1,
+      "level": null,
+      "zone_low": 736.6,
+      "zone_high": 862.05,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 2697,
+      "time": 1796443199999,
+      "event": "BREAKER_RETEST",
+      "dir": 1,
+      "level": null,
+      "zone_low": 768.0,
+      "zone_high": 784.65,
+      "size_atr": null,
+      "killzone": null,
+      "info": "failed order block retested from the other side"
+     }
+    ]
+   },
+   "1h": {
+    "state": {
+     "trend": "up",
+     "last_break": {
+      "kind": "BOS",
+      "dir": 1,
+      "level": 957.6,
+      "candles_ago": 14
+     },
+     "dealing_range": {
+      "high": 984.18,
+      "low": 775.0,
+      "position": 0.21976288364088364,
+      "zone": "discount"
+     },
+     "ote": {
+      "dir": 1,
+      "low": 905.5649999999999,
+      "high": 920.78,
+      "candles_ago": 14
+     },
+     "liquidity_above": [
+      {
+       "kind": "PDH",
+       "level": 984.18,
+       "dist_atr": 3.8
+      },
+      {
+       "kind": "swing high",
+       "level": 984.18,
+       "dist_atr": 3.8
+      },
+      {
+       "kind": "swing high",
+       "level": 992.98,
+       "dist_atr": 4.0
+      }
+     ],
+     "liquidity_below": [
+      {
+       "kind": "swing low",
+       "level": 775.0,
+       "dist_atr": 1.07
+      },
+      {
+       "kind": "swing low",
+       "level": 683.12,
+       "dist_atr": 3.21
+      },
+      {
+       "kind": "swing low",
+       "level": 676.98,
+       "dist_atr": 3.35
+      }
+     ],
+     "open_fvgs": [
+      {
+       "dir": -1,
+       "low": 1101.37,
+       "high": 1162.48,
+       "retraced": false,
+       "candles_ago": 594
+      },
+      {
+       "dir": -1,
+       "low": 1045.91,
+       "high": 1075.9,
+       "retraced": true,
+       "candles_ago": 593
+      },
+      {
+       "dir": 1,
+       "low": 711.87,
+       "high": 764.43,
+       "retraced": false,
+       "candles_ago": 44
+      },
+      {
+       "dir": 1,
+       "low": 768.82,
+       "high": 840.17,
+       "retraced": true,
+       "candles_ago": 43
+      },
+      {
+       "dir": -1,
+       "low": 853.79,
+       "high": 879.78,
+       "retraced": true,
+       "candles_ago": 8
+      }
+     ],
+     "order_blocks": [
+      {
+       "dir": -1,
+       "low": 1162.48,
+       "high": 1189.15,
+       "state": "active",
+       "candles_ago": 595
+      },
+      {
+       "dir": -1,
+       "low": 1003.33,
+       "high": 1023.6,
+       "state": "active",
+       "candles_ago": 580
+      },
+      {
+       "dir": 1,
+       "low": 676.81,
+       "high": 711.27,
+       "state": "active",
+       "candles_ago": 232
+      },
+      {
+       "dir": 1,
+       "low": 676.98,
+       "high": 696.19,
+       "state": "active",
+       "candles_ago": 200
+      },
+      {
+       "dir": 1,
+       "low": 694.4,
+       "high": 721.68,
+       "state": "active",
+       "candles_ago": 44
+      }
+     ],
+     "last_sweep": {
+      "bull": 12,
+      "bear": 13
+     },
+     "killzone_now": null
+    },
+    "recent_events": [
+     {
+      "t": 1984,
+      "time": 1796417999999,
+      "event": "BOS",
+      "dir": 1,
+      "level": 957.6,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.455,
+      "killzone": null,
+      "info": "no displacement"
+     },
+     {
+      "t": 1984,
+      "time": 1796417999999,
+      "event": "FVG_RETRACE",
+      "dir": 1,
+      "level": null,
+      "zone_low": 914.5,
+      "zone_high": 931.37,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 1985,
+      "time": 1796421599999,
+      "event": "SWEEP",
+      "dir": -1,
+      "level": 979.78,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.126,
+      "killzone": null,
+      "info": "buy-side liquidity swept (PDH, swing high)"
+     },
+     {
+      "t": 1986,
+      "time": 1796425199999,
+      "event": "SWEEP",
+      "dir": 1,
+      "level": 868.09,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.279,
+      "killzone": null,
+      "info": "sell-side liquidity swept (swing low)"
+     },
+     {
+      "t": 1986,
+      "time": 1796425199999,
+      "event": "FVG_FILLED",
+      "dir": 1,
+      "level": null,
+      "zone_low": 914.5,
+      "zone_high": 931.37,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 1988,
+      "time": 1796432399999,
+      "event": "WEAK_BREAK",
+      "dir": -1,
+      "level": 886.77,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.06,
+      "killzone": null,
+      "info": "no displacement"
+     },
+     {
+      "t": 1989,
+      "time": 1796435999999,
+      "event": "FVG_RETRACE",
+      "dir": 1,
+      "level": null,
+      "zone_low": 768.82,
+      "zone_high": 840.17,
+      "size_atr": null,
+      "killzone": "Asia",
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 1990,
+      "time": 1796439599999,
+      "event": "BREAKER_RETEST",
+      "dir": 1,
+      "level": null,
+      "zone_low": 776.93,
+      "zone_high": 783.17,
+      "size_atr": null,
+      "killzone": "Asia",
+      "info": "failed order block retested from the other side"
+     },
+     {
+      "t": 1990,
+      "time": 1796439599999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 853.79,
+      "zone_high": 879.78,
+      "size_atr": 0.534,
+      "killzone": "Asia",
+      "info": ""
+     },
+     {
+      "t": 1991,
+      "time": 1796443199999,
+      "event": "FVG_RETRACE",
+      "dir": -1,
+      "level": null,
+      "zone_low": 853.79,
+      "zone_high": 879.78,
+      "size_atr": null,
+      "killzone": "Asia",
+      "info": "first retrace into the gap"
+     }
+    ]
+   },
+   "30m": {
+    "state": {
+     "trend": "down",
+     "last_break": {
+      "kind": "BOS",
+      "dir": -1,
+      "level": 858.18,
+      "candles_ago": 19
+     },
+     "dealing_range": {
+      "high": 859.16,
+      "low": 775.0,
+      "position": 0.5462214828897344,
+      "zone": "premium"
+     },
+     "ote": {
+      "dir": -1,
+      "low": 926.002,
+      "high": 952.029,
+      "candles_ago": 19
+     },
+     "liquidity_above": [
+      {
+       "kind": "swing high",
+       "level": 859.16,
+       "dist_atr": 1.29
+      },
+      {
+       "kind": "swing high",
+       "level": 864.58,
+       "dist_atr": 1.47
+      },
+      {
+       "kind": "swing high",
+       "level": 984.18,
+       "dist_atr": 5.5
+      }
+     ],
+     "liquidity_below": [
+      {
+       "kind": "swing low",
+       "level": 775.0,
+       "dist_atr": 1.55
+      },
+      {
+       "kind": "swing low",
+       "level": 683.12,
+       "dist_atr": 4.64
+      },
+      {
+       "kind": "swing low",
+       "level": 676.98,
+       "dist_atr": 4.85
+      }
+     ],
+     "open_fvgs": [
+      {
+       "dir": -1,
+       "low": 1063.48,
+       "high": 1075.9,
+       "retraced": true,
+       "candles_ago": 1188
+      },
+      {
+       "dir": 1,
+       "low": 709.72,
+       "high": 729.3,
+       "retraced": false,
+       "candles_ago": 90
+      },
+      {
+       "dir": 1,
+       "low": 733.74,
+       "high": 764.43,
+       "retraced": false,
+       "candles_ago": 89
+      },
+      {
+       "dir": 1,
+       "low": 768.82,
+       "high": 824.74,
+       "retraced": true,
+       "candles_ago": 88
+      },
+      {
+       "dir": -1,
+       "low": 849.38,
+       "high": 879.78,
+       "retraced": true,
+       "candles_ago": 18
+      }
+     ],
+     "order_blocks": [
+      {
+       "dir": -1,
+       "low": 1162.48,
+       "high": 1189.15,
+       "state": "active",
+       "candles_ago": 1190
+      },
+      {
+       "dir": -1,
+       "low": 977.03,
+       "high": 999.12,
+       "state": "active",
+       "candles_ago": 1102
+      },
+      {
+       "dir": 1,
+       "low": 683.12,
+       "high": 711.87,
+       "state": "active",
+       "candles_ago": 90
+      },
+      {
+       "dir": -1,
+       "low": 941.25,
+       "high": 978.38,
+       "state": "active",
+       "candles_ago": 24
+      },
+      {
+       "dir": -1,
+       "low": 872.78,
+       "high": 951.07,
+       "state": "active",
+       "candles_ago": 19
+      }
+     ],
+     "last_sweep": {
+      "bull": 24,
+      "bear": 27
+     },
+     "killzone_now": null
+    },
+    "recent_events": [
+     {
+      "t": 1982,
+      "time": 1796439599999,
+      "event": "BREAKER_RETEST",
+      "dir": 1,
+      "level": null,
+      "zone_low": 779.56,
+      "zone_high": 784.65,
+      "size_atr": null,
+      "killzone": "Asia",
+      "info": "failed order block retested from the other side"
+     },
+     {
+      "t": 1984,
+      "time": 1796443199999,
+      "event": "FVG",
+      "dir": 1,
+      "level": null,
+      "zone_low": 824.0,
+      "zone_high": 837.19,
+      "size_atr": 0.357,
+      "killzone": "Asia",
+      "info": ""
+     },
+     {
+      "t": 1986,
+      "time": 1796446799999,
+      "event": "FVG_RETRACE",
+      "dir": 1,
+      "level": null,
+      "zone_low": 824.0,
+      "zone_high": 837.19,
+      "size_atr": null,
+      "killzone": "Asia",
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 1986,
+      "time": 1796446799999,
+      "event": "FVG_FILLED",
+      "dir": 1,
+      "level": null,
+      "zone_low": 824.0,
+      "zone_high": 837.19,
+      "size_atr": null,
+      "killzone": "Asia",
+      "info": ""
+     },
+     {
+      "t": 1995,
+      "time": 1796462999999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 830.29,
+      "zone_high": 838.15,
+      "size_atr": 0.279,
+      "killzone": "London",
+      "info": ""
+     },
+     {
+      "t": 1996,
+      "time": 1796464799999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 812.77,
+      "zone_high": 825.75,
+      "size_atr": 0.477,
+      "killzone": "London",
+      "info": ""
+     },
+     {
+      "t": 1997,
+      "time": 1796466599999,
+      "event": "FVG_RETRACE",
+      "dir": -1,
+      "level": null,
+      "zone_low": 812.77,
+      "zone_high": 825.75,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 1998,
+      "time": 1796468399999,
+      "event": "FVG_RETRACE",
+      "dir": -1,
+      "level": null,
+      "zone_low": 830.29,
+      "zone_high": 838.15,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 1998,
+      "time": 1796468399999,
+      "event": "FVG_FILLED",
+      "dir": -1,
+      "level": null,
+      "zone_low": 830.29,
+      "zone_high": 838.15,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 1998,
+      "time": 1796468399999,
+      "event": "FVG_FILLED",
+      "dir": -1,
+      "level": null,
+      "zone_low": 812.77,
+      "zone_high": 825.75,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     }
+    ]
+   },
+   "15m": {
+    "state": {
+     "trend": "down",
+     "last_break": {
+      "kind": "BOS",
+      "dir": -1,
+      "level": 798.23,
+      "candles_ago": 2
+     },
+     "dealing_range": {
+      "high": 859.16,
+      "low": 798.23,
+      "position": 0.3732151649433781,
+      "zone": "discount"
+     },
+     "ote": {
+      "dir": -1,
+      "low": 832.11,
+      "high": 843.245,
+      "candles_ago": 2
+     },
+     "liquidity_above": [
+      {
+       "kind": "swing high",
+       "level": 859.16,
+       "dist_atr": 1.86
+      },
+      {
+       "kind": "swing high",
+       "level": 864.58,
+       "dist_atr": 2.12
+      },
+      {
+       "kind": "swing high",
+       "level": 951.07,
+       "dist_atr": 6.32
+      }
+     ],
+     "liquidity_below": [
+      {
+       "kind": "swing low",
+       "level": 775.0,
+       "dist_atr": 2.23
+      },
+      {
+       "kind": "swing low",
+       "level": 683.12,
+       "dist_atr": 6.7
+      },
+      {
+       "kind": "swing low",
+       "level": 676.98,
+       "dist_atr": 7.0
+      }
+     ],
+     "open_fvgs": [
+      {
+       "dir": 1,
+       "low": 709.72,
+       "high": 716.53,
+       "retraced": false,
+       "candles_ago": 182
+      },
+      {
+       "dir": 1,
+       "low": 723.55,
+       "high": 729.3,
+       "retraced": false,
+       "candles_ago": 181
+      },
+      {
+       "dir": 1,
+       "low": 733.74,
+       "high": 750.0,
+       "retraced": false,
+       "candles_ago": 180
+      },
+      {
+       "dir": 1,
+       "low": 756.45,
+       "high": 764.43,
+       "retraced": false,
+       "candles_ago": 179
+      },
+      {
+       "dir": 1,
+       "low": 768.82,
+       "high": 800.12,
+       "retraced": true,
+       "candles_ago": 178
+      }
+     ],
+     "order_blocks": [
+      {
+       "dir": 1,
+       "low": 683.12,
+       "high": 703.16,
+       "state": "active",
+       "candles_ago": 181
+      },
+      {
+       "dir": -1,
+       "low": 952.6,
+       "high": 978.38,
+       "state": "active",
+       "candles_ago": 48
+      },
+      {
+       "dir": -1,
+       "low": 895.24,
+       "high": 915.78,
+       "state": "active",
+       "candles_ago": 38
+      }
+     ],
+     "last_sweep": {
+      "bull": 48,
+      "bear": 13
+     },
+     "killzone_now": null
+    },
+    "recent_events": [
+     {
+      "t": 1974,
+      "time": 1796446799999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 832.2,
+      "zone_high": 846.84,
+      "size_atr": 0.553,
+      "killzone": "Asia",
+      "info": ""
+     },
+     {
+      "t": 1975,
+      "time": 1796447699999,
+      "event": "FVG_RETRACE",
+      "dir": -1,
+      "level": null,
+      "zone_low": 832.2,
+      "zone_high": 846.84,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 1975,
+      "time": 1796447699999,
+      "event": "FVG_FILLED",
+      "dir": -1,
+      "level": null,
+      "zone_low": 832.2,
+      "zone_high": 846.84,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 1984,
+      "time": 1796455799999,
+      "event": "WEAK_BREAK",
+      "dir": 1,
+      "level": 849.57,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.136,
+      "killzone": "London",
+      "info": "no displacement"
+     },
+     {
+      "t": 1985,
+      "time": 1796456699999,
+      "event": "SWEEP",
+      "dir": -1,
+      "level": 854.16,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.248,
+      "killzone": "London",
+      "info": "buy-side liquidity swept (swing high)"
+     },
+     {
+      "t": 1991,
+      "time": 1796462099999,
+      "event": "BOS",
+      "dir": -1,
+      "level": 825.0,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.521,
+      "killzone": "London",
+      "info": "no displacement"
+     },
+     {
+      "t": 1992,
+      "time": 1796462999999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 817.17,
+      "zone_high": 826.02,
+      "size_atr": 0.499,
+      "killzone": "London",
+      "info": ""
+     },
+     {
+      "t": 1995,
+      "time": 1796465699999,
+      "event": "FVG_RETRACE",
+      "dir": -1,
+      "level": null,
+      "zone_low": 817.17,
+      "zone_high": 826.02,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 1996,
+      "time": 1796466599999,
+      "event": "BOS",
+      "dir": -1,
+      "level": 798.23,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.39,
+      "killzone": null,
+      "info": "no displacement"
+     },
+     {
+      "t": 1997,
+      "time": 1796467499999,
+      "event": "FVG_FILLED",
+      "dir": -1,
+      "level": null,
+      "zone_low": 817.17,
+      "zone_high": 826.02,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     }
+    ]
+   },
+   "5m": {
+    "state": {
+     "trend": "up",
+     "last_break": {
+      "kind": "CHOCH",
+      "dir": 1,
+      "level": 817.52,
+      "candles_ago": 6
+     },
+     "dealing_range": {
+      "high": 839.97,
+      "low": 776.8,
+      "position": 0.5675162260566722,
+      "zone": "premium"
+     },
+     "ote": {
+      "dir": 1,
+      "low": 789.3643,
+      "high": 799.5354,
+      "candles_ago": 6
+     },
+     "liquidity_above": [
+      {
+       "kind": "swing high",
+       "level": 839.97,
+       "dist_atr": 2.21
+      },
+      {
+       "kind": "swing high",
+       "level": 850.66,
+       "dist_atr": 3.07
+      },
+      {
+       "kind": "swing high",
+       "level": 859.16,
+       "dist_atr": 3.75
+      }
+     ],
+     "liquidity_below": [
+      {
+       "kind": "swing low",
+       "level": 776.8,
+       "dist_atr": 2.89
+      },
+      {
+       "kind": "swing low",
+       "level": 775.0,
+       "dist_atr": 3.04
+      },
+      {
+       "kind": "swing low",
+       "level": 692.97,
+       "dist_atr": 9.66
+      }
+     ],
+     "open_fvgs": [
+      {
+       "dir": -1,
+       "low": 956.88,
+       "high": 964.0,
+       "retraced": true,
+       "candles_ago": 160
+      },
+      {
+       "dir": -1,
+       "low": 893.06,
+       "high": 900.43,
+       "retraced": true,
+       "candles_ago": 126
+      },
+      {
+       "dir": -1,
+       "low": 849.38,
+       "high": 865.37,
+       "retraced": true,
+       "candles_ago": 115
+      },
+      {
+       "dir": -1,
+       "low": 843.07,
+       "high": 846.45,
+       "retraced": true,
+       "candles_ago": 32
+      },
+      {
+       "dir": 1,
+       "low": 794.75,
+       "high": 821.92,
+       "retraced": true,
+       "candles_ago": 5
+      }
+     ],
+     "order_blocks": [
+      {
+       "dir": 1,
+       "low": 682.09,
+       "high": 684.85,
+       "state": "active",
+       "candles_ago": 2437
+      },
+      {
+       "dir": -1,
+       "low": 705.1,
+       "high": 709.05,
+       "state": "breaker",
+       "candles_ago": 564
+      },
+      {
+       "dir": -1,
+       "low": 859.03,
+       "high": 880.31,
+       "state": "active",
+       "candles_ago": 116
+      },
+      {
+       "dir": -1,
+       "low": 839.0,
+       "high": 843.07,
+       "state": "active",
+       "candles_ago": 31
+      },
+      {
+       "dir": 1,
+       "low": 776.8,
+       "high": 794.75,
+       "state": "active",
+       "candles_ago": 6
+      }
+     ],
+     "last_sweep": {
+      "bull": 31,
+      "bear": 142
+     },
+     "killzone_now": null
+    },
+    "recent_events": [
+     {
+      "t": 4992,
+      "time": 1796467199999,
+      "event": "ORDER_BLOCK",
+      "dir": 1,
+      "level": null,
+      "zone_low": 776.8,
+      "zone_high": 794.75,
+      "size_atr": null,
+      "killzone": null,
+      "info": "last bearish candle before the displacement"
+     },
+     {
+      "t": 4992,
+      "time": 1796467199999,
+      "event": "OB_INVALID",
+      "dir": -1,
+      "level": null,
+      "zone_low": 808.6,
+      "zone_high": 816.95,
+      "size_atr": null,
+      "killzone": null,
+      "info": "closed through the order block - it becomes a breaker"
+     },
+     {
+      "t": 4992,
+      "time": 1796467199999,
+      "event": "FVG_FILLED",
+      "dir": -1,
+      "level": null,
+      "zone_low": 817.17,
+      "zone_high": 822.39,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 4992,
+      "time": 1796467199999,
+      "event": "FVG_RETRACE",
+      "dir": -1,
+      "level": null,
+      "zone_low": 794.75,
+      "zone_high": 803.23,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 4992,
+      "time": 1796467199999,
+      "event": "FVG_FILLED",
+      "dir": -1,
+      "level": null,
+      "zone_low": 794.75,
+      "zone_high": 803.23,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 4993,
+      "time": 1796467499999,
+      "event": "OB_RETEST",
+      "dir": -1,
+      "level": null,
+      "zone_low": 839.0,
+      "zone_high": 843.07,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first return into the order block"
+     },
+     {
+      "t": 4993,
+      "time": 1796467499999,
+      "event": "FVG_FILLED",
+      "dir": -1,
+      "level": null,
+      "zone_low": 835.74,
+      "zone_high": 839.0,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 4993,
+      "time": 1796467499999,
+      "event": "FVG",
+      "dir": 1,
+      "level": null,
+      "zone_low": 794.75,
+      "zone_high": 821.92,
+      "size_atr": 2.214,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 4994,
+      "time": 1796467799999,
+      "event": "BREAKER_RETEST",
+      "dir": 1,
+      "level": null,
+      "zone_low": 808.6,
+      "zone_high": 816.95,
+      "size_atr": null,
+      "killzone": null,
+      "info": "failed order block retested from the other side"
+     },
+     {
+      "t": 4994,
+      "time": 1796467799999,
+      "event": "FVG_RETRACE",
+      "dir": 1,
+      "level": null,
+      "zone_low": 794.75,
+      "zone_high": 821.92,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     }
+    ]
+   }
+  },
+  "SUI": {
+   "4h": {
+    "state": {
+     "trend": "up",
+     "last_break": {
+      "kind": "CHOCH",
+      "dir": 1,
+      "level": 0.6719,
+      "candles_ago": 25
+     },
+     "dealing_range": {
+      "high": 0.6653,
+      "low": 0.5913,
+      "position": -0.3567567567567582,
+      "zone": "below the range"
+     },
+     "ote": {
+      "dir": 1,
+      "low": 0.646741,
+      "high": 0.655598,
+      "candles_ago": 25
+     },
+     "liquidity_above": [
+      {
+       "kind": "PDH",
+       "level": 0.6648,
+       "dist_atr": 3.33
+      },
+      {
+       "kind": "swing high",
+       "level": 0.6653,
+       "dist_atr": 3.35
+      },
+      {
+       "kind": "swing high",
+       "level": 0.6903,
+       "dist_atr": 4.18
+      }
+     ],
+     "liquidity_below": [
+      {
+       "kind": "PDL",
+       "level": 0.498,
+       "dist_atr": 2.23
+      }
+     ],
+     "open_fvgs": [
+      {
+       "dir": -1,
+       "low": 1.0088,
+       "high": 1.0267,
+       "retraced": false,
+       "candles_ago": 264
+      },
+      {
+       "dir": -1,
+       "low": 0.8719,
+       "high": 0.92,
+       "retraced": true,
+       "candles_ago": 177
+      },
+      {
+       "dir": -1,
+       "low": 0.8272,
+       "high": 0.8337,
+       "retraced": true,
+       "candles_ago": 139
+      },
+      {
+       "dir": -1,
+       "low": 0.7433,
+       "high": 0.766,
+       "retraced": true,
+       "candles_ago": 123
+      },
+      {
+       "dir": -1,
+       "low": 0.5602,
+       "high": 0.6011,
+       "retraced": true,
+       "candles_ago": 1
+      }
+     ],
+     "order_blocks": [
+      {
+       "dir": 1,
+       "low": 1.1707,
+       "high": 1.1875,
+       "state": "breaker",
+       "candles_ago": 370
+      },
+      {
+       "dir": -1,
+       "low": 1.1264,
+       "high": 1.1468,
+       "state": "active",
+       "candles_ago": 346
+      },
+      {
+       "dir": -1,
+       "low": 0.9171,
+       "high": 0.9549,
+       "state": "active",
+       "candles_ago": 218
+      },
+      {
+       "dir": -1,
+       "low": 0.92,
+       "high": 0.934,
+       "state": "active",
+       "candles_ago": 178
+      },
+      {
+       "dir": -1,
+       "low": 0.766,
+       "high": 0.7778,
+       "state": "active",
+       "candles_ago": 124
+      }
+     ],
+     "last_sweep": {
+      "bull": 38,
+      "bear": 21
+     },
+     "killzone_now": null
+    },
+    "recent_events": [
+     {
+      "t": 2684,
+      "time": 1796255999999,
+      "event": "FVG_FILLED",
+      "dir": 1,
+      "level": null,
+      "zone_low": 0.6574,
+      "zone_high": 0.6633,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 2686,
+      "time": 1796284799999,
+      "event": "OB_INVALID",
+      "dir": 1,
+      "level": null,
+      "zone_low": 0.6392,
+      "zone_high": 0.657,
+      "size_atr": null,
+      "killzone": null,
+      "info": "closed through the order block - it becomes a breaker"
+     },
+     {
+      "t": 2686,
+      "time": 1796284799999,
+      "event": "FVG_FILLED",
+      "dir": 1,
+      "level": null,
+      "zone_low": 0.6344,
+      "zone_high": 0.6597,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 2687,
+      "time": 1796299199999,
+      "event": "BREAKER_RETEST",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.6392,
+      "zone_high": 0.657,
+      "size_atr": null,
+      "killzone": null,
+      "info": "failed order block retested from the other side"
+     },
+     {
+      "t": 2687,
+      "time": 1796299199999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.64,
+      "zone_high": 0.6572,
+      "size_atr": 0.972,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 2688,
+      "time": 1796313599999,
+      "event": "FVG_RETRACE",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.64,
+      "zone_high": 0.6572,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 2689,
+      "time": 1796327999999,
+      "event": "FVG_FILLED",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.64,
+      "zone_high": 0.6572,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 2696,
+      "time": 1796428799999,
+      "event": "WEAK_BREAK",
+      "dir": -1,
+      "level": 0.5913,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 1.508,
+      "killzone": null,
+      "info": "no displacement"
+     },
+     {
+      "t": 2697,
+      "time": 1796443199999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.5602,
+      "zone_high": 0.6011,
+      "size_atr": 1.344,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 2698,
+      "time": 1796457599999,
+      "event": "FVG_RETRACE",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.5602,
+      "zone_high": 0.6011,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     }
+    ]
+   },
+   "1h": {
+    "state": {
+     "trend": "down",
+     "last_break": {
+      "kind": "BOS",
+      "dir": -1,
+      "level": 0.6251,
+      "candles_ago": 19
+     },
+     "dealing_range": {
+      "high": 0.5719,
+      "low": 0.498,
+      "position": 0.7970230040595396,
+      "zone": "premium"
+     },
+     "ote": {
+      "dir": -1,
+      "low": 0.6377,
+      "high": 0.64365,
+      "candles_ago": 19
+     },
+     "liquidity_above": [
+      {
+       "kind": "swing high",
+       "level": 0.5719,
+       "dist_atr": 0.79
+      },
+      {
+       "kind": "swing high",
+       "level": 0.648,
+       "dist_atr": 4.82
+      },
+      {
+       "kind": "PDH",
+       "level": 0.6648,
+       "dist_atr": 5.71
+      }
+     ],
+     "liquidity_below": [
+      {
+       "kind": "PDL",
+       "level": 0.498,
+       "dist_atr": 3.12
+      },
+      {
+       "kind": "swing low",
+       "level": 0.498,
+       "dist_atr": 3.12
+      }
+     ],
+     "open_fvgs": [
+      {
+       "dir": -1,
+       "low": 0.7475,
+       "high": 0.7602,
+       "retraced": false,
+       "candles_ago": 499
+      },
+      {
+       "dir": -1,
+       "low": 0.7041,
+       "high": 0.7108,
+       "retraced": false,
+       "candles_ago": 281
+      },
+      {
+       "dir": -1,
+       "low": 0.6917,
+       "high": 0.695,
+       "retraced": true,
+       "candles_ago": 280
+      },
+      {
+       "dir": -1,
+       "low": 0.6304,
+       "high": 0.636,
+       "retraced": false,
+       "candles_ago": 19
+      },
+      {
+       "dir": -1,
+       "low": 0.5597,
+       "high": 0.6019,
+       "retraced": true,
+       "candles_ago": 11
+      }
+     ],
+     "order_blocks": [
+      {
+       "dir": 1,
+       "low": 0.8978,
+       "high": 0.9112,
+       "state": "breaker",
+       "candles_ago": 740
+      },
+      {
+       "dir": 1,
+       "low": 0.8295,
+       "high": 0.8378,
+       "state": "breaker",
+       "candles_ago": 571
+      },
+      {
+       "dir": -1,
+       "low": 0.6874,
+       "high": 0.6931,
+       "state": "active",
+       "candles_ago": 188
+      },
+      {
+       "dir": -1,
+       "low": 0.6699,
+       "high": 0.678,
+       "state": "active",
+       "candles_ago": 59
+      },
+      {
+       "dir": -1,
+       "low": 0.6632,
+       "high": 0.6678,
+       "state": "active",
+       "candles_ago": 53
+      }
+     ],
+     "last_sweep": {
+      "bull": 49,
+      "bear": 37
+     },
+     "killzone_now": null
+    },
+    "recent_events": [
+     {
+      "t": 1961,
+      "time": 1796335199999,
+      "event": "SWEEP",
+      "dir": -1,
+      "level": 0.6593,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.394,
+      "killzone": null,
+      "info": "buy-side liquidity swept (swing high)"
+     },
+     {
+      "t": 1961,
+      "time": 1796335199999,
+      "event": "OB_RETEST",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.6632,
+      "zone_high": 0.6678,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first return into the order block"
+     },
+     {
+      "t": 1961,
+      "time": 1796335199999,
+      "event": "FVG_RETRACE",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.6598,
+      "zone_high": 0.6632,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 1961,
+      "time": 1796335199999,
+      "event": "FVG_FILLED",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.6598,
+      "zone_high": 0.6632,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 1979,
+      "time": 1796399999999,
+      "event": "BOS",
+      "dir": -1,
+      "level": 0.6251,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.536,
+      "killzone": "Silver Bullet",
+      "info": "no displacement"
+     },
+     {
+      "t": 1979,
+      "time": 1796399999999,
+      "event": "FVG_RETRACE",
+      "dir": 1,
+      "level": null,
+      "zone_low": 0.6107,
+      "zone_high": 0.6185,
+      "size_atr": null,
+      "killzone": "Silver Bullet",
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 1979,
+      "time": 1796399999999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.6304,
+      "zone_high": 0.636,
+      "size_atr": 0.404,
+      "killzone": "Silver Bullet",
+      "info": ""
+     },
+     {
+      "t": 1981,
+      "time": 1796407199999,
+      "event": "FVG_FILLED",
+      "dir": 1,
+      "level": null,
+      "zone_low": 0.6107,
+      "zone_high": 0.6185,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 1987,
+      "time": 1796428799999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.5597,
+      "zone_high": 0.6019,
+      "size_atr": 1.87,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 1988,
+      "time": 1796432399999,
+      "event": "FVG_RETRACE",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.5597,
+      "zone_high": 0.6019,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     }
+    ]
+   },
+   "30m": {
+    "state": {
+     "trend": "down",
+     "last_break": {
+      "kind": "BOS",
+      "dir": -1,
+      "level": 0.5963,
+      "candles_ago": 24
+     },
+     "dealing_range": {
+      "high": 0.5717,
+      "low": 0.5316,
+      "position": 0.6309226932668323,
+      "zone": "premium"
+     },
+     "ote": {
+      "dir": -1,
+      "low": 0.582008,
+      "high": 0.5987359999999999,
+      "candles_ago": 24
+     },
+     "liquidity_above": [
+      {
+       "kind": "equal highs",
+       "level": 0.5719,
+       "dist_atr": 1.13
+      },
+      {
+       "kind": "swing high",
+       "level": 0.6182,
+       "dist_atr": 4.61
+      },
+      {
+       "kind": "swing high",
+       "level": 0.6194,
+       "dist_atr": 4.7
+      }
+     ],
+     "liquidity_below": [
+      {
+       "kind": "swing low",
+       "level": 0.5316,
+       "dist_atr": 1.9
+      },
+      {
+       "kind": "PDL",
+       "level": 0.498,
+       "dist_atr": 4.43
+      },
+      {
+       "kind": "swing low",
+       "level": 0.498,
+       "dist_atr": 4.43
+      }
+     ],
+     "open_fvgs": [
+      {
+       "dir": -1,
+       "low": 0.7041,
+       "high": 0.7081,
+       "retraced": false,
+       "candles_ago": 563
+      },
+      {
+       "dir": -1,
+       "low": 0.6917,
+       "high": 0.6953,
+       "retraced": true,
+       "candles_ago": 561
+      },
+      {
+       "dir": -1,
+       "low": 0.6304,
+       "high": 0.6354,
+       "retraced": false,
+       "candles_ago": 39
+      },
+      {
+       "dir": -1,
+       "low": 0.622,
+       "high": 0.6249,
+       "retraced": true,
+       "candles_ago": 38
+      },
+      {
+       "dir": -1,
+       "low": 0.5576,
+       "high": 0.599,
+       "retraced": true,
+       "candles_ago": 23
+      }
+     ],
+     "order_blocks": [
+      {
+       "dir": -1,
+       "low": 0.7927,
+       "high": 0.7979,
+       "state": "active",
+       "candles_ago": 1025
+      },
+      {
+       "dir": -1,
+       "low": 0.686,
+       "high": 0.6901,
+       "state": "active",
+       "candles_ago": 376
+      },
+      {
+       "dir": -1,
+       "low": 0.6783,
+       "high": 0.682,
+       "state": "active",
+       "candles_ago": 166
+      },
+      {
+       "dir": -1,
+       "low": 0.6638,
+       "high": 0.6681,
+       "state": "active",
+       "candles_ago": 107
+      },
+      {
+       "dir": -1,
+       "low": 0.5963,
+       "high": 0.6175,
+       "state": "active",
+       "candles_ago": 24
+      }
+     ],
+     "last_sweep": {
+      "bull": 54,
+      "bear": 75
+     },
+     "killzone_now": null
+    },
+    "recent_events": [
+     {
+      "t": 1958,
+      "time": 1796396399999,
+      "event": "FVG_FILLED",
+      "dir": 1,
+      "level": null,
+      "zone_low": 0.6339,
+      "zone_high": 0.6386,
+      "size_atr": null,
+      "killzone": "NY AM",
+      "info": ""
+     },
+     {
+      "t": 1959,
+      "time": 1796398199999,
+      "event": "BOS",
+      "dir": -1,
+      "level": 0.6251,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.605,
+      "killzone": "Silver Bullet",
+      "info": "no displacement"
+     },
+     {
+      "t": 1959,
+      "time": 1796398199999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.6304,
+      "zone_high": 0.6354,
+      "size_atr": 0.49,
+      "killzone": "Silver Bullet",
+      "info": ""
+     },
+     {
+      "t": 1960,
+      "time": 1796399999999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.622,
+      "zone_high": 0.6249,
+      "size_atr": 0.293,
+      "killzone": "Silver Bullet",
+      "info": ""
+     },
+     {
+      "t": 1961,
+      "time": 1796401799999,
+      "event": "FVG_RETRACE",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.622,
+      "zone_high": 0.6249,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 1969,
+      "time": 1796416199999,
+      "event": "BOS",
+      "dir": -1,
+      "level": 0.6011,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.398,
+      "killzone": null,
+      "info": "no displacement"
+     },
+     {
+      "t": 1974,
+      "time": 1796425199999,
+      "event": "BOS",
+      "dir": -1,
+      "level": 0.5963,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 4.241,
+      "killzone": null,
+      "info": "with displacement"
+     },
+     {
+      "t": 1974,
+      "time": 1796425199999,
+      "event": "ORDER_BLOCK",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.5963,
+      "zone_high": 0.6175,
+      "size_atr": null,
+      "killzone": null,
+      "info": "last bullish candle before the displacement"
+     },
+     {
+      "t": 1975,
+      "time": 1796426999999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.5576,
+      "zone_high": 0.599,
+      "size_atr": 2.151,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 1976,
+      "time": 1796428799999,
+      "event": "FVG_RETRACE",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.5576,
+      "zone_high": 0.599,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     }
+    ]
+   },
+   "15m": {
+    "state": {
+     "trend": "down",
+     "last_break": {
+      "kind": "BOS",
+      "dir": -1,
+      "level": 0.559,
+      "candles_ago": 2
+     },
+     "dealing_range": {
+      "high": 0.5688,
+      "low": 0.559,
+      "position": -0.21428571428572643,
+      "zone": "below the range"
+     },
+     "ote": {
+      "dir": -1,
+      "low": 0.565962,
+      "high": 0.568529,
+      "candles_ago": 2
+     },
+     "liquidity_above": [
+      {
+       "kind": "swing high",
+       "level": 0.5688,
+       "dist_atr": 1.36
+      },
+      {
+       "kind": "equal highs",
+       "level": 0.5719,
+       "dist_atr": 1.72
+      },
+      {
+       "kind": "swing high",
+       "level": 0.6182,
+       "dist_atr": 7.02
+      }
+     ],
+     "liquidity_below": [
+      {
+       "kind": "swing low",
+       "level": 0.5316,
+       "dist_atr": 2.9
+      },
+      {
+       "kind": "swing low",
+       "level": 0.498,
+       "dist_atr": 6.74
+      },
+      {
+       "kind": "PDL",
+       "level": 0.498,
+       "dist_atr": 6.74
+      }
+     ],
+     "open_fvgs": [
+      {
+       "dir": -1,
+       "low": 0.6919,
+       "high": 0.6953,
+       "retraced": true,
+       "candles_ago": 1124
+      },
+      {
+       "dir": -1,
+       "low": 0.6494,
+       "high": 0.6528,
+       "retraced": true,
+       "candles_ago": 123
+      },
+      {
+       "dir": -1,
+       "low": 0.6333,
+       "high": 0.6358,
+       "retraced": false,
+       "candles_ago": 80
+      },
+      {
+       "dir": -1,
+       "low": 0.5925,
+       "high": 0.599,
+       "retraced": false,
+       "candles_ago": 48
+      },
+      {
+       "dir": -1,
+       "low": 0.5576,
+       "high": 0.587,
+       "retraced": true,
+       "candles_ago": 47
+      }
+     ],
+     "order_blocks": [
+      {
+       "dir": 1,
+       "low": 0.5954,
+       "high": 0.6033,
+       "state": "breaker",
+       "candles_ago": 181
+      },
+      {
+       "dir": 1,
+       "low": 0.6248,
+       "high": 0.6307,
+       "state": "breaker",
+       "candles_ago": 155
+      },
+      {
+       "dir": 1,
+       "low": 0.6286,
+       "high": 0.6327,
+       "state": "breaker",
+       "candles_ago": 90
+      },
+      {
+       "dir": -1,
+       "low": 0.6354,
+       "high": 0.6406,
+       "state": "active",
+       "candles_ago": 79
+      },
+      {
+       "dir": -1,
+       "low": 0.5631,
+       "high": 0.5688,
+       "state": "active",
+       "candles_ago": 2
+      }
+     ],
+     "last_sweep": {
+      "bull": 1,
+      "bear": 85
+     },
+     "killzone_now": null
+    },
+    "recent_events": [
+     {
+      "t": 1950,
+      "time": 1796425199999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.5925,
+      "zone_high": 0.599,
+      "size_atr": 0.503,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 1951,
+      "time": 1796426099999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.5576,
+      "zone_high": 0.587,
+      "size_atr": 1.809,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 1953,
+      "time": 1796427899999,
+      "event": "FVG_RETRACE",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.5576,
+      "zone_high": 0.587,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 1968,
+      "time": 1796441399999,
+      "event": "WEAK_BREAK",
+      "dir": 1,
+      "level": 0.553,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.431,
+      "killzone": "Asia",
+      "info": "no displacement"
+     },
+     {
+      "t": 1972,
+      "time": 1796444999999,
+      "event": "WEAK_BREAK",
+      "dir": 1,
+      "level": 0.5602,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.149,
+      "killzone": "Asia",
+      "info": "no displacement"
+     },
+     {
+      "t": 1992,
+      "time": 1796462999999,
+      "event": "SWEEP",
+      "dir": 1,
+      "level": 0.5611,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.306,
+      "killzone": "London",
+      "info": "sell-side liquidity swept (swing low)"
+     },
+     {
+      "t": 1996,
+      "time": 1796466599999,
+      "event": "BOS",
+      "dir": -1,
+      "level": 0.559,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 0.374,
+      "killzone": null,
+      "info": "with displacement"
+     },
+     {
+      "t": 1996,
+      "time": 1796466599999,
+      "event": "ORDER_BLOCK",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.5631,
+      "zone_high": 0.5688,
+      "size_atr": null,
+      "killzone": null,
+      "info": "last bullish candle before the displacement"
+     },
+     {
+      "t": 1997,
+      "time": 1796467499999,
+      "event": "SWEEP",
+      "dir": 1,
+      "level": 0.5479,
+      "zone_low": null,
+      "zone_high": null,
+      "size_atr": 1.302,
+      "killzone": null,
+      "info": "sell-side liquidity swept (swing low)"
+     },
+     {
+      "t": 1997,
+      "time": 1796467499999,
+      "event": "OB_RETEST",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.5631,
+      "zone_high": 0.5688,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first return into the order block"
+     }
+    ]
+   },
+   "5m": {
+    "state": {
+     "trend": "down",
+     "last_break": {
+      "kind": "BOS",
+      "dir": -1,
+      "level": 0.559,
+      "candles_ago": 8
+     },
+     "dealing_range": {
+      "high": 0.5682,
+      "low": 0.5391,
+      "position": 0.49828178694157904,
+      "zone": "discount"
+     },
+     "ote": {
+      "dir": -1,
+      "low": 0.564164,
+      "high": 0.566238,
+      "candles_ago": 8
+     },
+     "liquidity_above": [
+      {
+       "kind": "swing high",
+       "level": 0.5682,
+       "dist_atr": 2.53
+      },
+      {
+       "kind": "swing high",
+       "level": 0.5688,
+       "dist_atr": 2.63
+      },
+      {
+       "kind": "equal highs",
+       "level": 0.5719,
+       "dist_atr": 3.17
+      }
+     ],
+     "liquidity_below": [
+      {
+       "kind": "swing low",
+       "level": 0.5391,
+       "dist_atr": 2.51
+      },
+      {
+       "kind": "swing low",
+       "level": 0.5374,
+       "dist_atr": 2.8
+      },
+      {
+       "kind": "swing low",
+       "level": 0.5316,
+       "dist_atr": 3.81
+      }
+     ],
+     "open_fvgs": [
+      {
+       "dir": -1,
+       "low": 0.6508,
+       "high": 0.652,
+       "retraced": true,
+       "candles_ago": 374
+      },
+      {
+       "dir": -1,
+       "low": 0.6273,
+       "high": 0.6294,
+       "retraced": true,
+       "candles_ago": 240
+      },
+      {
+       "dir": -1,
+       "low": 0.5982,
+       "high": 0.6004,
+       "retraced": false,
+       "candles_ago": 149
+      },
+      {
+       "dir": -1,
+       "low": 0.5925,
+       "high": 0.5977,
+       "retraced": false,
+       "candles_ago": 148
+      },
+      {
+       "dir": 1,
+       "low": 0.537,
+       "high": 0.5414,
+       "retraced": true,
+       "candles_ago": 107
+      }
+     ],
+     "order_blocks": [
+      {
+       "dir": -1,
+       "low": 0.6718,
+       "high": 0.6727,
+       "state": "active",
+       "candles_ago": 739
+      },
+      {
+       "dir": -1,
+       "low": 0.6543,
+       "high": 0.6584,
+       "state": "active",
+       "candles_ago": 390
+      },
+      {
+       "dir": -1,
+       "low": 0.6358,
+       "high": 0.6403,
+       "state": "active",
+       "candles_ago": 246
+      },
+      {
+       "dir": -1,
+       "low": 0.5662,
+       "high": 0.5686,
+       "state": "active",
+       "candles_ago": 21
+      },
+      {
+       "dir": -1,
+       "low": 0.5663,
+       "high": 0.568,
+       "state": "active",
+       "candles_ago": 8
+      }
+     ],
+     "last_sweep": {
+      "bull": 149,
+      "bear": 73
+     },
+     "killzone_now": null
+    },
+    "recent_events": [
+     {
+      "t": 4990,
+      "time": 1796466599999,
+      "event": "ORDER_BLOCK",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.5663,
+      "zone_high": 0.568,
+      "size_atr": null,
+      "killzone": null,
+      "info": "last bullish candle before the displacement"
+     },
+     {
+      "t": 4991,
+      "time": 1796466899999,
+      "event": "FVG_RETRACE",
+      "dir": 1,
+      "level": null,
+      "zone_low": 0.5511,
+      "zone_high": 0.5532,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 4991,
+      "time": 1796466899999,
+      "event": "FVG_FILLED",
+      "dir": 1,
+      "level": null,
+      "zone_low": 0.5511,
+      "zone_high": 0.5532,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 4991,
+      "time": 1796466899999,
+      "event": "FVG",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.5575,
+      "zone_high": 0.5642,
+      "size_atr": 1.629,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 4992,
+      "time": 1796467199999,
+      "event": "OB_RETEST",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.5663,
+      "zone_high": 0.568,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first return into the order block"
+     },
+     {
+      "t": 4992,
+      "time": 1796467199999,
+      "event": "FVG_RETRACE",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.5575,
+      "zone_high": 0.5642,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 4992,
+      "time": 1796467199999,
+      "event": "FVG_FILLED",
+      "dir": -1,
+      "level": null,
+      "zone_low": 0.5575,
+      "zone_high": 0.5642,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 4993,
+      "time": 1796467499999,
+      "event": "FVG",
+      "dir": 1,
+      "level": null,
+      "zone_low": 0.5575,
+      "zone_high": 0.5602,
+      "size_atr": 0.493,
+      "killzone": null,
+      "info": ""
+     },
+     {
+      "t": 4994,
+      "time": 1796467799999,
+      "event": "FVG_RETRACE",
+      "dir": 1,
+      "level": null,
+      "zone_low": 0.5575,
+      "zone_high": 0.5602,
+      "size_atr": null,
+      "killzone": null,
+      "info": "first retrace into the gap"
+     },
+     {
+      "t": 4994,
+      "time": 1796467799999,
+      "event": "FVG_FILLED",
+      "dir": 1,
+      "level": null,
+      "zone_low": 0.5575,
+      "zone_high": 0.5602,
+      "size_atr": null,
+      "killzone": null,
+      "info": ""
+     }
+    ]
+   }
+  }
+ }
+}
