@@ -1780,3 +1780,6 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 ## 2026-12-05 11:12 UTC
 - **EXCLUDED** ADA - 7-day average volume $22M < $50M
 - **EXCLUDED** ENA - 7-day average volume $25M < $50M; spread 0.116% > 0.1%
+
+## 2026-12-05 12:12 UTC
+- **EXCLUDED** UNI - 7-day average volume $33M < $50M; order book too thin: $221k within 1% (need $250k)
