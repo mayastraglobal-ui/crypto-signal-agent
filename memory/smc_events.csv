@@ -48637,3 +48637,14 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-04 23:00,SUI,15m,FVG,bear,,0.5925,0.599,0.503,,1h,EXPANSION,,smc-1.0,Binance
 2026-12-04 23:15,SUI,15m,FVG,bear,,0.5576,0.587,1.809,,1h,EXPANSION,,smc-1.0,Binance
 2026-12-04 23:45,SUI,15m,FVG_RETRACE,bear,,0.5576,0.587,,,1h,EXPANSION,first retrace into the gap,smc-1.0,Binance
+2026-12-05 02:00,ZEC,1h,FVG_RETRACE,bull,,768.82,840.17,,Asia,4h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-05 01:30,ZEC,30m,BOS,bear,858.18,,,0.522,Asia,1h,WEAK_BULL,with displacement,smc-1.0,Binance
+2026-12-05 01:30,ZEC,30m,ORDER_BLOCK,bear,,872.78,951.07,,Asia,1h,WEAK_BULL,last bullish candle before the displacement,smc-1.0,Binance
+2026-12-05 02:00,ZEC,30m,BREAKER_RETEST,bull,,802.7,807.77,,Asia,1h,TRANSITION,failed order block retested from the other side,smc-1.0,Binance
+2026-12-05 02:00,ZEC,30m,FVG_RETRACE,bull,,768.82,824.74,,Asia,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-05 02:00,ZEC,30m,FVG,bear,,849.38,879.78,0.821,Asia,1h,TRANSITION,,smc-1.0,Binance
+2026-12-05 01:30,ZEC,15m,BOS,bear,858.18,,,0.689,Asia,1h,WEAK_BULL,with displacement,smc-1.0,Binance
+2026-12-05 01:30,ZEC,15m,ORDER_BLOCK,bear,,895.24,915.78,,Asia,1h,WEAK_BULL,last bullish candle before the displacement,smc-1.0,Binance
+2026-12-05 01:45,ZEC,15m,FVG,bear,,849.38,859.03,0.347,Asia,1h,WEAK_BULL,,smc-1.0,Binance
+2026-12-05 02:00,ZEC,15m,BREAKER_RETEST,bull,,802.7,807.52,,Asia,1h,TRANSITION,failed order block retested from the other side,smc-1.0,Binance
+2026-12-05 02:00,ZEC,15m,BREAKER_RETEST,bull,,798.0,807.6,,Asia,1h,TRANSITION,failed order block retested from the other side,smc-1.0,Binance
