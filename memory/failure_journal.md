@@ -2202,3 +2202,67 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
   - at entry: session NY AM, conditions: overextended_entry
   - what happened: false_breakout
   - root cause / fix: (review)
+
+### SOL SHORT 30m P01-BREAKOUT-V2 v1.0 - exit-rule -0.13R
+- timestamp: 2026-12-05 18:55 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: TEST result -0.13R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P01-BREAKOUT-V2 v1.0 · asset: SOL · timeframe: 30m · regime: EXPANSION · review: 2026-12-12
+  - signal 2026-12-04 22:59 UTC, closed 2026-12-05 17:29 UTC, stage TEST
+  - MAE -0.55R / MFE +1.43R
+  - at entry: session outside killzones, conditions: overextended_entry, late_entry, no_displacement, wrong_session
+  - what happened: volatility_spike
+  - root cause / fix: (review)
+
+### BTC SHORT 1h TRD-H4-BREAKOUT-S3 v1.0 - SL -1.02R
+- timestamp: 2026-12-05 18:55 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: PAPER_TRADING result -1.02R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: TRD-H4-BREAKOUT-S3 v1.0 · asset: BTC · timeframe: 1h · regime: STRONG_BEAR · review: 2026-12-12
+  - signal 2026-12-05 12:59 UTC, closed 2026-12-05 17:59 UTC, stage PAPER_TRADING
+  - MAE -1.22R / MFE +0.17R
+  - at entry: session NY AM, conditions: overextended_entry
+  - what happened: false_breakout
+  - root cause / fix: (review)
+
+### BTC SHORT 1h P08-SESSION-BREAKOUT-V1 v1.0 - SL -1.02R
+- timestamp: 2026-12-05 18:55 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: TEST result -1.02R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P08-SESSION-BREAKOUT-V1 v1.0 · asset: BTC · timeframe: 1h · regime: STRONG_BEAR · review: 2026-12-12
+  - signal 2026-12-05 12:59 UTC, closed 2026-12-05 17:59 UTC, stage TEST
+  - MAE -1.46R / MFE +0.39R
+  - at entry: session NY AM, conditions: overextended_entry
+  - what happened: false_breakout
+  - root cause / fix: (review)
+
+### BTC SHORT 1h P08-SESSION-BREAKOUT-V4 v1.0 - SL -1.02R
+- timestamp: 2026-12-05 18:55 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: TEST result -1.02R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P08-SESSION-BREAKOUT-V4 v1.0 · asset: BTC · timeframe: 1h · regime: STRONG_BEAR · review: 2026-12-12
+  - signal 2026-12-05 12:59 UTC, closed 2026-12-05 17:59 UTC, stage TEST
+  - MAE -1.46R / MFE +0.39R
+  - at entry: session NY AM, conditions: overextended_entry
+  - what happened: false_breakout
+  - root cause / fix: (review)
+
+### ETH SHORT 30m P01-BREAKOUT-V2 v1.0 - SL -1.03R
+- timestamp: 2026-12-05 18:55 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: TEST result -1.03R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P01-BREAKOUT-V2 v1.0 · asset: ETH · timeframe: 30m · regime: EXPANSION · review: 2026-12-12
+  - signal 2026-12-05 12:59 UTC, closed 2026-12-05 17:29 UTC, stage TEST
+  - MAE -1.25R / MFE +0.59R
+  - at entry: session NY AM, conditions: overextended_entry, late_entry
+  - what happened: false_breakout
+  - root cause / fix: (review)
+
+### XRP SHORT 30m P04-MACD-SUPERTREND-V2 v1.0 - SL -1.04R
+- timestamp: 2026-12-05 18:55 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: TEST result -1.04R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P04-MACD-SUPERTREND-V2 v1.0 · asset: XRP · timeframe: 30m · regime: STRONG_BEAR · review: 2026-12-12
+  - signal 2026-12-05 12:59 UTC, closed 2026-12-05 17:29 UTC, stage TEST
+  - MAE -1.20R / MFE +0.39R
+  - at entry: session NY AM, conditions: no_displacement
+  - what happened: -
+  - root cause / fix: (review)
+
+### XRP SHORT 30m P04-MACD-SUPERTREND-V5 v1.0 - SL -1.04R
+- timestamp: 2026-12-05 18:55 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: TEST result -1.04R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P04-MACD-SUPERTREND-V5 v1.0 · asset: XRP · timeframe: 30m · regime: STRONG_BEAR · review: 2026-12-12
+  - signal 2026-12-05 12:59 UTC, closed 2026-12-05 17:29 UTC, stage TEST
+  - MAE -1.20R / MFE +0.39R
+  - at entry: session NY AM, conditions: no_displacement
+  - what happened: -
+  - root cause / fix: (review)
+
+### ETH SHORT 30m P07-SQUEEZE-RETEST-V2 v1.0 - exit-rule -0.90R
+- timestamp: 2026-12-05 18:55 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: TEST result -0.90R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P07-SQUEEZE-RETEST-V2 v1.0 · asset: ETH · timeframe: 30m · regime: STRONG_BEAR · review: 2026-12-12
+  - signal 2026-12-05 14:59 UTC, closed 2026-12-05 17:29 UTC, stage TEST
+  - MAE -0.98R / MFE +0.71R
+  - at entry: session NY AM, conditions: no_displacement
+  - what happened: -
+  - root cause / fix: (review)
