@@ -5180,3 +5180,92 @@
     kind: RETEST
     tf: 30m
     parent_cell: donchian_breakout-VEXIT-FDISP@1.0|30m
+- id: TRD-H4-PULLBACK-S4-S2
+  version: '1.0'
+  status: FORMALIZED
+  family: mtf_pullback
+  gate: trend
+  regimes:
+  - STRONG_BULL
+  - WEAK_BULL
+  - STRONG_BEAR
+  - WEAK_BEAR
+  - EXPANSION
+  - COMPRESSION
+  - RANGE
+  - TRANSITION
+  source: 'engine rule-significance test: TRD-H4-PULLBACK-S4@1.0 without one entry rule'
+  hypothesis: 'The rule ''low <= ema(close,20) / high >= ema(close,20)'' adds nothing to TRD-H4-PULLBACK-S4@1.0:
+    the simpler card without it should do at least as well on new data (fewer rules = less room for overfitting).'
+  timeframes:
+  - 1h
+  - 30m
+  - 15m
+  - 5m
+  description: 'Inside the 4H Donchian trend window: price dips to the EMA20 and closes back above it with a bullish
+    candle (shorts mirrored); limit entry 0.25 ATR below the close.'
+  logic: 'trend4h_long = the 4H Donchian setup would hold a long now (engine/trend4h.py, frozen rules). On the trade
+    timeframe: the candle''s low touched the EMA20, it closed above the EMA20 and above its open. Limit 0.25 ATR
+    below the close for 3 candles (maker fee). Stop 2 ATR; targets 2R and 3R; exit when the 4H window closes. No
+    trade when fees + slippage would cost more than 0.25R.'
+  long:
+  - trend4h_long == 1
+  - close > ema(close,20)
+  short:
+  - trend4h_short == 1
+  - close < ema(close,20)
+  exit_long:
+  - trend4h_long != 1
+  exit_short:
+  - trend4h_short != 1
+  entry:
+    type: limit
+    offset_atr: 0.25
+    valid_bars: 3
+  stop:
+    method: atr
+    atr: 2.0
+    max_cost_r: 0.25
+  targets:
+    long:
+    - 2R
+    - 3R
+    short:
+    - 2R
+    - 3R
+    split:
+    - 0.5
+    - 0.5
+  time_stop_bars: 48
+  cooldown_bars: 3
+  known_weaknesses: Only trades while a 4H breakout is active (a few windows a month per coin); on 5m most stops
+    are too close for the fee cap; the limit misses pullbacks that turn at once.
+  edge:
+    type: behavioural
+    works_in:
+    - STRONG_BULL
+    - WEAK_BULL
+    - STRONG_BEAR
+    - WEAK_BEAR
+    - EXPANSION
+    - COMPRESSION
+    - RANGE
+    - TRANSITION
+    who_pays: traders who fade a fresh 4H breakout on its first pullback, and late sellers into value
+    mechanism: a 4H breakout with volume and ADX starts a trend (the library's measured edge); pullbacks inside
+      it are profit-taking, and a close back above the EMA20 shows the trend side returning, at a better price than
+      the 4H close
+    fails_when: false 4H breakouts that fall back inside the range, and choppy pullbacks that keep touching the
+      EMA
+    kill_rule: FAILED by the research when the unseen-data part of the backtest turns negative, or when it no longer
+      beats TRD-H4-PULLBACK-noT4
+  changelog:
+  - '1.0 (2026-12-05): TRD-H4-PULLBACK-S4@1.0 without entry rule ''low <= ema(close,20) / high >= ema(close,20)''
+    (rule significance test)'
+  added: '2026-12-05'
+  factory: variant_search
+  variant_of: TRD-H4-PULLBACK-S4@1.0
+  parent: 'result: TRD-H4-PULLBACK-S4@1.0 1h'
+  evidence_class: BACKTEST_EVIDENCE
+  factory_evidence: 'TRD-H4-PULLBACK-S4@1.0 1h: with the rule 951 trades avg +0.061R; without rule 2 (low <= ema(close,20)
+    / high >= ema(close,20)): 1654 trades avg +0.176R - the rule does not improve the result'

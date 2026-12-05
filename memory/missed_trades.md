@@ -3618,3 +3618,165 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
   - trend_pullback v1.0 15m: blocked by the regime gate
   - trend_pullback v1.0 1h: blocked by the regime gate
   - trend_pullback v1.0 30m: blocked by the regime gate
+
+### BTC down -16.4% (7.4x ATR), 2026-12-04 13:00 -> 2026-12-05 02:00
+- timestamp: 2026-12-05 03:31 UTC · source: engine: daily research run · evidence: FACT: move of 7.4x the 1H ATR within 12 hours; 255 strategy / timeframe tests checked · confidence: measured on closed candles · strategy: all · asset: BTC · timeframe: 1h · regime: STRONG_BEAR · review: 2026-12-12
+  - verdict: identifiable: at least one strategy had a valid signal before the move
+  - P01-BREAKOUT-V4-S1 v1.0 4h: signal
+  - P02-EMA-PULLBACK-V4-S6-FHTF-S4-S2 v1.0 4h: signal
+  - P03-FIB-PULLBACK-V2 v1.0 1h: signal
+  - P03-FIB-PULLBACK-V2 v1.0 30m: signal
+  - P03-FIB-PULLBACK-V5 v1.0 1h: signal
+  - P03-FIB-PULLBACK-V5 v1.0 30m: signal
+  - P03-FIB-PULLBACK-V5-S2 v1.0 15m: signal
+  - P03-FIB-PULLBACK-V5-S2 v1.0 1h: signal
+  - P03-FIB-PULLBACK-V5-S2 v1.0 30m: signal
+  - S8-PDH-PDL-SWEEP-noSMC v1.0 30m: no valid stop / target
+  - TRD-H4-BREAKOUT-S2 v1.0 15m: signal
+  - TRD-H4-BREAKOUT-S2 v1.0 30m: signal
+  - TRD-H4-BREAKOUT-S2 v1.0 5m: signal
+  - TRD-H4-BREAKOUT-S3-S2 v1.0 15m: signal
+  - TRD-H4-BREAKOUT-S3-S2 v1.0 1h: signal
+  - TRD-H4-BREAKOUT-S3-S2 v1.0 30m: signal
+  - TRD-H4-BREAKOUT-S3-S2 v1.0 5m: signal
+  - TRD-H4-PULLBACK v1.0 15m: signal
+  - TRD-H4-PULLBACK v1.0 1h: signal
+  - TRD-H4-PULLBACK v1.0 30m: signal
+  - TRD-H4-PULLBACK v1.0 5m: signal
+  - TRD-H4-PULLBACK-S2 v1.0 15m: signal
+  - TRD-H4-PULLBACK-S2 v1.0 1h: signal
+  - TRD-H4-PULLBACK-S2 v1.0 30m: signal
+  - TRD-H4-PULLBACK-S2 v1.0 5m: signal
+  - TRD-H4-PULLBACK-S4 v1.0 15m: signal
+  - TRD-H4-PULLBACK-S4 v1.0 1h: signal
+  - TRD-H4-PULLBACK-S4 v1.0 30m: signal
+  - TRD-H4-PULLBACK-S4 v1.0 5m: signal
+  - TRD-H4-PULLBACK-noT4 v1.0 15m: signal
+  - TRD-H4-PULLBACK-noT4 v1.0 1h: signal
+  - TRD-H4-PULLBACK-noT4 v1.0 30m: signal
+  - TRD-H4-PULLBACK-noT4 v1.0 5m: signal
+  - rsi2_dip_buy v1.0 15m: blocked by the regime gate
+  - rsi2_dip_buy v1.0 30m: blocked by the regime gate
+  - trend_pullback v1.0 15m: signal
+  - trend_pullback v1.0 1h: signal
+  - trend_pullback v1.0 30m: signal
+
+### ETH down -13.6% (7.8x ATR), 2026-12-04 13:00 -> 2026-12-05 02:00
+- timestamp: 2026-12-05 03:31 UTC · source: engine: daily research run · evidence: FACT: move of 7.8x the 1H ATR within 12 hours; 255 strategy / timeframe tests checked · confidence: measured on closed candles · strategy: all · asset: ETH · timeframe: 1h · regime: HIGH_VOL_RANGE · review: 2026-12-12
+  - verdict: identifiable: at least one strategy had a valid signal before the move
+  - P02-EMA-PULLBACK-V4-S6-FHTF-S4-S2 v1.0 4h: blocked by the permission gate
+  - P03-FIB-PULLBACK-V5-S2 v1.0 1h: blocked by the regime gate
+  - P03-FIB-PULLBACK-V5-S2 v1.0 30m: blocked by the regime gate
+  - TRD-H4-PULLBACK-noT4 v1.0 30m: blocked by the regime gate
+  - TRD-H4-PULLBACK-noT4 v1.0 5m: blocked by the regime gate
+  - rsi2_dip_buy v1.0 15m: blocked by the regime gate
+  - rsi2_dip_buy v1.0 1h: signal
+  - rsi2_dip_buy v1.0 30m: blocked by the regime gate
+  - trend_pullback v1.0 30m: blocked by the regime gate
+
+### SOL down -16.5% (8.3x ATR), 2026-12-04 13:00 -> 2026-12-05 02:00
+- timestamp: 2026-12-05 03:31 UTC · source: engine: daily research run · evidence: FACT: move of 8.3x the 1H ATR within 12 hours; 255 strategy / timeframe tests checked · confidence: measured on closed candles · strategy: all · asset: SOL · timeframe: 1h · regime: HIGH_VOL_RANGE · review: 2026-12-12
+  - verdict: identifiable: at least one strategy had a valid signal before the move
+  - P02-EMA-PULLBACK-V4-S2 v1.0 4h: blocked by the permission gate
+  - P02-EMA-PULLBACK-V4-S6-FHTF-S2 v1.0 4h: blocked by the permission gate
+  - P02-EMA-PULLBACK-V4-S6-FHTF-S4-S2 v1.0 4h: blocked by the permission gate
+  - P03-FIB-PULLBACK-V2 v1.0 30m: blocked by the regime gate
+  - P03-FIB-PULLBACK-V5 v1.0 30m: blocked by the regime gate
+  - P03-FIB-PULLBACK-V5-S2 v1.0 1h: blocked by the regime gate
+  - P03-FIB-PULLBACK-V5-S2 v1.0 30m: blocked by the regime gate
+  - P07-SQUEEZE-RETEST-V4-S2 v1.0 4h: blocked by the permission gate
+  - TRD-H4-BREAKOUT-noT4 v1.0 1h: blocked by the regime gate
+  - TRD-H4-BREAKOUT-noT4 v1.0 5m: blocked by the regime gate
+  - TRD-H4-PULLBACK-noT4 v1.0 15m: blocked by the regime gate
+  - TRD-H4-PULLBACK-noT4 v1.0 30m: blocked by the regime gate
+  - TRD-H4-PULLBACK-noT4 v1.0 5m: signal
+  - donchian_breakout-VEXIT-S4 v1.0 1h: blocked by the regime gate
+  - rsi2_dip_buy v1.0 15m: signal
+  - trend_pullback v1.0 15m: signal
+  - trend_pullback v1.0 30m: blocked by the regime gate
+
+### BNB down -16.8% (10.2x ATR), 2026-12-04 13:00 -> 2026-12-05 02:00
+- timestamp: 2026-12-05 03:31 UTC · source: engine: daily research run · evidence: FACT: move of 10.2x the 1H ATR within 12 hours; 255 strategy / timeframe tests checked · confidence: measured on closed candles · strategy: all · asset: BNB · timeframe: 1h · regime: STRONG_BEAR · review: 2026-12-12
+  - verdict: identifiable: at least one strategy had a valid signal before the move
+  - P01-BREAKOUT-V4-S1 v1.0 4h: blocked by the regime gate
+  - P02-EMA-PULLBACK-V4-S6-FHTF-S2 v1.0 4h: blocked by the regime gate
+  - P02-EMA-PULLBACK-V4-S6-FHTF-S4-S2 v1.0 4h: blocked by the regime gate
+  - P03-FIB-PULLBACK-V2 v1.0 15m: blocked by the permission gate
+  - P03-FIB-PULLBACK-V2 v1.0 30m: blocked by the permission gate
+  - P03-FIB-PULLBACK-V4-S2 v1.0 4h: blocked by the regime gate
+  - P03-FIB-PULLBACK-V4-S2-S1 v1.0 4h: blocked by the regime gate
+  - P03-FIB-PULLBACK-V5 v1.0 15m: signal
+  - P03-FIB-PULLBACK-V5 v1.0 30m: signal
+  - P03-FIB-PULLBACK-V5-S2 v1.0 15m: signal
+  - P03-FIB-PULLBACK-V5-S2 v1.0 30m: signal
+  - P07-SQUEEZE-RETEST-V4-S2 v1.0 4h: blocked by the regime gate
+  - TRD-H4-PULLBACK-noT4 v1.0 15m: signal
+  - TRD-H4-PULLBACK-noT4 v1.0 5m: signal
+  - rsi2_dip_buy v1.0 15m: blocked by the regime gate
+  - rsi2_dip_buy v1.0 1h: blocked by the regime gate
+  - rsi2_dip_buy v1.0 30m: blocked by the regime gate
+  - trend_pullback v1.0 15m: signal
+  - trend_pullback v1.0 30m: signal
+
+### XRP down -14.0% (7.3x ATR), 2026-12-04 13:00 -> 2026-12-05 02:00
+- timestamp: 2026-12-05 03:31 UTC · source: engine: daily research run · evidence: FACT: move of 7.3x the 1H ATR within 12 hours; 255 strategy / timeframe tests checked · confidence: measured on closed candles · strategy: all · asset: XRP · timeframe: 1h · regime: STRONG_BEAR · review: 2026-12-12
+  - verdict: identifiable: at least one strategy had a valid signal before the move
+  - P02-EMA-PULLBACK-V4-S6-FHTF-S2 v1.0 4h: blocked by the regime gate
+  - P02-EMA-PULLBACK-V4-S6-FHTF-S4-S2 v1.0 4h: blocked by the regime gate
+  - P03-FIB-PULLBACK-V2 v1.0 30m: blocked by the permission gate
+  - P03-FIB-PULLBACK-V4-S2-S1 v1.0 4h: blocked by the regime gate
+  - P03-FIB-PULLBACK-V5 v1.0 30m: signal
+  - P03-FIB-PULLBACK-V5-S2 v1.0 15m: signal
+  - P03-FIB-PULLBACK-V5-S2 v1.0 30m: signal
+  - P07-SQUEEZE-RETEST-V4-S2 v1.0 4h: blocked by the regime gate
+  - TRD-H4-BREAKOUT v1.0 5m: signal
+  - TRD-H4-BREAKOUT-S2 v1.0 15m: signal
+  - TRD-H4-BREAKOUT-S2 v1.0 30m: signal
+  - TRD-H4-BREAKOUT-S2 v1.0 5m: signal
+  - TRD-H4-BREAKOUT-S3 v1.0 15m: signal
+  - TRD-H4-BREAKOUT-S3 v1.0 5m: signal
+  - TRD-H4-BREAKOUT-S3-S2 v1.0 15m: signal
+  - TRD-H4-BREAKOUT-S3-S2 v1.0 1h: signal
+  - TRD-H4-BREAKOUT-S3-S2 v1.0 30m: signal
+  - TRD-H4-BREAKOUT-S3-S2 v1.0 5m: signal
+  - TRD-H4-BREAKOUT-noT4 v1.0 5m: signal
+  - TRD-H4-PULLBACK v1.0 15m: signal
+  - TRD-H4-PULLBACK v1.0 30m: signal
+  - TRD-H4-PULLBACK v1.0 5m: signal
+  - TRD-H4-PULLBACK-S2 v1.0 15m: signal
+  - TRD-H4-PULLBACK-S2 v1.0 30m: signal
+  - TRD-H4-PULLBACK-S2 v1.0 5m: signal
+  - TRD-H4-PULLBACK-S4 v1.0 15m: signal
+  - TRD-H4-PULLBACK-S4 v1.0 30m: signal
+  - TRD-H4-PULLBACK-S4 v1.0 5m: signal
+  - TRD-H4-PULLBACK-noT4 v1.0 15m: signal
+  - TRD-H4-PULLBACK-noT4 v1.0 30m: signal
+  - TRD-H4-PULLBACK-noT4 v1.0 5m: signal
+  - rsi2_dip_buy v1.0 15m: blocked by the regime gate
+  - trend_pullback v1.0 15m: signal
+  - trend_pullback v1.0 30m: signal
+
+### SUI down -16.2% (7.6x ATR), 2026-12-04 13:00 -> 2026-12-05 02:00
+- timestamp: 2026-12-05 03:31 UTC · source: engine: daily research run · evidence: FACT: move of 7.6x the 1H ATR within 12 hours; 255 strategy / timeframe tests checked · confidence: measured on closed candles · strategy: all · asset: SUI · timeframe: 1h · regime: HIGH_VOL_RANGE · review: 2026-12-12
+  - verdict: identifiable: at least one strategy had a valid signal before the move
+  - P02-EMA-PULLBACK-V4-S2 v1.0 4h: blocked by the permission gate
+  - P02-EMA-PULLBACK-V4-S6-FHTF-S2 v1.0 4h: blocked by the permission gate
+  - P02-EMA-PULLBACK-V4-S6-FHTF-S4-S2 v1.0 4h: blocked by the permission gate
+  - P03-FIB-PULLBACK-V2 v1.0 15m: blocked by the regime gate
+  - P03-FIB-PULLBACK-V2 v1.0 1h: blocked by the regime gate
+  - P03-FIB-PULLBACK-V2 v1.0 30m: blocked by the regime gate
+  - P03-FIB-PULLBACK-V5 v1.0 15m: blocked by the regime gate
+  - P03-FIB-PULLBACK-V5 v1.0 1h: blocked by the regime gate
+  - P03-FIB-PULLBACK-V5 v1.0 30m: blocked by the regime gate
+  - P03-FIB-PULLBACK-V5-S2 v1.0 15m: blocked by the regime gate
+  - P03-FIB-PULLBACK-V5-S2 v1.0 1h: blocked by the regime gate
+  - P03-FIB-PULLBACK-V5-S2 v1.0 30m: blocked by the regime gate
+  - P07-SQUEEZE-RETEST-V4-S2 v1.0 4h: blocked by the permission gate
+  - TRD-H4-PULLBACK-noT4 v1.0 15m: blocked by the regime gate
+  - TRD-H4-PULLBACK-noT4 v1.0 1h: blocked by the regime gate
+  - TRD-H4-PULLBACK-noT4 v1.0 30m: blocked by the regime gate
+  - TRD-H4-PULLBACK-noT4 v1.0 5m: blocked by the regime gate
+  - rsi2_dip_buy v1.0 15m: signal
+  - trend_pullback v1.0 15m: blocked by the regime gate
+  - trend_pullback v1.0 1h: blocked by the regime gate
+  - trend_pullback v1.0 30m: blocked by the regime gate

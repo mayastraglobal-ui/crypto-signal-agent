@@ -601,3 +601,8 @@ BACKTESTING = tested, not good enough yet · VALIDATION = passed the backtest ga
 ## 2026-12-04 01:28 UTC
 - **P01-BREAKOUT-V3@1.0 4h**: BACKTESTING → **VALIDATION** (multiple-testing bar: t-statistic 2.88 of the average trade, needs 3.78 after 636 trials)
 - **P04-MACD-SUPERTREND-V3@1.0 4h**: BACKTESTING → **FAILED** (Monte Carlo 95% worst drawdown per 100 trades 18.9R - limit 17R; not profitable in BOTH train and unseen test)
+
+## 2026-12-05 03:31 UTC
+- **P01-BREAKOUT-V5-FRETEST@1.0 30m**: FAILED → **BACKTESTING** (avg +0.00R/trade (needs +0.10R); profit factor 1.01; recovery factor 0.15 (net +11.1R / max drawdown 75.6R) - needs 3; Monte Carlo 95% worst drawdown per 100 trades 26.8R - limit 17R; longest drawdown 1095 days = 60% of the tested period (limit 55%))
+- **TRD-H4-BREAKOUT@1.0 15m**: FAILED → **BACKTESTING** (avg +0.00R/trade (needs +0.10R); profit factor 1.00; recovery factor 0.04 (net +2.8R / max drawdown 64.8R) - needs 3; Monte Carlo 95% worst drawdown per 100 trades 31.7R - limit 17R; longest drawdown 1630 days = 91% of the tested period (limit 55%); not profitable in BOTH train and unseen test)
+- **donchian_breakout-VEXIT-S4@1.0 4h**: BACKTESTING → **PAPER_TRADING** (passed every Phase 8 test - paper signals start (logged, PAPER emails))
