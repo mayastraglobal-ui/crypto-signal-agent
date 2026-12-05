@@ -1,13 +1,13 @@
 # Weekly review · 2026-W49
 
-Made 2026-12-05 08:11 UTC by the hourly scan (engine/weekly_review.py). Live = the program's 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
+Made 2026-12-05 09:11 UTC by the hourly scan (engine/weekly_review.py). Live = the program's 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
 
 ## System check
 
 - ✅ nightly research ran on 6 of the last 7 days (last 2026-12-05)
-- ✅ hourly scan: last run 2026-12-05 08:11 UTC
+- ✅ hourly scan: last run 2026-12-05 09:11 UTC
 - ✅ program rotation: 93 of 93 strategy / timeframe tests re-tested in the last 7 days
-- ✅ live watcher: last heartbeat 2026-12-05 06:55 UTC (18 min ago)
+- ✅ live watcher: last heartbeat 2026-12-05 07:55 UTC (17 min ago)
 - ✅ TEST setups closed this week (GitHub record): 36
 
 ## Totals
@@ -47,7 +47,7 @@ Made 2026-12-05 08:11 UTC by the hourly scan (engine/weekly_review.py). Live = t
 ## Failure Lab (repairs for the loss causes)
 
 - P01-BREAKOUT-V2-FDISP-FNOTEXT@1.0 30m (NOTEXT for overextended_entry): +0.28R vs parent +0.05R, unseen +0.48R vs +0.19R - helped
-- P01-BREAKOUT-V2-FDISP-FRETEST@1.0 30m (RETEST for overextended_entry): +0.15R vs parent +0.05R, unseen +0.29R vs +0.19R - helped
+- P01-BREAKOUT-V2-FDISP-FRETEST@1.0 30m (RETEST for overextended_entry): +0.14R vs parent +0.05R, unseen +0.29R vs +0.19R - helped
 - P01-BREAKOUT-V2-FDISP@1.0 30m (DISP for false_breakout): +0.05R vs parent +0.01R, unseen +0.19R vs +0.12R - helped
 - P01-BREAKOUT-V2-FRETEST@1.0 30m (RETEST for false_breakout): +0.07R vs parent +0.01R, unseen +0.17R vs +0.12R - helped
 - P01-BREAKOUT-V5-FDISP-FRETEST@1.0 15m (RETEST for false_breakout): +0.01R vs parent -0.12R, unseen +0.03R vs -0.10R - helped
@@ -109,7 +109,7 @@ Made 2026-12-05 08:11 UTC by the hourly scan (engine/weekly_review.py). Live = t
 | P03-FIB-PULLBACK-V5 | 1h | SOL | TEST | silent | 10 | 40 | +0.13R | +0.22R | 0 (+0.0R) | +0.04R | +0.13R over 10 trades: still uncertain - could be luck |
 | P01-BREAKOUT-V2 | 30m | ETH | TEST | silent | 9 | 33 | -0.08R | -0.03R | 0 (+0.0R) | +0.14R | -0.08R over 9 trades: too early to say anything |
 | P01-BREAKOUT-V2 | 30m | SOL | TEST | silent | 9 | 22 | -0.44R | -0.36R | 0 (+0.0R) | +0.08R | -0.44R over 9 trades: too early to say anything |
-| P01-BREAKOUT-V5 | 30m | SUI | TEST | silent | 8 | 0 | -0.98R | -0.93R | 0 (+0.0R) | +0.02R | -0.98R over 8 trades: too early to say anything |
+| P01-BREAKOUT-V5 | 30m | SUI | TEST | silent | 8 | 0 | -0.98R | -0.93R | 0 (+0.0R) | +0.01R | -0.98R over 8 trades: too early to say anything |
 | TRD-H4-BREAKOUT-S3 | 1h | SOL | TEST | silent | 8 | 38 | +0.09R | +0.11R | 1 (+2.5R) | +0.19R | +0.09R over 8 trades: too early to say anything |
 | P01-BREAKOUT-V5 | 1h | SUI | TEST | silent | 7 | 14 | -0.57R | -0.55R | 0 (+0.0R) | +0.07R | -0.57R over 7 trades: too early to say anything |
 | P03-FIB-PULLBACK-V5 | 1h | SUI | TEST | silent | 7 | 43 | +0.23R | +0.27R | 0 (+0.0R) | +0.03R | +0.23R over 7 trades: too early to say anything |
@@ -134,7 +134,7 @@ Made 2026-12-05 08:11 UTC by the hourly scan (engine/weekly_review.py). Live = t
 | P01-BREAKOUT-V1 | 4h | XRP | TEST | silent | 1 | 100 | +2.49R | +2.50R | 1 (+2.5R) | +0.09R | +2.49R over 1 trade: too early to say anything |
 | P01-BREAKOUT-V2 | 15m | SUI | TEST | silent | 1 | 0 | -1.19R | -1.06R | 0 (+0.0R) | +0.01R | -1.19R over 1 trade: too early to say anything |
 | P01-BREAKOUT-V2 | 15m | XRP | TEST | silent | 1 | 0 | -1.19R | -1.06R | 0 (+0.0R) | -0.01R | -1.19R over 1 trade: too early to say anything |
-| P01-BREAKOUT-V4 | 4h | XRP | TEST | silent | 1 | 100 | +2.23R | +2.25R | 1 (+2.2R) | +0.06R | +2.23R over 1 trade: too early to say anything |
+| P01-BREAKOUT-V4 | 4h | XRP | TEST | silent | 1 | 100 | +2.23R | +2.25R | 1 (+2.2R) | +0.07R | +2.23R over 1 trade: too early to say anything |
 | P01-BREAKOUT-V5 | 1h | BTC | TEST | silent | 1 | 0 | -1.15R | -1.05R | 0 (+0.0R) | +0.02R | -1.15R over 1 trade: too early to say anything |
 | P02-EMA-PULLBACK-V1 | 4h | ZEC | TEST | silent | 1 | 0 | -0.46R | -0.44R | 1 (-0.5R) | +0.04R | -0.46R over 1 trade: too early to say anything |
 | P03-FIB-PULLBACK-V2 | 1h | SUI | TEST | silent | 1 | 100 | +2.48R | +2.50R | 0 (+0.0R) | +0.04R | +2.48R over 1 trade: too early to say anything |
