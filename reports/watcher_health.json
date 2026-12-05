@@ -1,10 +1,10 @@
 {
- "state": "SILENT",
- "checked_utc": "2026-12-05 18:56",
- "last_utc": "2026-12-05 15:20",
- "age_min": 216,
+ "state": "OK",
+ "checked_utc": "2026-12-05 20:18",
+ "last_utc": "2026-12-05 20:06",
+ "age_min": 12,
  "heartbeat": {
-  "utc": "2026-12-05 15:20",
+  "utc": "2026-12-05 20:06",
   "started_utc": "2026-12-03 15:29",
   "feed": "OKX USDT perpetuals",
   "coins": [
@@ -15,7 +15,7 @@
    "ZEC",
    "SUI"
   ],
-  "last_check_utc": "2026-12-05 15:20",
+  "last_check_utc": "2026-12-05 20:06",
   "last_check_ok": true,
   "fails": 0,
   "watching": {
@@ -23,12 +23,12 @@
    "PAPER": 11,
    "TEST": 14
   },
-  "open_trades": 14,
+  "open_trades": 8,
   "paused": false,
   "tests_on": true,
   "code_old": false,
   "shock_on": true,
-  "commands": "read 0 min ago"
+  "commands": "failing: ConnectTimeout"
  },
- "text": "live watcher SILENT: no heartbeat for 3h36m (last 2026-12-05 15:20 UTC) - the PC may be off, asleep or offline"
+ "text": "live watcher: last heartbeat 2026-12-05 20:06 UTC (12 min ago)"
 }

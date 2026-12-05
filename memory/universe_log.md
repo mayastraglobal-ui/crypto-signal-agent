@@ -1803,3 +1803,6 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 ## 2026-12-05 18:55 UTC
 - **EXCLUDED** UNI - 7-day average volume $33M < $50M; order book too thin: $226k within 1% (need $250k)
 - **EXCLUDED** ADA - 7-day average volume $22M < $50M; order book too thin: $226k within 1% (need $250k)
+
+## 2026-12-05 20:16 UTC
+- **EXCLUDED** ADA - 7-day average volume $22M < $50M

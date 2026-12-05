@@ -1,5 +1,5 @@
 {
- "last_entry_utc": "2026-12-05 13:10",
+ "last_entry_utc": "2026-12-05 20:00",
  "days": 30,
  "all": {
   "alerts": 94,
@@ -7,9 +7,9 @@
   "skipped": 1,
   "no_answer": 6,
   "plan_took": {
-   "n": 68,
-   "total_r": 63.349,
-   "avg_r": 0.932,
+   "n": 70,
+   "total_r": 61.349,
+   "avg_r": 0.876,
    "wins": 40
   },
   "plan_skipped": {
@@ -25,9 +25,9 @@
    "wins": 2
   },
   "plan_all": {
-   "n": 75,
-   "total_r": 66.849,
-   "avg_r": 0.891,
+   "n": 77,
+   "total_r": 64.849,
+   "avg_r": 0.842,
    "wins": 43
   },
   "yours": {
@@ -57,7 +57,7 @@
     "wins": 0
    }
   },
-  "missing_result": 16
+  "missing_result": 12
  },
  "recent": {
   "alerts": 86,
@@ -65,9 +65,9 @@
   "skipped": 1,
   "no_answer": 5,
   "plan_took": {
-   "n": 61,
-   "total_r": 65.471,
-   "avg_r": 1.073,
+   "n": 63,
+   "total_r": 63.471,
+   "avg_r": 1.007,
    "wins": 39
   },
   "plan_skipped": {
@@ -83,9 +83,9 @@
    "wins": 2
   },
   "plan_all": {
-   "n": 67,
-   "total_r": 69.971,
-   "avg_r": 1.044,
+   "n": 69,
+   "total_r": 67.971,
+   "avg_r": 0.985,
    "wins": 42
   },
   "yours": {
@@ -115,7 +115,7 @@
     "wins": 0
    }
   },
-  "missing_result": 16
+  "missing_result": 12
  },
  "per_strategy": [
   {
@@ -233,8 +233,8 @@
    "alerts": 16,
    "took": 16,
    "skipped": 0,
-   "plan_avg_r": 1.09,
-   "plan_n": 13,
+   "plan_avg_r": 0.812,
+   "plan_n": 15,
    "your_avg_r": 1.291,
    "your_n": 11
   },
