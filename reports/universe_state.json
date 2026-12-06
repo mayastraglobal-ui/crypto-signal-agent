@@ -5,15 +5,14 @@
   "SOL",
   "BNB",
   "XRP",
-  "ZEC",
-  "SUI"
+  "ZEC"
  ],
  "in_streak": {},
  "out_streak": {},
  "suspended": {
   "STRK": "2026-12-06"
  },
- "runs": 1577,
+ "runs": 1578,
  "last_eligibility": {
   "BTC": [],
   "ETH": [],
@@ -36,7 +35,9 @@
    "thin_book",
    "volume_7d"
   ],
-  "SUI": [],
+  "SUI": [
+   "volume_24h"
+  ],
   "AVAX": [
    "volume_7d"
   ],

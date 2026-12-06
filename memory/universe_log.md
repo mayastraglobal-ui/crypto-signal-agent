@@ -1820,3 +1820,7 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 
 ## 2026-12-06 15:11 UTC
 - **FLAG** ETH - possible wash volume: 24h volume is 1,012x the 1% order-book depth (flag only, not excluded)
+
+## 2026-12-06 17:11 UTC
+- **EXCLUDED** SUI - 24h volume $49M < $50M
+- **LEAVE** SUI - not eligible: 24h volume $49M < $50M
