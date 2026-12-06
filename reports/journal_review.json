@@ -1,9 +1,9 @@
 {
- "last_entry_utc": "2026-12-05 23:07",
+ "last_entry_utc": "2026-12-06 04:00",
  "days": 30,
  "all": {
-  "alerts": 94,
-  "took": 87,
+  "alerts": 95,
+  "took": 88,
   "skipped": 1,
   "no_answer": 6,
   "plan_took": {
@@ -57,7 +57,7 @@
     "wins": 0
    }
   },
-  "missing_result": 10
+  "missing_result": 11
  },
  "recent": {
   "alerts": 86,
@@ -115,7 +115,7 @@
     "wins": 0
    }
   },
-  "missing_result": 10
+  "missing_result": 11
  },
  "per_strategy": [
   {
@@ -220,8 +220,8 @@
   },
   {
    "cell": "P12-LEADER-V2 4h",
-   "alerts": 1,
-   "took": 1,
+   "alerts": 2,
+   "took": 2,
    "skipped": 0,
    "plan_avg_r": -1.0,
    "plan_n": 1,

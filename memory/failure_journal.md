@@ -2274,3 +2274,11 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
   - at entry: session outside killzones, conditions: overextended_entry, late_entry, no_displacement, wrong_session
   - what happened: volatility_spike, regime_mismatch
   - root cause / fix: (review)
+
+### ETH SHORT 1h P01-BREAKOUT-V5 v1.0 - SL -1.02R
+- timestamp: 2026-12-06 04:05 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: TEST result -1.02R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P01-BREAKOUT-V5 v1.0 · asset: ETH · timeframe: 1h · regime: EXPANSION · review: 2026-12-13
+  - signal 2026-12-05 12:59 UTC, closed 2026-12-06 03:59 UTC, stage TEST
+  - MAE -1.30R / MFE +0.56R
+  - at entry: session NY AM, conditions: overextended_entry
+  - what happened: false_breakout
+  - root cause / fix: (review)

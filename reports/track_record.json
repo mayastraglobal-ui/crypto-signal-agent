@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-06 03:11",
+ "utc": "2026-12-06 04:05",
  "settings": {
   "enabled": true,
   "streak_p": 0.05,
@@ -10,15 +10,15 @@
   "curve_points": 60
  },
  "total": {
-  "n": 473,
+  "n": 474,
   "wins": 201,
-  "win_rate": 42.5,
-  "avg_r": 0.239,
-  "total_r": 113.14,
+  "win_rate": 42.4,
+  "avg_r": 0.237,
+  "total_r": 112.11,
   "max_dd_r": 59.47,
-  "cur_loss_run": 0,
+  "cur_loss_run": 1,
   "max_loss_run": 30,
-  "sd": 1.511
+  "sd": 1.51
  },
  "yours": {
   "n": 64,
@@ -32,29 +32,29 @@
   "sd": 1.478
  },
  "silent": {
-  "n": 259,
+  "n": 260,
   "wins": 94,
-  "win_rate": 36.3,
-  "avg_r": 0.076,
-  "total_r": 19.61,
+  "win_rate": 36.2,
+  "avg_r": 0.072,
+  "total_r": 18.59,
   "max_dd_r": 42.06,
-  "cur_loss_run": 0,
+  "cur_loss_run": 1,
   "max_loss_run": 17,
-  "sd": 1.511
+  "sd": 1.509
  },
  "alerts_known": true,
  "by_stage": {
   "TEST": {
    "label": "\ud83d\udd35 TEST",
-   "n": 318,
+   "n": 319,
    "wins": 119,
-   "win_rate": 37.4,
-   "avg_r": 0.133,
-   "total_r": 42.31,
+   "win_rate": 37.3,
+   "avg_r": 0.129,
+   "total_r": 41.29,
    "max_dd_r": 47.91,
-   "cur_loss_run": 0,
+   "cur_loss_run": 1,
    "max_loss_run": 20,
-   "sd": 1.525
+   "sd": 1.524
   },
   "PAPER_TRADING": {
    "label": "\ud83d\udfe1 PAPER",
@@ -307,6 +307,34 @@
    "sent": false
   },
   {
+   "key": "P01-BREAKOUT-V5@1.0|1h",
+   "coin": "ETH",
+   "stage": "TEST",
+   "label": "\ud83d\udd35 TEST",
+   "live": {
+    "n": 5,
+    "wins": 0,
+    "win_rate": 0.0,
+    "avg_r": -0.918,
+    "total_r": -4.59,
+    "max_dd_r": 4.59,
+    "cur_loss_run": 5,
+    "max_loss_run": 5,
+    "sd": 0.299
+   },
+   "backtest": {
+    "n": 731,
+    "avg_r": 0.011,
+    "win_rate": 33.4
+   },
+   "verdict": "watch",
+   "why": [
+    "5 losses in a row - in its backtest (33% won) a run that long shows up in 13% of 5-trade periods"
+   ],
+   "last_utc": "2026-12-06 03:59",
+   "sent": false
+  },
+  {
    "key": "P01-BREAKOUT-V2@1.0|1h",
    "coin": "SOL",
    "stage": "TEST",
@@ -360,34 +388,6 @@
     "4 losses in a row - in its backtest (38% won) a run that long shows up in 14% of 4-trade periods"
    ],
    "last_utc": "2026-12-05 14:29",
-   "sent": false
-  },
-  {
-   "key": "P01-BREAKOUT-V5@1.0|1h",
-   "coin": "ETH",
-   "stage": "TEST",
-   "label": "\ud83d\udd35 TEST",
-   "live": {
-    "n": 4,
-    "wins": 0,
-    "win_rate": 0.0,
-    "avg_r": -0.892,
-    "total_r": -3.57,
-    "max_dd_r": 3.57,
-    "cur_loss_run": 4,
-    "max_loss_run": 4,
-    "sd": 0.338
-   },
-   "backtest": {
-    "n": 731,
-    "avg_r": 0.011,
-    "win_rate": 33.4
-   },
-   "verdict": "watch",
-   "why": [
-    "4 losses in a row - in its backtest (33% won) a run that long shows up in 20% of 4-trade periods"
-   ],
-   "last_utc": "2026-12-03 14:59",
    "sent": false
   },
   {
@@ -3221,8 +3221,8 @@
    "r": 113.37
   },
   {
-   "t": "2026-12-06 02:29",
-   "r": 113.14
+   "t": "2026-12-06 03:59",
+   "r": 112.11
   }
  ],
  "note": "Every TEST / PAPER / LIVE setup the hourly scan recorded (entry at the signal close, after fees). 'Your alerts' = the setups that could reach your Telegram (versions of one setup counted once); the silent research records are the other positive program pairs GitHub keeps for the research. The alerts actually sent and your \u2705 / \u274c are in the journal review."
