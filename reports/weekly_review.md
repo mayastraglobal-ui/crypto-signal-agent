@@ -1,13 +1,13 @@
 # Weekly review · 2026-W49
 
-Made 2026-12-06 07:12 UTC by the hourly scan (engine/weekly_review.py). Live = the program's 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
+Made 2026-12-06 08:49 UTC by the hourly scan (engine/weekly_review.py). Live = the program's 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
 
 ## System check
 
 - ⚠️ nightly research ran on 5 of the last 7 days (last 2026-12-05)
-- ✅ hourly scan: last run 2026-12-06 07:12 UTC
+- ✅ hourly scan: last run 2026-12-06 08:49 UTC
 - ✅ program rotation: 93 of 93 strategy / timeframe tests re-tested in the last 7 days
-- ✅ live watcher: last heartbeat 2026-12-06 05:35 UTC (43 min ago)
+- ✅ live watcher: last heartbeat 2026-12-06 06:40 UTC (33 min ago)
 - ✅ TEST setups closed this week (GitHub record): 55
 
 ## Totals
@@ -78,7 +78,7 @@ Made 2026-12-06 07:12 UTC by the hourly scan (engine/weekly_review.py). Live = t
 
 | Strategy | TF | Coin | Stage | Sent to you | Live | Win % | After fees | Before fees | This week | Backtest | Confidence |
 |---|---|---|---|---|---:|---:|---:|---:|---:|---:|---|
-| TRD-H4-BREAKOUT-S3 | 1h | BTC | PAPER | ✅ yes | 10 | 60 | +0.77R | +0.79R | 5 (+5.4R) | +0.35R | +0.77R over 10 trades: promising, not proven |
+| TRD-H4-BREAKOUT-S3 | 1h | BTC | PAPER | ✅ yes | 10 | 60 | +0.77R | +0.79R | 5 (+5.4R) | +0.34R | +0.77R over 10 trades: promising, not proven |
 | P01-BREAKOUT-V2 | 30m | BTC | PAPER | ✅ yes | 1 | 0 | -1.03R | -1.01R | 1 (-1.0R) | +0.12R | -1.03R over 1 trade: too early to say anything |
 | P01-BREAKOUT-V1 | 4h | BTC | TEST | ✅ yes | 10 | 50 | +0.79R | +0.83R | 1 (+2.5R) | +0.39R | +0.79R over 10 trades: promising, not proven |
 | P01-BREAKOUT-V3 | 4h | XRP | TEST | ✅ yes | 8 | 62 | +1.17R | +1.21R | 0 (+0.0R) | +0.29R | +1.17R over 8 trades: too early to say anything |
@@ -103,8 +103,8 @@ Made 2026-12-06 07:12 UTC by the hourly scan (engine/weekly_review.py). Live = t
 | TRD-H4-BREAKOUT-S3 | 1h | XRP | TEST | silent | 17 | 59 | +0.94R | +0.96R | 7 (+17.4R) | +0.32R | +0.94R over 17 trades: strong so far (live results can still change) |
 | P04-MACD-SUPERTREND-V5 | 30m | XRP | TEST | silent | 16 | 38 | +0.18R | +0.26R | 5 (+5.3R) | +0.01R | +0.18R over 16 trades: still uncertain - could be luck |
 | P01-BREAKOUT-V2 | 15m | BTC | TEST | silent | 15 | 40 | -0.04R | +0.06R | 9 (+3.0R) | +0.12R | -0.04R over 15 trades: not working so far |
-| TRD-H4-BREAKOUT-S3 | 1h | BTC | TEST | silent | 15 | 47 | +0.48R | +0.52R | 0 (+0.0R) | +0.35R | +0.48R over 15 trades: promising, not proven |
-| TRD-H4-BREAKOUT-S3 | 1h | ETH | TEST | silent | 15 | 33 | +0.11R | +0.14R | 0 (+0.0R) | +0.07R | +0.11R over 15 trades: still uncertain - could be luck |
+| TRD-H4-BREAKOUT-S3 | 1h | BTC | TEST | silent | 15 | 47 | +0.48R | +0.52R | 0 (+0.0R) | +0.34R | +0.48R over 15 trades: promising, not proven |
+| TRD-H4-BREAKOUT-S3 | 1h | ETH | TEST | silent | 15 | 33 | +0.11R | +0.14R | 0 (+0.0R) | +0.06R | +0.11R over 15 trades: still uncertain - could be luck |
 | P01-BREAKOUT-V2 | 1h | BTC | TEST | silent | 12 | 33 | -0.18R | -0.13R | 2 (-2.1R) | +0.12R | -0.18R over 12 trades: not working so far |
 | P01-BREAKOUT-V2 | 30m | BTC | TEST | silent | 12 | 50 | +0.53R | +0.60R | 0 (+0.0R) | +0.12R | +0.53R over 12 trades: promising, not proven |
 | P01-BREAKOUT-V2 | 30m | ETH | TEST | silent | 11 | 36 | -0.04R | +0.01R | 2 (+0.3R) | +0.14R | -0.04R over 11 trades: not working so far |
