@@ -1,15 +1,15 @@
 # 📈 Live track record
 
-Updated 2026-12-06 21:11 UTC by the hourly scan (engine/track_record.py). Every TEST / PAPER / LIVE setup the hourly scan recorded (entry at the signal close, after fees). 'Your alerts' = the setups that could reach your Telegram (versions of one setup counted once); the silent research records are the other positive program pairs GitHub keeps for the research. The alerts actually sent and your ✅ / ❌ are in the journal review.
+Updated 2026-12-06 23:16 UTC by the hourly scan (engine/track_record.py). Every TEST / PAPER / LIVE setup the hourly scan recorded (entry at the signal close, after fees). 'Your alerts' = the setups that could reach your Telegram (versions of one setup counted once); the silent research records are the other positive program pairs GitHub keeps for the research. The alerts actually sent and your ✅ / ❌ are in the journal review.
 
 | Stage | Closed | Win % | Average | Total | Worst drawdown | Longest losing run |
 |---|---:|---:|---:|---:|---:|---:|
-| **Your alerts** (could reach your Telegram) | 65 | 57 | +0.53R | +34.15R | 8.57R | 9 |
+| **Your alerts** (could reach your Telegram) | 66 | 58 | +0.52R | +34.19R | 8.57R | 9 |
 | Silent research records (never sent to you) | 262 | 36 | +0.06R | +16.54R | 42.06R | 17 |
 | 🔵 TEST | 322 | 37 | +0.12R | +38.22R | 47.91R | 20 |
-| 🟡 PAPER | 158 | 51 | +0.41R | +64.28R | 34.80R | 19 |
+| 🟡 PAPER | 159 | 52 | +0.41R | +64.32R | 34.80R | 19 |
 | 🟢 LIVE | 1 | 100 | +2.48R | +2.48R | 0.00R | 0 |
-| **All** | 481 | 42 | +0.22R | +104.98R | 59.47R | 30 |
+| **All** | 482 | 42 | +0.22R | +105.02R | 59.47R | 30 |
 
 ## 🚨 Drift monitor
 
@@ -44,7 +44,7 @@ Warning signs (no pause yet):
 | donchian_breakout-VEXIT-FDISP-S2 | 4h | ETH | 🟡 PAPER | ✅ yes | 3 | 0 | -1.03R | +0.44R | -3.08R | 3.08R | ⚠️ watch |
 | donchian_breakout-VEXIT-FDISP-S2 | 4h | SUI | 🟡 PAPER | ✅ yes | 3 | 0 | -0.86R | +0.14R | -2.59R | 2.59R | ⚠️ watch |
 | donchian_breakout-VEXIT-FRETEST | 4h | ETH | 🟡 PAPER | ✅ yes | 3 | 0 | -1.02R | +0.46R | -3.07R | 3.07R | ⚠️ watch |
-| TRD-H4-BREAKOUT-S3 | 1h | BTC | 🟡 PAPER | ✅ yes | 25 | 52 | +0.60R | +0.34R | +14.92R | 5.32R | ✅ |
+| TRD-H4-BREAKOUT-S3 | 1h | BTC | 🟡 PAPER | ✅ yes | 26 | 54 | +0.58R | +0.34R | +14.97R | 5.32R | ✅ |
 | P01-BREAKOUT-V2 | 30m | BTC | 🟡 PAPER | ✅ yes | 13 | 46 | +0.41R | +0.11R | +5.28R | 2.31R | ✅ |
 | P01-BREAKOUT-V1 | 4h | BTC | 🔵 TEST | ✅ yes | 10 | 50 | +0.79R | +0.39R | +7.87R | 2.51R | ✅ |
 | donchian_breakout-VEXIT | 4h | XRP | 🟡 PAPER | ✅ yes | 10 | 70 | +0.96R | +0.15R | +9.57R | 1.03R | ✅ |
@@ -151,7 +151,6 @@ Warning signs (no pause yet):
 
 | Closed | Running total |
 |---|---:|
-| 2026-11-21 15:59 | +98.36R |
 | 2026-11-21 15:59 | +90.12R |
 | 2026-11-22 11:59 | +86.18R |
 | 2026-11-22 11:59 | +79.74R |
@@ -171,3 +170,4 @@ Warning signs (no pause yet):
 | 2026-12-05 17:29 | +118.38R |
 | 2026-12-06 02:29 | +113.14R |
 | 2026-12-06 19:59 | +104.98R |
+| 2026-12-06 22:59 | +105.02R |
