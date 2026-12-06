@@ -2330,3 +2330,19 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
   - at entry: session -, conditions: overextended_entry, late_entry
   - what happened: false_breakout
   - root cause / fix: (review)
+
+### ETH SHORT 4h donchian_breakout-VEXIT-FRETEST v1.0 - SL -1.02R
+- timestamp: 2026-12-06 20:11 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: PAPER_TRADING result -1.02R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: donchian_breakout-VEXIT-FRETEST v1.0 · asset: ETH · timeframe: 4h · regime: EXPANSION · review: 2026-12-13
+  - signal 2026-12-05 15:59 UTC, closed 2026-12-06 19:59 UTC, stage PAPER_TRADING
+  - MAE -1.05R / MFE +0.36R
+  - at entry: session -, conditions: overextended_entry, late_entry
+  - what happened: false_breakout
+  - root cause / fix: (review)
+
+### ETH SHORT 4h donchian_breakout-VEXIT-FDISP-FRETEST v1.0 - SL -1.02R
+- timestamp: 2026-12-06 20:11 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: PAPER_TRADING result -1.02R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: donchian_breakout-VEXIT-FDISP-FRETEST v1.0 · asset: ETH · timeframe: 4h · regime: EXPANSION · review: 2026-12-13
+  - signal 2026-12-05 15:59 UTC, closed 2026-12-06 19:59 UTC, stage PAPER_TRADING
+  - MAE -1.05R / MFE +0.36R
+  - at entry: session -, conditions: overextended_entry, late_entry
+  - what happened: false_breakout
+  - root cause / fix: (review)
