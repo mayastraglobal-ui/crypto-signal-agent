@@ -1813,3 +1813,7 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 ## 2026-12-05 23:03 UTC
 - **ELIGIBLE** BNB - passes every rule again
 - **EXCLUDED** ALGO - 7-day average volume $11M < $50M; 24h move +36.5% is beyond ±25% - suspended for the rest of the UTC day; order book too thin: $109k within 1% (need $250k)
+
+## 2026-12-06 00:11 UTC
+- **EXCLUDED** RWUSD - only 54 days of history (need 180); behaves like a stablecoin (price stayed within ±0.02% for 30 days)
+- **JOIN** BNB - on your coin list and passes every rule (2 runs in a row)

@@ -2,13 +2,13 @@
 
 From journal/my_trades.csv on the branch `journal` (the live watcher's Telegram buttons, the plan result of every alert and your /result replies). Plan = the backtest rules followed on 5m candles, before fees. Report only: nothing here changes a strategy, a gate or a cost.
 
-Last journal entry: 2026-12-05 20:00 UTC
+Last journal entry: 2026-12-05 23:07 UTC
 - Last 30 days: 86 alerts · took 80 · skipped 1 · no answer 5
   - plan result: took +1.01R avg over 63 · skipped +2.50R avg over 1 · no answer +0.40R avg over 5
-  - your real results: +1.36R avg over 59 · gap to the plan +0.32R per trade (59)
+  - your real results: +1.28R avg over 61 · gap to the plan +0.31R per trade (61)
 - All time: 94 alerts · took 87 · skipped 1 · no answer 6
   - plan result: took +0.88R avg over 70 · skipped +2.50R avg over 1 · no answer +0.17R avg over 6
-  - your real results: +1.17R avg over 66 · gap to the plan +0.27R per trade (66)
+  - your real results: +1.10R avg over 68 · gap to the plan +0.26R per trade (68)
 - Per strategy (all time): cell · alerts · took · plan avg · your avg
   - P01-BREAKOUT-V1 4h · 1 · 1 · -1.00R (1) · -1.20R (1)
   - P01-BREAKOUT-V2 30m · 4 · 2 · +1.62R (4) · +2.50R (2)
@@ -21,7 +21,7 @@ Last journal entry: 2026-12-05 20:00 UTC
   - P07-SQUEEZE-RETEST-V3 4h · 2 · 2 · +2.50R (1) · +2.50R (1)
   - P12-LEADER-V1 4h · 1 · 1 · -1.00R (1) · -1.20R (1)
   - P12-LEADER-V2 4h · 1 · 1 · -1.00R (1) · -1.00R (1)
-  - TRD-H4-BREAKOUT-S3 1h · 16 · 16 · +0.81R (15) · +1.29R (11)
+  - TRD-H4-BREAKOUT-S3 1h · 16 · 16 · +0.81R (15) · +0.94R (13)
   - donchian_breakout-VEXIT 4h · 16 · 14 · +1.00R (11) · +1.83R (9)
   - donchian_breakout-VEXIT-FDISP 4h · 17 · 17 · +1.69R (17) · +2.02R (17)
   - donchian_breakout-VEXIT-FDISP-FRETEST 4h · 2 · 2 · +2.50R (2) · +2.50R (2)
@@ -31,4 +31,4 @@ Last journal entry: 2026-12-05 20:00 UTC
 - With vs without the 5m check (the same setups):
   - 4h: every setup without the 5m check -1.00R over 2 · the ones the 5m check passed none yet · the ones it rejected -1.00R over 2 · alerts sent (5m entry) +0.94R over 52 (plan results, before fees)
 - Findings:
-  - Your real results are +0.27R per trade above the plan (66 trades) - your execution adds to the strategy.
+  - Your real results are +0.26R per trade above the plan (68 trades) - your execution adds to the strategy.

@@ -516,3 +516,66 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
   - 24h volume now: 71M
   - strategies profitable on it in the research run (>= 5 trades): P01-BREAKOUT-V2-FDISP-FRETEST@1.0 15m (212 trades, +0.02R); P01-BREAKOUT-V2-FRETEST@1.0 15m (342 trades, +0.04R); P01-BREAKOUT-V2-FRETEST@1.0 30m (217 trades, +0.03R); P01-BREAKOUT-V4-S1@1.0 4h (220 trades, +0.04R); P01-BREAKOUT-V5-FRETEST@1.0 15m (696 trades, +0.07R); P01-BREAKOUT-V5-FRETEST@1.0 1h (503 trades, +0.06R); P01-BREAKOUT-V5-FRETEST@1.0 30m (438 trades, +0.06R); P02-EMA-PULLBACK-V1@1.0 4h (49 trades, +0.06R)
   - interpretation: (review)
+
+### BTC - weekly facts 2026-12-06
+- timestamp: 2026-12-06 00:11 UTC · source: engine: hourly scan + daily research run · evidence: FACT: measured on closed candles / BACKTEST_EVIDENCE for the strategy lines · confidence: measured · strategy: - · asset: BTC · timeframe: 1d, 1h · regime: - · review: 2027-01-05
+  - daily range (last 90 days): median 2.8%, 90th percentile 6.8%
+  - 1D regime (last 90 days): TRANSITION 28%, UNCLEAR 17%, WEAK_BULL 14%, RANGE 13%, WEAK_BEAR 11%, STRONG_BEAR 8%, STRONG_BULL 4%, EXPANSION 4%
+  - moves with (1h correlation >= 0.7): BNB+BTC+ETH+SOL+SUI+XRP+ZEC
+  - 24h volume now: 5,587M
+  - strategies profitable on it in the research run (>= 5 trades): P01-BREAKOUT-V1@1.0 4h (203 trades, +0.39R); P01-BREAKOUT-V2-FDISP-FNOTEXT@1.0 1h (22 trades, +0.03R); P01-BREAKOUT-V2-FDISP-FRETEST@1.0 15m (175 trades, +0.33R); P01-BREAKOUT-V2-FDISP-FRETEST@1.0 1h (237 trades, +0.26R); P01-BREAKOUT-V2-FDISP-FRETEST@1.0 30m (122 trades, +0.29R); P01-BREAKOUT-V2-FDISP-S1@1.0 1h (356 trades, +0.18R); P01-BREAKOUT-V2-FDISP-S1@1.0 30m (187 trades, +0.15R); P01-BREAKOUT-V2-FDISP@1.0 15m (190 trades, +0.13R)
+  - interpretation: (review)
+
+### ETH - weekly facts 2026-12-06
+- timestamp: 2026-12-06 00:11 UTC · source: engine: hourly scan + daily research run · evidence: FACT: measured on closed candles / BACKTEST_EVIDENCE for the strategy lines · confidence: measured · strategy: - · asset: ETH · timeframe: 1d, 1h · regime: - · review: 2027-01-05
+  - daily range (last 90 days): median 3.8%, 90th percentile 8.8%
+  - 1D regime (last 90 days): TRANSITION 40%, WEAK_BULL 20%, WEAK_BEAR 13%, STRONG_BULL 11%, STRONG_BEAR 7%, UNCLEAR 6%, EXPANSION 3%
+  - moves with (1h correlation >= 0.7): BNB+BTC+ETH+SOL+SUI+XRP+ZEC
+  - 24h volume now: 2,537M
+  - strategies profitable on it in the research run (>= 5 trades): P01-BREAKOUT-V1@1.0 4h (206 trades, +0.24R); P01-BREAKOUT-V2-FDISP-FNOTEXT@1.0 30m (22 trades, +0.22R); P01-BREAKOUT-V2-FDISP-FRETEST@1.0 1h (257 trades, +0.07R); P01-BREAKOUT-V2-FDISP-FRETEST@1.0 30m (119 trades, +0.21R); P01-BREAKOUT-V2-FDISP-S1@1.0 30m (192 trades, +0.05R); P01-BREAKOUT-V2-FDISP@1.0 30m (132 trades, +0.11R); P01-BREAKOUT-V2-FRETEST@1.0 15m (268 trades, +0.01R); P01-BREAKOUT-V2-FRETEST@1.0 1h (323 trades, +0.04R)
+  - interpretation: (review)
+
+### SOL - weekly facts 2026-12-06
+- timestamp: 2026-12-06 00:11 UTC · source: engine: hourly scan + daily research run · evidence: FACT: measured on closed candles / BACKTEST_EVIDENCE for the strategy lines · confidence: measured · strategy: - · asset: SOL · timeframe: 1d, 1h · regime: - · review: 2027-01-05
+  - daily range (last 90 days): median 4.4%, 90th percentile 8.9%
+  - 1D regime (last 90 days): TRANSITION 50%, WEAK_BULL 19%, STRONG_BEAR 16%, WEAK_BEAR 12%, STRONG_BULL 3%
+  - moves with (1h correlation >= 0.7): BNB+BTC+ETH+SOL+SUI+XRP+ZEC
+  - 24h volume now: 568M
+  - strategies profitable on it in the research run (>= 5 trades): P01-BREAKOUT-V1@1.0 4h (129 trades, +0.31R); P01-BREAKOUT-V2-FDISP-FNOTEXT@1.0 15m (40 trades, +0.23R); P01-BREAKOUT-V2-FDISP-FNOTEXT@1.0 30m (19 trades, +0.68R); P01-BREAKOUT-V2-FDISP-FRETEST@1.0 15m (174 trades, +0.09R); P01-BREAKOUT-V2-FDISP-FRETEST@1.0 1h (161 trades, +0.19R); P01-BREAKOUT-V2-FDISP-FRETEST@1.0 30m (122 trades, +0.24R); P01-BREAKOUT-V2-FDISP-S1@1.0 1h (227 trades, +0.12R); P01-BREAKOUT-V2-FDISP-S1@1.0 30m (190 trades, +0.14R)
+  - interpretation: (review)
+
+### BNB - weekly facts 2026-12-06
+- timestamp: 2026-12-06 00:11 UTC · source: engine: hourly scan + daily research run · evidence: FACT: measured on closed candles / BACKTEST_EVIDENCE for the strategy lines · confidence: measured · strategy: - · asset: BNB · timeframe: 1d, 1h · regime: - · review: 2027-01-05
+  - daily range (last 90 days): median 3.1%, 90th percentile 6.0%
+  - 1D regime (last 90 days): STRONG_BULL 29%, UNCLEAR 20%, TRANSITION 20%, WEAK_BEAR 10%, WEAK_BULL 9%, EXPANSION 7%, STRONG_BEAR 6%
+  - moves with (1h correlation >= 0.7): BNB+BTC+ETH+SOL+SUI+XRP+ZEC
+  - 24h volume now: 227M
+  - strategies profitable on it in the research run (>= 5 trades): P01-BREAKOUT-V1@1.0 4h (176 trades, +0.16R); P01-BREAKOUT-V2-FDISP-FNOTEXT@1.0 30m (15 trades, +0.15R); P01-BREAKOUT-V2-FDISP-FRETEST@1.0 1h (238 trades, +0.02R); P01-BREAKOUT-V2-FDISP-FRETEST@1.0 30m (147 trades, +0.01R); P01-BREAKOUT-V2-FRETEST@1.0 1h (313 trades, +0.07R); P01-BREAKOUT-V3@1.0 4h (57 trades, +0.18R); P01-BREAKOUT-V4-S1@1.0 4h (226 trades, +0.19R); P01-BREAKOUT-V4@1.0 4h (147 trades, +0.18R)
+  - interpretation: (review)
+
+### XRP - weekly facts 2026-12-06
+- timestamp: 2026-12-06 00:11 UTC · source: engine: hourly scan + daily research run · evidence: FACT: measured on closed candles / BACKTEST_EVIDENCE for the strategy lines · confidence: measured · strategy: - · asset: XRP · timeframe: 1d, 1h · regime: - · review: 2027-01-05
+  - daily range (last 90 days): median 4.6%, 90th percentile 9.8%
+  - 1D regime (last 90 days): TRANSITION 44%, WEAK_BEAR 32%, STRONG_BEAR 16%, WEAK_BULL 4%, UNCLEAR 3%
+  - moves with (1h correlation >= 0.7): BNB+BTC+ETH+SOL+SUI+XRP+ZEC
+  - 24h volume now: 293M
+  - strategies profitable on it in the research run (>= 5 trades): P01-BREAKOUT-V1@1.0 4h (197 trades, +0.09R); P01-BREAKOUT-V2-FDISP-FNOTEXT@1.0 15m (24 trades, +0.16R); P01-BREAKOUT-V2-FDISP-FNOTEXT@1.0 1h (19 trades, +0.24R); P01-BREAKOUT-V2-FDISP-FNOTEXT@1.0 30m (17 trades, +0.70R); P01-BREAKOUT-V2-FDISP-FRETEST@1.0 15m (165 trades, +0.24R); P01-BREAKOUT-V2-FDISP-FRETEST@1.0 1h (226 trades, +0.25R); P01-BREAKOUT-V2-FDISP-FRETEST@1.0 30m (119 trades, +0.15R); P01-BREAKOUT-V2-FDISP-S1@1.0 15m (247 trades, +0.02R)
+  - interpretation: (review)
+
+### ZEC - weekly facts 2026-12-06
+- timestamp: 2026-12-06 00:11 UTC · source: engine: hourly scan + daily research run · evidence: FACT: measured on closed candles / BACKTEST_EVIDENCE for the strategy lines · confidence: measured · strategy: - · asset: ZEC · timeframe: 1d, 1h · regime: - · review: 2027-01-05
+  - daily range (last 90 days): median 9.5%, 90th percentile 16.6%
+  - 1D regime (last 90 days): STRONG_BULL 31%, TRANSITION 20%, WEAK_BULL 17%, UNCLEAR 11%, WEAK_BEAR 10%, RANGE 9%, HIGH_VOL_RANGE 2%
+  - moves with (1h correlation >= 0.7): BNB+BTC+ETH+SOL+SUI+XRP+ZEC
+  - 24h volume now: 326M
+  - strategies profitable on it in the research run (>= 5 trades): P01-BREAKOUT-V2-FDISP-FRETEST@1.0 15m (212 trades, +0.02R); P01-BREAKOUT-V2-FRETEST@1.0 15m (342 trades, +0.04R); P01-BREAKOUT-V2-FRETEST@1.0 30m (217 trades, +0.03R); P01-BREAKOUT-V4-S1@1.0 4h (220 trades, +0.04R); P01-BREAKOUT-V5-FDISP-FRETEST@1.0 15m (449 trades, +0.05R); P01-BREAKOUT-V5-FDISP-FRETEST@1.0 30m (293 trades, +0.02R); P01-BREAKOUT-V5-FRETEST@1.0 15m (694 trades, +0.06R); P01-BREAKOUT-V5-FRETEST@1.0 1h (504 trades, +0.06R)
+  - interpretation: (review)
+
+### SUI - weekly facts 2026-12-06
+- timestamp: 2026-12-06 00:11 UTC · source: engine: hourly scan + daily research run · evidence: FACT: measured on closed candles / BACKTEST_EVIDENCE for the strategy lines · confidence: measured · strategy: - · asset: SUI · timeframe: 1d, 1h · regime: - · review: 2027-01-05
+  - daily range (last 90 days): median 6.6%, 90th percentile 12.5%
+  - 1D regime (last 90 days): WEAK_BEAR 43%, TRANSITION 18%, UNCLEAR 12%, EXPANSION 10%, STRONG_BEAR 10%, WEAK_BULL 6%, RANGE 1%
+  - moves with (1h correlation >= 0.7): BNB+BTC+ETH+SOL+SUI+XRP+ZEC
+  - 24h volume now: 54M
+  - strategies profitable on it in the research run (>= 5 trades): P01-BREAKOUT-V1@1.0 4h (73 trades, +0.20R); P01-BREAKOUT-V2-FDISP-FNOTEXT@1.0 1h (7 trades, +0.25R); P01-BREAKOUT-V2-FDISP-FNOTEXT@1.0 30m (20 trades, +0.41R); P01-BREAKOUT-V2-FDISP-FRETEST@1.0 15m (171 trades, +0.10R); P01-BREAKOUT-V2-FDISP-FRETEST@1.0 1h (65 trades, +0.09R); P01-BREAKOUT-V2-FDISP-FRETEST@1.0 30m (103 trades, +0.20R); P01-BREAKOUT-V2-FDISP-S1@1.0 1h (108 trades, +0.32R); P01-BREAKOUT-V2-FDISP-S1@1.0 30m (156 trades, +0.24R)
+  - interpretation: (review)

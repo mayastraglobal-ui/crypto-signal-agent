@@ -2,17 +2,18 @@
 
 What kind of day it is, from the hourly scan's own numbers (engine/weather.py). Explains the market only: it never creates a signal or changes a rule.
 
-- verdict (2026-12-05 23:03 UTC): **Trend day ↓** - BTC and most coins point down on 1D / 4H / 1H.
-- coins: BTC trend down, ETH trend down, SOL trend down, SUI trend down, XRP trend down, ZEC choppy
+- verdict (2026-12-06 00:11 UTC): **Trend day ↓** - BTC and most coins point down on 1D / 4H / 1H.
+- coins: BTC trend down, BNB trend down, ETH trend down, SOL trend down, SUI trend down, XRP trend down, ZEC choppy
 - fits: shorts with the trend, on bounces; only coins marked trend down · avoid: longs / buying the dip; chasing a candle that already fell
-- BTC: daily price trend DOWN · -43.5% in 30 days · lower highs and lower lows; 1D WEAK_BEAR / 4H STRONG_BEAR / 1H STRONG_BEAR (1D/4H/1H bearish, 1W TRANSITION); volatility extreme (higher than 100% of the last year); usual 24h move ±1.2%, 8 of 10 all days within ±2.6%; crowding neutral (funding +0.0029%/8h, OI -19.1% 24h)
-- ETH: daily price trend DOWN · -41.7% in 30 days · lower highs and lower lows; 1D STRONG_BEAR / 4H EXPANSION / 1H STRONG_BEAR (1D/4H/1H bearish, 1W UNCLEAR); volatility extreme (higher than 95% of the last year); usual 24h move ±1.8%, 8 of 10 similar days within ±3.8%; crowding neutral (funding -0.0034%/8h, OI -18.6% 24h)
-- SOL: daily price trend DOWN · -39.7% in 30 days · lower highs and lower lows; 1D TRANSITION / 4H STRONG_BEAR / 1H WEAK_BEAR (4H/1H bearish, 1W UNCLEAR); volatility extreme (higher than 96% of the last year); usual 24h move ±2.6%, 8 of 10 similar days within ±5.7%; crowding neutral (funding -0.0037%/8h, OI -27.4% 24h)
-- SUI: daily price trend DOWN · -40.2% in 30 days · lower highs and lower lows; 1D WEAK_BEAR / 4H WEAK_BEAR / 1H TRANSITION (1D/4H bearish, 1W RANGE); volatility extreme (higher than 96% of the last year); usual 24h move ±3.1%, 8 of 10 similar days within ±6.3%; crowding neutral (funding -0.0081%/8h, OI -14.9% 24h)
-- XRP: daily price trend DOWN · -43.6% in 30 days · lower highs and lower lows; 1D WEAK_BEAR / 4H WEAK_BEAR / 1H WEAK_BEAR (1D/4H/1H bearish, 1W UNCLEAR); volatility high (higher than 95% of the last year); usual 24h move ±2.2%, 8 of 10 similar days within ±5.2%; crowding neutral (funding +0.0089%/8h, OI -13.4% 24h)
-- ZEC: daily price trend SIDEWAYS · -29.5% in 30 days; 1D TRANSITION / 4H UNCLEAR / 1H TRANSITION (timeframes disagree (1D TRANSITION, 4H UNCLEAR, 1H TRANSITION)); volatility normal (higher than 80% of the last year); usual 24h move ±3.5%, 8 of 10 similar days within ±7.4%; crowding neutral (funding +0.0097%/8h, OI -14.3% 24h)
-- altcoins vs BTC (24h, median): +5.2%
-- BTC dominance (CoinGecko): 52.97%, 24h -0.39 pt, 7d -4.75 pt - BTC down + BTC.D down: altcoins falling less than BTC
+- BTC: daily price trend DOWN · -43.4% in 30 days · lower highs and lower lows; 1D EXPANSION / 4H STRONG_BEAR / 1H STRONG_BEAR (1D/4H/1H bearish, 1W TRANSITION); volatility extreme (higher than 100% of the last year); usual 24h move ±1.2%, 8 of 10 all days within ±2.6%; crowding neutral (funding +0.0015%/8h, OI -58.8% 24h)
+- BNB: daily price trend DOWN · -38.4% in 30 days · lower highs and lower lows; 1D EXPANSION / 4H WEAK_BEAR / 1H WEAK_BEAR (1D/4H/1H bearish, 1W UNCLEAR); volatility extreme (higher than 98% of the last year); usual 24h move ±1.6%, 8 of 10 similar days within ±3.0%; crowding neutral (funding -0.0048%/8h, OI -88.8% 24h)
+- ETH: daily price trend DOWN · -40.6% in 30 days · lower highs and lower lows; 1D STRONG_BEAR / 4H EXPANSION / 1H STRONG_BEAR (1D/4H/1H bearish, 1W UNCLEAR); volatility extreme (higher than 96% of the last year); usual 24h move ±2.0%, 8 of 10 similar days within ±3.9%; crowding neutral (funding -0.0021%/8h, OI -71.2% 24h)
+- SOL: daily price trend DOWN · -36.6% in 30 days · lower highs and lower lows; 1D TRANSITION / 4H STRONG_BEAR / 1H WEAK_BEAR (4H/1H bearish, 1W UNCLEAR); volatility extreme (higher than 96% of the last year); usual 24h move ±2.6%, 8 of 10 similar days within ±5.7%; crowding neutral (funding -0.0072%/8h, OI -73.0% 24h)
+- SUI: daily price trend DOWN · -33.3% in 30 days · lower highs and lower lows; 1D WEAK_BEAR / 4H WEAK_BEAR / 1H TRANSITION (1D/4H bearish, 1W RANGE); volatility extreme (higher than 95% of the last year); usual 24h move ±3.0%, 8 of 10 similar days within ±5.9%; crowding neutral (funding -0.0039%/8h, OI -0.3% 24h)
+- XRP: daily price trend DOWN · -38.9% in 30 days · lower highs and lower lows; 1D WEAK_BEAR / 4H WEAK_BEAR / 1H WEAK_BEAR (1D/4H/1H bearish, 1W UNCLEAR); volatility high (higher than 95% of the last year); usual 24h move ±2.1%, 8 of 10 similar days within ±5.2%; crowding neutral (funding +0.0044%/8h, OI -9.2% 24h)
+- ZEC: daily price trend SIDEWAYS · -35.4% in 30 days; 1D UNCLEAR / 4H UNCLEAR / 1H TRANSITION (timeframes disagree (1D UNCLEAR, 4H UNCLEAR, 1H TRANSITION)); volatility high (higher than 89% of the last year); usual 24h move ±3.4%, 8 of 10 similar days within ±8.3%; crowding neutral (funding +0.0100%/8h, OI -2.8% 24h)
+- altcoins vs BTC (24h, median): +3.5%
+- BTC dominance (CoinGecko): 52.92%, 24h -0.62 pt, 7d -4.78 pt - BTC down + BTC.D down: altcoins falling less than BTC
 - event: FOMC decision (Dec 8-9 meeting) + press conference 2026-12-09 19:00 UTC
 - event: US CPI (Nov data) 2026-12-10 13:30 UTC
 - warning: BTC's daily range is extreme (top 0% of the year): stops need room - the alerts' size at your fixed % risk already gets smaller when the stop is wider.

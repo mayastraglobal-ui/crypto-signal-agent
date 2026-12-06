@@ -3,20 +3,17 @@
   "BTC",
   "ETH",
   "SOL",
+  "BNB",
   "XRP",
   "ZEC",
   "SUI"
  ],
- "in_streak": {
-  "BNB": 1
- },
+ "in_streak": {},
  "out_streak": {},
  "suspended": {
-  "SOXLB": "2026-12-05",
-  "STRK": "2026-12-05",
-  "ALGO": "2026-12-05"
+  "STRK": "2026-12-06"
  },
- "runs": 1560,
+ "runs": 1561,
  "last_eligibility": {
   "BTC": [],
   "ETH": [],
@@ -198,8 +195,7 @@
   ],
   "RWUSD": [
    "history",
-   "stablecoin",
-   "volume_7d"
+   "stablecoin"
   ],
   "PORTAL": [
    "big_move",
