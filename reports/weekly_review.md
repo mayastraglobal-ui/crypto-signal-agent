@@ -1,25 +1,25 @@
 # Weekly review · 2026-W49
 
-Made 2026-12-06 12:11 UTC by the hourly scan (engine/weekly_review.py). Live = the program's 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
+Made 2026-12-06 13:11 UTC by the hourly scan (engine/weekly_review.py). Live = the program's 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
 
 ## System check
 
 - ✅ nightly research ran on 6 of the last 7 days (last 2026-12-06)
-- ✅ hourly scan: last run 2026-12-06 12:11 UTC
+- ✅ hourly scan: last run 2026-12-06 13:11 UTC
 - ✅ program rotation: 93 of 93 strategy / timeframe tests re-tested in the last 7 days
-- ✅ live watcher: last heartbeat 2026-12-06 11:10 UTC (3 min ago)
-- ✅ TEST setups closed this week (GitHub record): 56
+- ✅ live watcher: last heartbeat 2026-12-06 11:10 UTC (62 min ago)
+- ✅ TEST setups closed this week (GitHub record): 57
 
 ## Totals
 
 - **Your alerts** (setups that could reach your Telegram): 70 closed since the start, +0.42R a trade; this week 8 (+5.85R)
-- Silent research records (strategies NOT sent to you, kept to check the research): 261 closed, +0.07R a trade; this week 54 (+23.83R)
-- TEST: 320 closed setups since the start, +0.13R a trade; this week 56 (+25.29R) (both groups)
+- Silent research records (strategies NOT sent to you, kept to check the research): 262 closed, +0.06R a trade; this week 55 (+22.80R)
+- TEST: 321 closed setups since the start, +0.12R a trade; this week 57 (+24.26R) (both groups)
 - PAPER: 11 closed signals, +0.61R a trade; this week 6 (+4.39R)
 
 ## Promote to 🟡 PAPER (your tap)
 
-1. TRD-H4-BREAKOUT-S3 1.0 1h on XRP - 17 live TEST setups, +0.94R a trade after fees (59% won); 5-year backtest on XRP +0.32R over 121 trades. +0.94R over 17 trades: strong so far (live results can still change).
+1. TRD-H4-BREAKOUT-S3 1.0 1h on XRP - 18 live TEST setups, +0.83R a trade after fees (56% won); 5-year backtest on XRP +0.32R over 121 trades. +0.83R over 18 trades: strong so far (live results can still change).
 
 ## In paper
 - P01-BREAKOUT-V2@1.0 30m on BTC
@@ -29,14 +29,14 @@ Made 2026-12-06 12:11 UTC by the hourly scan (engine/weekly_review.py). Live = t
 ## With vs without the 5m check (before fees)
 
 - watcher alerts (5m-confirmed): 17 plan results, +1.09R a trade
-- every TEST setup (GitHub, no 5m check - your alerts and the silent records): 320, +0.17R a trade
+- every TEST setup (GitHub, no 5m check - your alerts and the silent records): 321, +0.17R a trade
 - the same setups side by side (live watcher twins, `confirm_5m.compare_tfs`):
   - 4h: every setup without the 5m check -1.00R over 2 · the ones the 5m check passed none yet · the ones it rejected -1.00R over 2 · alerts sent (5m entry) +0.94R over 52 (plan results, before fees)
 
 ## 📈 Live track record and drift monitor
 
 - **your alerts**: 64 closed, +0.55R a trade, +35.16R, worst drawdown 8.57R (after fees)
-- silent research records: 261 closed, +0.07R a trade
+- silent research records: 262 closed, +0.06R a trade
 - paused by the drift monitor: nothing
 - the full table: reports/track_record.md
 
@@ -72,7 +72,7 @@ Made 2026-12-06 12:11 UTC by the hourly scan (engine/weekly_review.py). Live = t
 - at a zone or edge that fits the direction: 5 setup(s), -0.28R a trade after fees, 1 won
 - middle of the 4H range: 5 setup(s), +0.04R a trade after fees, 2 won
 - at a zone or edge against the direction: 178 setup(s), +0.29R a trade after fees, 82 won
-- outside the 4H range (breakout): 283 setup(s), +0.22R a trade after fees, 115 won
+- outside the 4H range (breakout): 284 setup(s), +0.22R a trade after fees, 115 won
 - a difference counts only with 30+ setups in a group; then it is tested on 5 years before any rule
 
 ## Every live strategy / version / coin
@@ -101,7 +101,7 @@ Made 2026-12-06 12:11 UTC by the hourly scan (engine/weekly_review.py). Live = t
 | P07-SQUEEZE-RETEST-V3 | 4h | XRP | TEST | ✅ yes | 1 | 100 | +2.47R | +2.50R | 0 (+0.0R) | +0.18R | +2.47R over 1 trade: too early to say anything |
 | P07-SQUEEZE-RETEST-V4 | 4h | BNB | TEST | ✅ yes | 1 | 100 | +2.07R | +2.14R | 0 (+0.0R) | +0.15R | +2.07R over 1 trade: too early to say anything |
 | P07-SQUEEZE-RETEST-V4 | 4h | BTC | TEST | ✅ yes | 1 | 0 | -1.11R | -1.03R | 0 (+0.0R) | +0.43R | -1.11R over 1 trade: too early to say anything |
-| TRD-H4-BREAKOUT-S3 | 1h | XRP | TEST | silent | 17 | 59 | +0.94R | +0.96R | 7 (+17.4R) | +0.32R | +0.94R over 17 trades: strong so far (live results can still change) |
+| TRD-H4-BREAKOUT-S3 | 1h | XRP | TEST | silent | 18 | 56 | +0.83R | +0.85R | 8 (+16.4R) | +0.32R | +0.83R over 18 trades: strong so far (live results can still change) |
 | P04-MACD-SUPERTREND-V5 | 30m | XRP | TEST | silent | 16 | 38 | +0.18R | +0.26R | 5 (+5.3R) | +0.01R | +0.18R over 16 trades: still uncertain - could be luck |
 | P01-BREAKOUT-V2 | 15m | BTC | TEST | silent | 15 | 40 | -0.04R | +0.06R | 9 (+3.0R) | +0.12R | -0.04R over 15 trades: not working so far |
 | TRD-H4-BREAKOUT-S3 | 1h | BTC | TEST | silent | 15 | 47 | +0.48R | +0.52R | 0 (+0.0R) | +0.34R | +0.48R over 15 trades: promising, not proven |

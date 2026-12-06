@@ -2290,3 +2290,11 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
   - at entry: session outside killzones, conditions: overextended_entry, late_entry, no_displacement, wrong_session
   - what happened: volatility_spike, regime_mismatch
   - root cause / fix: (review)
+
+### XRP SHORT 1h TRD-H4-BREAKOUT-S3 v1.0 - SL -1.03R
+- timestamp: 2026-12-06 13:11 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: TEST result -1.03R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: TRD-H4-BREAKOUT-S3 v1.0 · asset: XRP · timeframe: 1h · regime: EXPANSION · review: 2026-12-13
+  - signal 2026-12-04 22:59 UTC, closed 2026-12-06 12:59 UTC, stage TEST
+  - MAE -1.34R / MFE +1.96R
+  - at entry: session outside killzones, conditions: overextended_entry, late_entry, no_displacement, wrong_session
+  - what happened: volatility_spike, regime_mismatch, bad_target
+  - root cause / fix: (review)
