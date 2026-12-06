@@ -13,7 +13,7 @@
  "suspended": {
   "STRK": "2026-12-06"
  },
- "runs": 1575,
+ "runs": 1576,
  "last_eligibility": {
   "BTC": [],
   "ETH": [],
@@ -213,7 +213,9 @@
   "BTC": [
    "wash_volume"
   ],
-  "ETH": [],
+  "ETH": [
+   "wash_volume"
+  ],
   "ZEC": [
    "wash_volume"
   ],
