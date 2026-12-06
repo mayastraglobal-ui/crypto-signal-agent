@@ -1,0 +1,28 @@
+{
+ "utc": "2026-12-06 16:35",
+ "started_utc": "2026-12-06 07:58",
+ "feed": "OKX USDT perpetuals",
+ "coins": [
+  "BTC",
+  "ETH",
+  "SOL",
+  "BNB",
+  "XRP",
+  "ZEC",
+  "SUI"
+ ],
+ "last_check_utc": "2026-12-06 16:35",
+ "last_check_ok": true,
+ "fails": 0,
+ "watching": {
+  "LIVE": 3,
+  "PAPER": 11,
+  "TEST": 14
+ },
+ "open_trades": 10,
+ "paused": false,
+ "tests_on": true,
+ "code_old": false,
+ "shock_on": true,
+ "commands": "read 1 min ago"
+}
