@@ -2298,3 +2298,35 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
   - at entry: session outside killzones, conditions: overextended_entry, late_entry, no_displacement, wrong_session
   - what happened: volatility_spike, regime_mismatch, bad_target
   - root cause / fix: (review)
+
+### ETH SHORT 4h donchian_breakout-VEXIT-S4 v1.0 - SL -1.02R
+- timestamp: 2026-12-06 16:11 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: PAPER_TRADING result -1.02R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: donchian_breakout-VEXIT-S4 v1.0 · asset: ETH · timeframe: 4h · regime: EXPANSION · review: 2026-12-13
+  - signal 2026-12-05 15:59 UTC, closed 2026-12-06 15:59 UTC, stage PAPER_TRADING
+  - MAE -1.22R / MFE +0.11R
+  - at entry: session -, conditions: overextended_entry, late_entry
+  - what happened: false_breakout
+  - root cause / fix: (review)
+
+### ETH SHORT 4h donchian_breakout-VEXIT-FDISP-S2 v1.0 - SL -1.02R
+- timestamp: 2026-12-06 16:11 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: PAPER_TRADING result -1.02R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: donchian_breakout-VEXIT-FDISP-S2 v1.0 · asset: ETH · timeframe: 4h · regime: EXPANSION · review: 2026-12-13
+  - signal 2026-12-05 15:59 UTC, closed 2026-12-06 15:59 UTC, stage PAPER_TRADING
+  - MAE -1.22R / MFE +0.11R
+  - at entry: session -, conditions: overextended_entry, late_entry
+  - what happened: false_breakout
+  - root cause / fix: (review)
+
+### ETH SHORT 4h P01-BREAKOUT-V1 v1.0 - SL -1.01R
+- timestamp: 2026-12-06 16:11 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: TEST result -1.01R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P01-BREAKOUT-V1 v1.0 · asset: ETH · timeframe: 4h · regime: EXPANSION · review: 2026-12-13
+  - signal 2026-12-05 15:59 UTC, closed 2026-12-06 15:59 UTC, stage TEST
+  - MAE -1.10R / MFE +0.23R
+  - at entry: session -, conditions: overextended_entry, late_entry
+  - what happened: false_breakout
+  - root cause / fix: (review)
+
+### ETH SHORT 4h P01-BREAKOUT-V3 v1.0 - SL -1.02R
+- timestamp: 2026-12-06 16:11 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: VALIDATION result -1.02R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P01-BREAKOUT-V3 v1.0 · asset: ETH · timeframe: 4h · regime: EXPANSION · review: 2026-12-13
+  - signal 2026-12-05 15:59 UTC, closed 2026-12-06 15:59 UTC, stage VALIDATION
+  - MAE -1.22R / MFE +0.11R
+  - at entry: session -, conditions: overextended_entry, late_entry
+  - what happened: false_breakout
+  - root cause / fix: (review)
