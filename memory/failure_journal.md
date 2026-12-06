@@ -2266,3 +2266,11 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
   - at entry: session NY AM, conditions: no_displacement
   - what happened: -
   - root cause / fix: (review)
+
+### SOL SHORT 1h P01-BREAKOUT-V2 v1.0 - exit-rule -0.53R
+- timestamp: 2026-12-06 02:11 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: TEST result -0.53R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P01-BREAKOUT-V2 v1.0 · asset: SOL · timeframe: 1h · regime: EXPANSION · review: 2026-12-13
+  - signal 2026-12-04 22:59 UTC, closed 2026-12-06 01:59 UTC, stage TEST
+  - MAE -0.51R / MFE +1.34R
+  - at entry: session outside killzones, conditions: overextended_entry, late_entry, no_displacement, wrong_session
+  - what happened: volatility_spike, regime_mismatch
+  - root cause / fix: (review)
