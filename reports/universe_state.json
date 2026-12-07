@@ -3,14 +3,13 @@
   "BTC",
   "ETH",
   "SOL",
-  "BNB",
   "XRP",
   "ZEC"
  ],
  "in_streak": {},
  "out_streak": {},
  "suspended": {},
- "runs": 1584,
+ "runs": 1585,
  "last_eligibility": {
   "BTC": [],
   "ETH": [],
@@ -28,7 +27,9 @@
    "thin_book",
    "volume_7d"
   ],
-  "BNB": [],
+  "BNB": [
+   "volume_24h"
+  ],
   "UNI": [
    "thin_book",
    "volume_7d"
