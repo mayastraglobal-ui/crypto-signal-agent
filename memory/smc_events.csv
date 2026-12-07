@@ -49656,3 +49656,36 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-07 07:30,ZEC,15m,FVG,bull,,795.0,797.77,0.254,London,1h,RANGE,,smc-1.0,Binance
 2026-12-07 07:45,ZEC,15m,FVG_RETRACE,bull,,795.0,797.77,,London,1h,RANGE,first retrace into the gap,smc-1.0,Binance
 2026-12-07 07:45,ZEC,15m,FVG_FILLED,bull,,795.0,797.77,,London,1h,RANGE,,smc-1.0,Binance
+2026-12-07 09:00,BTC,30m,BOS,bull,48468.28,,,0.225,London,1h,TRANSITION,no displacement,smc-1.0,Binance
+2026-12-07 08:30,BTC,15m,FVG,bull,,47937.57,48058.02,0.368,London,1h,TRANSITION,,smc-1.0,Binance
+2026-12-07 08:45,BTC,15m,SWEEP,bear,48468.28,,,0.596,London,1h,TRANSITION,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-07 08:45,BTC,15m,FVG,bull,,48199.2,48289.47,0.273,London,1h,TRANSITION,,smc-1.0,Binance
+2026-12-07 09:00,BTC,15m,BOS,bull,48468.28,,,0.332,London,1h,TRANSITION,no displacement,smc-1.0,Binance
+2026-12-07 09:00,ETH,30m,FVG,bull,,1493.92,1499.43,0.405,London,1h,TRANSITION,,smc-1.0,Binance
+2026-12-07 08:15,ETH,15m,SWEEP,bear,1499.84,,,0.216,London,1h,TRANSITION,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-07 08:30,ETH,15m,BOS,bull,1499.84,,,0.327,London,1h,TRANSITION,no displacement,smc-1.0,Binance
+2026-12-07 08:30,ETH,15m,FVG,bull,,1490.78,1494.96,0.425,London,1h,TRANSITION,,smc-1.0,Binance
+2026-12-07 09:30,ETH,15m,FVG,bull,,1505.44,1509.84,0.452,London,1h,TRANSITION,,smc-1.0,Binance
+2026-12-07 09:00,SOL,1h,WEAK_BREAK,bull,62.4,,,0.232,London,4h,WEAK_BEAR,no displacement,smc-1.0,Binance
+2026-12-07 08:30,SOL,30m,BOS,bull,62.24,,,0.378,London,1h,TRANSITION,no displacement,smc-1.0,Binance
+2026-12-07 09:00,SOL,30m,FVG,bull,,62.07,62.46,0.612,London,1h,TRANSITION,,smc-1.0,Binance
+2026-12-07 09:30,SOL,30m,FVG_RETRACE,bull,,62.07,62.46,,London,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-07 08:15,SOL,15m,SWEEP,bear,62.4,,,0.23,London,1h,TRANSITION,"buy-side liquidity swept (equal highs, swing high)",smc-1.0,Binance
+2026-12-07 08:15,SOL,15m,BOS,bull,62.22,,,0.207,London,1h,TRANSITION,no displacement,smc-1.0,Binance
+2026-12-07 08:30,SOL,15m,FVG,bull,,61.79,62.12,0.72,London,1h,TRANSITION,,smc-1.0,Binance
+2026-12-07 09:00,XRP,1h,FVG_FILLED,bear,,0.7921,0.8,,London,4h,TRANSITION,,smc-1.0,Binance
+2026-12-07 09:00,XRP,30m,FVG_FILLED,bear,,0.7945,0.8,,London,1h,TRANSITION,,smc-1.0,Binance
+2026-12-07 09:30,XRP,30m,FVG,bull,,0.7979,0.8057,0.98,London,1h,TRANSITION,,smc-1.0,Binance
+2026-12-07 08:15,XRP,15m,FVG_RETRACE,bear,,0.7926,0.7947,,London,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-07 08:15,XRP,15m,FVG_FILLED,bear,,0.7926,0.7947,,London,1h,TRANSITION,,smc-1.0,Binance
+2026-12-07 08:45,XRP,15m,BOS,bull,0.7993,,,1.461,London,1h,TRANSITION,with displacement,smc-1.0,Binance
+2026-12-07 08:45,XRP,15m,ORDER_BLOCK,bull,,0.7889,0.7926,,London,1h,TRANSITION,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-07 08:45,XRP,15m,FVG,bull,,0.7955,0.7973,0.31,London,1h,TRANSITION,,smc-1.0,Binance
+2026-12-07 09:00,XRP,15m,SWEEP,bear,0.811,,,0.189,London,1h,TRANSITION,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-07 09:00,XRP,15m,FVG,bull,,0.7979,0.8054,1.278,London,1h,TRANSITION,,smc-1.0,Binance
+2026-12-07 08:30,ZEC,30m,BOS,bull,811.5,,,0.026,London,1h,RANGE,no displacement,smc-1.0,Binance
+2026-12-07 09:00,ZEC,30m,FVG,bull,,803.34,809.45,0.411,London,1h,RANGE,,smc-1.0,Binance
+2026-12-07 09:30,ZEC,30m,FVG_RETRACE,bull,,803.34,809.45,,London,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-07 08:15,ZEC,15m,SWEEP,bear,811.5,,,0.265,London,1h,RANGE,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-07 08:30,ZEC,15m,BOS,bull,811.5,,,0.036,London,1h,RANGE,no displacement,smc-1.0,Binance
+2026-12-07 08:30,ZEC,15m,FVG,bull,,801.01,805.3,0.388,London,1h,RANGE,,smc-1.0,Binance

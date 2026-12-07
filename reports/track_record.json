@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-07 08:11",
+ "utc": "2026-12-07 09:38",
  "settings": {
   "enabled": true,
   "streak_p": 0.05,
@@ -211,13 +211,13 @@
     "sd": 1.762
    },
    "backtest": {
-    "n": 146,
-    "avg_r": 0.539,
-    "win_rate": 47.3
+    "n": 147,
+    "avg_r": 0.532,
+    "win_rate": 46.9
    },
    "verdict": "watch",
    "why": [
-    "4 losses in a row - in its backtest (47% won) a run that long shows up in 43% of 10-trade periods"
+    "4 losses in a row - in its backtest (47% won) a run that long shows up in 44% of 10-trade periods"
    ],
    "last_utc": "2026-12-07 07:59",
    "sent": true
@@ -267,13 +267,13 @@
     "sd": 1.757
    },
    "backtest": {
-    "n": 165,
-    "avg_r": 0.459,
-    "win_rate": 45.5
+    "n": 166,
+    "avg_r": 0.463,
+    "win_rate": 45.8
    },
    "verdict": "watch",
    "why": [
-    "5 losses in a row - in its backtest (46% won) a run that long shows up in 22% of 9-trade periods"
+    "5 losses in a row - in its backtest (46% won) a run that long shows up in 21% of 9-trade periods"
    ],
    "last_utc": "2026-12-07 07:59",
    "sent": true
@@ -295,9 +295,9 @@
     "sd": 0.675
    },
    "backtest": {
-    "n": 122,
-    "avg_r": 0.045,
-    "win_rate": 34.4
+    "n": 123,
+    "avg_r": 0.037,
+    "win_rate": 34.1
    },
    "verdict": "watch",
    "why": [
@@ -407,13 +407,13 @@
     "sd": 0.23
    },
    "backtest": {
-    "n": 62,
-    "avg_r": 0.58,
-    "win_rate": 51.6
+    "n": 63,
+    "avg_r": 0.562,
+    "win_rate": 50.8
    },
    "verdict": "watch",
    "why": [
-    "3 losses in a row - in its backtest (52% won) a run that long shows up in 11% of 3-trade periods"
+    "3 losses in a row - in its backtest (51% won) a run that long shows up in 12% of 3-trade periods"
    ],
    "last_utc": "2026-11-22 11:59",
    "sent": true
@@ -435,13 +435,13 @@
     "sd": 0.006
    },
    "backtest": {
-    "n": 69,
-    "avg_r": 0.202,
-    "win_rate": 43.5
+    "n": 70,
+    "avg_r": 0.193,
+    "win_rate": 42.9
    },
    "verdict": "watch",
    "why": [
-    "3 losses in a row - in its backtest (44% won) a run that long shows up in 18% of 3-trade periods"
+    "3 losses in a row - in its backtest (43% won) a run that long shows up in 19% of 3-trade periods"
    ],
    "last_utc": "2026-11-23 03:59",
    "sent": true
@@ -463,13 +463,13 @@
     "sd": 0.008
    },
    "backtest": {
-    "n": 150,
-    "avg_r": 0.438,
-    "win_rate": 46.7
+    "n": 151,
+    "avg_r": 0.428,
+    "win_rate": 46.4
    },
    "verdict": "watch",
    "why": [
-    "3 losses in a row - in its backtest (47% won) a run that long shows up in 15% of 3-trade periods"
+    "3 losses in a row - in its backtest (46% won) a run that long shows up in 15% of 3-trade periods"
    ],
    "last_utc": "2026-12-06 15:59",
    "sent": true
@@ -519,9 +519,9 @@
     "sd": 0.008
    },
    "backtest": {
-    "n": 135,
-    "avg_r": 0.459,
-    "win_rate": 48.1
+    "n": 136,
+    "avg_r": 0.448,
+    "win_rate": 47.8
    },
    "verdict": "watch",
    "why": [
@@ -599,8 +599,8 @@
     "sd": 1.655
    },
    "backtest": {
-    "n": 503,
-    "avg_r": 0.015,
+    "n": 505,
+    "avg_r": 0.018,
     "win_rate": 36.4
    },
    "verdict": "ok",
@@ -677,9 +677,9 @@
     "sd": 1.687
    },
    "backtest": {
-    "n": 203,
-    "avg_r": 0.388,
-    "win_rate": 45.3
+    "n": 204,
+    "avg_r": 0.384,
+    "win_rate": 45.1
    },
    "verdict": "ok",
    "why": [],
@@ -755,9 +755,9 @@
     "sd": 1.341
    },
    "backtest": {
-    "n": 125,
-    "avg_r": 0.147,
-    "win_rate": 37.6
+    "n": 126,
+    "avg_r": 0.139,
+    "win_rate": 37.3
    },
    "verdict": "ok",
    "why": [],
@@ -781,9 +781,9 @@
     "sd": 1.764
    },
    "backtest": {
-    "n": 365,
-    "avg_r": 0.03,
-    "win_rate": 38.4
+    "n": 368,
+    "avg_r": 0.039,
+    "win_rate": 38.6
    },
    "verdict": "ok",
    "why": [],
@@ -833,9 +833,9 @@
     "sd": 1.161
    },
    "backtest": {
-    "n": 155,
-    "avg_r": 0.279,
-    "win_rate": 59.4
+    "n": 156,
+    "avg_r": 0.274,
+    "win_rate": 59.0
    },
    "verdict": "ok",
    "why": [],
@@ -859,9 +859,9 @@
     "sd": 1.521
    },
    "backtest": {
-    "n": 67,
-    "avg_r": 0.289,
-    "win_rate": 40.3
+    "n": 68,
+    "avg_r": 0.273,
+    "win_rate": 39.7
    },
    "verdict": "ok",
    "why": [],
@@ -885,9 +885,9 @@
     "sd": 1.735
    },
    "backtest": {
-    "n": 156,
-    "avg_r": 0.322,
-    "win_rate": 42.9
+    "n": 157,
+    "avg_r": 0.317,
+    "win_rate": 42.7
    },
    "verdict": "ok",
    "why": [],
@@ -911,9 +911,9 @@
     "sd": 1.071
    },
    "backtest": {
-    "n": 158,
-    "avg_r": 0.192,
-    "win_rate": 58.2
+    "n": 159,
+    "avg_r": 0.193,
+    "win_rate": 58.5
    },
    "verdict": "ok",
    "why": [],
@@ -937,9 +937,9 @@
     "sd": 1.401
    },
    "backtest": {
-    "n": 206,
-    "avg_r": 0.244,
-    "win_rate": 40.3
+    "n": 207,
+    "avg_r": 0.241,
+    "win_rate": 40.1
    },
    "verdict": "ok",
    "why": [],
@@ -963,9 +963,9 @@
     "sd": 0.751
    },
    "backtest": {
-    "n": 270,
-    "avg_r": 0.071,
-    "win_rate": 33.7
+    "n": 271,
+    "avg_r": 0.068,
+    "win_rate": 33.6
    },
    "verdict": "ok",
    "why": [],
@@ -1015,9 +1015,9 @@
     "sd": 1.672
    },
    "backtest": {
-    "n": 129,
-    "avg_r": 0.384,
-    "win_rate": 45.0
+    "n": 130,
+    "avg_r": 0.373,
+    "win_rate": 44.6
    },
    "verdict": "ok",
    "why": [],
@@ -1067,9 +1067,9 @@
     "sd": 1.361
    },
    "backtest": {
-    "n": 167,
-    "avg_r": 0.379,
-    "win_rate": 43.7
+    "n": 168,
+    "avg_r": 0.374,
+    "win_rate": 43.5
    },
    "verdict": "ok",
    "why": [],
@@ -1093,9 +1093,9 @@
     "sd": 1.227
    },
    "backtest": {
-    "n": 97,
-    "avg_r": 0.222,
-    "win_rate": 44.3
+    "n": 98,
+    "avg_r": 0.23,
+    "win_rate": 44.9
    },
    "verdict": "ok",
    "why": [],
@@ -1145,9 +1145,9 @@
     "sd": 1.77
    },
    "backtest": {
-    "n": 356,
-    "avg_r": 0.021,
-    "win_rate": 36.2
+    "n": 357,
+    "avg_r": 0.018,
+    "win_rate": 36.1
    },
    "verdict": "ok",
    "why": [],
@@ -1301,9 +1301,9 @@
     "sd": 1.664
    },
    "backtest": {
-    "n": 204,
-    "avg_r": 0.151,
-    "win_rate": 39.7
+    "n": 206,
+    "avg_r": 0.156,
+    "win_rate": 39.8
    },
    "verdict": "ok",
    "why": [],
@@ -1509,9 +1509,9 @@
     "sd": 1.682
    },
    "backtest": {
-    "n": 151,
-    "avg_r": 0.189,
-    "win_rate": 41.7
+    "n": 152,
+    "avg_r": 0.181,
+    "win_rate": 41.4
    },
    "verdict": "ok",
    "why": [],
@@ -1535,9 +1535,9 @@
     "sd": 2.069
    },
    "backtest": {
-    "n": 141,
-    "avg_r": 0.251,
-    "win_rate": 43.3
+    "n": 142,
+    "avg_r": 0.258,
+    "win_rate": 43.7
    },
    "verdict": "ok",
    "why": [],
@@ -1665,9 +1665,9 @@
     "sd": 0.792
    },
    "backtest": {
-    "n": 129,
-    "avg_r": 0.313,
-    "win_rate": 46.5
+    "n": 130,
+    "avg_r": 0.319,
+    "win_rate": 46.9
    },
    "verdict": "ok",
    "why": [],
@@ -1691,9 +1691,9 @@
     "sd": 2.243
    },
    "backtest": {
-    "n": 197,
-    "avg_r": 0.09,
-    "win_rate": 36.0
+    "n": 198,
+    "avg_r": 0.086,
+    "win_rate": 35.9
    },
    "verdict": "ok",
    "why": [],
@@ -1743,9 +1743,9 @@
     "sd": 1.471
    },
    "backtest": {
-    "n": 125,
-    "avg_r": 0.146,
-    "win_rate": 35.2
+    "n": 126,
+    "avg_r": 0.139,
+    "win_rate": 34.9
    },
    "verdict": "ok",
    "why": [],
@@ -1847,9 +1847,9 @@
     "sd": 0.01
    },
    "backtest": {
-    "n": 40,
-    "avg_r": 0.44,
-    "win_rate": 47.5
+    "n": 41,
+    "avg_r": 0.459,
+    "win_rate": 48.8
    },
    "verdict": "ok",
    "why": [],
@@ -2055,9 +2055,9 @@
     "sd": 2.154
    },
    "backtest": {
-    "n": 111,
-    "avg_r": 0.184,
-    "win_rate": 34.2
+    "n": 112,
+    "avg_r": 0.177,
+    "win_rate": 33.9
    },
    "verdict": "ok",
    "why": [],
@@ -2081,9 +2081,9 @@
     "sd": 0.792
    },
    "backtest": {
-    "n": 114,
-    "avg_r": 0.221,
-    "win_rate": 42.1
+    "n": 115,
+    "avg_r": 0.228,
+    "win_rate": 42.6
    },
    "verdict": "ok",
    "why": [],
@@ -2315,9 +2315,9 @@
     "sd": null
    },
    "backtest": {
-    "n": 222,
-    "avg_r": 0.005,
-    "win_rate": 34.2
+    "n": 224,
+    "avg_r": 0.012,
+    "win_rate": 34.4
    },
    "verdict": "ok",
    "why": [],
@@ -2341,9 +2341,9 @@
     "sd": null
    },
    "backtest": {
-    "n": 164,
-    "avg_r": 0.048,
-    "win_rate": 34.8
+    "n": 165,
+    "avg_r": 0.063,
+    "win_rate": 35.2
    },
    "verdict": "ok",
    "why": [],
@@ -2367,9 +2367,9 @@
     "sd": null
    },
    "backtest": {
-    "n": 226,
-    "avg_r": 0.004,
-    "win_rate": 36.3
+    "n": 227,
+    "avg_r": 0.016,
+    "win_rate": 36.6
    },
    "verdict": "ok",
    "why": [],
@@ -2497,9 +2497,9 @@
     "sd": null
    },
    "backtest": {
-    "n": 104,
-    "avg_r": 0.132,
-    "win_rate": 36.5
+    "n": 105,
+    "avg_r": 0.121,
+    "win_rate": 36.2
    },
    "verdict": "ok",
    "why": [],
@@ -2627,9 +2627,9 @@
     "sd": null
    },
    "backtest": {
-    "n": 125,
-    "avg_r": 0.426,
-    "win_rate": 43.2
+    "n": 126,
+    "avg_r": 0.433,
+    "win_rate": 43.7
    },
    "verdict": "ok",
    "why": [],
@@ -2653,9 +2653,9 @@
     "sd": null
    },
    "backtest": {
-    "n": 358,
-    "avg_r": 0.013,
-    "win_rate": 32.7
+    "n": 359,
+    "avg_r": 0.01,
+    "win_rate": 32.6
    },
    "verdict": "ok",
    "why": [],
@@ -2809,9 +2809,9 @@
     "sd": null
    },
    "backtest": {
-    "n": 108,
-    "avg_r": 0.587,
-    "win_rate": 51.9
+    "n": 109,
+    "avg_r": 0.573,
+    "win_rate": 51.4
    },
    "verdict": "ok",
    "why": [],
@@ -2913,9 +2913,9 @@
     "sd": null
    },
    "backtest": {
-    "n": 145,
-    "avg_r": 0.129,
-    "win_rate": 37.9
+    "n": 146,
+    "avg_r": 0.122,
+    "win_rate": 37.7
    },
    "verdict": "ok",
    "why": [],
@@ -2991,9 +2991,9 @@
     "sd": null
    },
    "backtest": {
-    "n": 140,
-    "avg_r": 0.206,
-    "win_rate": 57.9
+    "n": 141,
+    "avg_r": 0.213,
+    "win_rate": 58.2
    },
    "verdict": "ok",
    "why": [],
