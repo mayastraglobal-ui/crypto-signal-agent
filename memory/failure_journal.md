@@ -2418,3 +2418,19 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
   - at entry: session -, conditions: overextended_entry, late_entry, no_displacement
   - what happened: regime_mismatch
   - root cause / fix: (review)
+
+### XRP SHORT 4h P01-BREAKOUT-V4 v1.0 - SL -1.02R
+- timestamp: 2026-12-07 12:16 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: TEST result -1.02R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P01-BREAKOUT-V4 v1.0 · asset: XRP · timeframe: 4h · regime: EXPANSION · review: 2026-12-14
+  - signal 2026-12-04 23:59 UTC, closed 2026-12-07 11:59 UTC, stage TEST
+  - MAE -1.06R / MFE +0.65R
+  - at entry: session -, conditions: overextended_entry, late_entry, no_displacement
+  - what happened: regime_mismatch
+  - root cause / fix: (review)
+
+### BNB SHORT 4h donchian_breakout-VEXIT-FDISP-S2 v1.0 - SL -1.02R
+- timestamp: 2026-12-07 12:16 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: PAPER_TRADING result -1.02R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: donchian_breakout-VEXIT-FDISP-S2 v1.0 · asset: BNB · timeframe: 4h · regime: EXPANSION · review: 2026-12-14
+  - signal 2026-12-05 03:59 UTC, closed 2026-12-07 11:59 UTC, stage PAPER_TRADING
+  - MAE -1.01R / MFE +0.66R
+  - at entry: session -, conditions: overextended_entry, late_entry
+  - what happened: regime_mismatch
+  - root cause / fix: (review)

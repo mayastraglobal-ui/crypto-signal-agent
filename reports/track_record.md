@@ -1,15 +1,15 @@
 # 📈 Live track record
 
-Updated 2026-12-07 11:11 UTC by the hourly scan (engine/track_record.py). Every TEST / PAPER / LIVE setup the hourly scan recorded (entry at the signal close, after fees). 'Your alerts' = the setups that could reach your Telegram (versions of one setup counted once); the silent research records are the other positive program pairs GitHub keeps for the research. The alerts actually sent and your ✅ / ❌ are in the journal review.
+Updated 2026-12-07 12:16 UTC by the hourly scan (engine/track_record.py). Every TEST / PAPER / LIVE setup the hourly scan recorded (entry at the signal close, after fees). 'Your alerts' = the setups that could reach your Telegram (versions of one setup counted once); the silent research records are the other positive program pairs GitHub keeps for the research. The alerts actually sent and your ✅ / ❌ are in the journal review.
 
 | Stage | Closed | Win % | Average | Total | Worst drawdown | Longest losing run |
 |---|---:|---:|---:|---:|---:|---:|
-| **Your alerts** (could reach your Telegram) | 69 | 55 | +0.47R | +32.66R | 8.57R | 9 |
-| Silent research records (never sent to you) | 263 | 36 | +0.06R | +15.85R | 42.06R | 17 |
-| 🔵 TEST | 324 | 37 | +0.12R | +38.94R | 47.91R | 20 |
-| 🟡 PAPER | 164 | 51 | +0.39R | +63.45R | 34.80R | 19 |
+| **Your alerts** (could reach your Telegram) | 70 | 54 | +0.45R | +31.63R | 8.57R | 9 |
+| Silent research records (never sent to you) | 264 | 36 | +0.06R | +14.83R | 42.06R | 17 |
+| 🔵 TEST | 325 | 37 | +0.12R | +37.92R | 47.91R | 20 |
+| 🟡 PAPER | 165 | 50 | +0.38R | +62.42R | 34.80R | 19 |
 | 🟢 LIVE | 2 | 50 | +0.97R | +1.95R | 0.53R | 1 |
-| **All** | 490 | 42 | +0.21R | +104.33R | 59.47R | 30 |
+| **All** | 492 | 42 | +0.21R | +102.29R | 59.47R | 30 |
 
 ## 🚨 Drift monitor
 
@@ -89,6 +89,7 @@ Warning signs (no pause yet):
 | donchian_breakout-VEXIT-FDISP-FRETEST | 4h | BTC | 🟡 PAPER | ✅ yes | 1 | 100 | +2.48R | +0.70R | +2.48R | 0.00R | ✅ |
 | donchian_breakout-VEXIT-FDISP-FRETEST | 4h | ETH | 🟡 PAPER | ✅ yes | 1 | 0 | -1.02R | +0.57R | -1.02R | 1.02R | ✅ |
 | donchian_breakout-VEXIT-FDISP-FRETEST | 4h | XRP | 🟡 PAPER | ✅ yes | 1 | 100 | +2.49R | +0.40R | +2.49R | 0.00R | ✅ |
+| donchian_breakout-VEXIT-FDISP-S2 | 4h | BNB | 🟡 PAPER | ✅ yes | 1 | 0 | -1.02R | +0.11R | -1.02R | 1.02R | ✅ |
 | donchian_breakout-VEXIT-FDISP | 4h | BNB | 🟡 PAPER | ✅ yes | 1 | 100 | +0.93R | +0.16R | +0.93R | 0.00R | ✅ |
 | donchian_breakout-VEXIT-S4 | 4h | BNB | 🟡 PAPER | ✅ yes | 1 | 100 | +0.93R | +0.24R | +0.93R | 0.00R | ✅ |
 | donchian_breakout-VEXIT-S4 | 4h | XRP | 🟡 PAPER | ✅ yes | 1 | 0 | -0.81R | +0.12R | -0.81R | 0.81R | ✅ |
@@ -123,6 +124,7 @@ Warning signs (no pause yet):
 | P01-BREAKOUT-V1 | 4h | XRP | 🔵 TEST | silent | 2 | 50 | +0.90R | +0.09R | +1.80R | 0.69R | ✅ |
 | P01-BREAKOUT-V2 | 15m | SUI | 🔵 TEST | silent | 2 | 0 | -1.12R | +0.00R | -2.24R | 2.24R | ✅ |
 | P01-BREAKOUT-V2 | 1h | SUI | 🔵 TEST | silent | 2 | 50 | +0.01R | +0.14R | +0.02R | 1.03R | ✅ |
+| P01-BREAKOUT-V4 | 4h | XRP | 🔵 TEST | silent | 2 | 50 | +0.61R | +0.07R | +1.21R | 1.02R | ✅ |
 | P04-MACD-SUPERTREND-V1 | 4h | ETH | 🔵 TEST | silent | 2 | 50 | +0.72R | +0.17R | +1.44R | 1.03R | ✅ |
 | P04-MACD-SUPERTREND-V1 | 4h | ZEC | 🔵 TEST | silent | 2 | 0 | -1.02R | +0.12R | -2.04R | 2.04R | ✅ |
 | P08-SESSION-BREAKOUT-V2 | 30m | SOL | 🔵 TEST | silent | 2 | 50 | +0.70R | +0.07R | +1.40R | 1.04R | ✅ |
@@ -130,7 +132,6 @@ Warning signs (no pause yet):
 | P12-LEADER-V1 | 4h | SUI | 🔵 TEST | silent | 2 | 50 | -0.45R | +0.01R | -0.90R | 1.03R | ✅ |
 | P12-LEADER-V3 | 1h | ZEC | 🔵 TEST | silent | 2 | 0 | -1.04R | +0.28R | -2.08R | 2.08R | ✅ |
 | P01-BREAKOUT-V2 | 15m | XRP | 🔵 TEST | silent | 1 | 0 | -1.19R | -0.01R | -1.19R | 1.19R | ✅ |
-| P01-BREAKOUT-V4 | 4h | XRP | 🔵 TEST | silent | 1 | 100 | +2.23R | +0.07R | +2.23R | 0.00R | ✅ |
 | P01-BREAKOUT-V5 | 1h | BTC | 🔵 TEST | silent | 1 | 0 | -1.15R | +0.02R | -1.15R | 1.15R | ✅ |
 | P02-EMA-PULLBACK-V1 | 4h | ZEC | 🔵 TEST | silent | 1 | 0 | -0.46R | +0.04R | -0.46R | 0.46R | ✅ |
 | P03-FIB-PULLBACK-V2 | 1h | SUI | 🔵 TEST | silent | 1 | 100 | +2.48R | +0.04R | +2.48R | 0.00R | ✅ |
@@ -171,4 +172,4 @@ Warning signs (no pause yet):
 | 2026-12-06 02:29 | +113.14R |
 | 2026-12-06 19:59 | +104.98R |
 | 2026-12-07 07:59 | +105.14R |
-| 2026-12-07 07:59 | +104.33R |
+| 2026-12-07 11:59 | +102.29R |
