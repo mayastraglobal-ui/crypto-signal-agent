@@ -2346,3 +2346,19 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
   - at entry: session -, conditions: overextended_entry, late_entry
   - what happened: false_breakout
   - root cause / fix: (review)
+
+### ETH SHORT 4h P01-BREAKOUT-V3 v1.0 - exit-rule -0.44R
+- timestamp: 2026-12-07 04:16 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: VALIDATION result -0.44R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P01-BREAKOUT-V3 v1.0 · asset: ETH · timeframe: 4h · regime: EXPANSION · review: 2026-12-14
+  - signal 2026-12-04 23:59 UTC, closed 2026-12-07 03:59 UTC, stage VALIDATION
+  - MAE -0.50R / MFE +1.33R
+  - at entry: session -, conditions: overextended_entry, no_displacement
+  - what happened: false_breakout
+  - root cause / fix: (review)
+
+### ETH SHORT 4h donchian_breakout-VEXIT-S4 v1.0 - exit-rule -0.44R
+- timestamp: 2026-12-07 04:16 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: PAPER_TRADING result -0.44R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: donchian_breakout-VEXIT-S4 v1.0 · asset: ETH · timeframe: 4h · regime: EXPANSION · review: 2026-12-14
+  - signal 2026-12-04 23:59 UTC, closed 2026-12-07 03:59 UTC, stage PAPER_TRADING
+  - MAE -0.50R / MFE +1.33R
+  - at entry: session -, conditions: overextended_entry, no_displacement
+  - what happened: false_breakout
+  - root cause / fix: (review)

@@ -49592,3 +49592,20 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-07 03:00,XRP,30m,FVG,bull,,0.7727,0.775,0.296,Asia,1h,UNCLEAR,,smc-1.0,Binance
 2026-12-07 02:30,XRP,15m,FVG,bull,,0.7727,0.7767,0.697,Asia,1h,UNCLEAR,,smc-1.0,Binance
 2026-12-07 02:45,XRP,15m,FVG_RETRACE,bull,,0.7727,0.7767,,Asia,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-07 04:00,BTC,1h,SWEEP,bear,47314.31,,,0.233,Asia,4h,STRONG_BEAR,"buy-side liquidity swept (PDH, swing high)",smc-1.0,Binance
+2026-12-07 03:30,BTC,30m,FVG_RETRACE,bull,,46652.52,46852.89,,Asia,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-07 03:15,BTC,15m,SWEEP,bear,47383.54,,,0.329,Asia,1h,UNCLEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-07 03:15,BTC,15m,FVG_RETRACE,bear,,47449.25,48019.26,,Asia,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-07 03:30,BTC,15m,FVG_RETRACE,bull,,46652.52,46769.33,,Asia,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-07 04:00,ETH,4h,BREAKER_RETEST,bull,,1387.08,1419.6,,,1d,STRONG_BEAR,failed order block retested from the other side,smc-1.0,Binance
+2026-12-07 04:00,ETH,1h,FVG,bull,,1447.86,1460.99,0.549,Asia,4h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-07 03:15,ETH,15m,FVG_RETRACE,bear,,1474.43,1496.39,,Asia,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-07 04:00,SOL,4h,FVG_FILLED,bull,,60.33,61.43,,,1d,TRANSITION,,smc-1.0,Binance
+2026-12-07 03:30,SOL,30m,FVG_RETRACE,bull,,61.13,61.31,,Asia,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-07 04:00,SOL,30m,FVG_FILLED,bull,,61.13,61.31,,Asia,1h,TRANSITION,,smc-1.0,Binance
+2026-12-07 03:45,SOL,15m,FVG_FILLED,bull,,61.13,61.38,,Asia,1h,TRANSITION,,smc-1.0,Binance
+2026-12-07 03:30,XRP,30m,SWEEP,bear,0.7836,,,0.154,Asia,1h,UNCLEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-07 03:30,XRP,30m,FVG_RETRACE,bull,,0.7727,0.775,,Asia,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-07 03:15,XRP,15m,SWEEP,bear,0.7836,,,0.209,Asia,1h,UNCLEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-07 03:30,ZEC,15m,WEAK_BREAK,bear,798.51,,,0.171,Asia,1h,RANGE,no displacement,smc-1.0,Binance
+2026-12-07 04:15,ZEC,15m,OB_INVALID,bull,,795.49,815.37,,Asia,1h,RANGE,closed through the order block - it becomes a breaker,smc-1.0,Binance

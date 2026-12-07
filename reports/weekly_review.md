@@ -1,20 +1,20 @@
 # Weekly review · 2026-W50
 
-Made 2026-12-07 03:11 UTC by the hourly scan (engine/weekly_review.py). Live = the program's 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
+Made 2026-12-07 04:16 UTC by the hourly scan (engine/weekly_review.py). Live = the program's 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
 
 ## System check
 
 - ⚠️ nightly research ran on 5 of the last 7 days (last 2026-12-06)
-- ✅ hourly scan: last run 2026-12-07 03:11 UTC
+- ✅ hourly scan: last run 2026-12-07 04:16 UTC
 - ✅ program rotation: 93 of 93 strategy / timeframe tests re-tested in the last 7 days
-- ✅ live watcher: last heartbeat 2026-12-07 01:16 UTC (62 min ago)
-- ✅ TEST setups closed this week (GitHub record): 58
+- ✅ live watcher: last heartbeat 2026-12-07 02:20 UTC (52 min ago)
+- ✅ TEST setups closed this week (GitHub record): 57
 
 ## Totals
 
 - **Your alerts** (setups that could reach your Telegram): 72 closed since the start, +0.40R a trade; this week 10 (+4.88R)
-- Silent research records (strategies NOT sent to you, kept to check the research): 262 closed, +0.06R a trade; this week 55 (+22.80R)
-- TEST: 322 closed setups since the start, +0.12R a trade; this week 58 (+23.25R) (both groups)
+- Silent research records (strategies NOT sent to you, kept to check the research): 262 closed, +0.06R a trade; this week 54 (+23.26R)
+- TEST: 322 closed setups since the start, +0.12R a trade; this week 57 (+23.71R) (both groups)
 - PAPER: 12 closed signals, +0.56R a trade; this week 7 (+4.43R)
 
 ## Promote to 🟡 PAPER (your tap)
@@ -35,7 +35,7 @@ Made 2026-12-07 03:11 UTC by the hourly scan (engine/weekly_review.py). Live = t
 
 ## 📈 Live track record and drift monitor
 
-- **your alerts**: 66 closed, +0.52R a trade, +34.19R, worst drawdown 8.57R (after fees)
+- **your alerts**: 67 closed, +0.50R a trade, +33.75R, worst drawdown 8.57R (after fees)
 - silent research records: 262 closed, +0.06R a trade
 - paused by the drift monitor: nothing
 - the full table: reports/track_record.md
@@ -72,7 +72,7 @@ Made 2026-12-07 03:11 UTC by the hourly scan (engine/weekly_review.py). Live = t
 - at a zone or edge that fits the direction: 5 setup(s), -0.28R a trade after fees, 1 won
 - middle of the 4H range: 5 setup(s), +0.04R a trade after fees, 2 won
 - at a zone or edge against the direction: 181 setup(s), +0.26R a trade after fees, 82 won
-- outside the 4H range (breakout): 287 setup(s), +0.21R a trade after fees, 116 won
+- outside the 4H range (breakout): 288 setup(s), +0.20R a trade after fees, 116 won
 - a difference counts only with 30+ setups in a group; then it is tested on 5 years before any rule
 
 ## Every live strategy / version / coin
@@ -140,7 +140,7 @@ Made 2026-12-07 03:11 UTC by the hourly scan (engine/weekly_review.py). Live = t
 | P01-BREAKOUT-V2 | 15m | XRP | TEST | silent | 1 | 0 | -1.19R | -1.06R | 0 (+0.0R) | -0.01R | -1.19R over 1 trade: too early to say anything |
 | P01-BREAKOUT-V4 | 4h | XRP | TEST | silent | 1 | 100 | +2.23R | +2.25R | 1 (+2.2R) | +0.07R | +2.23R over 1 trade: too early to say anything |
 | P01-BREAKOUT-V5 | 1h | BTC | TEST | silent | 1 | 0 | -1.15R | -1.05R | 0 (+0.0R) | +0.02R | -1.15R over 1 trade: too early to say anything |
-| P02-EMA-PULLBACK-V1 | 4h | ZEC | TEST | silent | 1 | 0 | -0.46R | -0.44R | 1 (-0.5R) | +0.04R | -0.46R over 1 trade: too early to say anything |
+| P02-EMA-PULLBACK-V1 | 4h | ZEC | TEST | silent | 1 | 0 | -0.46R | -0.44R | 0 (+0.0R) | +0.04R | -0.46R over 1 trade: too early to say anything |
 | P03-FIB-PULLBACK-V2 | 1h | SUI | TEST | silent | 1 | 100 | +2.48R | +2.50R | 0 (+0.0R) | +0.04R | +2.48R over 1 trade: too early to say anything |
 | P04-MACD-SUPERTREND-V2 | 1h | BTC | TEST | silent | 1 | 100 | +2.49R | +2.50R | 1 (+2.5R) | +0.01R | +2.49R over 1 trade: too early to say anything |
 | P04-MACD-SUPERTREND-V2 | 1h | XRP | TEST | silent | 1 | 0 | -1.05R | -1.02R | 0 (+0.0R) | +0.05R | -1.05R over 1 trade: too early to say anything |
