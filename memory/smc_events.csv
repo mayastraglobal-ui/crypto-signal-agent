@@ -49823,3 +49823,27 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-07 16:00,ZEC,1h,FVG_RETRACE,bear,,784.46,792.0,,Silver Bullet,4h,HIGH_VOL_RANGE,first retrace into the gap,smc-1.0,Binance
 2026-12-07 16:00,ZEC,1h,FVG_FILLED,bear,,784.46,792.0,,Silver Bullet,4h,HIGH_VOL_RANGE,,smc-1.0,Binance
 2026-12-07 16:00,ZEC,30m,FVG_RETRACE,bear,,791.04,795.01,,Silver Bullet,1h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-07 17:00,BTC,1h,FVG,bull,,46796.26,47309.86,0.642,,4h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-07 16:15,ETH,15m,FVG_RETRACE,bull,,1461.13,1467.93,,,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-07 16:30,ETH,15m,FVG_FILLED,bull,,1461.13,1467.93,,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-07 16:45,ETH,15m,FVG,bear,,1460.18,1466.87,0.547,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-07 17:00,SOL,1h,BOS,bear,60.33,,,0.363,,4h,TRANSITION,no displacement,smc-1.0,Binance
+2026-12-07 17:00,SOL,30m,CHOCH,bear,60.12,,,0.211,,1h,UNCLEAR,with displacement,smc-1.0,Binance
+2026-12-07 17:00,SOL,30m,ORDER_BLOCK,bear,,61.0,62.23,,,1h,UNCLEAR,last bullish candle before the displacement,smc-1.0,Binance
+2026-12-07 17:00,SOL,30m,OB_INVALID,bull,,60.33,60.99,,,1h,UNCLEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-07 17:00,SOL,30m,FVG,bear,,60.51,61.0,0.701,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-07 16:30,SOL,15m,FVG,bear,,61.08,61.29,0.381,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-07 16:45,SOL,15m,FVG,bear,,60.51,60.89,0.705,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-07 17:00,SOL,15m,WEAK_BREAK,bear,60.12,,,0.278,,1h,UNCLEAR,no displacement,smc-1.0,Binance
+2026-12-07 16:30,XRP,30m,FVG_RETRACE,bull,,0.7846,0.7874,,,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-07 16:15,XRP,15m,FVG_RETRACE,bull,,0.7906,0.7966,,,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-07 16:30,XRP,15m,FVG_FILLED,bull,,0.7906,0.7966,,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-07 16:45,XRP,15m,FVG,bear,,0.7906,0.7934,0.397,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-07 17:00,XRP,15m,FVG_RETRACE,bear,,0.7906,0.7934,,,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-07 17:00,ZEC,30m,OB_INVALID,bull,,751.8,780.32,,,1h,WEAK_BEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-07 17:00,ZEC,30m,FVG,bear,,756.21,775.18,1.198,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-07 16:30,ZEC,15m,CHOCH,bear,761.58,,,0.726,,1h,WEAK_BEAR,with displacement,smc-1.0,Binance
+2026-12-07 16:30,ZEC,15m,ORDER_BLOCK,bear,,775.46,793.29,,,1h,WEAK_BEAR,last bullish candle before the displacement,smc-1.0,Binance
+2026-12-07 16:30,ZEC,15m,FVG,bear,,771.63,775.18,0.289,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-07 16:45,ZEC,15m,SWEEP,bull,750.14,,,0.251,,1h,WEAK_BEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-07 16:45,ZEC,15m,FVG,bear,,756.21,766.69,0.868,,1h,WEAK_BEAR,,smc-1.0,Binance
