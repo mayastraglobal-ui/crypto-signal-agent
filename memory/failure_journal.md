@@ -2362,3 +2362,59 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
   - at entry: session -, conditions: overextended_entry, no_displacement
   - what happened: false_breakout
   - root cause / fix: (review)
+
+### BTC SHORT 4h donchian_breakout-VEXIT v1.0 - exit-rule -0.53R
+- timestamp: 2026-12-07 08:11 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: APPROVED result -0.53R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: donchian_breakout-VEXIT v1.0 · asset: BTC · timeframe: 4h · regime: EXPANSION · review: 2026-12-14
+  - signal 2026-12-04 23:59 UTC, closed 2026-12-07 07:59 UTC, stage APPROVED
+  - MAE -0.64R / MFE +1.00R
+  - at entry: session -, conditions: overextended_entry, late_entry, no_displacement
+  - what happened: -
+  - root cause / fix: (review)
+
+### BTC SHORT 4h P01-BREAKOUT-V3 v1.0 - exit-rule -0.53R
+- timestamp: 2026-12-07 08:11 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: VALIDATION result -0.53R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P01-BREAKOUT-V3 v1.0 · asset: BTC · timeframe: 4h · regime: EXPANSION · review: 2026-12-14
+  - signal 2026-12-04 23:59 UTC, closed 2026-12-07 07:59 UTC, stage VALIDATION
+  - MAE -0.64R / MFE +1.00R
+  - at entry: session -, conditions: overextended_entry, late_entry, no_displacement
+  - what happened: -
+  - root cause / fix: (review)
+
+### XRP SHORT 4h donchian_breakout-VEXIT-FRETEST v1.0 - exit-rule -0.56R
+- timestamp: 2026-12-07 08:11 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: PAPER_TRADING result -0.56R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: donchian_breakout-VEXIT-FRETEST v1.0 · asset: XRP · timeframe: 4h · regime: EXPANSION · review: 2026-12-14
+  - signal 2026-12-04 23:59 UTC, closed 2026-12-07 07:59 UTC, stage PAPER_TRADING
+  - MAE -0.69R / MFE +0.78R
+  - at entry: session -, conditions: overextended_entry, late_entry, no_displacement
+  - what happened: regime_mismatch
+  - root cause / fix: (review)
+
+### XRP SHORT 4h P01-BREAKOUT-V1 v1.0 - exit-rule -0.69R
+- timestamp: 2026-12-07 08:11 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: TEST result -0.69R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P01-BREAKOUT-V1 v1.0 · asset: XRP · timeframe: 4h · regime: EXPANSION · review: 2026-12-14
+  - signal 2026-12-04 23:59 UTC, closed 2026-12-07 07:59 UTC, stage TEST
+  - MAE -0.81R / MFE +0.65R
+  - at entry: session -, conditions: overextended_entry, late_entry, no_displacement
+  - what happened: regime_mismatch
+  - root cause / fix: (review)
+
+### XRP SHORT 4h P01-BREAKOUT-V3 v1.0 - exit-rule -0.81R
+- timestamp: 2026-12-07 08:11 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: VALIDATION result -0.81R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P01-BREAKOUT-V3 v1.0 · asset: XRP · timeframe: 4h · regime: EXPANSION · review: 2026-12-14
+  - signal 2026-12-04 23:59 UTC, closed 2026-12-07 07:59 UTC, stage VALIDATION
+  - MAE -0.94R / MFE +0.53R
+  - at entry: session -, conditions: overextended_entry, late_entry, no_displacement
+  - what happened: regime_mismatch
+  - root cause / fix: (review)
+
+### BTC SHORT 4h donchian_breakout-VEXIT-S4 v1.0 - exit-rule -0.53R
+- timestamp: 2026-12-07 08:11 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: PAPER_TRADING result -0.53R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: donchian_breakout-VEXIT-S4 v1.0 · asset: BTC · timeframe: 4h · regime: EXPANSION · review: 2026-12-14
+  - signal 2026-12-04 23:59 UTC, closed 2026-12-07 07:59 UTC, stage PAPER_TRADING
+  - MAE -0.64R / MFE +1.00R
+  - at entry: session -, conditions: overextended_entry, late_entry, no_displacement
+  - what happened: -
+  - root cause / fix: (review)
+
+### XRP SHORT 4h donchian_breakout-VEXIT-S4 v1.0 - exit-rule -0.81R
+- timestamp: 2026-12-07 08:11 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: PAPER_TRADING result -0.81R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: donchian_breakout-VEXIT-S4 v1.0 · asset: XRP · timeframe: 4h · regime: EXPANSION · review: 2026-12-14
+  - signal 2026-12-04 23:59 UTC, closed 2026-12-07 07:59 UTC, stage PAPER_TRADING
+  - MAE -0.94R / MFE +0.53R
+  - at entry: session -, conditions: overextended_entry, late_entry, no_displacement
+  - what happened: regime_mismatch
+  - root cause / fix: (review)
