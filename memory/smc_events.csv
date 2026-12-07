@@ -49609,3 +49609,9 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-07 03:15,XRP,15m,SWEEP,bear,0.7836,,,0.209,Asia,1h,UNCLEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
 2026-12-07 03:30,ZEC,15m,WEAK_BREAK,bear,798.51,,,0.171,Asia,1h,RANGE,no displacement,smc-1.0,Binance
 2026-12-07 04:15,ZEC,15m,OB_INVALID,bull,,795.49,815.37,,Asia,1h,RANGE,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-07 05:00,BTC,15m,BOS,bull,47509.5,,,0.023,Asia,1h,UNCLEAR,no displacement,smc-1.0,Binance
+2026-12-07 05:00,ETH,15m,BOS,bull,1479.22,,,0.143,Asia,1h,TRANSITION,no displacement,smc-1.0,Binance
+2026-12-07 04:30,ZEC,15m,BREAKER_RETEST,bear,,795.49,815.37,,Asia,1h,RANGE,failed order block retested from the other side,smc-1.0,Binance
+2026-12-07 04:30,ZEC,15m,FVG,bear,,797.5,800.82,0.311,Asia,1h,RANGE,,smc-1.0,Binance
+2026-12-07 04:45,ZEC,15m,FVG_RETRACE,bear,,797.5,800.82,,Asia,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-07 05:00,ZEC,15m,FVG_FILLED,bear,,797.5,800.82,,Asia,1h,RANGE,,smc-1.0,Binance
