@@ -9,7 +9,7 @@
  "in_streak": {},
  "out_streak": {},
  "suspended": {},
- "runs": 1619,
+ "runs": 1620,
  "last_eligibility": {
   "BTC": [],
   "ETH": [],
@@ -176,7 +176,9 @@
    "thin_book",
    "volume_7d"
   ],
-  "NVDAB": [],
+  "NVDAB": [
+   "thin_book"
+  ],
   "ASTER": [
    "thin_book",
    "volume_7d"
@@ -208,9 +210,7 @@
    "wash_volume"
   ],
   "ETH": [],
-  "ZEC": [
-   "wash_volume"
-  ],
+  "ZEC": [],
   "XRP": [],
   "SOL": [],
   "PROVE": [

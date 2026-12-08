@@ -1,6 +1,6 @@
 {
- "checked_utc": "2026-12-08 09:11",
- "run": 1619,
+ "checked_utc": "2026-12-08 10:11",
+ "run": 1620,
  "signal": [
   "BTC",
   "ETH",
@@ -10,8 +10,7 @@
  ],
  "research_only": [
   "BNB",
-  "SUI",
-  "NVDAB"
+  "SUI"
  ],
  "waiting": {},
  "leaving": {},
@@ -33,43 +32,43 @@
  },
  "events": [
   {
-   "coin": "ZEC",
-   "action": "FLAG",
-   "why": "possible wash volume: 24h volume is 1,022x the 1% order-book depth (flag only, not excluded)"
+   "coin": "NVDAB",
+   "action": "EXCLUDED",
+   "why": "order book too thin: $223k within 1% (need $250k)"
   }
  ],
  "candidates": [
   {
    "coin": "BTC",
-   "vol_24h": 9516947082.79698,
-   "change_24h": -1.665,
+   "vol_24h": 9218525559.27648,
+   "change_24h": -0.995,
    "listing_days": 999,
    "vol_7d_avg": 15150359549.57628,
    "stable_dev_pct": 29.671616255602995,
-   "spread_pct": 0.0002095423490295461,
-   "depth_bid_usdt": 4990004.962710001,
-   "depth_ask_usdt": 4500433.824270002,
+   "spread_pct": 0.00021064893564052507,
+   "depth_bid_usdt": 4407578.75037,
+   "depth_ask_usdt": 4700494.675670004,
    "venue": "OKX USDT perpetuals",
    "status": "SIGNAL",
    "volume_rank": 1,
    "eligible": true,
    "reasons": [],
    "flags": [
-    "possible wash volume: 24h volume is 2,115x the 1% order-book depth (flag only, not excluded)"
+    "possible wash volume: 24h volume is 2,092x the 1% order-book depth (flag only, not excluded)"
    ],
    "in_streak": 0,
    "out_streak": 0
   },
   {
    "coin": "ETH",
-   "vol_24h": 5905057171.39128,
-   "change_24h": -4.222,
+   "vol_24h": 5701543419.807449,
+   "change_24h": -3.775,
    "listing_days": 999,
    "vol_7d_avg": 8920284588.85658,
    "stable_dev_pct": 23.412504756313567,
-   "spread_pct": 0.0006913310542446624,
-   "depth_bid_usdt": 11242809.127830002,
-   "depth_ask_usdt": 10754879.80486999,
+   "spread_pct": 0.000693796419316049,
+   "depth_bid_usdt": 10710987.465629999,
+   "depth_ask_usdt": 11532090.239569996,
    "venue": "OKX USDT perpetuals",
    "status": "SIGNAL",
    "volume_rank": 2,
@@ -81,14 +80,14 @@
   },
   {
    "coin": "SOL",
-   "vol_24h": 820144328.706,
-   "change_24h": -4.217,
+   "vol_24h": 817203325.5419999,
+   "change_24h": -4.418,
    "listing_days": 999,
    "vol_7d_avg": 1163471009.6109428,
    "stable_dev_pct": 21.42397935350191,
-   "spread_pct": 0.01668474180361727,
-   "depth_bid_usdt": 4991348.1454,
-   "depth_ask_usdt": 5312705.717199999,
+   "spread_pct": 0.016693097404220033,
+   "depth_bid_usdt": 5445837.1403,
+   "depth_ask_usdt": 4982929.675400001,
    "venue": "OKX USDT perpetuals",
    "status": "SIGNAL",
    "volume_rank": 3,
@@ -100,20 +99,20 @@
   },
   {
    "coin": "BNB",
-   "vol_24h": 37288009.240899995,
-   "change_24h": -3.852,
+   "vol_24h": 36355172.282,
+   "change_24h": -2.978,
    "listing_days": 999,
    "vol_7d_avg": 72627138.6985,
    "stable_dev_pct": 25.164148452398415,
-   "spread_pct": 0.0022240756185690084,
-   "depth_bid_usdt": 1131268.8554999991,
-   "depth_ask_usdt": 1056954.883399999,
+   "spread_pct": 0.0022298781371577763,
+   "depth_bid_usdt": 1072229.4596,
+   "depth_ask_usdt": 1101540.5248,
    "venue": "OKX USDT perpetuals",
    "status": "RESEARCH",
    "volume_rank": 6,
    "eligible": false,
    "reasons": [
-    "24h volume $37M < $50M"
+    "24h volume $36M < $50M"
    ],
    "flags": [],
    "in_streak": 0,
@@ -121,14 +120,14 @@
   },
   {
    "coin": "XRP",
-   "vol_24h": 241187496.4408,
-   "change_24h": -1.747,
+   "vol_24h": 228630835.9062,
+   "change_24h": -2.33,
    "listing_days": 999,
    "vol_7d_avg": 334436809.5116572,
    "stable_dev_pct": 21.67774587502086,
-   "spread_pct": 0.012619092687234396,
-   "depth_bid_usdt": 2830306.8318000003,
-   "depth_ask_usdt": 2855989.8102999986,
+   "spread_pct": 0.01263184488094347,
+   "depth_bid_usdt": 2227505.0551999994,
+   "depth_ask_usdt": 2526254.6785999998,
    "venue": "OKX USDT perpetuals",
    "status": "SIGNAL",
    "volume_rank": 5,
@@ -140,35 +139,33 @@
   },
   {
    "coin": "ZEC",
-   "vol_24h": 1203293055.609,
-   "change_24h": -6.601,
+   "vol_24h": 1157413026.0602,
+   "change_24h": -8.31,
    "listing_days": 999,
    "vol_7d_avg": 1953657249.3556573,
    "stable_dev_pct": 40.332712459216594,
-   "spread_pct": 0.0013157635046664744,
-   "depth_bid_usdt": 2027573.6760999984,
-   "depth_ask_usdt": 1177277.7133999995,
+   "spread_pct": 0.0013138101150228807,
+   "depth_bid_usdt": 1817644.2883000004,
+   "depth_ask_usdt": 1807892.0856999995,
    "venue": "OKX USDT perpetuals",
    "status": "SIGNAL",
    "volume_rank": 4,
    "eligible": true,
    "reasons": [],
-   "flags": [
-    "possible wash volume: 24h volume is 1,022x the 1% order-book depth (flag only, not excluded)"
-   ],
+   "flags": [],
    "in_streak": 0,
    "out_streak": 0
   },
   {
    "coin": "SUI",
-   "vol_24h": 39978814.166,
-   "change_24h": -1.525,
+   "vol_24h": 40288997.316,
+   "change_24h": -0.283,
    "listing_days": 999,
    "vol_7d_avg": 68602608.40417144,
    "stable_dev_pct": 22.03101170516273,
-   "spread_pct": 0.01684210526315604,
-   "depth_bid_usdt": 724856.5421999999,
-   "depth_ask_usdt": 697419.521,
+   "spread_pct": 0.01671541997494359,
+   "depth_bid_usdt": 926377.7455999999,
+   "depth_ask_usdt": 846259.4689000002,
    "venue": "OKX USDT perpetuals",
    "status": "RESEARCH",
    "volume_rank": null,
@@ -182,19 +179,19 @@
   },
   {
    "coin": "STRK",
-   "vol_24h": 74067823.86213,
-   "change_24h": -1.201,
+   "vol_24h": 72085721.877703,
+   "change_24h": -3.631,
    "listing_days": 999,
    "vol_7d_avg": 56608884.69517807,
    "stable_dev_pct": 80.75917717922493,
-   "spread_pct": 0.03628447024673292,
-   "depth_bid_usdt": 122580.46308739998,
-   "depth_ask_usdt": 87304.4402596,
+   "spread_pct": 0.018472337674338344,
+   "depth_bid_usdt": 105352.39709400001,
+   "depth_ask_usdt": 97175.7901785,
    "status": "EXCLUDED",
    "volume_rank": 7,
    "eligible": false,
    "reasons": [
-    "order book too thin: $87k within 1% (need $250k)"
+    "order book too thin: $97k within 1% (need $250k)"
    ],
    "flags": [],
    "in_streak": 0,
@@ -202,18 +199,20 @@
   },
   {
    "coin": "NVDAB",
-   "vol_24h": 69610697.40447,
-   "change_24h": -2.201,
+   "vol_24h": 67276065.28197,
+   "change_24h": -0.837,
    "listing_days": 180,
    "vol_7d_avg": 52184530.90064857,
    "stable_dev_pct": 18.290951957081347,
-   "spread_pct": 0.007452953232732868,
-   "depth_bid_usdt": 345518.15965999995,
-   "depth_ask_usdt": 818546.4465899995,
-   "status": "RESEARCH",
+   "spread_pct": 0.0075338079632495765,
+   "depth_bid_usdt": 1200915.5219400001,
+   "depth_ask_usdt": 222700.64843999996,
+   "status": "EXCLUDED",
    "volume_rank": 8,
-   "eligible": true,
-   "reasons": [],
+   "eligible": false,
+   "reasons": [
+    "order book too thin: $223k within 1% (need $250k)"
+   ],
    "flags": [],
    "in_streak": 0,
    "out_streak": 0
@@ -222,6 +221,7 @@
  "excluded_by_list": {
   "USDC": "stablecoin / wrapped / staked token (exclusion list)",
   "NEAR": "AI/compute-narrative token (exclusion list)",
-  "USD1": "stablecoin / wrapped / staked token (exclusion list)"
+  "USD1": "stablecoin / wrapped / staked token (exclusion list)",
+  "RLUSD": "stablecoin / wrapped / staked token (exclusion list)"
  }
 }
