@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-08 14:16",
+ "generated_utc": "2026-12-08 15:12",
  "book": {
-  "utc": "2026-12-08 14:16",
-  "beijing": "2026-12-08 22:16",
+  "utc": "2026-12-08 15:12",
+  "beijing": "2026-12-08 23:12",
   "active": [],
   "awaiting": [],
   "paper": [
@@ -201,7 +201,7 @@
   "empty": false
  },
  "text": [
-  "POSITION BOOK \u2014 2026-12-08 14:16 UTC / 2026-12-08 22:16 Beijing",
+  "POSITION BOOK \u2014 2026-12-08 15:12 UTC / 2026-12-08 23:12 Beijing",
   "Active:    none",
   "Awaiting:  none",
   "Paper:     BNB \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-S2 v1.0 \u00b7 entry 430.4700 \u00b7 stop 469.8235 \u00b7 open -0.50R \u00b7 HOLD (PAPER_TRADING) | BNB \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST v1.0 \u00b7 entry 440.3084 \u00b7 stop 479.6619 \u00b7 open -0.25R \u00b7 HOLD (PAPER_TRADING) | BNB \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-FRETEST v1.0 \u00b7 entry 440.3084 \u00b7 stop 479.6619 \u00b7 open -0.25R \u00b7 HOLD (PAPER_TRADING) | BNB \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 430.4700 \u00b7 stop 469.8235 \u00b7 open -0.50R \u00b7 HOLD (VALIDATION) | SUI \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST v1.0 \u00b7 entry 0.570882 \u00b7 stop 0.632011 \u00b7 open -0.46R \u00b7 HOLD (PAPER_TRADING) | SUI \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 0.5556 \u00b7 stop 0.616729 \u00b7 open -0.71R \u00b7 HOLD (VALIDATION) | SOL \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-S4 v1.0 \u00b7 entry 57.6100 \u00b7 stop 63.5145 \u00b7 open -0.47R \u00b7 HOLD \u00b7 watch: regime changed EXPANSION -> TRANSITION (PAPER_TRADING) | BNB \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-S4 v1.0 \u00b7 entry 430.4800 \u00b7 stop 469.8335 \u00b7 open -0.50R \u00b7 HOLD (PAPER_TRADING) | SUI \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-S4 v1.0 \u00b7 entry 0.5557 \u00b7 stop 0.616829 \u00b7 open -0.71R \u00b7 HOLD (PAPER_TRADING)",
@@ -257,6 +257,39 @@
  },
  "watching": [
   {
+   "coin": "BTC",
+   "tf": "30m",
+   "strategy": "TRD-H4-BREAKOUT-FDISP-FNOTEXT",
+   "version": "1.0",
+   "stage": "VALIDATION",
+   "direction": "SHORT",
+   "state": "SETUP_FORMING",
+   "rules_true": "4/5",
+   "missing": "trend4h_short == 1"
+  },
+  {
+   "coin": "BTC",
+   "tf": "30m",
+   "strategy": "TRD-H4-BREAKOUT-S3-FDISP-FNOTEXT",
+   "version": "1.0",
+   "stage": "VALIDATION",
+   "direction": "SHORT",
+   "state": "SETUP_FORMING",
+   "rules_true": "3/4",
+   "missing": "trend4h_short == 1"
+  },
+  {
+   "coin": "ETH",
+   "tf": "1h",
+   "strategy": "TRD-H4-BREAKOUT-S3",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "SETUP_FORMING",
+   "rules_true": "1/2",
+   "missing": "trend4h_short == 1"
+  },
+  {
    "coin": "ZEC",
    "tf": "4h",
    "strategy": "P12-LEADER-V2",
@@ -276,28 +309,6 @@
    "direction": "SHORT",
    "state": "WATCH",
    "rules_true": "0/2",
-   "missing": null
-  },
-  {
-   "coin": "BTC",
-   "tf": "30m",
-   "strategy": "TRD-H4-BREAKOUT-FDISP-FNOTEXT",
-   "version": "1.0",
-   "stage": "VALIDATION",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "2/5",
-   "missing": null
-  },
-  {
-   "coin": "BTC",
-   "tf": "30m",
-   "strategy": "TRD-H4-BREAKOUT-S3-FDISP-FNOTEXT",
-   "version": "1.0",
-   "stage": "VALIDATION",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "1/4",
    "missing": null
   },
   {
@@ -522,24 +533,13 @@
   },
   {
    "coin": "ETH",
-   "tf": "1h",
-   "strategy": "TRD-H4-BREAKOUT-S3",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "0/2",
-   "missing": null
-  },
-  {
-   "coin": "ETH",
    "tf": "30m",
    "strategy": "TRD-H4-BREAKOUT-FDISP-FNOTEXT",
    "version": "1.0",
    "stage": "VALIDATION",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "1/5",
+   "rules_true": "3/5",
    "missing": null
   },
   {
@@ -550,7 +550,7 @@
    "stage": "VALIDATION",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "1/4",
+   "rules_true": "2/4",
    "missing": null
   },
   {
