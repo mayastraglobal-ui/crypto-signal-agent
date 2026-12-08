@@ -1,5 +1,5 @@
 {
- "last_entry_utc": "2026-12-08 03:02",
+ "last_entry_utc": "2026-12-08 04:01",
  "days": 30,
  "all": {
   "alerts": 96,
@@ -7,10 +7,10 @@
   "skipped": 1,
   "no_answer": 6,
   "plan_took": {
-   "n": 73,
-   "total_r": 59.421,
-   "avg_r": 0.814,
-   "wins": 41
+   "n": 74,
+   "total_r": 59.621,
+   "avg_r": 0.806,
+   "wins": 42
   },
   "plan_skipped": {
    "n": 1,
@@ -25,21 +25,21 @@
    "wins": 2
   },
   "plan_all": {
-   "n": 80,
-   "total_r": 62.921,
-   "avg_r": 0.787,
-   "wins": 44
-  },
-  "yours": {
-   "n": 71,
-   "total_r": 72.02,
-   "avg_r": 1.014,
+   "n": 81,
+   "total_r": 63.121,
+   "avg_r": 0.779,
    "wins": 45
   },
+  "yours": {
+   "n": 72,
+   "total_r": 72.22,
+   "avg_r": 1.003,
+   "wins": 46
+  },
   "gap": {
-   "n": 71,
+   "n": 72,
    "total_r": 16.774,
-   "avg_r": 0.236,
+   "avg_r": 0.233,
    "wins": 9
   },
   "early": {
@@ -57,7 +57,7 @@
     "wins": 0
    }
   },
-  "missing_result": 8
+  "missing_result": 7
  },
  "recent": {
   "alerts": 86,
@@ -65,10 +65,10 @@
   "skipped": 1,
   "no_answer": 5,
   "plan_took": {
-   "n": 65,
-   "total_r": 59.043,
-   "avg_r": 0.908,
-   "wins": 39
+   "n": 66,
+   "total_r": 59.243,
+   "avg_r": 0.898,
+   "wins": 40
   },
   "plan_skipped": {
    "n": 1,
@@ -83,21 +83,21 @@
    "wins": 2
   },
   "plan_all": {
-   "n": 71,
-   "total_r": 63.543,
-   "avg_r": 0.895,
-   "wins": 42
-  },
-  "yours": {
-   "n": 63,
-   "total_r": 72.7,
-   "avg_r": 1.154,
+   "n": 72,
+   "total_r": 63.743,
+   "avg_r": 0.885,
    "wins": 43
   },
+  "yours": {
+   "n": 64,
+   "total_r": 72.9,
+   "avg_r": 1.139,
+   "wins": 44
+  },
   "gap": {
-   "n": 63,
+   "n": 64,
    "total_r": 17.832,
-   "avg_r": 0.283,
+   "avg_r": 0.279,
    "wins": 8
   },
   "early": {
@@ -115,7 +115,7 @@
     "wins": 0
    }
   },
-  "missing_result": 8
+  "missing_result": 7
  },
  "per_strategy": [
   {
@@ -223,10 +223,10 @@
    "alerts": 3,
    "took": 3,
    "skipped": 0,
-   "plan_avg_r": -1.0,
-   "plan_n": 1,
-   "your_avg_r": -1.0,
-   "your_n": 1
+   "plan_avg_r": -0.4,
+   "plan_n": 2,
+   "your_avg_r": -0.4,
+   "your_n": 2
   },
   {
    "cell": "TRD-H4-BREAKOUT-S3 1h",
@@ -333,8 +333,8 @@
    "avg_r": -1.0
   },
   "P12-LEADER-V2": {
-   "n": 1,
-   "avg_r": -1.0
+   "n": 2,
+   "avg_r": -0.4
   },
   "TRD-H4-BREAKOUT-S3": {
    "n": 7,
@@ -362,15 +362,15 @@
     "wins": 0
    },
    "sent": {
-    "n": 54,
-    "total_r": 46.674,
-    "avg_r": 0.864,
-    "wins": 31
+    "n": 55,
+    "total_r": 46.874,
+    "avg_r": 0.852,
+    "wins": 32
    }
   }
  },
  "findings": [
-  "Your real results are +0.24R per trade above the plan (71 trades) - your execution adds to the strategy."
+  "Your real results are +0.23R per trade above the plan (72 trades) - your execution adds to the strategy."
  ],
  "decisions": [
   {
