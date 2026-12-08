@@ -1,35 +1,5 @@
 [
  {
-  "date": "2026-10-08",
-  "run_utc": "2026-10-08 00:58",
-  "backtests": 837,
-  "per_coin": {
-   "ADA": 93,
-   "BNB": 93,
-   "BTC": 93,
-   "ETH": 93,
-   "SOL": 93,
-   "SUI": 93,
-   "UNI": 93,
-   "XRP": 93,
-   "ZEC": 93
-  },
-  "strategies": 45,
-  "tests": 93,
-  "tests_per_coin": 93,
-  "coins": 9,
-  "best_avg_r": 0.415,
-  "best_cell": "S5-SWEEP-MSS-FVG-noSMC v1.0 15m",
-  "cells_testing": 32,
-  "cells_failed": 61,
-  "cells_paper": 0,
-  "lab_cards": 9,
-  "sources": 22,
-  "near_duplicates": 8,
-  "ideas": 41,
-  "new_cards": 0
- },
- {
   "date": "2026-10-09",
   "run_utc": "2026-10-09 01:00",
   "backtests": 930,
@@ -1686,6 +1656,34 @@
   "sources": 58,
   "near_duplicates": 53,
   "ideas": 107,
+  "new_cards": 1
+ },
+ {
+  "date": "2026-12-08",
+  "run_utc": "2026-12-08 11:01",
+  "backtests": 1869,
+  "per_coin": {
+   "BNB": 267,
+   "BTC": 267,
+   "ETH": 267,
+   "SOL": 267,
+   "SUI": 267,
+   "XRP": 267,
+   "ZEC": 267
+  },
+  "strategies": 127,
+  "tests": 267,
+  "tests_per_coin": 267,
+  "coins": 7,
+  "best_avg_r": 1.999,
+  "best_cell": "P13-TURTLE-V2 v1.0 4h",
+  "cells_testing": 143,
+  "cells_failed": 161,
+  "cells_paper": 13,
+  "lab_cards": 65,
+  "sources": 58,
+  "near_duplicates": 56,
+  "ideas": 106,
   "new_cards": 1
  }
 ]
