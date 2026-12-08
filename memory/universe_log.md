@@ -1858,3 +1858,6 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 - **FLAG** ZEC - possible wash volume: 24h volume is 1,352x the 1% order-book depth (flag only, not excluded)
 - **EXCLUDED** STRK - order book too thin: $98k within 1% (need $250k)
 - **ELIGIBLE** NVDAB - passes every rule again
+
+## 2026-12-08 09:11 UTC
+- **FLAG** ZEC - possible wash volume: 24h volume is 1,022x the 1% order-book depth (flag only, not excluded)

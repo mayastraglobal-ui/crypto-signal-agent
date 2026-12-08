@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-08 08:11",
+ "utc": "2026-12-08 09:11",
  "verdict": {
   "code": "MIXED",
   "icon": "\u26c5",
@@ -64,10 +64,10 @@
    },
    "crowd": {
     "funding_pct": -0.0014,
-    "oi_24h_pct": -2.7,
+    "oi_24h_pct": -4.5,
     "label": "neutral"
    },
-   "change_24h": -1.27
+   "change_24h": -1.67
   },
   {
    "coin": "ETH",
@@ -113,27 +113,27 @@
    },
    "crowd": {
     "funding_pct": 0.0002,
-    "oi_24h_pct": -7.7,
+    "oi_24h_pct": -7.6,
     "label": "neutral"
    },
-   "change_24h": -3.8
+   "change_24h": -4.22
   },
   {
    "coin": "SOL",
    "verdict": "CHOPPY",
    "permission": "NO TRADE",
    "turning": null,
-   "why": "timeframes disagree (1D WEAK_BEAR, 4H TRANSITION, 1H RANGE)",
+   "why": "timeframes disagree (1D WEAK_BEAR, 4H TRANSITION, 1H COMPRESSION)",
    "labels": {
     "1w": "TRANSITION",
     "1d": "WEAK_BEAR",
     "4h": "TRANSITION",
-    "1h": "RANGE"
+    "1h": "COMPRESSION"
    },
    "adx": {
     "1d": 42.0,
     "4h": 38.0,
-    "1h": 12.0
+    "1h": 11.0
    },
    "vol": {
     "atr_pct": 8.75,
@@ -162,16 +162,16 @@
    },
    "crowd": {
     "funding_pct": -0.0053,
-    "oi_24h_pct": -7.5,
+    "oi_24h_pct": -8.9,
     "label": "neutral"
    },
-   "change_24h": -4.31
+   "change_24h": -4.22
   },
   {
    "coin": "XRP",
    "verdict": "CHOPPY",
    "permission": "NO TRADE",
-   "turning": null,
+   "turning": "up",
    "why": "timeframes disagree (1D STRONG_BEAR, 4H TRANSITION, 1H UNCLEAR)",
    "labels": {
     "1w": "WEAK_BEAR",
@@ -211,10 +211,10 @@
    },
    "crowd": {
     "funding_pct": -0.0082,
-    "oi_24h_pct": 0.7,
+    "oi_24h_pct": -0.2,
     "label": "neutral"
    },
-   "change_24h": -0.34
+   "change_24h": -1.75
   },
   {
    "coin": "ZEC",
@@ -231,7 +231,7 @@
    "adx": {
     "1d": 23.0,
     "4h": 16.0,
-    "1h": 14.0
+    "1h": 13.0
    },
    "vol": {
     "atr_pct": 14.92,
@@ -260,35 +260,35 @@
    },
    "crowd": {
     "funding_pct": 0.0033,
-    "oi_24h_pct": -5.1,
+    "oi_24h_pct": -8.2,
     "label": "neutral"
    },
-   "change_24h": -6.31
+   "change_24h": -6.6
   }
  ],
- "alts_vs_btc_24h": -2.78,
+ "alts_vs_btc_24h": -2.55,
  "fear_greed": {
   "value": 7,
   "label": "Extreme Fear",
   "yesterday": 6
  },
  "btc_dominance": {
-  "pct": 55.31,
-  "utc": "2026-12-08 08:11",
-  "ch24": 0.12,
-  "ch7": -3.31,
+  "pct": 55.346,
+  "utc": "2026-12-08 09:11",
+  "ch24": 0.16,
+  "ch7": -3.38,
   "read": "BTC.D flat - no clear rotation between BTC and the altcoins"
  },
  "events": [
   {
    "start_utc": "2026-12-09 19:00",
    "name": "FOMC decision (Dec 8-9 meeting) + press conference",
-   "hours": 34.8
+   "hours": 33.8
   },
   {
    "start_utc": "2026-12-10 13:30",
    "name": "US CPI (Nov data)",
-   "hours": 53.3
+   "hours": 52.3
   }
  ],
  "blackout_now": [],
@@ -303,5 +303,5 @@
   "min_similar": 30
  },
  "note": "Explains the market. It never creates a signal and never changes a rule, a size or an approval.",
- "telegram": "\u26c5 <b>Market weather \u00b7 12-08 16:11 Beijing</b>\nVerdict: <b>Mixed day</b>\nBTC has a direction, but most coins don't follow it.\n\nBTC price trend (daily chart): <b>DOWN \u00b7 -37.5% in 30 days \u00b7 lower highs and lower lows</b>\nStrategy alerts (need 4H and 1H to agree): 1D WEAK_BEAR \u00b7 4H STRONG_BEAR \u00b7 1H COMPRESSION\nVolatility: extreme (daily range 8.2%, higher than 99% of the last year)\nUsual range: BTC usually moves \u00b11.2% in 24h; on 8 of 10 all days it closed within \u00b12.6% (46,176 \u2013 48,680) - measured from the past, not a forecast\nCrowding: neutral (funding -0.0014%/8h, open interest -2.7% in 24h)\nAltcoins vs BTC (24h): -2.8%\nBTC dominance: 55.3% \u00b7 24h +0.12 pt \u00b7 7d -3.31 pt\n   BTC.D flat - no clear rotation between BTC and the altcoins\nMood (Fear & Greed): Extreme Fear 7\n\n<b>Coins</b>\n\ud83d\udd34 BTC: trend down\n\ud83d\udd34 ETH: trend down\n\u2198\ufe0f SOL: downtrend on the daily chart (not confirmed)\n\u2198\ufe0f XRP: downtrend on the daily chart (not confirmed)\n\u2198\ufe0f ZEC: downtrend on the daily chart (not confirmed)\n\n<b>Events</b>\n\u2022 FOMC decision (Dec 8-9 meeting) + press conference 12-10 03:00 Beijing\n\u2022 US CPI (Nov data) 12-10 21:30 Beijing\n\n\u26a0\ufe0f BTC&#x27;s daily range is extreme (top 1% of the year): stops need room - the alerts&#x27; size at your fixed % risk already gets smaller when the stop is wider.\n\nFits today: only coins whose own timeframes agree; smaller expectations\nAvoid: trading coins marked choppy\n\n<i>Explains the market only - it never creates a signal or changes your risk rules.</i>"
+ "telegram": "\u26c5 <b>Market weather \u00b7 12-08 17:11 Beijing</b>\nVerdict: <b>Mixed day</b>\nBTC has a direction, but most coins don't follow it.\n\nBTC price trend (daily chart): <b>DOWN \u00b7 -37.5% in 30 days \u00b7 lower highs and lower lows</b>\nStrategy alerts (need 4H and 1H to agree): 1D WEAK_BEAR \u00b7 4H STRONG_BEAR \u00b7 1H COMPRESSION\nVolatility: extreme (daily range 8.2%, higher than 99% of the last year)\nUsual range: BTC usually moves \u00b11.2% in 24h; on 8 of 10 all days it closed within \u00b12.6% (46,176 \u2013 48,680) - measured from the past, not a forecast\nCrowding: neutral (funding -0.0014%/8h, open interest -4.5% in 24h)\nAltcoins vs BTC (24h): -2.5%\nBTC dominance: 55.3% \u00b7 24h +0.16 pt \u00b7 7d -3.38 pt\n   BTC.D flat - no clear rotation between BTC and the altcoins\nMood (Fear & Greed): Extreme Fear 7\n\n<b>Coins</b>\n\ud83d\udd34 BTC: trend down\n\ud83d\udd34 ETH: trend down\n\u2198\ufe0f SOL: downtrend on the daily chart (not confirmed)\n\u2198\ufe0f XRP: bounce in a downtrend (daily)\n\u2198\ufe0f ZEC: downtrend on the daily chart (not confirmed)\n\n<b>Events</b>\n\u2022 FOMC decision (Dec 8-9 meeting) + press conference 12-10 03:00 Beijing\n\u2022 US CPI (Nov data) 12-10 21:30 Beijing\n\n\u26a0\ufe0f BTC&#x27;s daily range is extreme (top 1% of the year): stops need room - the alerts&#x27; size at your fixed % risk already gets smaller when the stop is wider.\n\nFits today: only coins whose own timeframes agree; smaller expectations\nAvoid: trading coins marked choppy\n\n<i>Explains the market only - it never creates a signal or changes your risk rules.</i>"
 }
