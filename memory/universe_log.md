@@ -1873,3 +1873,6 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 
 ## 2026-12-08 14:16 UTC
 - **ELIGIBLE** NVDAB - passes every rule again
+
+## 2026-12-08 19:11 UTC
+- **EXCLUDED** ENA - 7-day average volume $30M < $50M
