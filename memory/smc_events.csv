@@ -50108,3 +50108,23 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-08 13:00,SOL,15m,FVG,bear,,60.15,60.25,0.312,NY AM,1h,COMPRESSION,,smc-1.0,Binance
 2026-12-08 13:00,XRP,1h,SWEEP,bear,0.8039,,,0.275,NY AM,4h,TRANSITION,buy-side liquidity swept (swing high),smc-1.0,Binance
 2026-12-08 13:00,ZEC,15m,FVG,bear,,758.82,761.0,0.307,NY AM,1h,RANGE,,smc-1.0,Binance
+2026-12-08 13:30,BTC,30m,FVG_FILLED,bull,,47577.06,47784.88,,NY AM,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-08 13:15,BTC,15m,FVG_FILLED,bull,,47569.7,47792.44,,NY AM,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-08 13:15,BTC,15m,FVG,bear,,47647.32,47708.87,0.258,NY AM,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-08 13:30,BTC,15m,FVG,bear,,47525.6,47601.73,0.33,NY AM,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-08 13:45,BTC,15m,FVG_RETRACE,bear,,47647.32,47708.87,,NY AM,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-08 13:45,BTC,15m,FVG_FILLED,bear,,47647.32,47708.87,,NY AM,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-08 13:45,BTC,15m,FVG_RETRACE,bear,,47525.6,47601.73,,NY AM,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-08 13:45,BTC,15m,FVG_FILLED,bear,,47525.6,47601.73,,NY AM,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-08 14:00,BTC,15m,FVG,bull,,47525.6,47600.0,0.311,NY AM,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-08 14:15,BTC,15m,FVG_RETRACE,bull,,47525.6,47600.0,,NY AM,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-08 14:15,BTC,15m,FVG_FILLED,bull,,47525.6,47600.0,,NY AM,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-08 13:30,ETH,30m,FVG_FILLED,bull,,1446.55,1450.42,,NY AM,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-08 13:15,ETH,15m,FVG_FILLED,bull,,1446.38,1450.42,,NY AM,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-08 13:15,SOL,15m,FVG_RETRACE,bear,,60.15,60.25,,NY AM,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-08 14:00,ZEC,1h,WEAK_BREAK,bear,753.68,,,0.522,NY AM,4h,WEAK_BEAR,no displacement,smc-1.0,Binance
+2026-12-08 13:30,ZEC,30m,WEAK_BREAK,bear,755.27,,,0.639,NY AM,1h,RANGE,no displacement,smc-1.0,Binance
+2026-12-08 14:00,ZEC,30m,FVG,bear,,751.13,755.37,0.389,NY AM,1h,RANGE,,smc-1.0,Binance
+2026-12-08 13:15,ZEC,15m,BOS,bear,755.27,,,0.72,NY AM,1h,RANGE,no displacement,smc-1.0,Binance
+2026-12-08 13:30,ZEC,15m,FVG,bear,,750.72,755.37,0.637,NY AM,1h,RANGE,,smc-1.0,Binance
+2026-12-08 14:00,ZEC,15m,FVG_RETRACE,bear,,750.72,755.37,,NY AM,1h,RANGE,first retrace into the gap,smc-1.0,Binance
