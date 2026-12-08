@@ -1,13 +1,13 @@
 # Weekly review · 2026-W50
 
-Made 2026-12-08 04:11 UTC by the hourly scan (engine/weekly_review.py). Live = the program's 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
+Made 2026-12-08 05:11 UTC by the hourly scan (engine/weekly_review.py). Live = the program's 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
 
 ## System check
 
 - ⚠️ nightly research ran on 5 of the last 7 days (last 2026-12-07)
-- ✅ hourly scan: last run 2026-12-08 04:11 UTC
+- ✅ hourly scan: last run 2026-12-08 05:11 UTC
 - ✅ program rotation: 93 of 93 strategy / timeframe tests re-tested in the last 7 days
-- ✅ live watcher: last heartbeat 2026-12-08 02:10 UTC (62 min ago)
+- ✅ live watcher: last heartbeat 2026-12-08 03:15 UTC (57 min ago)
 - ✅ TEST setups closed this week (GitHub record): 60
 
 ## Totals
@@ -28,10 +28,10 @@ Made 2026-12-08 04:11 UTC by the hourly scan (engine/weekly_review.py). Live = t
 
 ## With vs without the 5m check (before fees)
 
-- watcher alerts (5m-confirmed): 17 plan results, +1.09R a trade
+- watcher alerts (5m-confirmed): 18 plan results, +1.04R a trade
 - every TEST setup (GitHub, no 5m check - your alerts and the silent records): 325, +0.16R a trade
 - the same setups side by side (live watcher twins, `confirm_5m.compare_tfs`):
-  - 4h: every setup without the 5m check -1.00R over 2 · the ones the 5m check passed none yet · the ones it rejected -1.00R over 2 · alerts sent (5m entry) +0.86R over 54 (plan results, before fees)
+  - 4h: every setup without the 5m check -1.00R over 2 · the ones the 5m check passed none yet · the ones it rejected -1.00R over 2 · alerts sent (5m entry) +0.85R over 55 (plan results, before fees)
 
 ## 📈 Live track record and drift monitor
 

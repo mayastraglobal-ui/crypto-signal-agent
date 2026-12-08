@@ -2,16 +2,16 @@
 
 What kind of day it is, from the hourly scan's own numbers (engine/weather.py). Explains the market only: it never creates a signal or changes a rule.
 
-- verdict (2026-12-08 04:11 UTC): **Mixed day** - BTC has a direction, but most coins don't follow it.
-- coins: BTC trend down, ETH trend down, SOL downtrend on the daily chart (not confirmed), XRP downtrend on the daily chart (not confirmed), ZEC downtrend on the daily chart (not confirmed)
+- verdict (2026-12-08 05:11 UTC): **Mixed day** - BTC has a direction, but most coins don't follow it.
+- coins: BTC trend down, ETH trend down, SOL downtrend on the daily chart (not confirmed), XRP bounce in a downtrend (daily), ZEC downtrend on the daily chart (not confirmed)
 - fits: only coins whose own timeframes agree; smaller expectations · avoid: trading coins marked choppy
 - BTC: daily price trend DOWN · -37.5% in 30 days · lower highs and lower lows; 1D WEAK_BEAR / 4H STRONG_BEAR / 1H COMPRESSION (1D/4H bearish, 1W TRANSITION); volatility extreme (higher than 99% of the last year); usual 24h move ±1.2%, 8 of 10 all days within ±2.6%; crowding neutral (funding +0.0013%/8h, OI +1.2% 24h)
-- ETH: daily price trend DOWN · -35.6% in 30 days · lower highs and lower lows; 1D STRONG_BEAR / 4H WEAK_BEAR / 1H RANGE (1D/4H bearish, 1W WEAK_BEAR); volatility high (higher than 95% of the last year); usual 24h move ±1.8%, 8 of 10 similar days within ±3.9%; crowding neutral (funding +0.0015%/8h, OI -7.1% 24h)
-- SOL: daily price trend DOWN · -34.1% in 30 days · lower highs and lower lows; 1D WEAK_BEAR / 4H TRANSITION / 1H RANGE (timeframes disagree (1D WEAK_BEAR, 4H TRANSITION, 1H RANGE)); volatility high (higher than 95% of the last year); usual 24h move ±2.8%, 8 of 10 similar days within ±5.7%; crowding neutral (funding +0.0049%/8h, OI -3.7% 24h)
+- ETH: daily price trend DOWN · -35.6% in 30 days · lower highs and lower lows; 1D STRONG_BEAR / 4H WEAK_BEAR / 1H COMPRESSION (1D/4H bearish, 1W WEAK_BEAR); volatility high (higher than 95% of the last year); usual 24h move ±1.8%, 8 of 10 similar days within ±3.9%; crowding neutral (funding +0.0015%/8h, OI -6.9% 24h)
+- SOL: daily price trend DOWN · -34.1% in 30 days · lower highs and lower lows; 1D WEAK_BEAR / 4H TRANSITION / 1H RANGE (timeframes disagree (1D WEAK_BEAR, 4H TRANSITION, 1H RANGE)); volatility high (higher than 95% of the last year); usual 24h move ±2.8%, 8 of 10 similar days within ±5.7%; crowding neutral (funding +0.0049%/8h, OI -4.6% 24h)
 - XRP: daily price trend DOWN · -32.3% in 30 days · lower highs and lower lows; 1D STRONG_BEAR / 4H TRANSITION / 1H UNCLEAR (timeframes disagree (1D STRONG_BEAR, 4H TRANSITION, 1H UNCLEAR)); volatility high (higher than 93% of the last year); usual 24h move ±2.0%, 8 of 10 similar days within ±5.1%; crowding leaning short (funding -0.0120%/8h, OI +0.7% 24h)
-- ZEC: daily price trend DOWN · -41.3% in 30 days; 1D UNCLEAR / 4H HIGH_VOL_RANGE / 1H WEAK_BEAR (timeframes disagree (1D UNCLEAR, 4H HIGH_VOL_RANGE, 1H WEAK_BEAR)); volatility high (higher than 95% of the last year); usual 24h move ±3.7%, 8 of 10 similar days within ±9.5%; crowding neutral (funding +0.0040%/8h, OI -4.5% 24h)
-- altcoins vs BTC (24h, median): -2.1%
-- BTC dominance (CoinGecko): 54.21%, 24h +0.16 pt, 7d -3.52 pt - BTC.D flat - no clear rotation between BTC and the altcoins
+- ZEC: daily price trend DOWN · -41.3% in 30 days; 1D UNCLEAR / 4H HIGH_VOL_RANGE / 1H RANGE (timeframes disagree (1D UNCLEAR, 4H HIGH_VOL_RANGE, 1H RANGE)); volatility high (higher than 95% of the last year); usual 24h move ±3.7%, 8 of 10 similar days within ±9.5%; crowding neutral (funding +0.0040%/8h, OI -3.3% 24h)
+- altcoins vs BTC (24h, median): -2.6%
+- BTC dominance (CoinGecko): 54.28%, 24h +0.17 pt, 7d -3.49 pt - BTC.D flat - no clear rotation between BTC and the altcoins
 - event: FOMC decision (Dec 8-9 meeting) + press conference 2026-12-09 19:00 UTC
 - event: US CPI (Nov data) 2026-12-10 13:30 UTC
 - warning: BTC's daily range is extreme (top 1% of the year): stops need room - the alerts' size at your fixed % risk already gets smaller when the stop is wider.
