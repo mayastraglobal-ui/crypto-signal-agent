@@ -50159,3 +50159,24 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-08 14:30,ZEC,30m,FVG_RETRACE,bear,,751.13,755.37,,NY AM,1h,RANGE,first retrace into the gap,smc-1.0,Binance
 2026-12-08 15:00,ZEC,30m,FVG_FILLED,bear,,751.13,755.37,,NY AM,1h,RANGE,,smc-1.0,Binance
 2026-12-08 14:45,ZEC,15m,FVG_FILLED,bear,,750.72,755.37,,NY AM,1h,RANGE,,smc-1.0,Binance
+2026-12-08 16:00,BTC,1h,FVG,bear,,46978.89,47355.0,0.63,Silver Bullet,4h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-08 15:30,BTC,30m,FVG,bear,,46978.89,47483.44,1.221,Silver Bullet,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-08 15:15,BTC,15m,FVG,bear,,46978.89,47076.68,0.344,Silver Bullet,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-08 15:45,BTC,15m,SWEEP,bull,46550.5,,,0.248,Silver Bullet,1h,COMPRESSION,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-08 16:00,ETH,1h,FVG,bear,,1425.8,1439.0,0.751,Silver Bullet,4h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-08 15:30,ETH,30m,FVG,bear,,1425.8,1443.95,1.406,Silver Bullet,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-08 15:15,ETH,15m,FVG,bear,,1424.51,1434.13,1.121,Silver Bullet,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-08 15:30,ETH,15m,FVG_RETRACE,bear,,1424.51,1434.13,,Silver Bullet,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-08 16:00,SOL,1h,SWEEP,bull,58.68,,,0.133,Silver Bullet,4h,TRANSITION,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-08 16:00,SOL,1h,FVG,bear,,59.25,59.7,0.602,Silver Bullet,4h,TRANSITION,,smc-1.0,Binance
+2026-12-08 15:30,SOL,30m,SWEEP,bull,58.68,,,0.185,Silver Bullet,1h,COMPRESSION,sell-side liquidity swept (equal lows),smc-1.0,Binance
+2026-12-08 15:30,SOL,30m,FVG,bear,,59.25,59.65,0.729,Silver Bullet,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-08 15:15,SOL,15m,FVG,bear,,59.25,59.51,0.69,Silver Bullet,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-08 15:30,SOL,15m,SWEEP,bull,58.68,,,0.265,Silver Bullet,1h,COMPRESSION,sell-side liquidity swept (equal lows),smc-1.0,Binance
+2026-12-08 16:00,XRP,1h,CHOCH,bear,0.7874,,,0.271,Silver Bullet,4h,TRANSITION,with displacement,smc-1.0,Binance
+2026-12-08 16:00,XRP,1h,ORDER_BLOCK,bear,,0.7973,0.806,,Silver Bullet,4h,TRANSITION,last bullish candle before the displacement,smc-1.0,Binance
+2026-12-08 16:00,XRP,1h,AMD,bear,,,,,Silver Bullet,4h,TRANSITION,consolidation -> sweep (3 candle(s) ago) -> CHoCH,smc-1.0,Binance
+2026-12-08 16:00,XRP,1h,FVG,bear,,0.7919,0.7973,0.587,Silver Bullet,4h,TRANSITION,,smc-1.0,Binance
+2026-12-08 15:30,XRP,30m,FVG,bear,,0.7919,0.7989,1.035,Silver Bullet,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-08 15:15,XRP,15m,FVG,bear,,0.7919,0.7956,0.792,Silver Bullet,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-08 15:15,ZEC,15m,FVG,bear,,742.0,744.3,0.279,Silver Bullet,1h,RANGE,,smc-1.0,Binance
