@@ -49944,3 +49944,21 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-08 02:00,BTC,1h,FVG,bear,,47086.72,47402.98,0.47,Asia,4h,STRONG_BEAR,,smc-1.0,Binance
 2026-12-08 01:30,BTC,30m,FVG_FILLED,bull,,46796.26,47019.17,,Asia,1h,COMPRESSION,,smc-1.0,Binance
 2026-12-08 02:00,SOL,1h,SWEEP,bull,58.94,,,0.301,Asia,4h,TRANSITION,sell-side liquidity swept (PDL),smc-1.0,Binance
+2026-12-08 03:00,BTC,1h,FVG_RETRACE,bear,,47086.72,47402.98,,Asia,4h,STRONG_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-08 03:00,BTC,1h,FVG_FILLED,bear,,47086.72,47402.98,,Asia,4h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-08 02:30,BTC,30m,FVG_RETRACE,bear,,47198.61,47402.98,,Asia,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-08 03:00,BTC,30m,FVG_FILLED,bear,,47198.61,47402.98,,Asia,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-08 02:15,BTC,15m,FVG_RETRACE,bear,,47198.61,47392.13,,Asia,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-08 02:45,BTC,15m,FVG_FILLED,bear,,47198.61,47392.13,,Asia,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-08 02:45,SOL,15m,SWEEP,bear,59.74,,,0.134,Asia,1h,RANGE,buy-side liquidity swept (equal highs),smc-1.0,Binance
+2026-12-08 02:15,XRP,15m,FVG_FILLED,bear,,0.7858,0.7875,,Asia,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-08 02:45,XRP,15m,FVG_FILLED,bear,,0.791,0.7926,,Asia,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-08 03:00,ZEC,1h,FVG_FILLED,bear,,756.18,765.31,,Asia,4h,HIGH_VOL_RANGE,,smc-1.0,Binance
+2026-12-08 02:30,ZEC,30m,BOS,bull,762.2,,,0.306,Asia,1h,WEAK_BEAR,no displacement,smc-1.0,Binance
+2026-12-08 03:00,ZEC,30m,FVG_FILLED,bear,,756.21,775.18,,Asia,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-08 02:15,ZEC,15m,WEAK_BREAK,bull,762.2,,,0.188,Asia,1h,WEAK_BEAR,no displacement,smc-1.0,Binance
+2026-12-08 02:30,ZEC,15m,FVG_FILLED,bear,,756.21,766.69,,Asia,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-08 02:30,ZEC,15m,FVG,bull,,754.65,758.13,0.376,Asia,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-08 02:45,ZEC,15m,FVG_RETRACE,bear,,771.63,775.18,,Asia,1h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-08 02:45,ZEC,15m,FVG_FILLED,bear,,771.63,775.18,,Asia,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-08 03:00,ZEC,15m,FVG_RETRACE,bull,,754.65,758.13,,Asia,1h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance

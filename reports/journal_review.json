@@ -1,5 +1,5 @@
 {
- "last_entry_utc": "2026-12-07 12:00",
+ "last_entry_utc": "2026-12-08 03:02",
  "days": 30,
  "all": {
   "alerts": 96,
@@ -31,15 +31,15 @@
    "wins": 44
   },
   "yours": {
-   "n": 68,
-   "total_r": 75.02,
-   "avg_r": 1.103,
+   "n": 71,
+   "total_r": 72.02,
+   "avg_r": 1.014,
    "wins": 45
   },
   "gap": {
-   "n": 68,
-   "total_r": 17.846,
-   "avg_r": 0.262,
+   "n": 71,
+   "total_r": 16.774,
+   "avg_r": 0.236,
    "wins": 9
   },
   "early": {
@@ -57,7 +57,7 @@
     "wins": 0
    }
   },
-  "missing_result": 11
+  "missing_result": 8
  },
  "recent": {
   "alerts": 86,
@@ -89,15 +89,15 @@
    "wins": 42
   },
   "yours": {
-   "n": 60,
-   "total_r": 75.7,
-   "avg_r": 1.262,
+   "n": 63,
+   "total_r": 72.7,
+   "avg_r": 1.154,
    "wins": 43
   },
   "gap": {
-   "n": 60,
-   "total_r": 18.904,
-   "avg_r": 0.315,
+   "n": 63,
+   "total_r": 17.832,
+   "avg_r": 0.283,
    "wins": 8
   },
   "early": {
@@ -115,7 +115,7 @@
     "wins": 0
    }
   },
-  "missing_result": 11
+  "missing_result": 8
  },
  "per_strategy": [
   {
@@ -235,8 +235,8 @@
    "skipped": 0,
    "plan_avg_r": 0.765,
    "plan_n": 16,
-   "your_avg_r": 0.938,
-   "your_n": 13
+   "your_avg_r": 0.8,
+   "your_n": 14
   },
   {
    "cell": "donchian_breakout-VEXIT 4h",
@@ -245,8 +245,8 @@
    "skipped": 0,
    "plan_avg_r": 0.833,
    "plan_n": 12,
-   "your_avg_r": 1.833,
-   "your_n": 9
+   "your_avg_r": 1.55,
+   "your_n": 10
   },
   {
    "cell": "donchian_breakout-VEXIT-FDISP 4h",
@@ -276,7 +276,7 @@
    "plan_avg_r": -0.417,
    "plan_n": 6,
    "your_avg_r": -1.0,
-   "your_n": 3
+   "your_n": 4
   },
   {
    "cell": "donchian_breakout-VEXIT-FRETEST 4h",
@@ -370,7 +370,7 @@
   }
  },
  "findings": [
-  "Your real results are +0.26R per trade above the plan (68 trades) - your execution adds to the strategy."
+  "Your real results are +0.24R per trade above the plan (71 trades) - your execution adds to the strategy."
  ],
  "decisions": [
   {

@@ -2,13 +2,13 @@
 
 From journal/my_trades.csv on the branch `journal` (the live watcher's Telegram buttons, the plan result of every alert and your /result replies). Plan = the backtest rules followed on 5m candles, before fees. Report only: nothing here changes a strategy, a gate or a cost.
 
-Last journal entry: 2026-12-07 12:00 UTC
+Last journal entry: 2026-12-08 03:02 UTC
 - Last 30 days: 86 alerts · took 80 · skipped 1 · no answer 5
   - plan result: took +0.91R avg over 65 · skipped +2.50R avg over 1 · no answer +0.40R avg over 5
-  - your real results: +1.26R avg over 60 · gap to the plan +0.32R per trade (60)
+  - your real results: +1.15R avg over 63 · gap to the plan +0.28R per trade (63)
 - All time: 96 alerts · took 89 · skipped 1 · no answer 6
   - plan result: took +0.81R avg over 73 · skipped +2.50R avg over 1 · no answer +0.17R avg over 6
-  - your real results: +1.10R avg over 68 · gap to the plan +0.26R per trade (68)
+  - your real results: +1.01R avg over 71 · gap to the plan +0.24R per trade (71)
 - Per strategy (all time): cell · alerts · took · plan avg · your avg
   - P01-BREAKOUT-V1 4h · 1 · 1 · -1.00R (1) · -1.20R (1)
   - P01-BREAKOUT-V2 30m · 4 · 2 · +1.62R (4) · +2.50R (2)
@@ -21,14 +21,14 @@ Last journal entry: 2026-12-07 12:00 UTC
   - P07-SQUEEZE-RETEST-V3 4h · 2 · 2 · +2.50R (1) · +2.50R (1)
   - P12-LEADER-V1 4h · 1 · 1 · -1.00R (1) · -1.20R (1)
   - P12-LEADER-V2 4h · 3 · 3 · -1.00R (1) · -1.00R (1)
-  - TRD-H4-BREAKOUT-S3 1h · 16 · 16 · +0.77R (16) · +0.94R (13)
-  - donchian_breakout-VEXIT 4h · 16 · 14 · +0.83R (12) · +1.83R (9)
+  - TRD-H4-BREAKOUT-S3 1h · 16 · 16 · +0.77R (16) · +0.80R (14)
+  - donchian_breakout-VEXIT 4h · 16 · 14 · +0.83R (12) · +1.55R (10)
   - donchian_breakout-VEXIT-FDISP 4h · 17 · 17 · +1.69R (17) · +2.02R (17)
   - donchian_breakout-VEXIT-FDISP-FRETEST 4h · 2 · 2 · +2.50R (2) · +2.50R (2)
-  - donchian_breakout-VEXIT-FDISP-S2 4h · 6 · 4 · -0.42R (6) · -1.00R (3)
+  - donchian_breakout-VEXIT-FDISP-S2 4h · 6 · 4 · -0.42R (6) · -1.00R (4)
   - donchian_breakout-VEXIT-FRETEST 4h · 16 · 16 · +0.00R (7) · +0.29R (7)
   - donchian_breakout-VEXIT-S4 4h · 2 · 1 · -1.00R (2) · -1.00R (1)
 - With vs without the 5m check (the same setups):
   - 4h: every setup without the 5m check -1.00R over 2 · the ones the 5m check passed none yet · the ones it rejected -1.00R over 2 · alerts sent (5m entry) +0.86R over 54 (plan results, before fees)
 - Findings:
-  - Your real results are +0.26R per trade above the plan (68 trades) - your execution adds to the strategy.
+  - Your real results are +0.24R per trade above the plan (71 trades) - your execution adds to the strategy.
