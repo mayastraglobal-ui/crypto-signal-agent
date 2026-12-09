@@ -9,9 +9,10 @@
  "in_streak": {},
  "out_streak": {},
  "suspended": {
-  "ENA": "2026-12-09"
+  "ENA": "2026-12-09",
+  "EDEN": "2026-12-09"
  },
- "runs": 1645,
+ "runs": 1646,
  "last_eligibility": {
   "BTC": [],
   "ETH": [],
@@ -178,9 +179,7 @@
    "thin_book",
    "volume_7d"
   ],
-  "NVDAB": [
-   "thin_book"
-  ],
+  "NVDAB": [],
   "ASTER": [
    "thin_book",
    "volume_7d"
@@ -202,6 +201,11 @@
    "volume_7d"
   ],
   "ALGO": [
+   "big_move",
+   "thin_book",
+   "volume_7d"
+  ],
+  "EDEN": [
    "big_move",
    "thin_book",
    "volume_7d"
@@ -277,6 +281,9 @@
   "PORTAL": [
    "data_degraded"
   ],
-  "ALGO": []
+  "ALGO": [],
+  "EDEN": [
+   "data_degraded"
+  ]
  }
 }

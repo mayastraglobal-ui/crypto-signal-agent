@@ -1900,3 +1900,8 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 
 ## 2026-12-09 10:11 UTC
 - **EXCLUDED** NVDAB - order book too thin: $241k within 1% (need $250k)
+
+## 2026-12-09 12:41 UTC
+- **ELIGIBLE** NVDAB - passes every rule again
+- **EXCLUDED** EDEN - 7-day average volume $5M < $50M; 24h move +101.9% is beyond ±25% - suspended for the rest of the UTC day; order book too thin: $19k within 1% (need $250k)
+- **FLAG** EDEN - price data DEGRADED - stays in the list, but no signals

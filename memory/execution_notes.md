@@ -318,3 +318,7 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
 ### END ZEC 5m data: DEGRADED: volume 62x normal on candle 11-29 08:20 UTC (possible bad data)
 - timestamp: 2026-11-29 09:11 UTC · source: engine: hourly scan (data check) · evidence: FACT: the data passes the checks again · confidence: measured · strategy: - · asset: ZEC · timeframe: - · regime: - · review: 2026-12-29
   - problem first seen 2026-11-29 08:38 UTC UTC
+
+### START EDEN 1d data: DEGRADED: volume 78x normal on candle 12-08 00:00 UTC (possible bad data)
+- timestamp: 2026-12-09 12:41 UTC · source: engine: hourly scan (data check) · evidence: FACT: measured by engine/data_quality.py · confidence: measured · strategy: - · asset: EDEN · timeframe: - · regime: - · review: 2027-01-08
+  - signals from this data are blocked while it lasts
