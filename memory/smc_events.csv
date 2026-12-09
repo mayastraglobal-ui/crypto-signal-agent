@@ -50848,3 +50848,20 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-09 20:30,ZEC,30m,FVG_RETRACE,bear,,748.68,754.84,,,1h,RANGE,first retrace into the gap,smc-1.0,Binance
 2026-12-09 20:15,ZEC,15m,BREAKER_RETEST,bear,,752.52,758.37,,,1h,RANGE,failed order block retested from the other side,smc-1.0,Binance
 2026-12-09 20:15,ZEC,15m,FVG_RETRACE,bear,,749.23,754.92,,,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-09 21:15,ETH,15m,SWEEP,bear,1510.0,,,0.164,,1h,UNCLEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-09 21:15,ETH,15m,FVG,bull,,1496.17,1502.81,0.464,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-09 21:45,ETH,15m,FVG_RETRACE,bull,,1496.17,1502.81,,,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-09 21:45,ETH,15m,FVG_FILLED,bull,,1496.17,1502.81,,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-09 21:15,SOL,15m,SWEEP,bear,62.12,,,0.286,,1h,TRANSITION,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-09 21:15,SOL,15m,OB_RETEST,bear,,62.15,62.6,,,1h,TRANSITION,first return into the order block,smc-1.0,Binance
+2026-12-09 21:15,SOL,15m,FVG_FILLED,bear,,61.4,62.15,,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-09 21:15,SOL,15m,FVG,bull,,61.64,61.87,0.419,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-09 21:30,SOL,15m,FVG_RETRACE,bull,,61.64,61.87,,,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-09 21:45,SOL,15m,WEAK_BREAK,bull,62.12,,,0.019,,1h,TRANSITION,no displacement,smc-1.0,Binance
+2026-12-09 21:45,SOL,15m,FVG_FILLED,bull,,61.64,61.87,,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-09 21:45,XRP,15m,FVG_RETRACE,bull,,0.8063,0.8084,,,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-09 21:45,XRP,15m,FVG_FILLED,bull,,0.8063,0.8084,,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-09 21:30,ZEC,30m,FVG_FILLED,bear,,748.68,754.84,,,1h,RANGE,,smc-1.0,Binance
+2026-12-09 21:30,ZEC,15m,BOS,bull,754.5,,,0.153,,1h,RANGE,no displacement,smc-1.0,Binance
+2026-12-09 21:30,ZEC,15m,FVG_FILLED,bear,,749.23,754.92,,,1h,RANGE,,smc-1.0,Binance
+2026-12-09 21:45,ZEC,15m,SWEEP,bear,762.87,,,0.133,,1h,RANGE,buy-side liquidity swept (swing high),smc-1.0,Binance

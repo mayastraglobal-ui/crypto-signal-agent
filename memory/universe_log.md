@@ -1917,3 +1917,6 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 
 ## 2026-12-09 20:12 UTC
 - **FLAG** ETH - possible wash volume: 24h volume is 1,040x the 1% order-book depth (flag only, not excluded)
+
+## 2026-12-09 22:11 UTC
+- **EXCLUDED** SOXLB - only 155 days of history (need 180); 7-day average volume $42M < $50M
