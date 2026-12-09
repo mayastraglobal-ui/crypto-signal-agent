@@ -50750,3 +50750,12 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-09 17:15,ZEC,15m,OB_INVALID,bull,,764.99,770.41,,,1h,RANGE,closed through the order block - it becomes a breaker,smc-1.0,Binance
 2026-12-09 17:30,ZEC,15m,BREAKER_RETEST,bear,,764.99,770.41,,,1h,RANGE,failed order block retested from the other side,smc-1.0,Binance
 2026-12-09 17:30,ZEC,15m,FVG_FILLED,bull,,759.33,764.56,,,1h,RANGE,,smc-1.0,Binance
+2026-12-09 19:00,XRP,1h,FVG_RETRACE,bear,,0.8142,0.8233,,,4h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-09 18:30,XRP,30m,FVG_RETRACE,bear,,0.8142,0.8162,,,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-09 18:30,XRP,30m,FVG_FILLED,bear,,0.8142,0.8162,,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-09 19:00,XRP,30m,FVG,bull,,0.8101,0.8132,0.409,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-09 18:15,XRP,15m,FVG,bull,,0.8075,0.8093,0.33,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-09 18:30,XRP,15m,FVG,bull,,0.8101,0.8127,0.48,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-09 18:30,ZEC,30m,SWEEP,bull,754.68,,,0.235,,1h,RANGE,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-09 18:30,ZEC,30m,OB_RETEST,bull,,749.54,754.67,,,1h,RANGE,first return into the order block,smc-1.0,Binance
+2026-12-09 18:30,ZEC,15m,SWEEP,bull,754.68,,,0.346,,1h,RANGE,sell-side liquidity swept (swing low),smc-1.0,Binance
