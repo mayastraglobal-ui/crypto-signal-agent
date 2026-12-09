@@ -104,6 +104,20 @@ class Review(unittest.TestCase):
         self.assertIn("Your own trades", html)
         self.assertIn("below the plan", html)
 
+    def test_reconcile_live_by_time_version_and_side(self):
+        a = dict(row("a", "alert"), label="LIVE")
+        s = dict(stage="APPROVED", strategy="S", version="1.0", tf="5m", direction="LONG", coin="SOL",
+                 signal_time_utc="2026-10-04 23:59", status="NO_TRADE", risk_blocks="correlated")
+        rows = [a, row("a", "plan", 1), row("a", "your result", 0.8), row("b", "alert")]
+        pairs = JRV.reconcile(rows, [s, dict(s, direction="SHORT"), dict(s, version="1.1"),
+                                     dict(s, signal_time_utc="2026-10-04 23:00"), dict(s, stage="PAPER_TRADING")])
+        self.assertEqual([x["match"] for x in pairs], ["blocked by scanner"] + ["scanner only"] * 3)
+        self.assertEqual((pairs[0]["watcher_plan_r"], pairs[0]["reported_r"]), ("1", "0.8"))
+        self.assertIn("correlated", " ".join(JRV.comparison_lines({"live_comparison": pairs})))
+        duplicate = JRV.reconcile([a, dict(a, alert_id="c")], [s])
+        self.assertEqual([r["match"] for r in duplicate], ["ambiguous"] * 3)
+        self.assertEqual(JRV.reconcile([a], [])[0]["match"], "watcher only")
+
     def test_review_script_writes_both_files(self):
         with tempfile.TemporaryDirectory() as d:
             src = os.path.join(d, "my_trades.csv")
