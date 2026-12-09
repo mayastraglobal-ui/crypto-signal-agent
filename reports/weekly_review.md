@@ -1,20 +1,20 @@
 # Weekly review · 2026-W50
 
-Made 2026-12-09 15:11 UTC by the hourly scan (engine/weekly_review.py). Live = the program's 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
+Made 2026-12-09 16:17 UTC by the hourly scan (engine/weekly_review.py). Live = the program's 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
 
 ## System check
 
 - ✅ nightly research ran on 6 of the last 7 days (last 2026-12-09)
-- ✅ hourly scan: last run 2026-12-09 15:11 UTC
+- ✅ hourly scan: last run 2026-12-09 16:17 UTC
 - ✅ program rotation: 93 of 93 strategy / timeframe tests re-tested in the last 7 days
-- ✅ live watcher: last heartbeat 2026-12-09 13:55 UTC (23 min ago)
-- ✅ TEST setups closed this week (GitHub record): 60
+- ✅ live watcher: last heartbeat 2026-12-09 15:01 UTC (12 min ago)
+- ✅ TEST setups closed this week (GitHub record): 59
 
 ## Totals
 
-- **Your alerts** (setups that could reach your Telegram): 73 closed since the start, +0.41R a trade; this week 11 (+6.29R)
+- **Your alerts** (setups that could reach your Telegram): 73 closed since the start, +0.41R a trade; this week 10 (+7.31R)
 - Silent research records (strategies NOT sent to you, kept to check the research): 266 closed, +0.07R a trade; this week 56 (+27.55R)
-- TEST: 327 closed setups since the start, +0.13R a trade; this week 60 (+29.41R) (both groups)
+- TEST: 327 closed setups since the start, +0.13R a trade; this week 59 (+30.43R) (both groups)
 - PAPER: 12 closed signals, +0.56R a trade; this week 7 (+4.43R)
 
 ## Promote to 🟡 PAPER (your tap)
@@ -31,11 +31,11 @@ Made 2026-12-09 15:11 UTC by the hourly scan (engine/weekly_review.py). Live = t
 - watcher alerts (5m-confirmed): 18 plan results, +1.04R a trade
 - every TEST setup (GitHub, no 5m check - your alerts and the silent records): 327, +0.17R a trade
 - the same setups side by side (live watcher twins, `confirm_5m.compare_tfs`):
-  - 4h: every setup without the 5m check -1.00R over 2 · the ones the 5m check passed none yet · the ones it rejected -1.00R over 2 · alerts sent (5m entry) +0.85R over 56 (plan results, before fees)
+  - 4h: every setup without the 5m check -1.00R over 2 · the ones the 5m check passed none yet · the ones it rejected -1.00R over 2 · alerts sent (5m entry) +0.79R over 58 (plan results, before fees)
 
 ## 📈 Live track record and drift monitor
 
-- **your alerts**: 70 closed, +0.45R a trade, +31.63R, worst drawdown 8.57R (after fees)
+- **your alerts**: 71 closed, +0.43R a trade, +30.72R, worst drawdown 8.57R (after fees)
 - silent research records: 266 closed, +0.07R a trade
 - paused by the drift monitor: nothing
 - the full table: reports/track_record.md
@@ -55,11 +55,11 @@ Made 2026-12-09 15:11 UTC by the hourly scan (engine/weekly_review.py). Live = t
 
 ## ⚡ Shock alarm (sudden moves between candle closes, information only)
 
-- 40 shock(s) this week, 31 sent to Telegram (the rest: over the daily cap, paused or /shock off)
-- by kind: fast move 16, broke yesterday's high 7, broke yesterday's low 3, volume spike 21
-- by coin: ETH 10, BTC 9, SOL 7, XRP 7, ZEC 5, BNB 1, SUI 1
-- 4 hours later: 28 kept going, 12 reversed (average +1.47% in the shock's direction)
-- followed by a strategy alert in the same direction within 4h: 10 of 40 - the strategies missed most shocks: material for the research (a reversal or sweep version)
+- 41 shock(s) this week, 32 sent to Telegram (the rest: over the daily cap, paused or /shock off)
+- by kind: fast move 16, broke yesterday's high 8, broke yesterday's low 3, volume spike 21
+- by coin: ETH 10, BTC 9, SOL 8, XRP 7, ZEC 5, BNB 1, SUI 1
+- 4 hours later: 29 kept going, 12 reversed (average +1.47% in the shock's direction)
+- followed by a strategy alert in the same direction within 4h: 10 of 41 - the strategies missed most shocks: material for the research (a reversal or sweep version)
 -   2026-12-04 22:49 UTC SOL DOWN -11.2% -> 4h later -2.2% (a strategy alerted)
 -   2026-12-04 22:49 UTC ETH DOWN -9.9% -> 4h later -1.1% (a strategy alerted)
 -   2026-12-03 14:39 UTC ZEC UP +8.1% -> 4h later +1.6% (no strategy alert)
@@ -71,7 +71,7 @@ Made 2026-12-09 15:11 UTC by the hourly scan (engine/weekly_review.py). Live = t
 - at a zone or edge that fits the direction: 7 setup(s), +0.36R a trade after fees, 3 won
 - middle of the 4H range: 5 setup(s), +0.04R a trade after fees, 2 won
 - at a zone or edge against the direction: 183 setup(s), +0.28R a trade after fees, 84 won
-- outside the 4H range (breakout): 294 setup(s), +0.18R a trade after fees, 116 won
+- outside the 4H range (breakout): 295 setup(s), +0.18R a trade after fees, 116 won
 - a difference counts only with 30+ setups in a group; then it is tested on 5 years before any rule
 
 ## Every live strategy / version / coin
@@ -92,7 +92,7 @@ Made 2026-12-09 15:11 UTC by the hourly scan (engine/weekly_review.py). Live = t
 | P01-BREAKOUT-V1 | 4h | SOL | TEST | ✅ yes | 2 | 50 | -0.09R | -0.06R | 0 (+0.0R) | +0.32R | -0.09R over 2 trades: too early to say anything |
 | P01-BREAKOUT-V4 | 4h | SOL | TEST | ✅ yes | 2 | 50 | +0.23R | +0.27R | 0 (+0.0R) | +0.33R | +0.23R over 2 trades: too early to say anything |
 | P07-SQUEEZE-RETEST-V3 | 4h | BTC | TEST | ✅ yes | 2 | 100 | +2.47R | +2.50R | 0 (+0.0R) | +0.46R | +2.47R over 2 trades: too early to say anything |
-| P12-LEADER-V1 | 4h | ZEC | TEST | ✅ yes | 2 | 0 | -1.02R | -1.01R | 1 (-1.0R) | +0.40R | -1.02R over 2 trades: too early to say anything |
+| P12-LEADER-V1 | 4h | ZEC | TEST | ✅ yes | 2 | 0 | -1.02R | -1.01R | 0 (+0.0R) | +0.40R | -1.02R over 2 trades: too early to say anything |
 | P01-BREAKOUT-V4 | 4h | BNB | TEST | ✅ yes | 1 | 100 | +1.80R | +1.86R | 0 (+0.0R) | +0.19R | +1.80R over 1 trade: too early to say anything |
 | P02-EMA-PULLBACK-V4 | 4h | BTC | TEST | ✅ yes | 1 | 100 | +3.77R | +3.89R | 0 (+0.0R) | +0.21R | +3.77R over 1 trade: too early to say anything |
 | P05-RANGE-REVERSAL-V4 | 4h | SOL | TEST | ✅ yes | 1 | 0 | -1.06R | -1.01R | 0 (+0.0R) | +0.24R | -1.06R over 1 trade: too early to say anything |

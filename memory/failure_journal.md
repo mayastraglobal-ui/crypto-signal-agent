@@ -2434,3 +2434,11 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
   - at entry: session -, conditions: overextended_entry, late_entry
   - what happened: regime_mismatch
   - root cause / fix: (review)
+
+### SOL SHORT 4h donchian_breakout-VEXIT-S4 v1.0 - exit-rule -0.91R
+- timestamp: 2026-12-09 16:17 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: PAPER_TRADING result -0.91R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: donchian_breakout-VEXIT-S4 v1.0 · asset: SOL · timeframe: 4h · regime: EXPANSION · review: 2026-12-16
+  - signal 2026-12-04 23:59 UTC, closed 2026-12-09 15:59 UTC, stage PAPER_TRADING
+  - MAE -0.96R / MFE +0.78R
+  - at entry: session -, conditions: overextended_entry, late_entry, no_displacement
+  - what happened: regime_mismatch
+  - root cause / fix: (review)

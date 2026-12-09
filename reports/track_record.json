@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-09 15:11",
+ "utc": "2026-12-09 16:17",
  "settings": {
   "enabled": true,
   "streak_p": 0.05,
@@ -10,26 +10,26 @@
   "curve_points": 60
  },
  "total": {
-  "n": 494,
+  "n": 495,
   "wins": 206,
-  "win_rate": 41.7,
-  "avg_r": 0.215,
-  "total_r": 106.21,
+  "win_rate": 41.6,
+  "avg_r": 0.213,
+  "total_r": 105.29,
   "max_dd_r": 59.47,
-  "cur_loss_run": 0,
+  "cur_loss_run": 1,
   "max_loss_run": 30,
-  "sd": 1.498
+  "sd": 1.497
  },
  "yours": {
-  "n": 70,
+  "n": 71,
   "wins": 38,
-  "win_rate": 54.3,
-  "avg_r": 0.452,
-  "total_r": 31.63,
+  "win_rate": 53.5,
+  "avg_r": 0.433,
+  "total_r": 30.72,
   "max_dd_r": 8.57,
-  "cur_loss_run": 4,
+  "cur_loss_run": 5,
   "max_loss_run": 9,
-  "sd": 1.453
+  "sd": 1.451
  },
  "silent": {
   "n": 266,
@@ -58,15 +58,15 @@
   },
   "PAPER_TRADING": {
    "label": "\ud83d\udfe1 PAPER",
-   "n": 165,
+   "n": 166,
    "wins": 83,
-   "win_rate": 50.3,
-   "avg_r": 0.378,
-   "total_r": 62.42,
+   "win_rate": 50.0,
+   "avg_r": 0.371,
+   "total_r": 61.51,
    "max_dd_r": 34.8,
-   "cur_loss_run": 4,
+   "cur_loss_run": 5,
    "max_loss_run": 19,
-   "sd": 1.442
+   "sd": 1.441
   },
   "APPROVED": {
    "label": "\ud83d\udfe2 LIVE",
@@ -1597,6 +1597,32 @@
    "sent": true
   },
   {
+   "key": "donchian_breakout-VEXIT-S4@1.0|4h",
+   "coin": "SOL",
+   "stage": "PAPER_TRADING",
+   "label": "\ud83d\udfe1 PAPER",
+   "live": {
+    "n": 3,
+    "wins": 1,
+    "win_rate": 33.3,
+    "avg_r": -0.451,
+    "total_r": -1.35,
+    "max_dd_r": 1.69,
+    "cur_loss_run": 2,
+    "max_loss_run": 2,
+    "sd": 0.688
+   },
+   "backtest": {
+    "n": 115,
+    "avg_r": 0.228,
+    "win_rate": 42.6
+   },
+   "verdict": "ok",
+   "why": [],
+   "last_utc": "2026-12-09 15:59",
+   "sent": true
+  },
+  {
    "key": "donchian_breakout-VEXIT-S4@1.1|4h",
    "coin": "SOL",
    "stage": "PAPER_TRADING",
@@ -2114,32 +2140,6 @@
    "verdict": "ok",
    "why": [],
    "last_utc": "2026-12-07 07:59",
-   "sent": true
-  },
-  {
-   "key": "donchian_breakout-VEXIT-S4@1.0|4h",
-   "coin": "SOL",
-   "stage": "PAPER_TRADING",
-   "label": "\ud83d\udfe1 PAPER",
-   "live": {
-    "n": 2,
-    "wins": 1,
-    "win_rate": 50.0,
-    "avg_r": -0.221,
-    "total_r": -0.44,
-    "max_dd_r": 0.78,
-    "cur_loss_run": 1,
-    "max_loss_run": 1,
-    "sd": 0.792
-   },
-   "backtest": {
-    "n": 115,
-    "avg_r": 0.228,
-    "win_rate": 42.6
-   },
-   "verdict": "ok",
-   "why": [],
-   "last_utc": "2026-11-17 11:59",
    "sent": true
   },
   {
@@ -3305,8 +3305,8 @@
    "r": 105.14
   },
   {
-   "t": "2026-12-09 14:59",
-   "r": 106.21
+   "t": "2026-12-09 15:59",
+   "r": 105.29
   }
  ],
  "note": "Every TEST / PAPER / LIVE setup the hourly scan recorded (entry at the signal close, after fees). 'Your alerts' = the setups that could reach your Telegram (versions of one setup counted once); the silent research records are the other positive program pairs GitHub keeps for the research. The alerts actually sent and your \u2705 / \u274c are in the journal review."
