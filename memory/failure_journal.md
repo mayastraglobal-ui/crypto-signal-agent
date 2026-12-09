@@ -2442,3 +2442,11 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
   - at entry: session -, conditions: overextended_entry, late_entry, no_displacement
   - what happened: regime_mismatch
   - root cause / fix: (review)
+
+### ZEC LONG 1h P12-LEADER-V3 v1.0 - SL -1.04R
+- timestamp: 2026-12-09 18:12 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: TEST result -1.04R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P12-LEADER-V3 v1.0 · asset: ZEC · timeframe: 1h · regime: COMPRESSION · review: 2026-12-16
+  - signal 2026-12-09 12:59 UTC, closed 2026-12-09 17:59 UTC, stage TEST
+  - MAE -1.14R / MFE +0.79R
+  - at entry: session NY AM, conditions: range_market
+  - what happened: false_breakout
+  - root cause / fix: (review)

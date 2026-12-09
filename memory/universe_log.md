@@ -1908,3 +1908,6 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 
 ## 2026-12-09 13:11 UTC
 - **EXCLUDED** EDEN - 7-day average volume $5M < $50M; 24h move +59.6% is beyond ±25% - suspended for the rest of the UTC day; spread 0.111% > 0.1%; order book too thin: $19k within 1% (need $250k)
+
+## 2026-12-09 18:12 UTC
+- **EXCLUDED** EDEN - 7-day average volume $5M < $50M; suspended for the rest of the UTC day (moved more than ±25% earlier today); order book too thin: $23k within 1% (need $250k)
