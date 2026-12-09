@@ -50299,3 +50299,17 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-08 22:15,BTC,15m,SWEEP,bull,47369.98,,,0.228,,1h,RANGE,sell-side liquidity swept (equal lows),smc-1.0,Binance
 2026-12-08 22:45,BTC,15m,FVG_FILLED,bear,,47530.0,47618.21,,,1h,RANGE,,smc-1.0,Binance
 2026-12-08 22:45,XRP,15m,SWEEP,bear,0.7937,,,0.281,,1h,COMPRESSION,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-09 00:00,BTC,15m,SWEEP,bull,47313.99,,,0.416,,1h,RANGE,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-09 00:00,BTC,15m,FVG_RETRACE,bull,,46956.97,47295.6,,,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-09 00:00,ETH,1h,FVG_FILLED,bull,,1428.92,1433.7,,,4h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-09 00:00,ETH,30m,BOS,bear,1430.29,,,0.114,,1h,WEAK_BEAR,no displacement,smc-1.0,Binance
+2026-12-09 00:00,ETH,30m,FVG_FILLED,bull,,1428.92,1432.22,,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-09 00:00,ETH,15m,BOS,bear,1430.29,,,0.182,,1h,WEAK_BEAR,with displacement,smc-1.0,Binance
+2026-12-09 00:00,ETH,15m,ORDER_BLOCK,bear,,1433.08,1438.56,,,1h,WEAK_BEAR,last bullish candle before the displacement,smc-1.0,Binance
+2026-12-09 00:00,ETH,15m,FVG_FILLED,bull,,1428.92,1432.34,,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-09 00:00,XRP,30m,BOS,bear,0.7893,,,0.018,,1h,COMPRESSION,no displacement,smc-1.0,Binance
+2026-12-09 00:00,XRP,15m,CHOCH,bear,0.7893,,,0.029,,1h,COMPRESSION,with displacement,smc-1.0,Binance
+2026-12-09 00:00,XRP,15m,ORDER_BLOCK,bear,,0.7917,0.7941,,,1h,COMPRESSION,last bullish candle before the displacement,smc-1.0,Binance
+2026-12-09 00:00,ZEC,1h,SWEEP,bear,771.76,,,0.329,,4h,WEAK_BEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-08 23:30,ZEC,30m,SWEEP,bear,772.1,,,0.329,,1h,WEAK_BEAR,buy-side liquidity swept (equal highs),smc-1.0,Binance
+2026-12-08 23:15,ZEC,15m,BOS,bull,769.89,,,0.395,,1h,WEAK_BEAR,no displacement,smc-1.0,Binance
