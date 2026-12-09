@@ -629,3 +629,9 @@ BACKTESTING = tested, not good enough yet · VALIDATION = passed the backtest ga
 - **donchian_breakout-VEXIT-FDISP-S1-FRETEST@1.0 30m**: FORMALIZED → **BACKTESTING** (avg +0.09R/trade (needs +0.10R); profit factor 1.16; Monte Carlo 95% worst drawdown per 100 trades 23.1R - limit 17R)
 - **donchian_breakout-VEXIT-FDISP-S1-FRETEST@1.0 4h**: FORMALIZED → **PAPER_TRADING** (passed every Phase 8 test - paper signals start (logged, PAPER emails))
 - **donchian_breakout-VEXIT-S4@1.0 4h**: PAPER_TRADING → **BACKTESTING** (failed the long-history test 2 runs in a row - leaves PAPER_TRADING)
+
+## 2026-12-09 11:55 UTC
+- **bb_squeeze_breakout@1.0 1h**: BACKTESTING → **FAILED** (avg +0.00R/trade (needs +0.10R); profit factor 1.00; recovery factor 0.05 (net +1.4R / max drawdown 27.4R) - needs 3; Monte Carlo 95% worst drawdown per 100 trades 24.8R - limit 17R; not profitable in BOTH train and unseen test)
+- **donchian_breakout-VEXIT-FDISP-S1-FNOTEXT@1.0 1h**: FORMALIZED → **FAILED** (avg -0.03R/trade (needs +0.10R); profit factor 0.96; recovery factor -0.27 (net -4.1R / max drawdown 14.9R) - needs 3; Monte Carlo 95% worst drawdown per 100 trades 30.3R - limit 17R; longest drawdown 2665 days = 80% of the tested period (limit 55%); not profitable in BOTH train and unseen test)
+- **donchian_breakout-VEXIT-FDISP-S1-FNOTEXT@1.0 30m**: FORMALIZED → **BACKTESTING** (profit factor 1.19; recovery factor 0.70 (net +19.6R / max drawdown 27.9R) - needs 3; Monte Carlo 95% worst drawdown per 100 trades 22.4R - limit 17R; not profitable in BOTH train and unseen test)
+- **donchian_breakout-VEXIT-FDISP-S1-FNOTEXT@1.0 4h**: FORMALIZED → **VALIDATION** (multiple-testing bar: t-statistic 2.25 of the average trade, needs 3.79 after 670 trials; ±20% test: f_ext 2.0→1.6 gives -0.02R)

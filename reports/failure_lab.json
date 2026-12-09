@@ -1,16 +1,8 @@
 {
  "enabled": true,
- "allowed": 1,
- "considered": 300,
- "new": [
-  {
-   "id": "donchian_breakout-VEXIT-FDISP-S1-FNOTEXT",
-   "tag": "overextended_entry",
-   "kind": "NOTEXT",
-   "parent": "donchian_breakout-VEXIT-FDISP-S1@1.0|4h",
-   "evidence": "overextended_entry in 96% of losses, n=503 losing trades (donchian_breakout-VEXIT-FDISP-S1@1.0 4h: 887 trades, avg +0.242R, BACKTESTING; trades with overextended_entry +0.226R, without +0.590R); repair NOTEXT: no entry more than 2 ATR beyond the 20 EMA (not overextended)"
-  }
- ],
+ "allowed": 0,
+ "considered": 0,
+ "new": [],
  "pending": [],
  "results": [
   {
@@ -21,12 +13,12 @@
    "status": "BACKTESTING",
    "trades": 134,
    "avg_r": 0.278,
-   "test_r": 0.484,
+   "test_r": 0.456,
    "parent_avg_r": 0.05,
-   "parent_test_r": 0.183,
+   "parent_test_r": 0.184,
    "helped": true,
    "passed": false,
-   "checked": "2026-12-08 11:01"
+   "checked": "2026-12-09 11:55"
   },
   {
    "child": "P01-BREAKOUT-V2-FDISP-FRETEST@1.0|30m",
@@ -36,12 +28,12 @@
    "status": "BACKTESTING",
    "trades": 874,
    "avg_r": 0.143,
-   "test_r": 0.281,
+   "test_r": 0.287,
    "parent_avg_r": 0.05,
-   "parent_test_r": 0.183,
+   "parent_test_r": 0.184,
    "helped": true,
    "passed": false,
-   "checked": "2026-12-08 11:01"
+   "checked": "2026-12-09 11:55"
   },
   {
    "child": "P01-BREAKOUT-V2-FDISP@1.0|30m",
@@ -51,12 +43,12 @@
    "status": "BACKTESTING",
    "trades": 947,
    "avg_r": 0.05,
-   "test_r": 0.183,
+   "test_r": 0.184,
    "parent_avg_r": 0.012,
-   "parent_test_r": 0.116,
+   "parent_test_r": 0.119,
    "helped": true,
    "passed": false,
-   "checked": "2026-12-08 11:01"
+   "checked": "2026-12-09 11:55"
   },
   {
    "child": "P01-BREAKOUT-V2-FRETEST@1.0|30m",
@@ -66,12 +58,12 @@
    "status": "BACKTESTING",
    "trades": 1210,
    "avg_r": 0.07,
-   "test_r": 0.162,
+   "test_r": 0.169,
    "parent_avg_r": 0.012,
-   "parent_test_r": 0.116,
+   "parent_test_r": 0.119,
    "helped": true,
    "passed": false,
-   "checked": "2026-12-08 11:01"
+   "checked": "2026-12-09 11:55"
   },
   {
    "child": "P01-BREAKOUT-V5-FDISP-FRETEST@1.0|15m",
@@ -79,14 +71,14 @@
    "tag": "false_breakout",
    "kind": "RETEST",
    "status": "BACKTESTING",
-   "trades": 2894,
+   "trades": 2895,
    "avg_r": 0.014,
-   "test_r": 0.027,
-   "parent_avg_r": -0.123,
-   "parent_test_r": -0.1,
+   "test_r": 0.029,
+   "parent_avg_r": -0.124,
+   "parent_test_r": -0.102,
    "helped": true,
    "passed": false,
-   "checked": "2026-12-08 11:01"
+   "checked": "2026-12-09 11:55"
   },
   {
    "child": "P01-BREAKOUT-V5-FDISP@1.0|15m",
@@ -94,14 +86,14 @@
    "tag": "false_breakout",
    "kind": "DISP",
    "status": "FAILED",
-   "trades": 3127,
-   "avg_r": -0.123,
-   "test_r": -0.1,
-   "parent_avg_r": -0.118,
-   "parent_test_r": -0.115,
+   "trades": 3128,
+   "avg_r": -0.124,
+   "test_r": -0.102,
+   "parent_avg_r": -0.119,
+   "parent_test_r": -0.116,
    "helped": false,
    "passed": false,
-   "checked": "2026-12-08 11:01"
+   "checked": "2026-12-09 11:55"
   },
   {
    "child": "P01-BREAKOUT-V5-FRETEST@1.0|15m",
@@ -109,14 +101,14 @@
    "tag": "false_breakout",
    "kind": "RETEST",
    "status": "BACKTESTING",
-   "trades": 4085,
+   "trades": 4086,
    "avg_r": 0.02,
-   "test_r": 0.017,
-   "parent_avg_r": -0.118,
-   "parent_test_r": -0.115,
+   "test_r": 0.019,
+   "parent_avg_r": -0.119,
+   "parent_test_r": -0.116,
    "helped": true,
    "passed": false,
-   "checked": "2026-12-08 11:01"
+   "checked": "2026-12-09 11:55"
   },
   {
    "child": "P02-EMA-PULLBACK-V4-S6-FHTF@1.0|4h",
@@ -131,7 +123,7 @@
    "parent_test_r": 0.198,
    "helped": false,
    "passed": false,
-   "checked": "2026-12-08 11:01"
+   "checked": "2026-12-09 11:55"
   },
   {
    "child": "P11-MOMENTUM-V1-FDISP@1.0|30m",
@@ -154,14 +146,14 @@
    "tag": "false_breakout",
    "kind": "DISP",
    "status": "FAILED",
-   "trades": 2001,
-   "avg_r": -0.092,
-   "test_r": -0.153,
-   "parent_avg_r": -0.098,
-   "parent_test_r": -0.138,
+   "trades": 2004,
+   "avg_r": -0.094,
+   "test_r": -0.156,
+   "parent_avg_r": -0.101,
+   "parent_test_r": -0.142,
    "helped": false,
    "passed": false,
-   "checked": "2026-12-08 11:01"
+   "checked": "2026-12-09 11:55"
   },
   {
    "child": "P11-MOMENTUM-V1-FRETEST@1.0|30m",
@@ -184,14 +176,14 @@
    "tag": "false_breakout",
    "kind": "RETEST",
    "status": "FAILED",
-   "trades": 1198,
-   "avg_r": -0.003,
-   "test_r": -0.016,
-   "parent_avg_r": -0.086,
-   "parent_test_r": -0.16,
+   "trades": 1199,
+   "avg_r": -0.004,
+   "test_r": -0.019,
+   "parent_avg_r": -0.087,
+   "parent_test_r": -0.162,
    "helped": true,
    "passed": false,
-   "checked": "2026-12-08 11:01"
+   "checked": "2026-12-09 11:55"
   },
   {
    "child": "P11-MOMENTUM-V3-FDISP@1.0|1h",
@@ -232,11 +224,11 @@
    "trades": 85,
    "avg_r": 0.39,
    "test_r": 0.513,
-   "parent_avg_r": 0.224,
-   "parent_test_r": 0.493,
+   "parent_avg_r": 0.221,
+   "parent_test_r": 0.485,
    "helped": true,
    "passed": true,
-   "checked": "2026-12-08 11:01"
+   "checked": "2026-12-09 11:55"
   },
   {
    "child": "TRD-H4-BREAKOUT-FDISP@1.0|30m",
@@ -244,14 +236,14 @@
    "tag": "false_breakout",
    "kind": "DISP",
    "status": "BACKTESTING",
-   "trades": 419,
-   "avg_r": 0.224,
-   "test_r": 0.493,
-   "parent_avg_r": 0.108,
-   "parent_test_r": 0.284,
+   "trades": 420,
+   "avg_r": 0.221,
+   "test_r": 0.485,
+   "parent_avg_r": 0.104,
+   "parent_test_r": 0.275,
    "helped": true,
    "passed": false,
-   "checked": "2026-12-08 11:01"
+   "checked": "2026-12-09 11:55"
   },
   {
    "child": "TRD-H4-BREAKOUT-S3-FDISP-FNOTEXT@1.0|30m",
@@ -262,11 +254,11 @@
    "trades": 97,
    "avg_r": 0.39,
    "test_r": 0.563,
-   "parent_avg_r": 0.223,
-   "parent_test_r": 0.479,
+   "parent_avg_r": 0.22,
+   "parent_test_r": 0.472,
    "helped": true,
    "passed": true,
-   "checked": "2026-12-08 11:01"
+   "checked": "2026-12-09 11:55"
   },
   {
    "child": "TRD-H4-BREAKOUT-S3-FDISP@1.0|30m",
@@ -274,14 +266,14 @@
    "tag": "false_breakout",
    "kind": "DISP",
    "status": "BACKTESTING",
-   "trades": 434,
-   "avg_r": 0.223,
-   "test_r": 0.479,
-   "parent_avg_r": 0.015,
-   "parent_test_r": 0.226,
+   "trades": 435,
+   "avg_r": 0.22,
+   "test_r": 0.472,
+   "parent_avg_r": 0.013,
+   "parent_test_r": 0.219,
    "helped": true,
    "passed": false,
-   "checked": "2026-12-08 11:01"
+   "checked": "2026-12-09 11:55"
   },
   {
    "child": "donchian_breakout-VEXIT-FDISP-FRETEST@1.0|30m",
@@ -291,12 +283,27 @@
    "status": "BACKTESTING",
    "trades": 1062,
    "avg_r": 0.093,
-   "test_r": 0.157,
+   "test_r": 0.163,
    "parent_avg_r": 0.011,
-   "parent_test_r": 0.14,
+   "parent_test_r": 0.141,
    "helped": true,
    "passed": false,
-   "checked": "2026-12-08 11:01"
+   "checked": "2026-12-09 11:55"
+  },
+  {
+   "child": "donchian_breakout-VEXIT-FDISP-S1-FNOTEXT@1.0|4h",
+   "parent": "donchian_breakout-VEXIT-FDISP-S1@1.0|4h",
+   "tag": "overextended_entry",
+   "kind": "NOTEXT",
+   "status": "VALIDATION",
+   "trades": 41,
+   "avg_r": 0.551,
+   "test_r": 0.44,
+   "parent_avg_r": 0.242,
+   "parent_test_r": 0.252,
+   "helped": true,
+   "passed": true,
+   "checked": "2026-12-09 11:55"
   },
   {
    "child": "donchian_breakout-VEXIT-FDISP-S1-FRETEST@1.0|4h",
@@ -311,7 +318,7 @@
    "parent_test_r": 0.252,
    "helped": true,
    "passed": true,
-   "checked": "2026-12-08 11:01"
+   "checked": "2026-12-09 11:55"
   },
   {
    "child": "donchian_breakout-VEXIT-FDISP@1.0|30m",
@@ -321,12 +328,12 @@
    "status": "BACKTESTING",
    "trades": 1147,
    "avg_r": 0.011,
-   "test_r": 0.14,
+   "test_r": 0.141,
    "parent_avg_r": -0.039,
-   "parent_test_r": 0.054,
+   "parent_test_r": 0.056,
    "helped": true,
    "passed": false,
-   "checked": "2026-12-08 11:01"
+   "checked": "2026-12-09 11:55"
   },
   {
    "child": "donchian_breakout-VEXIT-FRETEST@1.0|30m",
@@ -336,12 +343,12 @@
    "status": "BACKTESTING",
    "trades": 1462,
    "avg_r": 0.033,
-   "test_r": 0.068,
+   "test_r": 0.073,
    "parent_avg_r": -0.039,
-   "parent_test_r": 0.054,
+   "parent_test_r": 0.056,
    "helped": true,
    "passed": false,
-   "checked": "2026-12-08 11:01"
+   "checked": "2026-12-09 11:55"
   },
   {
    "child": "donchian_breakout-VEXIT-S4-FDISP-FNOTEXT@1.0|30m",
@@ -352,11 +359,11 @@
    "trades": 185,
    "avg_r": 0.214,
    "test_r": 0.388,
-   "parent_avg_r": 0.05,
-   "parent_test_r": 0.132,
+   "parent_avg_r": 0.049,
+   "parent_test_r": 0.129,
    "helped": true,
    "passed": false,
-   "checked": "2026-12-08 11:01"
+   "checked": "2026-12-09 11:55"
   },
   {
    "child": "donchian_breakout-VEXIT-S4-FDISP-FRETEST@1.0|30m",
@@ -364,14 +371,14 @@
    "tag": "false_breakout",
    "kind": "RETEST",
    "status": "BACKTESTING",
-   "trades": 874,
-   "avg_r": 0.12,
-   "test_r": 0.186,
-   "parent_avg_r": 0.05,
-   "parent_test_r": 0.132,
+   "trades": 875,
+   "avg_r": 0.119,
+   "test_r": 0.183,
+   "parent_avg_r": 0.049,
+   "parent_test_r": 0.129,
    "helped": true,
    "passed": false,
-   "checked": "2026-12-08 11:01"
+   "checked": "2026-12-09 11:55"
   },
   {
    "child": "donchian_breakout-VEXIT-S4-FDISP@1.0|30m",
@@ -379,14 +386,14 @@
    "tag": "false_breakout",
    "kind": "DISP",
    "status": "BACKTESTING",
-   "trades": 957,
-   "avg_r": 0.05,
-   "test_r": 0.132,
-   "parent_avg_r": -0.013,
-   "parent_test_r": 0.053,
+   "trades": 958,
+   "avg_r": 0.049,
+   "test_r": 0.129,
+   "parent_avg_r": -0.015,
+   "parent_test_r": 0.047,
    "helped": true,
    "passed": false,
-   "checked": "2026-12-08 11:01"
+   "checked": "2026-12-09 11:55"
   },
   {
    "child": "donchian_breakout-VEXIT-S4-FRETEST@1.0|30m",
@@ -394,21 +401,21 @@
    "tag": "false_breakout",
    "kind": "RETEST",
    "status": "BACKTESTING",
-   "trades": 1214,
-   "avg_r": 0.043,
-   "test_r": 0.1,
-   "parent_avg_r": -0.013,
-   "parent_test_r": 0.053,
+   "trades": 1216,
+   "avg_r": 0.041,
+   "test_r": 0.096,
+   "parent_avg_r": -0.015,
+   "parent_test_r": 0.047,
    "helped": true,
    "passed": false,
-   "checked": "2026-12-08 11:01"
+   "checked": "2026-12-09 11:55"
   }
  ],
  "by_kind": {
   "NOTEXT": {
-   "tried": 4,
-   "helped": 4,
-   "passed": 2
+   "tried": 5,
+   "helped": 5,
+   "passed": 3
   },
   "RETEST": {
    "tried": 12,
@@ -428,9 +435,9 @@
  },
  "by_tag": {
   "overextended_entry": {
-   "tried": 6,
-   "helped": 6,
-   "passed": 3
+   "tried": 7,
+   "helped": 7,
+   "passed": 4
   },
   "false_breakout": {
    "tried": 19,
