@@ -1,13 +1,13 @@
 # Weekly review · 2026-W50
 
-Made 2026-12-09 12:41 UTC by the hourly scan (engine/weekly_review.py). Live = the program's 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
+Made 2026-12-09 13:11 UTC by the hourly scan (engine/weekly_review.py). Live = the program's 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
 
 ## System check
 
-- ⚠️ nightly research ran on 5 of the last 7 days (last 2026-12-08)
-- ✅ hourly scan: last run 2026-12-09 12:41 UTC
+- ✅ nightly research ran on 6 of the last 7 days (last 2026-12-09)
+- ✅ hourly scan: last run 2026-12-09 13:11 UTC
 - ✅ program rotation: 93 of 93 strategy / timeframe tests re-tested in the last 7 days
-- ✅ live watcher: last heartbeat 2026-12-09 10:40 UTC (33 min ago)
+- ✅ live watcher: last heartbeat 2026-12-09 11:45 UTC (57 min ago)
 - ✅ TEST setups closed this week (GitHub record): 58
 
 ## Totals
@@ -46,21 +46,20 @@ Made 2026-12-09 12:41 UTC by the hourly scan (engine/weekly_review.py). Live = t
 
 ## Failure Lab (repairs for the loss causes)
 
-- new repair donchian_breakout-VEXIT-FDISP-S1-FNOTEXT: donchian_breakout-VEXIT-FDISP-S1@1.0 4h lost on overextended_entry - testing NOTEXT
-- P01-BREAKOUT-V2-FDISP-FNOTEXT@1.0 30m (NOTEXT for overextended_entry): +0.28R vs parent +0.05R, unseen +0.48R vs +0.18R - helped
-- P01-BREAKOUT-V2-FDISP-FRETEST@1.0 30m (RETEST for overextended_entry): +0.14R vs parent +0.05R, unseen +0.28R vs +0.18R - helped
+- P01-BREAKOUT-V2-FDISP-FNOTEXT@1.0 30m (NOTEXT for overextended_entry): +0.28R vs parent +0.05R, unseen +0.46R vs +0.18R - helped
+- P01-BREAKOUT-V2-FDISP-FRETEST@1.0 30m (RETEST for overextended_entry): +0.14R vs parent +0.05R, unseen +0.29R vs +0.18R - helped
 - P01-BREAKOUT-V2-FDISP@1.0 30m (DISP for false_breakout): +0.05R vs parent +0.01R, unseen +0.18R vs +0.12R - helped
-- P01-BREAKOUT-V2-FRETEST@1.0 30m (RETEST for false_breakout): +0.07R vs parent +0.01R, unseen +0.16R vs +0.12R - helped
+- P01-BREAKOUT-V2-FRETEST@1.0 30m (RETEST for false_breakout): +0.07R vs parent +0.01R, unseen +0.17R vs +0.12R - helped
 - P01-BREAKOUT-V5-FDISP-FRETEST@1.0 15m (RETEST for false_breakout): +0.01R vs parent -0.12R, unseen +0.03R vs -0.10R - helped
-- repair record: RETEST helped 12 of 12, DISP helped 6 of 9, NOTEXT helped 4 of 4, HTF helped 0 of 1
+- repair record: RETEST helped 12 of 12, DISP helped 6 of 9, NOTEXT helped 5 of 5, HTF helped 0 of 1
 
 ## ⚡ Shock alarm (sudden moves between candle closes, information only)
 
-- 37 shock(s) this week, 28 sent to Telegram (the rest: over the daily cap, paused or /shock off)
-- by kind: fast move 14, broke yesterday's high 6, broke yesterday's low 3, volume spike 20
-- by coin: ETH 10, BTC 9, SOL 6, XRP 6, ZEC 4, BNB 1, SUI 1
-- 4 hours later: 24 kept going, 13 reversed (average +1.57% in the shock's direction)
-- followed by a strategy alert in the same direction within 4h: 10 of 37 - the strategies missed most shocks: material for the research (a reversal or sweep version)
+- 42 shock(s) this week, 33 sent to Telegram (the rest: over the daily cap, paused or /shock off)
+- by kind: fast move 16, broke yesterday's high 7, broke yesterday's low 3, volume spike 23
+- by coin: ETH 11, BTC 10, SOL 7, XRP 7, ZEC 5, BNB 1, SUI 1
+- 4 hours later: 28 kept going, 14 reversed (average +1.39% in the shock's direction)
+- followed by a strategy alert in the same direction within 4h: 10 of 42 - the strategies missed most shocks: material for the research (a reversal or sweep version)
 -   2026-12-04 22:49 UTC SOL DOWN -11.2% -> 4h later -2.2% (a strategy alerted)
 -   2026-12-04 22:49 UTC ETH DOWN -9.9% -> 4h later -1.1% (a strategy alerted)
 -   2026-12-03 14:39 UTC ZEC UP +8.1% -> 4h later +1.6% (no strategy alert)
