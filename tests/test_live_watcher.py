@@ -110,6 +110,21 @@ class EndToEnd(unittest.TestCase):
             self.assertEqual(self.w.tick(self.hour + 9000), [])          # duplicate guard
         self.assertIn("LIVE · LONG BTC", lv.message(a))
 
+    def test_live_stop_risk_uses_capped_allocation_and_remaining_size(self):
+        a = dict(label="LIVE", entry=100.0, R=2.0, d=-1, sent_ms=self.hour, size=dict(risk_usdt=2.5))
+        self.w.cfg["account"]["size_usdt"] = 1000
+        aid = self.w._remember(a)
+        trades = self.w.state["trades"]
+        trades[aid] = dict(a, id=aid, stop=102.0, remaining=1.0, filled=False)
+        trades["test"] = dict(label="TEST")
+        trades["paper"] = dict(label="PAPER")
+        self.assertIn("LIVE slots 1/3 (1 pending) · Planned stop risk 0.25%", self.w.status_text(self.hour))
+        trades[aid].update(filled=True, remaining=0.5, stop=101.0)
+        self.assertIn("Planned stop risk 0.06%", self.w.status_text(self.hour))
+        trades[aid]["stop"] = 100.0
+        trades["older"] = dict(label="LIVE", id="old")
+        self.assertIn("0.00% known + 1 unknown", self.w.status_text(self.hour))
+
     def test_tp1_warning_and_group_ranking_use_the_configured_minimum(self):
         # Both targets exceed 2R. Only the second meets the configured 3R minimum.
         self.w.RK["min_tp1_r"] = 3.0
