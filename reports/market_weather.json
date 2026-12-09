@@ -1,42 +1,43 @@
 {
- "utc": "2026-12-09 07:11",
+ "utc": "2026-12-09 08:11",
  "verdict": {
-  "code": "TREND_DOWN",
+  "code": "DOWNTREND_WAIT",
   "icon": "\ud83c\udf27",
-  "title": "Trend day \u2193",
-  "meaning": "BTC and most coins point down on 1D / 4H / 1H.",
+  "title": "Downtrend - the strategies wait for a clean 4H / 1H",
+  "meaning": "BTC is falling on the daily chart (the price trend line below). The strategy filter is stricter: it trades a SHORT only when 4H and 1H both show a clean downtrend, because a grinding fall with bounces stops out early shorts. A SHORT alert comes once they agree.",
   "fits": [
-   "shorts with the trend, on bounces",
-   "only coins marked trend down"
+   "no longs, no buying the dip",
+   "checking the stop of any open long",
+   "waiting for a SHORT alert - it often comes after a bounce fails"
   ],
   "avoid": [
-   "longs / buying the dip",
-   "chasing a candle that already fell"
+   "buying the dip (catching a falling knife)",
+   "shorting by hand right after a big red candle, at the lows"
   ]
  },
  "breadth": {
   "UP": 0,
-  "DOWN": 3,
+  "DOWN": 1,
   "RANGE": 1,
-  "CHOPPY": 1
+  "CHOPPY": 3
  },
  "coins": [
   {
    "coin": "BTC",
-   "verdict": "DOWN",
-   "permission": "SHORT allowed",
+   "verdict": "CHOPPY",
+   "permission": "NO TRADE",
    "turning": null,
-   "why": "1D/4H bearish, 1W TRANSITION",
+   "why": "timeframes disagree (1D STRONG_BEAR, 4H TRANSITION, 1H RANGE)",
    "labels": {
     "1w": "TRANSITION",
     "1d": "STRONG_BEAR",
-    "4h": "WEAK_BEAR",
+    "4h": "TRANSITION",
     "1h": "RANGE"
    },
    "adx": {
     "1d": 54.0,
-    "4h": 35.0,
-    "1h": 10.0
+    "4h": 34.0,
+    "1h": 11.0
    },
    "vol": {
     "atr_pct": 8.19,
@@ -64,11 +65,11 @@
     "price": 47328.08
    },
    "crowd": {
-    "funding_pct": -0.0007,
-    "oi_24h_pct": -5.9,
+    "funding_pct": 0.0007,
+    "oi_24h_pct": -4.1,
     "label": "neutral"
    },
-   "change_24h": 1.56
+   "change_24h": 1.34
   },
   {
    "coin": "ETH",
@@ -85,7 +86,7 @@
    "adx": {
     "1d": 48.0,
     "4h": 31.0,
-    "1h": 13.0
+    "1h": 12.0
    },
    "vol": {
     "atr_pct": 8.02,
@@ -113,11 +114,11 @@
     "price": 1429.18
    },
    "crowd": {
-    "funding_pct": 0.0039,
+    "funding_pct": -0.0036,
     "oi_24h_pct": 0.3,
     "label": "neutral"
    },
-   "change_24h": -0.81
+   "change_24h": -0.49
   },
   {
    "coin": "SOL",
@@ -133,8 +134,8 @@
    },
    "adx": {
     "1d": 42.0,
-    "4h": 36.0,
-    "1h": 11.0
+    "4h": 35.0,
+    "1h": 12.0
    },
    "vol": {
     "atr_pct": 8.49,
@@ -162,27 +163,27 @@
     "price": 59.7
    },
    "crowd": {
-    "funding_pct": 0.0073,
-    "oi_24h_pct": -3.5,
+    "funding_pct": 0.0029,
+    "oi_24h_pct": -2.6,
     "label": "neutral"
    },
-   "change_24h": 1.36
+   "change_24h": 0.98
   },
   {
    "coin": "XRP",
-   "verdict": "DOWN",
-   "permission": "SHORT allowed",
+   "verdict": "CHOPPY",
+   "permission": "NO TRADE",
    "turning": null,
-   "why": "1D/1H bearish, 1W WEAK_BEAR",
+   "why": "timeframes disagree (1D STRONG_BEAR, 4H TRANSITION, 1H RANGE)",
    "labels": {
     "1w": "WEAK_BEAR",
     "1d": "STRONG_BEAR",
     "4h": "TRANSITION",
-    "1h": "WEAK_BEAR"
+    "1h": "RANGE"
    },
    "adx": {
     "1d": 39.0,
-    "4h": 34.0,
+    "4h": 32.0,
     "1h": 13.0
    },
    "vol": {
@@ -211,11 +212,11 @@
     "price": 0.7892
    },
    "crowd": {
-    "funding_pct": 0.0029,
-    "oi_24h_pct": -1.4,
+    "funding_pct": 0.0012,
+    "oi_24h_pct": -0.9,
     "label": "neutral"
    },
-   "change_24h": 0.44
+   "change_24h": 0.72
   },
   {
    "coin": "ZEC",
@@ -231,8 +232,8 @@
    },
    "adx": {
     "1d": 23.0,
-    "4h": 18.0,
-    "1h": 12.0
+    "4h": 19.0,
+    "1h": 13.0
    },
    "vol": {
     "atr_pct": 14.03,
@@ -260,36 +261,36 @@
     "price": 769.84
    },
    "crowd": {
-    "funding_pct": 0.0061,
-    "oi_24h_pct": -4.1,
+    "funding_pct": 0.0006,
+    "oi_24h_pct": 1.1,
     "label": "neutral"
    },
-   "change_24h": 0.12
+   "change_24h": 0.44
   }
  ],
- "alts_vs_btc_24h": -1.28,
+ "alts_vs_btc_24h": -0.76,
  "fear_greed": {
   "value": 5,
   "label": "Extreme Fear",
   "yesterday": 7
  },
  "btc_dominance": {
-  "pct": 54.766,
-  "utc": "2026-12-09 07:11",
-  "ch24": -0.47,
-  "ch7": -2.89,
-  "read": "BTC up + BTC.D down: money rotating into altcoins (alt longs favored)"
+  "pct": 55.651,
+  "utc": "2026-12-09 08:11",
+  "ch24": 0.34,
+  "ch7": -2.1,
+  "read": "BTC up + BTC.D up: BTC leads, altcoins lag"
  },
  "events": [
   {
    "start_utc": "2026-12-09 19:00",
    "name": "FOMC decision (Dec 8-9 meeting) + press conference",
-   "hours": 11.8
+   "hours": 10.8
   },
   {
    "start_utc": "2026-12-10 13:30",
    "name": "US CPI (Nov data)",
-   "hours": 30.3
+   "hours": 29.3
   }
  ],
  "blackout_now": [],
@@ -305,5 +306,5 @@
   "min_similar": 30
  },
  "note": "Explains the market. It never creates a signal and never changes a rule, a size or an approval.",
- "telegram": "\ud83c\udf27 <b>Market weather \u00b7 12-09 15:11 Beijing</b>\nVerdict: <b>Trend day \u2193</b>\nBTC and most coins point down on 1D / 4H / 1H.\n\nBTC price trend (daily chart): <b>DOWN \u00b7 -36.8% in 30 days \u00b7 lower highs and lower lows</b>\nStrategy alerts (need 4H and 1H to agree): 1D STRONG_BEAR \u00b7 4H WEAK_BEAR \u00b7 1H RANGE\nVolatility: extreme (daily range 8.2%, higher than 98% of the last year)\nUsual range: BTC usually moves \u00b11.2% in 24h; on 8 of 10 all days it closed within \u00b12.6% (46,079 \u2013 48,577) - measured from the past, not a forecast\nCrowding: neutral (funding -0.0007%/8h, open interest -5.9% in 24h)\nAltcoins vs BTC (24h): -1.3%\nBTC dominance: 54.8% \u00b7 24h -0.47 pt \u00b7 7d -2.89 pt\n   BTC up + BTC.D down: money rotating into altcoins (alt longs favored)\nMood (Fear & Greed): Extreme Fear 5\n\n<b>Coins</b>\n\ud83d\udd34 BTC: trend down\n\ud83d\udd34 ETH: trend down\n\u2198\ufe0f SOL: downtrend on the daily chart (not confirmed)\n\ud83d\udd34 XRP: trend down\n\u2198\ufe0f ZEC: downtrend on the daily chart (not confirmed)\n\n<b>Events</b>\n\u2022 FOMC decision (Dec 8-9 meeting) + press conference 12-10 03:00 Beijing\n\u2022 US CPI (Nov data) 12-10 21:30 Beijing\n\n\u26a0\ufe0f High-impact event within 24 hours: no new trades from 1 hour before to 1 hour after.\n\u26a0\ufe0f BTC&#x27;s daily range is extreme (top 2% of the year): stops need room - the alerts&#x27; size at your fixed % risk already gets smaller when the stop is wider.\n\nFits today: shorts with the trend, on bounces; only coins marked trend down\nAvoid: longs / buying the dip; chasing a candle that already fell\n\n<i>Explains the market only - it never creates a signal or changes your risk rules.</i>"
+ "telegram": "\ud83c\udf27 <b>Market weather \u00b7 12-09 16:11 Beijing</b>\nVerdict: <b>Downtrend - the strategies wait for a clean 4H / 1H</b>\nBTC is falling on the daily chart (the price trend line below). The strategy filter is stricter: it trades a SHORT only when 4H and 1H both show a clean downtrend, because a grinding fall with bounces stops out early shorts. A SHORT alert comes once they agree.\n\nBTC price trend (daily chart): <b>DOWN \u00b7 -36.8% in 30 days \u00b7 lower highs and lower lows</b>\nStrategy alerts (need 4H and 1H to agree): 1D STRONG_BEAR \u00b7 4H TRANSITION \u00b7 1H RANGE\nVolatility: extreme (daily range 8.2%, higher than 98% of the last year)\nUsual range: BTC usually moves \u00b11.2% in 24h; on 8 of 10 all days it closed within \u00b12.6% (46,079 \u2013 48,577) - measured from the past, not a forecast\nCrowding: neutral (funding +0.0007%/8h, open interest -4.1% in 24h)\nAltcoins vs BTC (24h): -0.8%\nBTC dominance: 55.7% \u00b7 24h +0.34 pt \u00b7 7d -2.10 pt\n   BTC up + BTC.D up: BTC leads, altcoins lag\nMood (Fear & Greed): Extreme Fear 5\n\n<b>Coins</b>\n\u2198\ufe0f BTC: downtrend on the daily chart (not confirmed)\n\ud83d\udd34 ETH: trend down\n\u2198\ufe0f SOL: downtrend on the daily chart (not confirmed)\n\u2198\ufe0f XRP: downtrend on the daily chart (not confirmed)\n\u2198\ufe0f ZEC: downtrend on the daily chart (not confirmed)\n\n<b>Events</b>\n\u2022 FOMC decision (Dec 8-9 meeting) + press conference 12-10 03:00 Beijing\n\u2022 US CPI (Nov data) 12-10 21:30 Beijing\n\n\u26a0\ufe0f High-impact event within 24 hours: no new trades from 1 hour before to 1 hour after.\n\u26a0\ufe0f BTC&#x27;s daily range is extreme (top 2% of the year): stops need room - the alerts&#x27; size at your fixed % risk already gets smaller when the stop is wider.\n\nFits today: no longs, no buying the dip; checking the stop of any open long; waiting for a SHORT alert - it often comes after a bounce fails\nAvoid: buying the dip (catching a falling knife); shorting by hand right after a big red candle, at the lows\n\n<i>Explains the market only - it never creates a signal or changes your risk rules.</i>"
 }
