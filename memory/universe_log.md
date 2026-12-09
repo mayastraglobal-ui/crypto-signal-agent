@@ -1894,3 +1894,6 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 
 ## 2026-12-09 05:17 UTC
 - **EXCLUDED** NVDAB - order book too thin: $247k within 1% (need $250k)
+
+## 2026-12-09 06:05 UTC
+- **ELIGIBLE** NVDAB - passes every rule again
