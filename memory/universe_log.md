@@ -1882,3 +1882,6 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 
 ## 2026-12-09 00:11 UTC
 - **EXCLUDED** ENA - 7-day average volume $39M < $50M; 24h move +25.2% is beyond ±25% - suspended for the rest of the UTC day
+
+## 2026-12-09 01:16 UTC
+- **ELIGIBLE** NVDAB - passes every rule again

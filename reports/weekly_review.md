@@ -1,20 +1,20 @@
 # Weekly review · 2026-W50
 
-Made 2026-12-09 00:11 UTC by the hourly scan (engine/weekly_review.py). Live = the program's 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
+Made 2026-12-09 01:16 UTC by the hourly scan (engine/weekly_review.py). Live = the program's 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
 
 ## System check
 
 - ⚠️ nightly research ran on 5 of the last 7 days (last 2026-12-08)
-- ✅ hourly scan: last run 2026-12-09 00:11 UTC
+- ✅ hourly scan: last run 2026-12-09 01:16 UTC
 - ✅ program rotation: 93 of 93 strategy / timeframe tests re-tested in the last 7 days
-- ✅ live watcher: last heartbeat 2026-12-08 22:45 UTC (27 min ago)
-- ✅ TEST setups closed this week (GitHub record): 60
+- ✅ live watcher: last heartbeat 2026-12-08 23:50 UTC (22 min ago)
+- ✅ TEST setups closed this week (GitHub record): 58
 
 ## Totals
 
 - **Your alerts** (setups that could reach your Telegram): 73 closed since the start, +0.41R a trade; this week 11 (+6.29R)
-- Silent research records (strategies NOT sent to you, kept to check the research): 264 closed, +0.06R a trade; this week 56 (+21.55R)
-- TEST: 325 closed setups since the start, +0.12R a trade; this week 60 (+23.41R) (both groups)
+- Silent research records (strategies NOT sent to you, kept to check the research): 264 closed, +0.06R a trade; this week 54 (+23.63R)
+- TEST: 325 closed setups since the start, +0.12R a trade; this week 58 (+25.49R) (both groups)
 - PAPER: 12 closed signals, +0.56R a trade; this week 7 (+4.43R)
 
 ## Promote to 🟡 PAPER (your tap)
@@ -137,7 +137,7 @@ Made 2026-12-09 00:11 UTC by the hourly scan (engine/weekly_review.py). Live = t
 | P08-SESSION-BREAKOUT-V2 | 30m | SOL | TEST | silent | 2 | 50 | +0.70R | +0.74R | 1 (-1.0R) | +0.06R | +0.70R over 2 trades: too early to say anything |
 | P08-SESSION-BREAKOUT-V2 | 30m | SUI | TEST | silent | 2 | 50 | +0.71R | +0.74R | 1 (-1.0R) | +0.11R | +0.71R over 2 trades: too early to say anything |
 | P12-LEADER-V1 | 4h | SUI | TEST | silent | 2 | 50 | -0.45R | -0.43R | 0 (+0.0R) | +0.01R | -0.45R over 2 trades: too early to say anything |
-| P12-LEADER-V3 | 1h | ZEC | TEST | silent | 2 | 0 | -1.04R | -1.01R | 2 (-2.1R) | +0.28R | -1.04R over 2 trades: too early to say anything |
+| P12-LEADER-V3 | 1h | ZEC | TEST | silent | 2 | 0 | -1.04R | -1.01R | 0 (+0.0R) | +0.28R | -1.04R over 2 trades: too early to say anything |
 | P01-BREAKOUT-V2 | 15m | XRP | TEST | silent | 1 | 0 | -1.19R | -1.06R | 0 (+0.0R) | -0.01R | -1.19R over 1 trade: too early to say anything |
 | P01-BREAKOUT-V5 | 1h | BTC | TEST | silent | 1 | 0 | -1.15R | -1.05R | 0 (+0.0R) | +0.02R | -1.15R over 1 trade: too early to say anything |
 | P02-EMA-PULLBACK-V1 | 4h | ZEC | TEST | silent | 1 | 0 | -0.46R | -0.44R | 0 (+0.0R) | +0.04R | -0.46R over 1 trade: too early to say anything |
