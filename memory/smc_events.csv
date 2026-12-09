@@ -50832,3 +50832,19 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-09 19:15,ZEC,15m,FVG_FILLED,bull,,746.86,750.84,,,1h,RANGE,,smc-1.0,Binance
 2026-12-09 19:30,ZEC,15m,OB_RETEST,bull,,733.0,738.06,,,1h,RANGE,first return into the order block,smc-1.0,Binance
 2026-12-09 19:30,ZEC,15m,FVG,bear,,749.23,754.92,0.664,,1h,RANGE,,smc-1.0,Binance
+2026-12-09 20:30,BTC,30m,FVG_RETRACE,bear,,50065.49,50700.0,,,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-09 20:30,ETH,30m,FVG_RETRACE,bear,,1498.86,1505.26,,,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-09 20:30,ETH,30m,FVG_FILLED,bear,,1498.86,1505.26,,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-09 20:15,ETH,15m,OB_RETEST,bear,,1506.01,1517.78,,,1h,TRANSITION,first return into the order block,smc-1.0,Binance
+2026-12-09 20:15,ETH,15m,FVG_FILLED,bear,,1486.03,1506.01,,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-09 20:30,SOL,30m,FVG_RETRACE,bear,,61.75,62.06,,,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-09 20:30,SOL,30m,FVG_FILLED,bear,,61.75,62.06,,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-09 20:30,XRP,30m,FVG_RETRACE,bear,,0.8073,0.8132,,,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-09 21:00,XRP,30m,FVG_FILLED,bear,,0.8073,0.8132,,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-09 21:00,XRP,15m,OB_RETEST,bear,,0.8132,0.8183,,,1h,UNCLEAR,first return into the order block,smc-1.0,Binance
+2026-12-09 21:00,XRP,15m,FVG_FILLED,bear,,0.8027,0.8132,,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-09 21:00,XRP,15m,FVG,bull,,0.8063,0.8084,0.283,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-09 20:30,ZEC,30m,BREAKER_RETEST,bear,,749.54,754.67,,,1h,RANGE,failed order block retested from the other side,smc-1.0,Binance
+2026-12-09 20:30,ZEC,30m,FVG_RETRACE,bear,,748.68,754.84,,,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-09 20:15,ZEC,15m,BREAKER_RETEST,bear,,752.52,758.37,,,1h,RANGE,failed order block retested from the other side,smc-1.0,Binance
+2026-12-09 20:15,ZEC,15m,FVG_RETRACE,bear,,749.23,754.92,,,1h,RANGE,first retrace into the gap,smc-1.0,Binance
