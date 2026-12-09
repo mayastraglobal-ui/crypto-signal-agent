@@ -2352,7 +2352,7 @@ def risk_summary(logdf, now, RK, groups, pct, pct_note, calendar_problem, plans,
             transitions.append(dict(kind="end", what=k, text=f"{k} resumed (config.yaml -> risk -> resume)"))
     with open(state_path, "w") as f:
         json.dump(dict(updated_utc=now.strftime("%Y-%m-%d %H:%M"), halts=halts, suspended=suspended,
-                       risk_pct=pct, risk_note=pct_note), f, indent=1)   # the watcher sizes with this % (brake)
+                       groups=groups, risk_pct=pct, risk_note=pct_note), f, indent=1)   # the watcher sizes with this % (brake)
     fmt_e = [dict(start_utc=fmt_ms(e[0]), end_utc=fmt_ms(e[1]), type=e[2], name=e[3]) for e in nxt]
     return dict(day_r=b.day_r, week_r=b.week_r, halts=halts, halts_text=[rk.STEPS[h] for h in halts],
                 suspended=suspended, drawdowns=b.dd, risk_pct=pct, risk_note=pct_note,

@@ -105,7 +105,7 @@ SYNC_FILES = [("main", "config.yaml"), ("main", "events.yaml"), ("main", "strate
               ("main", "reports/weekly_review.json"), ("main", "reports/promotions_state.json"),
               ("main", "reports/trend_portfolio.json"),                 # 📊 2026-10-29: the paper trend portfolio
               ("live-reports", "reports/derivs_hourly.csv.gz"), ("live-reports", "reports/funding.csv.gz")]
-CODE_FILES = ["live_watcher.py", "scanner.py", "engine/live.py", "engine/follow.py", "engine/scalp_playbook.py",
+CODE_FILES = ["live_watcher.py", "engine/risk.py", "scanner.py", "engine/live.py", "engine/follow.py", "engine/scalp_playbook.py",
               "engine/manage.py", "engine/flow_history.py", "engine/trend4h.py", "engine/regime_fit.py",
               "engine/journal.py", "engine/sessions.py", "engine/strategy_spec.py",
               "engine/lifecycle.py", "engine/signal_center.py", "engine/weather.py",
@@ -977,6 +977,47 @@ class Watcher:
             self.state["paused_until"] = 0
             self.say("▶️ The pause is over: new trade alerts are on again.")
 
+    @staticmethod
+    def exposure(a):
+        return dict(coin=a["coin"], direction="LONG" if a["d"] == 1 else "SHORT")
+
+    def live_blocks(self, a, now_ms, reserved=()):
+        """Check actual watcher choices plus earlier successful sends in this pass."""
+        if a["label"] != "LIVE":
+            return []
+        positions = [self.exposure(t) for t in self.state["trades"].values() if t.get("label") == "LIVE"]
+        positions.extend(reserved)
+        candidate = self.exposure(a)
+        snapshot = self._json("reports/risk_state.json") or {}
+        if not isinstance(snapshot, dict):
+            snapshot = {}
+        try:
+            stamp = dt.datetime.strptime(snapshot["updated_utc"], "%Y-%m-%d %H:%M").replace(tzinfo=dt.timezone.utc)
+            fresh = 0 <= now_ms - stamp.timestamp() * 1000 <= 2 * sc.TF_MS["1h"]
+        except (KeyError, TypeError, ValueError):
+            fresh = False
+        groups = snapshot.get("groups") if fresh else {}
+        if not isinstance(groups, dict):
+            groups = {}
+        reasons = [rk.STEPS[k] for k in rk.portfolio_blocks(positions, candidate, groups, self.RK)]
+        for other in positions:
+            if other["direction"] == candidate["direction"] and other["coin"] != a["coin"]:
+                if not groups.get(other["coin"]) or not groups.get(a["coin"]):
+                    reasons.append("current correlation data unavailable")
+                    break
+        if snapshot.get("halts"):
+            reasons.append("scanner loss limit active")
+        key = f"{a['strategy']}@{a['version']}|{a['tf']}"
+        if key in (snapshot.get("suspended") or []):
+            reasons.append("strategy suspended")
+        if a.get("gate") != "playbook":
+            if not a["tps"] or not rk.meets_min_tp1_r(a["d"], a["entry"], a["tps"][0], a["R"],
+                                                      self.RK["min_tp1_r"]):
+                reasons.append(f"TP1 below {self.RK['min_tp1_r']:g}R")
+            if rk.blackout(now_ms, self.RK["events"], self.RK["blackout_minutes"]):
+                reasons.append("high-impact event blackout")
+        return reasons
+
     def deliver(self, alerts, now_ms):
         tests = [a for a in alerts if a["label"] == "TEST"]
         if tests:                                    # the Signal Center: /tests off, then at most N a day
@@ -992,6 +1033,7 @@ class Watcher:
                     + ("TEST alerts off" if not self.state.get("tests_on", True) else
                        f"daily maximum of {self.SC['max_per_day']} reached") + ") - GitHub still records it")
             alerts = [a for a in alerts if a["label"] != "TEST"] + keep
+        reserved = []
         for a in alerts:
             what = f"ALERT {a['label']} {a['coin']} {a['tf']} {a['strategy']}: "
             if self.send and self.paused(now_ms):
@@ -999,11 +1041,22 @@ class Watcher:
                 continue
             if a["label"] == "TEST":
                 self.state["test_sent"].append(now_ms)
+            blocks = self.live_blocks(a, now_ms, reserved)
+            if blocks:
+                detail = ", ".join(blocks)
+                log(what + "blocked: " + detail)
+                self.say(f"🛡 LIVE blocked · {a['coin']} {a['tf']} · {detail}")
+                continue
             aid = self._remember(a)
             ok, err, mid = self.say(lv.message(a), lv.choice_buttons(aid))
+            if ok and a["label"] == "LIVE":
+                reserved.append(self.exposure(a))
             self.state["alerts"][aid]["msg_id"] = mid
             if self.send:
                 log(what + ("sent" if ok else f"NOT sent ({err})"))
+                if not ok and a["label"] == "LIVE":
+                    self.state["alerts"].pop(aid, None)
+                    continue
                 st = self.state["alerts"][aid]                  # journal sync: the alert and its silent plan follow-up
                 self.journal(dict(st, id=aid), "alert", int(st["sent_ms"]))
                 self.state["shadow"][aid] = fl.open_trade(st, aid, int(st["sent_ms"]), self.cfg.get("trade_plan"))
@@ -1048,7 +1101,7 @@ class Watcher:
         aid = f"{int(a['sent_ms']) // 1000:x}{self.state['next_id'] % 1000:03d}"
         self.state["alerts"][aid] = dict({k: a.get(k) for k in ("label", "coin", "inst", "d", "tf", "strategy",
                                           "version", "entry", "R", "tps", "split", "max_hold", "close_ms", "sent_ms",
-                                          "limit_bars", "manage", "inval", "be_frac", "test", "program", "market",
+                                          "limit_bars", "manage", "inval", "be_frac", "test", "program", "market", "gate",
                                           "against")},
                                          choice=None, msg_id=None)
         return aid
@@ -1423,6 +1476,10 @@ class Watcher:
             toast = "Too late - not recorded."
             self.say(self.too_late(aid, a))
         elif action == "took" and a.get("choice") != "took":
+            # A tap records an external action. Keep following it even if exposure changed.
+            blocks = self.live_blocks(a, now_ms)
+            if blocks:
+                self.say(f"⚠️ {a['coin']} exceeds LIVE rules · " + ", ".join(blocks))
             a["choice"] = "took"
             self.state["trades"][aid] = fl.open_trade(a, aid, now_ms, self.cfg.get("trade_plan"))
             self.journal(dict(a, id=aid), "took", now_ms)

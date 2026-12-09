@@ -195,6 +195,36 @@ class Bot(unittest.TestCase):
         self.w.on_update(self.msg("/resume"), self.now)
         self.assertFalse(self.w.paused(self.now))
 
+    def test_live_batch_reserves_only_successful_alerts(self):
+        groups = dict.fromkeys(["BTC", "ETH", "SOL", "XRP"], "group")
+        snapshot = dict(updated_utc="2026-10-05 00:00", groups=groups)
+        live = dict(alert(label="LIVE"), size={}, risk_pct=0.5, zone_r=0.2, regimes={}, warnings=[])
+        with mock.patch.object(self.w, "_json", return_value=snapshot):
+            self.w.deliver([dict(live, coin=c) for c in groups] + [dict(live, label="PAPER")], self.now)
+            self.assertEqual([bool(b) for _, b in self.sent], [True, False, False, False, True])
+            self.assertIn("correlated", self.sent[1][0])
+            self.assertEqual(len(self.w.state["alerts"]), 2)
+            with mock.patch.object(self.w, "say", side_effect=[(False, "error", None), (True, "", 8)]) as send:
+                self.w.deliver([live, dict(live, coin="XRP")], self.now)
+                self.assertTrue(send.call_args.args[1])
+                self.assertEqual(len(self.w.state["alerts"]), 3)
+
+    def test_live_portfolio_limits_and_stale_groups(self):
+        live = alert(label="LIVE")
+        self.w.state["trades"] = {"1": dict(live, coin="BTC"), "2": alert(label="TEST")}
+        with mock.patch.object(self.w, "_json", return_value={"groups": {"BTC": "a", "SOL": "b"}}):
+            self.assertIn("current correlation data unavailable", self.w.live_blocks(live, self.now))
+            self.assertFalse(self.w.live_blocks(alert(d=-1, tps=[98], label="LIVE"), self.now))
+            self.assertTrue(self.w.live_blocks(dict(live, coin="BTC"), self.now))
+            self.assertFalse(self.w.live_blocks(alert(label="PAPER"), self.now))
+            self.w.state["trades"].update({"3": dict(live, coin="ETH"), "4": dict(live, coin="XRP")})
+            self.assertIn(LW.rk.STEPS["heat"], self.w.live_blocks(live, self.now))
+        with mock.patch.object(self.w, "_json", return_value={"halts": ["day_halt"], "suspended": ["S@1.0|5m"]}):
+            reasons = self.w.live_blocks(dict(live, tps=[101]), self.now)
+            self.assertIn("scanner loss limit active", reasons)
+            self.assertIn("strategy suspended", reasons)
+            self.assertIn("TP1 below 2R", reasons)
+
     def test_took_it_follows_the_trade_to_the_end_and_records_it(self):
         self.w.deliver([dict(alert(), size={}, risk_pct=0.5, zone_r=0.2, regimes={}, warnings=[])], self.now)
         text, buttons = self.sent[-1]

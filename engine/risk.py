@@ -330,6 +330,20 @@ def path_blocked(d, entry, tp1, R, levels, margin_r):
     return False
 
 
+def portfolio_blocks(positions, p, groups, S):
+    """Exposure limits shared by the scanner and watcher, including pending entries."""
+    fails = []
+    if len(positions) >= S["max_positions"]:
+        fails.append("heat")
+    if sum(o["coin"] == p["coin"] for o in positions) >= S["max_per_coin"]:
+        fails.append("coin")
+    g = groups.get(p["coin"], p["coin"])
+    if any(o["coin"] != p["coin"] and groups.get(o["coin"], o["coin"]) == g and o["direction"] == p["direction"]
+           for o in positions):
+        fails.append("correlated")
+    return fails
+
+
 class Book:
     """The account's risk state during one run: what is open live, and what this run already accepted."""
 
@@ -374,14 +388,7 @@ class Book:
         fails += self.halts()
         if f"{p['strategy']}@{p['version']}|{p['timeframe']}" in self.suspended():
             fails.append("suspended")
-        if len(self.open) >= S["max_positions"]:
-            fails.append("heat")
-        if sum(o["coin"] == p["coin"] for o in self.open) >= S["max_per_coin"]:
-            fails.append("coin")
-        g = self.groups.get(p["coin"], p["coin"])
-        if any(o["coin"] != p["coin"] and self.groups.get(o["coin"], o["coin"]) == g and o["direction"] == p["direction"]
-               for o in self.open):
-            fails.append("correlated")
+        fails += portfolio_blocks(self.open, p, self.groups, S)
         if not meets_min_tp1_r(d, p["entry"], p["tp1"], R, S["min_tp1_r"]):
             fails.append("rr_tp1")
         if path_blocked(d, p["entry"], p["tp1"], R, p.get("levels") or [], S["path_margin_r"]):
