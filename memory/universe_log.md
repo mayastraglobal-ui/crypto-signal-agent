@@ -1914,3 +1914,6 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 
 ## 2026-12-09 19:11 UTC
 - **EXCLUDED** ENA - 7-day average volume $39M < $50M; suspended for the rest of the UTC day (moved more than ±25% earlier today); spread 0.101% > 0.1%
+
+## 2026-12-09 20:12 UTC
+- **FLAG** ETH - possible wash volume: 24h volume is 1,040x the 1% order-book depth (flag only, not excluded)
