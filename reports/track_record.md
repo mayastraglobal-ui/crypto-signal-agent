@@ -1,15 +1,15 @@
 # 📈 Live track record
 
-Updated 2026-12-09 14:17 UTC by the hourly scan (engine/track_record.py). Every TEST / PAPER / LIVE setup the hourly scan recorded (entry at the signal close, after fees). 'Your alerts' = the setups that could reach your Telegram (versions of one setup counted once); the silent research records are the other positive program pairs GitHub keeps for the research. The alerts actually sent and your ✅ / ❌ are in the journal review.
+Updated 2026-12-09 15:11 UTC by the hourly scan (engine/track_record.py). Every TEST / PAPER / LIVE setup the hourly scan recorded (entry at the signal close, after fees). 'Your alerts' = the setups that could reach your Telegram (versions of one setup counted once); the silent research records are the other positive program pairs GitHub keeps for the research. The alerts actually sent and your ✅ / ❌ are in the journal review.
 
 | Stage | Closed | Win % | Average | Total | Worst drawdown | Longest losing run |
 |---|---:|---:|---:|---:|---:|---:|
 | **Your alerts** (could reach your Telegram) | 70 | 54 | +0.45R | +31.63R | 8.57R | 9 |
-| Silent research records (never sent to you) | 264 | 36 | +0.06R | +14.83R | 42.06R | 17 |
-| 🔵 TEST | 325 | 37 | +0.12R | +37.92R | 47.91R | 20 |
+| Silent research records (never sent to you) | 266 | 36 | +0.07R | +18.75R | 42.06R | 17 |
+| 🔵 TEST | 327 | 37 | +0.13R | +41.84R | 47.91R | 20 |
 | 🟡 PAPER | 165 | 50 | +0.38R | +62.42R | 34.80R | 19 |
 | 🟢 LIVE | 2 | 50 | +0.97R | +1.95R | 0.53R | 1 |
-| **All** | 492 | 42 | +0.21R | +102.29R | 59.47R | 30 |
+| **All** | 494 | 42 | +0.21R | +106.21R | 59.47R | 30 |
 
 ## 🚨 Drift monitor
 
@@ -130,6 +130,7 @@ Warning signs (no pause yet):
 | P08-SESSION-BREAKOUT-V2 | 30m | SOL | 🔵 TEST | silent | 2 | 50 | +0.70R | +0.06R | +1.40R | 1.04R | ✅ |
 | P08-SESSION-BREAKOUT-V2 | 30m | SUI | 🔵 TEST | silent | 2 | 50 | +0.71R | +0.11R | +1.42R | 1.04R | ✅ |
 | P12-LEADER-V1 | 4h | SUI | 🔵 TEST | silent | 2 | 50 | -0.45R | +0.01R | -0.90R | 1.03R | ✅ |
+| P12-LEADER-V3 | 1h | XRP | 🔵 TEST | silent | 2 | 100 | +1.96R | +0.05R | +3.92R | 0.00R | ✅ |
 | P12-LEADER-V3 | 1h | ZEC | 🔵 TEST | silent | 2 | 0 | -1.04R | +0.28R | -2.08R | 2.08R | ✅ |
 | P01-BREAKOUT-V2 | 15m | XRP | 🔵 TEST | silent | 1 | 0 | -1.19R | -0.01R | -1.19R | 1.19R | ✅ |
 | P01-BREAKOUT-V5 | 1h | BTC | 🔵 TEST | silent | 1 | 0 | -1.15R | +0.02R | -1.15R | 1.15R | ✅ |
@@ -172,4 +173,4 @@ Warning signs (no pause yet):
 | 2026-12-06 02:29 | +113.14R |
 | 2026-12-06 19:59 | +104.98R |
 | 2026-12-07 07:59 | +105.14R |
-| 2026-12-07 11:59 | +102.29R |
+| 2026-12-09 14:59 | +106.21R |

@@ -50647,3 +50647,38 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-09 14:00,ZEC,15m,BREAKER_RETEST,bull,,775.46,793.29,,NY AM,1h,COMPRESSION,failed order block retested from the other side,smc-1.0,Binance
 2026-12-09 14:00,ZEC,15m,FVG_RETRACE,bull,,790.17,792.48,,NY AM,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
 2026-12-09 14:00,ZEC,15m,FVG_FILLED,bull,,790.17,792.48,,NY AM,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-09 15:00,BTC,1h,FVG_FILLED,bear,,49726.0,50100.0,,NY AM,4h,TRANSITION,,smc-1.0,Binance
+2026-12-09 15:00,BTC,1h,FVG_RETRACE,bull,,48777.55,49472.65,,NY AM,4h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-09 14:30,BTC,30m,FVG_RETRACE,bull,,48861.66,49472.65,,NY AM,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-09 14:45,BTC,15m,BOS,bull,49900.01,,,1.137,NY AM,1h,UNCLEAR,with displacement,smc-1.0,Binance
+2026-12-09 14:45,BTC,15m,ORDER_BLOCK,bull,,49384.57,49657.32,,NY AM,1h,UNCLEAR,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-09 15:00,BTC,15m,FVG,bull,,49657.32,50119.44,1.308,NY AM,1h,TRANSITION,,smc-1.0,Binance
+2026-12-09 15:00,ETH,1h,FVG_RETRACE,bear,,1486.65,1501.81,,NY AM,4h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-09 15:00,ETH,1h,FVG_FILLED,bear,,1486.65,1501.81,,NY AM,4h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-09 15:00,ETH,30m,FVG_RETRACE,bear,,1493.88,1501.81,,NY AM,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-09 15:00,ETH,30m,FVG_FILLED,bear,,1493.88,1501.81,,NY AM,1h,RANGE,,smc-1.0,Binance
+2026-12-09 15:00,ETH,30m,FVG_FILLED,bear,,1484.44,1491.78,,NY AM,1h,RANGE,,smc-1.0,Binance
+2026-12-09 14:45,ETH,15m,BOS,bull,1482.78,,,3.49,NY AM,1h,RANGE,with displacement,smc-1.0,Binance
+2026-12-09 14:45,ETH,15m,ORDER_BLOCK,bull,,1472.66,1480.74,,NY AM,1h,RANGE,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-09 14:45,ETH,15m,FVG_RETRACE,bear,,1493.88,1496.58,,NY AM,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-09 14:45,ETH,15m,FVG_FILLED,bear,,1493.88,1496.58,,NY AM,1h,RANGE,,smc-1.0,Binance
+2026-12-09 14:45,ETH,15m,FVG_RETRACE,bear,,1488.4,1491.78,,NY AM,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-09 14:45,ETH,15m,FVG_FILLED,bear,,1488.4,1491.78,,NY AM,1h,RANGE,,smc-1.0,Binance
+2026-12-09 15:00,ETH,15m,FVG,bull,,1480.74,1508.17,2.524,NY AM,1h,RANGE,,smc-1.0,Binance
+2026-12-09 15:00,SOL,1h,SWEEP,bear,63.0,,,0.345,NY AM,4h,TRANSITION,buy-side liquidity swept (equal highs),smc-1.0,Binance
+2026-12-09 15:00,SOL,30m,SWEEP,bear,63.0,,,0.498,NY AM,1h,UNCLEAR,buy-side liquidity swept (equal highs),smc-1.0,Binance
+2026-12-09 14:45,SOL,15m,BOS,bull,62.67,,,0.264,NY AM,1h,UNCLEAR,with displacement,smc-1.0,Binance
+2026-12-09 14:45,SOL,15m,ORDER_BLOCK,bull,,61.81,62.1,,NY AM,1h,UNCLEAR,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-09 15:00,SOL,15m,SWEEP,bear,63.0,,,0.643,NY AM,1h,UNCLEAR,buy-side liquidity swept (equal highs),smc-1.0,Binance
+2026-12-09 15:00,SOL,15m,FVG,bull,,62.1,62.52,0.948,NY AM,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-09 15:00,XRP,1h,BREAKER_RETEST,bull,,0.7973,0.806,,NY AM,4h,TRANSITION,failed order block retested from the other side,smc-1.0,Binance
+2026-12-09 15:00,XRP,1h,FVG_FILLED,bear,,0.8162,0.8204,,NY AM,4h,TRANSITION,,smc-1.0,Binance
+2026-12-09 15:00,XRP,1h,FVG_RETRACE,bull,,0.8018,0.8065,,NY AM,4h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-09 14:30,XRP,30m,BREAKER_RETEST,bull,,0.7973,0.806,,NY AM,1h,UNCLEAR,failed order block retested from the other side,smc-1.0,Binance
+2026-12-09 15:00,XRP,30m,FVG_FILLED,bear,,0.8162,0.8219,,NY AM,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-09 14:45,XRP,15m,BOS,bull,0.8156,,,1.177,NY AM,1h,UNCLEAR,with displacement,smc-1.0,Binance
+2026-12-09 14:45,XRP,15m,ORDER_BLOCK,bull,,0.8061,0.8104,,NY AM,1h,UNCLEAR,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-09 14:45,XRP,15m,FVG_RETRACE,bear,,0.8184,0.8219,,NY AM,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-09 15:00,XRP,15m,OB_RETEST,bear,,0.8226,0.83,,NY AM,1h,UNCLEAR,first return into the order block,smc-1.0,Binance
+2026-12-09 15:00,XRP,15m,FVG_FILLED,bear,,0.8184,0.8219,,NY AM,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-09 15:00,XRP,15m,FVG,bull,,0.8104,0.8198,1.674,NY AM,1h,UNCLEAR,,smc-1.0,Binance
