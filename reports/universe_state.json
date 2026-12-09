@@ -11,7 +11,7 @@
  "suspended": {
   "ENA": "2026-12-09"
  },
- "runs": 1638,
+ "runs": 1639,
  "last_eligibility": {
   "BTC": [],
   "ETH": [],
@@ -178,7 +178,9 @@
    "thin_book",
    "volume_7d"
   ],
-  "NVDAB": [],
+  "NVDAB": [
+   "thin_book"
+  ],
   "ASTER": [
    "thin_book",
    "volume_7d"
