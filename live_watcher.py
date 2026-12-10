@@ -1051,6 +1051,12 @@ class Watcher:
                                           "limit_bars", "manage", "inval", "be_frac", "test", "program", "market",
                                           "against")},
                                          choice=None, msg_id=None)
+        if a["label"] == "LIVE":
+            # Freeze the actual modeled allocation after the leverage cap.
+            amount = (a.get("size") or {}).get("risk_usdt")
+            equity = float(self.cfg["account"]["size_usdt"])
+            if amount is not None and equity > 0:
+                self.state["alerts"][aid]["initial_risk_pct"] = 100 * amount / equity
         return aid
 
     def journal(self, a, event, ms, price=None, result_r=None):
@@ -1545,6 +1551,7 @@ class Watcher:
             feed=self.feed.name, started_ms=self.started_ms, now_ms=now_ms, last_tick=self.last_tick,
             paused_until=self.state.get("paused_until"), watch=[(s["id"], tf, lab) for s, tf, lab in self.watch],
             coins=self.coins, open_trades=len(self.state["trades"]),
+            exposure=lv.exposure_text(self.state["trades"], self.state["alerts"], self.RK["max_positions"]),
             alerts_today=sum(1 for a in self.state["alerts"].values() if int(a["sent_ms"]) >= day),
             tests_on=self.state.get("tests_on", True), tests_today=scx.sent_today(self.state["test_sent"], now_ms),
             watch_on=self.state.get("watch_on", True) and self.SC["watch_notes"],

@@ -8,6 +8,7 @@ closed, which strategy versions may alert, the alert text and the duplicate guar
 """
 import datetime as dt
 import html
+import math
 
 from engine import timeframes as tfm
 
@@ -390,6 +391,27 @@ def ago(ms, now_ms):
     return f"{mins}m ago" if mins < 60 else f"{mins // 60}h{mins % 60:02d}m ago"
 
 
+def exposure_text(trades, alerts, limit):
+    """Remaining downside to the current stop, in percent of planned equity at entry."""
+    positions = [t for t in trades.values() if t.get("label") == "LIVE" and not t.get("closed")]
+    total, pending, unknown = 0.0, 0, 0
+    for t in positions:
+        pending += int(not t.get("filled", True))
+        try:
+            initial = float(alerts[t["id"]]["initial_risk_pct"])
+            distance = t["d"] * (t["entry"] - t["stop"]) / t["R"]
+            remaining = t["remaining"]
+            if not (0 <= remaining <= 1 and t["R"] > 0 and initial >= 0 and math.isfinite(initial)
+                    and math.isfinite(distance)):
+                raise ValueError
+            total += initial * remaining * max(0.0, distance)
+        except (KeyError, TypeError, ValueError, ZeroDivisionError):
+            unknown += 1
+    used = f"{len(positions)}/{limit}" + (f" ({pending} pending)" if pending else "")
+    risk = f"{total:.2f}%" if not unknown else f"{total:.2f}% known + {unknown} unknown"
+    return f"🛡 LIVE slots {used} · Planned stop risk {risk} (includes pending, before fees and gaps)"
+
+
 def status_text(i):
     """/status reply. i = dict(feed, started_ms, now_ms, last_tick=(ms, ok, note) or None, paused_until (0 = on,
     -1 = until /resume, else ms), watch=[(id, tf, label)], coins, open_trades, alerts_today, refresh=(ms, note) or
@@ -429,6 +451,8 @@ def status_text(i):
         lines.append(f"⚡ Shock alarm: {'ON' if i['shock_on'] else 'OFF (/shock on)'}"
                      + (f" · {i.get('shock_today', 0)} sent today (max {i.get('shock_max')})" if i["shock_on"] else ""))
     lines.append("Coins: " + ", ".join(i["coins"]))
+    if i.get("exposure"):
+        lines.append(i["exposure"])
     lines.append(f"Trades you took, being followed: {i['open_trades']}" + (" (/trades)" if i["open_trades"] else ""))
     lines.append(f"Trade alerts sent today (the day starts 08:00 Beijing): {i['alerts_today']}")
     if i.get("refresh"):
