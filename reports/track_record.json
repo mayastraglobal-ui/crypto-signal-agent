@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-10 13:25",
+ "utc": "2026-12-10 16:18",
  "settings": {
   "enabled": true,
   "streak_p": 0.05,
@@ -10,13 +10,13 @@
   "curve_points": 60
  },
  "total": {
-  "n": 499,
+  "n": 500,
   "wins": 206,
-  "win_rate": 41.3,
-  "avg_r": 0.204,
-  "total_r": 101.97,
+  "win_rate": 41.2,
+  "avg_r": 0.202,
+  "total_r": 100.93,
   "max_dd_r": 59.47,
-  "cur_loss_run": 5,
+  "cur_loss_run": 6,
   "max_loss_run": 30,
   "sd": 1.494
  },
@@ -32,29 +32,29 @@
   "sd": 1.447
  },
  "silent": {
-  "n": 267,
+  "n": 268,
   "wins": 96,
-  "win_rate": 36.0,
-  "avg_r": 0.066,
-  "total_r": 17.71,
+  "win_rate": 35.8,
+  "avg_r": 0.062,
+  "total_r": 16.67,
   "max_dd_r": 42.06,
-  "cur_loss_run": 1,
+  "cur_loss_run": 2,
   "max_loss_run": 17,
-  "sd": 1.505
+  "sd": 1.504
  },
  "alerts_known": true,
  "by_stage": {
   "TEST": {
    "label": "\ud83d\udd35 TEST",
-   "n": 329,
+   "n": 330,
    "wins": 122,
-   "win_rate": 37.1,
-   "avg_r": 0.122,
-   "total_r": 40.04,
+   "win_rate": 37.0,
+   "avg_r": 0.118,
+   "total_r": 39.0,
    "max_dd_r": 47.91,
-   "cur_loss_run": 2,
+   "cur_loss_run": 3,
    "max_loss_run": 20,
-   "sd": 1.517
+   "sd": 1.516
   },
   "PAPER_TRADING": {
    "label": "\ud83d\udfe1 PAPER",
@@ -323,13 +323,13 @@
     "sd": 0.931
    },
    "backtest": {
-    "n": 73,
-    "avg_r": 0.2,
-    "win_rate": 37.0
+    "n": 74,
+    "avg_r": 0.186,
+    "win_rate": 36.5
    },
    "verdict": "watch",
    "why": [
-    "3 losses in a row - in its backtest (37% won) a run that long shows up in 58% of 5-trade periods"
+    "3 losses in a row - in its backtest (36% won) a run that long shows up in 59% of 5-trade periods"
    ],
    "last_utc": "2026-12-09 15:59",
    "sent": true
@@ -379,13 +379,13 @@
     "sd": 0.936
    },
    "backtest": {
-    "n": 57,
-    "avg_r": 0.198,
-    "win_rate": 38.6
+    "n": 58,
+    "avg_r": 0.179,
+    "win_rate": 37.9
    },
    "verdict": "watch",
    "why": [
-    "3 losses in a row - in its backtest (39% won) a run that long shows up in 55% of 5-trade periods"
+    "3 losses in a row - in its backtest (38% won) a run that long shows up in 56% of 5-trade periods"
    ],
    "last_utc": "2026-12-09 15:59",
    "sent": true
@@ -447,6 +447,34 @@
    "sent": false
   },
   {
+   "key": "P12-LEADER-V3@1.0|1h",
+   "coin": "ZEC",
+   "stage": "TEST",
+   "label": "\ud83d\udd35 TEST",
+   "live": {
+    "n": 4,
+    "wins": 0,
+    "win_rate": 0.0,
+    "avg_r": -1.039,
+    "total_r": -4.16,
+    "max_dd_r": 4.16,
+    "cur_loss_run": 4,
+    "max_loss_run": 4,
+    "sd": 0.001
+   },
+   "backtest": {
+    "n": 179,
+    "avg_r": 0.272,
+    "win_rate": 45.3
+   },
+   "verdict": "watch",
+   "why": [
+    "4 losses in a row - in its backtest (45% won) a run that long shows up in 9% of 4-trade periods"
+   ],
+   "last_utc": "2026-12-10 15:59",
+   "sent": false
+  },
+  {
    "key": "P01-BREAKOUT-V3@1.0|4h",
    "coin": "BTC",
    "stage": "TEST",
@@ -501,34 +529,6 @@
    ],
    "last_utc": "2026-11-23 03:59",
    "sent": true
-  },
-  {
-   "key": "P12-LEADER-V3@1.0|1h",
-   "coin": "ZEC",
-   "stage": "TEST",
-   "label": "\ud83d\udd35 TEST",
-   "live": {
-    "n": 3,
-    "wins": 0,
-    "win_rate": 0.0,
-    "avg_r": -1.04,
-    "total_r": -3.12,
-    "max_dd_r": 3.12,
-    "cur_loss_run": 3,
-    "max_loss_run": 3,
-    "sd": 0.002
-   },
-   "backtest": {
-    "n": 178,
-    "avg_r": 0.28,
-    "win_rate": 45.5
-   },
-   "verdict": "watch",
-   "why": [
-    "3 losses in a row - in its backtest (46% won) a run that long shows up in 16% of 3-trade periods"
-   ],
-   "last_utc": "2026-12-09 17:59",
-   "sent": false
   },
   {
    "key": "donchian_breakout-VEXIT-FDISP-S2@1.0|4h",
@@ -631,13 +631,13 @@
     "sd": 0.25
    },
    "backtest": {
-    "n": 49,
-    "avg_r": 0.103,
-    "win_rate": 28.6
+    "n": 50,
+    "avg_r": 0.088,
+    "win_rate": 28.0
    },
    "verdict": "watch",
    "why": [
-    "3 losses in a row - in its backtest (29% won) a run that long shows up in 36% of 3-trade periods"
+    "3 losses in a row - in its backtest (28% won) a run that long shows up in 37% of 3-trade periods"
    ],
    "last_utc": "2026-12-09 15:59",
    "sent": true
@@ -1231,9 +1231,9 @@
     "sd": 0.755
    },
    "backtest": {
-    "n": 103,
-    "avg_r": 0.224,
-    "win_rate": 61.2
+    "n": 104,
+    "avg_r": 0.213,
+    "win_rate": 60.6
    },
    "verdict": "ok",
    "why": [],
@@ -1335,9 +1335,9 @@
     "sd": 1.036
    },
    "backtest": {
-    "n": 21,
-    "avg_r": 0.395,
-    "win_rate": 42.9
+    "n": 22,
+    "avg_r": 0.336,
+    "win_rate": 40.9
    },
    "verdict": "ok",
    "why": [],
@@ -1491,9 +1491,9 @@
     "sd": 1.035
    },
    "backtest": {
-    "n": 51,
-    "avg_r": 0.152,
-    "win_rate": 37.3
+    "n": 52,
+    "avg_r": 0.132,
+    "win_rate": 36.5
    },
    "verdict": "ok",
    "why": [],
@@ -2089,9 +2089,9 @@
     "sd": 0.002
    },
    "backtest": {
-    "n": 131,
-    "avg_r": 0.052,
-    "win_rate": 38.2
+    "n": 132,
+    "avg_r": 0.067,
+    "win_rate": 38.6
    },
    "verdict": "ok",
    "why": [],
@@ -2895,9 +2895,9 @@
     "sd": null
    },
    "backtest": {
-    "n": 145,
-    "avg_r": 0.106,
-    "win_rate": 35.9
+    "n": 146,
+    "avg_r": 0.099,
+    "win_rate": 35.6
    },
    "verdict": "ok",
    "why": [],
@@ -2921,9 +2921,9 @@
     "sd": null
    },
    "backtest": {
-    "n": 108,
-    "avg_r": 0.156,
-    "win_rate": 39.8
+    "n": 109,
+    "avg_r": 0.146,
+    "win_rate": 39.4
    },
    "verdict": "ok",
    "why": [],
@@ -2947,9 +2947,9 @@
     "sd": null
    },
    "backtest": {
-    "n": 166,
-    "avg_r": 0.236,
-    "win_rate": 41.0
+    "n": 167,
+    "avg_r": 0.243,
+    "win_rate": 41.3
    },
    "verdict": "ok",
    "why": [],
@@ -2999,9 +2999,9 @@
     "sd": null
    },
    "backtest": {
-    "n": 138,
-    "avg_r": 0.287,
-    "win_rate": 43.5
+    "n": 139,
+    "avg_r": 0.294,
+    "win_rate": 43.9
    },
    "verdict": "ok",
    "why": [],
@@ -3317,8 +3317,8 @@
    "r": 103.9
   },
   {
-   "t": "2026-12-09 17:59",
-   "r": 101.97
+   "t": "2026-12-10 15:59",
+   "r": 100.93
   }
  ],
  "note": "Every TEST / PAPER / LIVE setup the hourly scan recorded (entry at the signal close, after fees). 'Your alerts' = the setups that could reach your Telegram (versions of one setup counted once); the silent research records are the other positive program pairs GitHub keeps for the research. The alerts actually sent and your \u2705 / \u274c are in the journal review."

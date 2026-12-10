@@ -2490,3 +2490,11 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
   - at entry: session -, conditions: htf_conflict
   - what happened: false_breakout, indicator_lag
   - root cause / fix: (review)
+
+### ZEC LONG 1h P12-LEADER-V3 v1.0 - SL -1.04R
+- timestamp: 2026-12-10 16:18 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: TEST result -1.04R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P12-LEADER-V3 v1.0 · asset: ZEC · timeframe: 1h · regime: RANGE · review: 2026-12-17
+  - signal 2026-12-10 02:59 UTC, closed 2026-12-10 15:59 UTC, stage TEST
+  - MAE -1.03R / MFE +0.70R
+  - at entry: session Asia, conditions: range_market, low_relative_volume, no_displacement, wrong_session
+  - what happened: -
+  - root cause / fix: (review)
