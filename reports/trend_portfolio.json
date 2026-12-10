@@ -1,8 +1,8 @@
 {
  "version": 1,
- "day_ms": 1796688000000,
- "day": "2026-12-08",
- "updated_utc": "2026-12-09 00:12",
+ "day_ms": 1796774400000,
+ "day": "2026-12-09",
+ "updated_utc": "2026-12-10 00:13",
  "started": "2026-10-28",
  "start_capital": 1000.0,
  "equity": 955.52,
@@ -22,7 +22,7 @@
    "n": 9,
    "weight": 0.0,
    "yesterday": 0.0,
-   "price": 446.55,
+   "price": 457.89,
    "usd": 0.0,
    "change_usd": 0.0,
    "longest_on": 0
@@ -32,7 +32,7 @@
    "n": 9,
    "weight": 0.0,
    "yesterday": 0.0,
-   "price": 47328.08,
+   "price": 50433.05,
    "usd": 0.0,
    "change_usd": 0.0,
    "longest_on": 0
@@ -42,7 +42,7 @@
    "n": 9,
    "weight": 0.0,
    "yesterday": 0.0,
-   "price": 1429.18,
+   "price": 1510.15,
    "usd": 0.0,
    "change_usd": 0.0,
    "longest_on": 0
@@ -52,7 +52,7 @@
    "n": 9,
    "weight": 0.0,
    "yesterday": 0.0,
-   "price": 59.7,
+   "price": 62.36,
    "usd": 0.0,
    "change_usd": 0.0,
    "longest_on": 0
@@ -62,7 +62,7 @@
    "n": 9,
    "weight": 0.0,
    "yesterday": 0.0,
-   "price": 0.5918,
+   "price": 0.6003,
    "usd": 0.0,
    "change_usd": 0.0,
    "longest_on": 0
@@ -72,7 +72,7 @@
    "n": 9,
    "weight": 0.0,
    "yesterday": 0.0,
-   "price": 0.7892,
+   "price": 0.8153,
    "usd": 0.0,
    "change_usd": 0.0,
    "longest_on": 0
@@ -82,7 +82,7 @@
    "n": 9,
    "weight": 0.0,
    "yesterday": 0.0,
-   "price": 769.84,
+   "price": 795.24,
    "usd": 0.0,
    "change_usd": 0.0,
    "longest_on": 0
@@ -676,6 +676,20 @@
     "XRP": 0.0,
     "ZEC": 0.0
    }
+  },
+  {
+   "day": "2026-12-09",
+   "equity": 955.52,
+   "ret_pct": 0.0,
+   "weights": {
+    "BNB": 0.0,
+    "BTC": 0.0,
+    "ETH": 0.0,
+    "SOL": 0.0,
+    "SUI": 0.0,
+    "XRP": 0.0,
+    "ZEC": 0.0
+   }
   }
  ],
  "lookbacks": [
@@ -690,16 +704,16 @@
   360
  ],
  "backtest": {
-  "since": "2024-03-15",
+  "since": "2024-03-16",
   "days": 999,
   "portfolio": {
-   "cagr_pct": 23.5,
-   "sharpe": 1.17,
+   "cagr_pct": 23.8,
+   "sharpe": 1.18,
    "max_dd_pct": 17.2
   },
   "hold": {
-   "cagr_pct": 13.1,
-   "sharpe": 0.51,
+   "cagr_pct": 16.2,
+   "sharpe": 0.55,
    "max_dd_pct": 53.8
   }
  },

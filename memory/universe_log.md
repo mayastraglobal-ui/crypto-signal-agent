@@ -1920,3 +1920,6 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 
 ## 2026-12-09 22:11 UTC
 - **EXCLUDED** SOXLB - only 155 days of history (need 180); 7-day average volume $42M < $50M
+
+## 2026-12-10 00:11 UTC
+- **EXCLUDED** ENA - 7-day average volume $46M < $50M; spread 0.100% > 0.1%
