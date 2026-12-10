@@ -2,12 +2,12 @@
 
 From journal/my_trades.csv on the branch `journal` (the live watcher's Telegram buttons, the plan result of every alert and your /result replies). Plan = the backtest rules followed on 5m candles, before fees. Report only: nothing here changes a strategy, a gate or a cost.
 
-Last journal entry: 2026-12-10 18:35 UTC
+Last journal entry: 2026-12-10 23:05 UTC
 - Last 30 days: 80 alerts · took 74 · skipped 1 · no answer 5
-  - plan result: took +0.65R avg over 63 · skipped +2.50R avg over 1 · no answer +0.40R avg over 5
+  - plan result: took +0.62R avg over 64 · skipped +2.50R avg over 1 · no answer +0.40R avg over 5
   - your real results: +0.90R avg over 61 · gap to the plan +0.29R per trade (61)
 - All time: 97 alerts · took 90 · skipped 1 · no answer 6
-  - plan result: took +0.74R avg over 78 · skipped +2.50R avg over 1 · no answer +0.17R avg over 6
+  - plan result: took +0.72R avg over 79 · skipped +2.50R avg over 1 · no answer +0.17R avg over 6
   - your real results: +0.92R avg over 75 · gap to the plan +0.22R per trade (75)
 - Per strategy (all time): cell · alerts · took · plan avg · your avg
   - P01-BREAKOUT-V1 4h · 1 · 1 · -1.00R (1) · -1.20R (1)
@@ -20,7 +20,7 @@ Last journal entry: 2026-12-10 18:35 UTC
   - P07-SQUEEZE-RETEST-V1 4h · 2 · 2 · +2.50R (2) · +2.50R (2)
   - P07-SQUEEZE-RETEST-V3 4h · 2 · 2 · +2.50R (1) · +2.50R (1)
   - P12-LEADER-V1 4h · 1 · 1 · -1.00R (1) · -1.20R (1)
-  - P12-LEADER-V2 4h · 4 · 4 · -0.40R (2) · -0.40R (2)
+  - P12-LEADER-V2 4h · 4 · 4 · -0.60R (3) · -0.40R (2)
   - TRD-H4-BREAKOUT-S3 1h · 16 · 16 · +0.77R (16) · +0.80R (14)
   - donchian_breakout-VEXIT 4h · 16 · 14 · +0.60R (15) · +1.12R (12)
   - donchian_breakout-VEXIT-FDISP 4h · 17 · 17 · +1.69R (17) · +2.02R (17)
@@ -29,7 +29,7 @@ Last journal entry: 2026-12-10 18:35 UTC
   - donchian_breakout-VEXIT-FRETEST 4h · 16 · 16 · -0.12R (8) · +0.12R (8)
   - donchian_breakout-VEXIT-S4 4h · 2 · 1 · -1.00R (2) · -1.00R (1)
 - With vs without the 5m check (the same setups):
-  - 4h: every setup without the 5m check -1.00R over 2 · the ones the 5m check passed none yet · the ones it rejected -1.00R over 2 · alerts sent (5m entry) +0.76R over 59 (plan results, before fees)
+  - 4h: every setup without the 5m check -1.00R over 2 · the ones the 5m check passed none yet · the ones it rejected -1.00R over 2 · alerts sent (5m entry) +0.73R over 60 (plan results, before fees)
 - Findings:
   - Your real results are +0.22R per trade above the plan (75 trades) - your execution adds to the strategy.
 
