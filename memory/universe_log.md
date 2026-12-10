@@ -1934,3 +1934,7 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 
 ## 2026-12-10 08:12 UTC
 - **EXCLUDED** ENA - 7-day average volume $46M < $50M; spread 0.100% > 0.1%
+
+## 2026-12-10 13:25 UTC
+- **EXCLUDED** SUI - 24h volume $49M < $50M
+- **LEAVE** SUI - not eligible: 24h volume $49M < $50M

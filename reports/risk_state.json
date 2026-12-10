@@ -1,14 +1,13 @@
 {
- "updated_utc": "2026-12-10 12:11",
+ "updated_utc": "2026-12-10 13:25",
  "halts": [],
  "suspended": [],
  "groups": {
-  "BTC": "BTC+ETH+SOL+SUI+XRP+ZEC",
-  "ETH": "BTC+ETH+SOL+SUI+XRP+ZEC",
-  "SOL": "BTC+ETH+SOL+SUI+XRP+ZEC",
-  "SUI": "BTC+ETH+SOL+SUI+XRP+ZEC",
-  "XRP": "BTC+ETH+SOL+SUI+XRP+ZEC",
-  "ZEC": "BTC+ETH+SOL+SUI+XRP+ZEC"
+  "BTC": "BTC+ETH+SOL+XRP",
+  "ETH": "BTC+ETH+SOL+XRP",
+  "SOL": "BTC+ETH+SOL+XRP",
+  "XRP": "BTC+ETH+SOL+XRP",
+  "ZEC": "ZEC"
  },
  "risk_pct": 0.5,
  "risk_note": ""

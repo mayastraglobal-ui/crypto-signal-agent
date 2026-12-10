@@ -4,15 +4,14 @@
   "ETH",
   "SOL",
   "XRP",
-  "ZEC",
-  "SUI"
+  "ZEC"
  ],
  "in_streak": {},
  "out_streak": {},
  "suspended": {
   "EDEN": "2026-12-10"
  },
- "runs": 1669,
+ "runs": 1670,
  "last_eligibility": {
   "BTC": [],
   "ETH": [],
@@ -37,7 +36,9 @@
    "thin_book",
    "volume_7d"
   ],
-  "SUI": [],
+  "SUI": [
+   "volume_24h"
+  ],
   "AVAX": [
    "volume_7d"
   ],
