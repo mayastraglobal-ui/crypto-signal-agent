@@ -51630,3 +51630,22 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-10 20:30,ZEC,15m,FVG_FILLED,bull,,766.82,770.4,,,1h,RANGE,,smc-1.0,Binance
 2026-12-10 21:00,ZEC,15m,FVG_FILLED,bull,,761.95,765.0,,,1h,WEAK_BEAR,,smc-1.0,Binance
 2026-12-10 21:15,ZEC,15m,FVG,bear,,761.95,764.1,0.258,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-10 21:30,ETH,30m,SWEEP,bull,1460.54,,,0.138,,1h,RANGE,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-10 21:30,ETH,30m,FVG,bear,,1465.65,1469.81,0.369,,1h,RANGE,,smc-1.0,Binance
+2026-12-10 22:00,ETH,30m,WEAK_BREAK,bear,1460.54,,,0.008,,1h,RANGE,no displacement,smc-1.0,Binance
+2026-12-10 21:30,ETH,15m,SWEEP,bull,1460.54,,,0.209,,1h,RANGE,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-10 21:45,ETH,15m,BOS,bear,1460.54,,,0.312,,1h,RANGE,no displacement,smc-1.0,Binance
+2026-12-10 21:30,SOL,30m,FVG,bear,,58.93,59.1,0.378,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-10 22:00,SOL,30m,OB_INVALID,bull,,58.83,59.22,,,1h,WEAK_BEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-10 22:00,SOL,30m,FVG_RETRACE,bear,,58.93,59.1,,,1h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-10 21:45,SOL,15m,OB_INVALID,bull,,58.83,59.22,,,1h,WEAK_BEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-10 22:00,SOL,15m,BREAKER_RETEST,bear,,58.83,59.22,,,1h,WEAK_BEAR,failed order block retested from the other side,smc-1.0,Binance
+2026-12-10 22:00,XRP,1h,FVG,bear,,0.7907,0.7941,0.397,,4h,UNCLEAR,,smc-1.0,Binance
+2026-12-10 21:30,XRP,30m,OB_RETEST,bull,,0.7829,0.7869,,,1h,WEAK_BEAR,first return into the order block,smc-1.0,Binance
+2026-12-10 21:30,XRP,30m,FVG_FILLED,bull,,0.7869,0.7971,,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-10 21:30,XRP,30m,FVG,bear,,0.7904,0.7932,0.481,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-10 22:00,XRP,30m,FVG_RETRACE,bear,,0.7904,0.7932,,,1h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-10 21:30,XRP,15m,OB_RETEST,bull,,0.7838,0.7867,,,1h,WEAK_BEAR,first return into the order block,smc-1.0,Binance
+2026-12-10 21:30,XRP,15m,FVG_FILLED,bull,,0.7869,0.7938,,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-10 21:45,XRP,15m,FVG_RETRACE,bear,,0.7904,0.7917,,,1h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-10 21:30,ZEC,15m,FVG_RETRACE,bear,,761.95,764.1,,,1h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
