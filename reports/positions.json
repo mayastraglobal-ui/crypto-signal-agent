@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-10 11:13",
+ "generated_utc": "2026-12-10 12:11",
  "book": {
-  "utc": "2026-12-10 11:13",
-  "beijing": "2026-12-10 19:13",
+  "utc": "2026-12-10 12:11",
+  "beijing": "2026-12-10 20:11",
   "active": [],
   "awaiting": [],
   "paper": [
@@ -20,7 +20,7 @@
     "tp1": 351.7629736971451,
     "sim_tf": "4h",
     "since": "2026-12-04 23:59",
-    "open_r": -0.5,
+    "open_r": -0.42,
     "next_action": "HOLD"
    },
    {
@@ -37,7 +37,7 @@
     "tp1": 361.601351985002,
     "sim_tf": "4h",
     "since": "2026-12-05 04:00",
-    "open_r": -0.25,
+    "open_r": -0.17,
     "next_action": "HOLD"
    },
    {
@@ -54,7 +54,7 @@
     "tp1": 361.601351985002,
     "sim_tf": "4h",
     "since": "2026-12-05 04:00",
-    "open_r": -0.25,
+    "open_r": -0.17,
     "next_action": "HOLD"
    },
    {
@@ -71,7 +71,7 @@
     "tp1": 351.7629736971451,
     "sim_tf": "4h",
     "since": "2026-12-04 23:59",
-    "open_r": -0.5,
+    "open_r": -0.42,
     "next_action": "HOLD"
    },
    {
@@ -88,9 +88,11 @@
     "tp1": 351.7729736971451,
     "sim_tf": "4h",
     "since": "2026-12-04 23:59",
-    "open_r": -0.5,
+    "open_r": -0.42,
     "next_action": "HOLD"
-   },
+   }
+  ],
+  "closed_today": [
    {
     "id": "ETH-4h-P12-LEADER-V2-2026-12-09 15:59",
     "coin": "ETH",
@@ -99,21 +101,16 @@
     "strategy": "P12-LEADER-V2",
     "version": "1.0",
     "stage": "VALIDATION",
-    "state": "POSITION_ACTIVE",
-    "entry": 1527.06,
-    "stop": 1456.6318969913027,
-    "tp1": 1667.9162060173944,
-    "sim_tf": "4h",
-    "since": "2026-12-09 15:59",
-    "open_r": -0.65,
-    "next_action": "HOLD \u00b7 watch: regime changed TRANSITION -> UNCLEAR"
+    "state": "CLOSED",
+    "reason": "SL",
+    "result_r": -1.037,
+    "live": false
    }
   ],
-  "closed_today": [],
   "limit_orders": [],
   "day_r": 0.0,
   "week_r": -0.53,
-  "paper_day_r": 0.0,
+  "paper_day_r": -1.04,
   "heat": 0,
   "limits": {
    "day_r": -3,
@@ -123,12 +120,12 @@
   "empty": false
  },
  "text": [
-  "POSITION BOOK \u2014 2026-12-10 11:13 UTC / 2026-12-10 19:13 Beijing",
+  "POSITION BOOK \u2014 2026-12-10 12:11 UTC / 2026-12-10 20:11 Beijing",
   "Active:    none",
   "Awaiting:  none",
-  "Paper:     BNB \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-S2 v1.0 \u00b7 entry 430.4700 \u00b7 stop 469.8235 \u00b7 open -0.50R \u00b7 HOLD (PAPER_TRADING) | BNB \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST v1.0 \u00b7 entry 440.3084 \u00b7 stop 479.6619 \u00b7 open -0.25R \u00b7 HOLD (PAPER_TRADING) | BNB \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-FRETEST v1.0 \u00b7 entry 440.3084 \u00b7 stop 479.6619 \u00b7 open -0.25R \u00b7 HOLD (PAPER_TRADING) | BNB \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 430.4700 \u00b7 stop 469.8235 \u00b7 open -0.50R \u00b7 HOLD (VALIDATION) | BNB \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-S4 v1.0 \u00b7 entry 430.4800 \u00b7 stop 469.8335 \u00b7 open -0.50R \u00b7 HOLD (PAPER_TRADING) | ETH \u00b7 LONG \u00b7 4h \u00b7 P12-LEADER-V2 v1.0 \u00b7 entry 1,527.06 \u00b7 stop 1,456.63 \u00b7 open -0.65R \u00b7 HOLD \u00b7 watch: regime changed TRANSITION -> UNCLEAR (VALIDATION)",
-  "Closed:    none",
-  "Day: +0.00R (limit -3R) \u00b7 Week: -0.53R (limit -6R) \u00b7 Heat: 0/3",
+  "Paper:     BNB \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-S2 v1.0 \u00b7 entry 430.4700 \u00b7 stop 469.8235 \u00b7 open -0.42R \u00b7 HOLD (PAPER_TRADING) | BNB \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST v1.0 \u00b7 entry 440.3084 \u00b7 stop 479.6619 \u00b7 open -0.17R \u00b7 HOLD (PAPER_TRADING) | BNB \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-FRETEST v1.0 \u00b7 entry 440.3084 \u00b7 stop 479.6619 \u00b7 open -0.17R \u00b7 HOLD (PAPER_TRADING) | BNB \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 430.4700 \u00b7 stop 469.8235 \u00b7 open -0.42R \u00b7 HOLD (VALIDATION) | BNB \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-S4 v1.0 \u00b7 entry 430.4800 \u00b7 stop 469.8335 \u00b7 open -0.42R \u00b7 HOLD (PAPER_TRADING)",
+  "Closed:    ETH LONG 4h P12-LEADER-V2 SL -1.04R (paper)",
+  "Day: +0.00R (limit -3R) \u00b7 Week: -0.53R (limit -6R) \u00b7 Heat: 0/3 \u00b7 paper today -1.04R",
   "Risk:      no halt \u00b7 risk per trade 0.5% \u00b7 NEXT EVENT US CPI (Nov data) 2026-12-10 13:30 UTC"
  ],
  "risk": {
@@ -1009,5 +1006,19 @@
    "missing": "close < 0"
   }
  ],
- "events_this_run": []
+ "events_this_run": [
+  {
+   "time_utc": "2026-12-10 12:11",
+   "id": "ETH-4h-P12-LEADER-V2-2026-12-09 15:59",
+   "coin": "ETH",
+   "tf": "4h",
+   "strategy": "P12-LEADER-V2",
+   "version": "1.0",
+   "stage": "VALIDATION",
+   "from_state": "POSITION_ACTIVE",
+   "to_state": "CLOSED",
+   "price": null,
+   "note": "SL -1.04R"
+  }
+ ]
 }

@@ -2482,3 +2482,11 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
   - at entry: session -, conditions: overextended_entry, no_displacement
   - what happened: regime_mismatch
   - root cause / fix: (review)
+
+### ETH LONG 4h P12-LEADER-V2 v1.0 - SL -1.04R
+- timestamp: 2026-12-10 12:11 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: VALIDATION result -1.04R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P12-LEADER-V2 v1.0 · asset: ETH · timeframe: 4h · regime: TRANSITION · review: 2026-12-17
+  - signal 2026-12-09 15:59 UTC, closed 2026-12-10 11:59 UTC, stage VALIDATION
+  - MAE -1.09R / MFE +0.01R
+  - at entry: session -, conditions: htf_conflict
+  - what happened: false_breakout, indicator_lag
+  - root cause / fix: (review)
