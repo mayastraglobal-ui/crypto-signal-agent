@@ -1,5 +1,5 @@
 {
- "last_entry_utc": "2026-12-09 16:30",
+ "last_entry_utc": "2026-12-10 18:35",
  "days": 30,
  "all": {
   "alerts": 97,
@@ -31,15 +31,15 @@
    "wins": 46
   },
   "yours": {
-   "n": 72,
-   "total_r": 72.22,
-   "avg_r": 1.003,
+   "n": 75,
+   "total_r": 69.22,
+   "avg_r": 0.923,
    "wins": 46
   },
   "gap": {
-   "n": 72,
+   "n": 75,
    "total_r": 16.774,
-   "avg_r": 0.233,
+   "avg_r": 0.224,
    "wins": 9
   },
   "early": {
@@ -57,7 +57,7 @@
     "wins": 0
    }
   },
-  "missing_result": 8
+  "missing_result": 5
  },
  "recent": {
   "alerts": 80,
@@ -89,15 +89,15 @@
    "wins": 37
   },
   "yours": {
-   "n": 58,
-   "total_r": 58.1,
-   "avg_r": 1.002,
+   "n": 61,
+   "total_r": 55.1,
+   "avg_r": 0.903,
    "wins": 38
   },
   "gap": {
-   "n": 58,
+   "n": 61,
    "total_r": 17.828,
-   "avg_r": 0.307,
+   "avg_r": 0.292,
    "wins": 7
   },
   "early": {
@@ -115,7 +115,7 @@
     "wins": 0
    }
   },
-  "missing_result": 7
+  "missing_result": 4
  },
  "per_strategy": [
   {
@@ -245,8 +245,8 @@
    "skipped": 0,
    "plan_avg_r": 0.6,
    "plan_n": 15,
-   "your_avg_r": 1.55,
-   "your_n": 10
+   "your_avg_r": 1.125,
+   "your_n": 12
   },
   {
    "cell": "donchian_breakout-VEXIT-FDISP 4h",
@@ -285,8 +285,8 @@
    "skipped": 0,
    "plan_avg_r": -0.125,
    "plan_n": 8,
-   "your_avg_r": 0.286,
-   "your_n": 7
+   "your_avg_r": 0.125,
+   "your_n": 8
   },
   {
    "cell": "donchian_breakout-VEXIT-S4 4h",
@@ -370,7 +370,7 @@
   }
  },
  "findings": [
-  "Your real results are +0.23R per trade above the plan (72 trades) - your execution adds to the strategy."
+  "Your real results are +0.22R per trade above the plan (75 trades) - your execution adds to the strategy."
  ],
  "decisions": [
   {
@@ -489,7 +489,7 @@
    "watcher_status": "plan",
    "scanner_net_r": "-0.533",
    "watcher_plan_r": "-1.0",
-   "reported_r": null
+   "reported_r": "-1.0"
   },
   {
    "match": "blocked by scanner",
@@ -511,7 +511,7 @@
    "watcher_status": "plan",
    "scanner_net_r": "",
    "watcher_plan_r": "-1.0",
-   "reported_r": null
+   "reported_r": "-1.0"
   },
   {
    "match": "blocked by scanner",

@@ -51594,3 +51594,7 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-10 16:45,XRP,15m,OB_INVALID,bull,,0.7955,0.7981,,,1h,WEAK_BEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
 2026-12-10 17:00,XRP,15m,BREAKER_RETEST,bear,,0.7955,0.7981,,,1h,WEAK_BEAR,failed order block retested from the other side,smc-1.0,Binance
 2026-12-10 17:00,ZEC,1h,FVG,bear,,767.82,781.03,0.737,,4h,RANGE,,smc-1.0,Binance
+2026-12-10 19:00,SOL,30m,SWEEP,bull,59.0,,,0.184,,1h,WEAK_BEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-10 18:30,SOL,15m,SWEEP,bear,59.48,,,0.108,,1h,WEAK_BEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-10 18:45,SOL,15m,SWEEP,bull,59.0,,,0.244,,1h,WEAK_BEAR,sell-side liquidity swept (equal lows),smc-1.0,Binance
+2026-12-10 19:00,XRP,1h,WEAK_BREAK,bear,0.7966,,,0.087,,4h,UNCLEAR,no displacement,smc-1.0,Binance
