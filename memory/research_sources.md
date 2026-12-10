@@ -1959,3 +1959,21 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
   - derived hypothesis (tested): donchian_breakout-VEXIT-FDISP-S1-FNOTEXT@1.0 makes money after fees in regimes STRONG_BULL, WEAK_BULL, STRONG_BEAR, WEAK_BEAR, EXPANSION, COMPRESSION on 4h, 1h, 30m
   - limitations: Many false breakouts in chop; wide stops; most of the profit comes from a few big trends.
   - test results: `memory/strategy_registry.csv` / report section 3
+
+### RANGE-CHANNEL-RECLAIM@1.0 - RANGE-CHANNEL-RECLAIM
+- timestamp: 2026-12-10 13:56 UTC · source: strategies_lab.yaml card RANGE-CHANNEL-RECLAIM@1.0 · evidence: HYPOTHESIS: forward results pending: not tested when recorded · confidence: untested idea · strategy: RANGE-CHANNEL-RECLAIM v1.0 · asset: research coins · timeframe: 4h · regime: RANGE, HIGH_VOL_RANGE · review: 2027-03-10
+  - title / source: Schwab, How to Read Stock Charts and Trading Patterns
+  - URL: https://international.schwab.com/story/how-to-read-stock-charts-and-trading-patterns
+  - claim: A failed break of the previous 20-bar extreme in a four-hour range may revert toward its center.
+  - derived hypothesis (tested): RANGE-CHANNEL-RECLAIM@1.0 makes money after fees in regimes RANGE, HIGH_VOL_RANGE on 4h
+  - limitations: A transition into a trend can produce repeated failed reversals. Fees can consume small moves.
+  - test results: `memory/strategy_registry.csv` / report section 3
+
+### RANGE-BAND-REENTRY@1.0 - RANGE-BAND-REENTRY
+- timestamp: 2026-12-10 13:56 UTC · source: strategies_lab.yaml card RANGE-BAND-REENTRY@1.0 · evidence: HYPOTHESIS: forward results pending: not tested when recorded · confidence: untested idea · strategy: RANGE-BAND-REENTRY v1.0 · asset: research coins · timeframe: 4h · regime: RANGE, HIGH_VOL_RANGE · review: 2027-03-10
+  - title / source: John Bollinger, Bollinger Band Rules
+  - URL: https://www.bollingerbands.com/bollinger-band-rules
+  - claim: A close back inside the band after an outside close in a four-hour range may revert toward its moving average.
+  - derived hypothesis (tested): RANGE-BAND-REENTRY@1.0 makes money after fees in regimes RANGE, HIGH_VOL_RANGE on 4h
+  - limitations: A transition into a trend can produce repeated failed reversals. Fees can consume small moves.
+  - test results: `memory/strategy_registry.csv` / report section 3
