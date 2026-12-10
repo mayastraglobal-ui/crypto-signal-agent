@@ -5752,3 +5752,125 @@
     kind: NOTEXT
     tf: 4h
     parent_cell: donchian_breakout-VEXIT-FDISP-S1@1.0|4h
+
+- id: RANGE-CHANNEL-RECLAIM
+  version: '1.0'
+  status: FORMALIZED
+  family: mean_reversion
+  gate: intraday_reversal
+  regimes:
+  - RANGE
+  - HIGH_VOL_RANGE
+  timeframes:
+  - 4h
+  source: Schwab, How to Read Stock Charts and Trading Patterns
+  source_url: https://international.schwab.com/story/how-to-read-stock-charts-and-trading-patterns
+  factory: literature
+  factory_evidence: Test the cited price-level concept using a closed-bar reversal. The specific crypto rules and
+    parameters are research hypotheses.
+  parent: 'card: R4-BBRSI@1.0'
+  hypothesis: A failed break of the previous 20-bar extreme in a four-hour range may revert toward its center.
+  evidence_class: 'HYPOTHESIS: forward results pending'
+  params:
+    n: 20
+  long:
+  - low < prev(lowest(low,{n}))
+  - close > prev(lowest(low,{n}))
+  - close > open
+  short:
+  - high > prev(highest(high,{n}))
+  - close < prev(highest(high,{n}))
+  - close < open
+  exit_long:
+  - close > sma(close,{n})
+  exit_short:
+  - close < sma(close,{n})
+  stop:
+    method: atr
+    atr: 1.5
+  targets:
+    long:
+    - 2R
+    - 3R
+    short:
+    - 2R
+    - 3R
+    split:
+    - 0.5
+    - 0.5
+  time_stop_bars: 24
+  cooldown_bars: 0
+  known_weaknesses: A transition into a trend can produce repeated failed reversals. Fees can consume small moves.
+  edge:
+    type: behavioural
+    works_in:
+    - RANGE
+    - HIGH_VOL_RANGE
+    who_pays: Traders chasing a short-lived move outside the range.
+    mechanism: Price closes back inside the range as breakout demand fades.
+    fails_when: A sustained directional move replaces the range.
+    kill_rule: Reject when held-out returns after costs are negative or the existing drawdown gate fails.
+  changelog:
+  - '1.0 (2026-12-10): initial four-hour range experiment.'
+  added: '2026-12-10'
+- id: RANGE-BAND-REENTRY
+  version: '1.0'
+  status: FORMALIZED
+  family: mean_reversion
+  gate: intraday_reversal
+  regimes:
+  - RANGE
+  - HIGH_VOL_RANGE
+  timeframes:
+  - 4h
+  source: John Bollinger, Bollinger Band Rules
+  source_url: https://www.bollingerbands.com/bollinger-band-rules
+  factory: literature
+  factory_evidence: Test the cited price-level concept using a closed-bar reversal. The specific crypto rules and
+    parameters are research hypotheses.
+  parent: 'card: R4-BBRSI@1.0'
+  hypothesis: A close back inside the band after an outside close in a four-hour range may revert toward its moving
+    average.
+  evidence_class: 'HYPOTHESIS: forward results pending'
+  params:
+    n: 20
+  long:
+  - prev(close) < prev(bb_lower(close,{n},2))
+  - close > bb_lower(close,{n},2)
+  - close > open
+  short:
+  - prev(close) > prev(bb_upper(close,{n},2))
+  - close < bb_upper(close,{n},2)
+  - close < open
+  exit_long:
+  - close > sma(close,{n})
+  exit_short:
+  - close < sma(close,{n})
+  stop:
+    method: atr
+    atr: 1.5
+  targets:
+    long:
+    - 2R
+    - 3R
+    short:
+    - 2R
+    - 3R
+    split:
+    - 0.5
+    - 0.5
+  time_stop_bars: 24
+  cooldown_bars: 0
+  known_weaknesses: A transition into a trend can produce repeated failed reversals. Fees can consume small moves.
+  edge:
+    type: behavioural
+    works_in:
+    - RANGE
+    - HIGH_VOL_RANGE
+    who_pays: Traders chasing a short-lived move outside the range.
+    mechanism: Price closes back inside the range as breakout demand fades.
+    fails_when: A sustained directional move replaces the range.
+    kill_rule: Reject when held-out returns after costs are negative or the existing drawdown gate fails.
+  changelog:
+  - '1.0 (2026-12-10): initial four-hour range experiment.'
+  added: '2026-12-10'
