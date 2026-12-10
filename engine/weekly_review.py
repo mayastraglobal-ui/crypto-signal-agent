@@ -369,13 +369,39 @@ def five_min(rows, journal):
                                           "(windows\\6_journal_sync.bat)")
 
 
+def research_health(now, research_runs):
+    """Count distinct UTC dates. A delayed run can still arrive later today."""
+    today = now.date()
+    expected = [(today - dt.timedelta(days=i)).isoformat() for i in range(7)]
+    runs = {}
+    for row in research_runs or []:
+        if not isinstance(row, dict):
+            continue
+        day = row.get("date")
+        if day in expected:
+            runs[day] = max(runs.get(day, ""), str(row.get("run_utc") or ""))
+    missing = [day for day in expected[1:] if day not in runs]
+    text = f"nightly research ran on {len(runs)} of the last 7 days"
+    if runs:
+        last = max(runs)
+        text += f" (last {runs[last] or last} UTC)"
+    if missing:
+        text += " · no record for " + ", ".join(reversed(missing))
+    # The 00:40 UTC workflow has a two-hour grace period for queueing and research.
+    deadline = now.replace(hour=2, minute=40, second=0, microsecond=0)
+    if expected[0] not in runs:
+        late = now >= deadline
+        text += " · today overdue" if late else " · today pending"
+        return (False if missing or late else None), text
+    if runs[expected[0]] >= deadline.strftime("%Y-%m-%d %H:%M"):
+        text += " · today's run started late"
+    return not missing, text
+
+
 def system_check(now, research_runs, scan_utc, program, journal, rows, watcher=None):
     """Idea C part 2: did every part run this week? [(ok, text)]."""
     out = []
-    days = sorted({str(x.get("date")) for x in research_runs or [] if x.get("date")})
-    last7 = [d for d in days if d >= (now - dt.timedelta(days=6)).strftime("%Y-%m-%d")]   # today + the 6 before
-    out.append((len(last7) >= 6, f"nightly research ran on {len(last7)} of the last 7 days"
-                + (f" (last {days[-1]})" if days else "")))
+    out.append(research_health(now, research_runs))
     out.append((scan_utc is not None, f"hourly scan: last run {scan_utc or 'unknown'} UTC"))
     cells = (program or {}).get("cells") or {}
     if cells:
