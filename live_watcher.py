@@ -59,6 +59,7 @@ from engine import confirm5m as c5m
 from engine import data_quality as dq
 from engine import flow_history as fh
 from engine import follow as fl
+from engine import fill_journal
 from engine import journal as jr
 from engine import lifecycle as lc
 from engine import live as lv
@@ -107,7 +108,7 @@ SYNC_FILES = [("main", "config.yaml"), ("main", "events.yaml"), ("main", "strate
               ("live-reports", "reports/derivs_hourly.csv.gz"), ("live-reports", "reports/funding.csv.gz")]
 CODE_FILES = ["live_watcher.py", "engine/risk.py", "scanner.py", "engine/live.py", "engine/follow.py", "engine/scalp_playbook.py",
               "engine/manage.py", "engine/flow_history.py", "engine/trend4h.py", "engine/regime_fit.py",
-              "engine/journal.py", "engine/sessions.py", "engine/strategy_spec.py",
+              "engine/journal.py", "engine/fill_journal.py", "engine/sessions.py", "engine/strategy_spec.py",
               "engine/lifecycle.py", "engine/signal_center.py", "engine/weather.py",
               "engine/weekly_review.py", "engine/shock.py", "engine/smc.py",
               "engine/structure.py", "engine/momentum_notes.py", "engine/track_record.py",
@@ -1317,6 +1318,8 @@ class Watcher:
             self.state["paused_until"] = 0
             self._save_state()
             return "▶️ New trade alerts are on again."
+        if cmd in ("fill", "fills"):
+            return fill_journal.command(cmd, arg, now_ms, JOURNAL)
         if cmd == "result":
             return self.result(arg, now_ms)
         if cmd in ("morning", "trendalert"):
@@ -1498,7 +1501,8 @@ class Watcher:
                      + ("Your limit order waits for a fill: I'll tell you when it fills or when to cancel it. "
                         if a.get("limit_bars") else "Put the stop-loss and the TPs on OKX now if you haven't. ")
                      + "I'll message you when a TP, the stop or the time stop is reached. Press 🏁 I closed it under "
-                     "the alert if you close it yourself.")
+                     "the alert if you close it yourself."
+                     + (f" After closing, use /fill with ID {aid} to record your fills." if a.get("label") == "LIVE" else ""))
         elif action == "skip" and a.get("choice") != "skip":
             a["choice"] = "skip"
             self.state["trades"].pop(aid, None)

@@ -305,6 +305,44 @@ class WatcherJournal(unittest.TestCase):
         self.assertIn("yours +0.8R", self.w.trades_text(self.now))
         self.assertIn("/result", LW.lv.HELP)
 
+    def test_live_fill_round_trip_after_alert_expires(self):
+        a = alert(label="LIVE")
+        aid = "live001"
+        self.w.journal(dict(a, id=aid), "alert", T0)
+        self.w.journal(dict(a, id=aid), "took", T0)
+        now = T0 + 3 * M5
+        args = f"{aid} 2026-10-05 00:03 100.2 103.2 2 0.4 -0.1"
+        with open(LW.JOURNAL, "rb") as stream:
+            original = stream.read()
+        reply = self.w.command("fill", args, now)
+        for value in ("+5.7000 USDT (+2.85R)", "3 min after alert", "+20.0 bps", "pending"):
+            self.assertIn(value, reply)
+        self.assertIn("1 of 1", self.w.command("fills", "", now))
+        self.assertIn("+2.85R", self.w.command("fill", args, now))
+        with open(LW.JOURNAL, "rb") as stream:
+            self.assertEqual(stream.read(), original)
+        self.w.journal(dict(a, id=aid), "plan", now, result_r=2.5)
+        self.assertIn("gap +0.35R", self.w.command("fills", aid, now))
+        self.assertIn("gap -0.15R", self.w.command("fill", args.replace("103.2", "102.7"), now))
+        self.assertIn("1 of 1", self.w.command("fills", "", now))
+
+    def test_short_fill_costs_and_rejections(self):
+        now = T0 + M5
+        for aid, label in (("short", "LIVE"), ("skip", "LIVE"), ("paper", "PAPER"), ("test", "TEST")):
+            a = dict(alert(label=label, d=-1), id=aid)
+            self.w.journal(a, "alert", T0)
+            self.w.journal(a, "skipped" if aid == "skip" else "took", T0)
+        args = "short 2026-10-05 00:01 99 98 2 -0.1 0.3"
+        self.assertIn("+1.8000 USDT (+0.90R)", self.w.command("fill", args, now))
+        for aid in ("skip", "paper", "test", "missing"):
+            self.assertIn("Choose a LIVE", self.w.command("fill", args.replace("short", aid), now))
+        for bad in ("-1", "0", "nan", "inf", "invalid"):
+            self.assertNotIn("Saved", self.w.command("fill", args.replace(" 2 ", f" {bad} "), now))
+        for when in ("2026-10-04 23:59", "2026-10-06 00:00"):
+            self.assertIn("UTC fill time", self.w.command("fill", args.replace("2026-10-05 00:01", when), now))
+        self.assertIn("+100.0 bps", self.w.command("fills", "short", now))
+        self.assertIn("+0.90R", self.w.command("fills", "short", now))
+
     def test_status_shows_the_sync_and_dry_runs_write_no_journal(self):
         self.assertIn("Journal sync to GitHub: off", self.w.status_text(self.now))
         dry = LW.Watcher(LW.SyntheticSwap(), send=False, git=False, now_fn=lambda: self.now)

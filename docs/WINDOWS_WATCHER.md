@@ -68,6 +68,7 @@ Send these to your bot in Telegram (or type `/` and pick one). The bot only answ
 |---|---|
 | `/status` | Is it running, the last market check, separate PAPER, LIVE and TEST counts (strategy × timeframe), PAPER and LIVE strategy names, pause status, a newer version waiting |
 | `/trades` | The trades you took that it is following, and your results of the last 30 days |
+| `/fill` · `/fills` | Record fills for a closed LIVE trade and compare them with the alert. Use `/fills` for IDs and `/fills ID` for details. |
 | `/result 1.2` | Your real result of the last finished trade, in R after fees (-1 = the full stop lost, 2 = twice what you risked). `/result <id> 1.2` for an older one (ids in `/trades`) |
 | `/weather` | **The candles right now**, read live from OKX when you ask (since 2026-11-03). BTC in full: a **one-line summary** on top (🔴 BEARISH / 🟢 BULLISH / ⚪ MIXED - how many of Daily / 4H / 1H agree), 📅 **DAILY** trend = the last 2 closed daily candles + today's live candle + **yesterday's high / low** (⬇️ below yesterday's low = weak, ⬆️ above yesterday's high = strong), ⏱ **4 HOUR** trend = the last 3 closed 4H candles + the live one, ⏰ **1 HOUR** the same with 1H candles - 🟢 BULL / 🔴 BEAR (the colour most of them have; a tie: the bigger move). Then one line per other coin: Day · 4H · 1H trend (live), ⬇️ / ⬆️ outside yesterday's range. A day starts 08:00 Beijing. At the bottom 2 short lines: what the strategy alerts do now (from GitHub's hourly scan) and the next big event. If OKX does not answer, GitHub's full market weather is shown instead. It never creates a signal or changes a rule |
 | `/morning on\|off` | ☀️ The same candle report **every morning at about 08:05 Beijing**, after the daily close (on by default; sent between 08:05 and 10:00 Beijing, once a day) |
@@ -100,6 +101,24 @@ Send these to your bot in Telegram (or type `/` and pick one). The bot only answ
 
 The follow-up messages come about 10–30 seconds after each 5-minute candle closes. They remind you what to do; they
 don't replace the stop-loss and TP orders on OKX, so always put those on OKX as soon as you enter.
+
+## Compare exchange fills with a LIVE alert
+
+After you mark a LIVE alert **Took it** and fully close the exchange position, send
+`/fill ID YYYY-MM-DD HH:MM ENTRY EXIT QTY FEES FUNDING`. Use the ID from `/fills`.
+For example, `/fill abc123 2026-12-09 14:03 100 103 2 0.40 -0.10` records 2 base coins,
+0.40 USDT in fees paid, and 0.10 USDT in funding received. Use the UTC time of the first entry.
+For partial fills, use the quantity-weighted average price of all entries and of all exits.
+Use the base-coin quantity from one side of the round trip. Convert contract counts to coins first.
+Enter total fees and net funding in USDT, positive for costs and negative for credits. Enter zero when applicable.
+
+The reply shows the delay in whole minutes, the entry difference in basis points (positive means a worse fill),
+and the net result. One R here equals the original alert's stop distance multiplied by your actual quantity.
+For the example above with a long alert at 100 and a stop at 99, net profit is 5.70 USDT or +2.85R.
+Once the watcher records the plan outcome, `/fills ID` also shows the gap to the pre-fee plan.
+Use the same ID to correct a record. These manual figures travel through your Telegram chat and are stored in
+`journal/actual_fills.sqlite3` on the PC, outside the GitHub journal sync. Back up that file with
+`journal/my_trades.csv`. The existing `/result` command still feeds the synced journal and weekly review.
 
 ## Journal sync (optional, 5 minutes): let the agent learn from your own trades
 

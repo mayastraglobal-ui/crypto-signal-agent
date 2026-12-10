@@ -343,6 +343,7 @@ def parse_duration(arg):
 HELP = ("🤖 <b>Crypto watcher commands</b>\n"
         "/status - is it running, what it watches, the last check\n"
         "/trades - the trades you took (open ones are followed) and your results\n"
+        "/fill - record a closed LIVE trade from exchange fills · /fills - see IDs and fill comparisons on this PC\n"
         "/result 1.2 - your real result of the last finished trade, in R after fees (-1 = full stop lost)\n"
         "/watch on|off - 👀 watch notes: a TEST setup found, waiting for its 5m confirmation (information only)\n"
         "/momentum on|off - 🌊 strategy 11 notes: 👀 a market-wide move forming, ⚠️ a move already late (no new "
