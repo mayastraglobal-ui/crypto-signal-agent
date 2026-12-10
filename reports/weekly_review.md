@@ -1,20 +1,20 @@
 # Weekly review · 2026-W50
 
-Made 2026-12-10 16:27 UTC by the hourly scan (engine/weekly_review.py). Live = the program's 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
+Made 2026-12-10 17:12 UTC by the hourly scan (engine/weekly_review.py). Live = the program's 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
 
 ## System check
 
 - ✅ nightly research ran on 7 of the last 7 days (last 2026-12-10 13:56 UTC) · today's run started late
-- ✅ hourly scan: last run 2026-12-10 16:27 UTC
+- ✅ hourly scan: last run 2026-12-10 17:12 UTC
 - ✅ program rotation: 93 of 93 strategy / timeframe tests re-tested in the last 7 days
-- ✅ live watcher: last heartbeat 2026-12-10 15:35 UTC (44 min ago)
-- ✅ TEST setups closed this week (GitHub record): 55
+- ✅ live watcher: last heartbeat 2026-12-10 15:35 UTC (53 min ago)
+- ✅ TEST setups closed this week (GitHub record): 54
 
 ## Totals
 
 - **Your alerts** (setups that could reach your Telegram): 74 closed since the start, +0.39R a trade; this week 10 (+7.59R)
-- Silent research records (strategies NOT sent to you, kept to check the research): 268 closed, +0.06R a trade; this week 51 (+29.40R)
-- TEST: 330 closed setups since the start, +0.12R a trade; this week 55 (+31.52R) (both groups)
+- Silent research records (strategies NOT sent to you, kept to check the research): 268 closed, +0.06R a trade; this week 50 (+30.44R)
+- TEST: 330 closed setups since the start, +0.12R a trade; this week 54 (+32.56R) (both groups)
 - PAPER: 12 closed signals, +0.56R a trade; this week 6 (+5.47R)
 
 ## Promote to 🟡 PAPER (your tap)
@@ -105,7 +105,7 @@ Made 2026-12-10 16:27 UTC by the hourly scan (engine/weekly_review.py). Live = t
 | P01-BREAKOUT-V2 | 15m | BTC | TEST | silent | 15 | 40 | -0.04R | +0.06R | 6 (+6.3R) | +0.12R | -0.04R over 15 trades: not working so far |
 | TRD-H4-BREAKOUT-S3 | 1h | BTC | TEST | silent | 15 | 47 | +0.48R | +0.52R | 0 (+0.0R) | +0.34R | +0.48R over 15 trades: promising, not proven |
 | TRD-H4-BREAKOUT-S3 | 1h | ETH | TEST | silent | 15 | 33 | +0.11R | +0.14R | 0 (+0.0R) | +0.06R | +0.11R over 15 trades: still uncertain - could be luck |
-| P01-BREAKOUT-V2 | 1h | BTC | TEST | silent | 12 | 33 | -0.18R | -0.13R | 1 (-1.0R) | +0.12R | -0.18R over 12 trades: not working so far |
+| P01-BREAKOUT-V2 | 1h | BTC | TEST | silent | 12 | 33 | -0.18R | -0.13R | 0 (+0.0R) | +0.12R | -0.18R over 12 trades: not working so far |
 | P01-BREAKOUT-V2 | 30m | BTC | TEST | silent | 12 | 50 | +0.53R | +0.60R | 0 (+0.0R) | +0.11R | +0.53R over 12 trades: promising, not proven |
 | P01-BREAKOUT-V2 | 30m | ETH | TEST | silent | 11 | 36 | -0.04R | +0.01R | 2 (+0.3R) | +0.14R | -0.04R over 11 trades: not working so far |
 | P01-BREAKOUT-V2 | 30m | SOL | TEST | silent | 11 | 18 | -0.47R | -0.40R | 2 (-1.2R) | +0.08R | -0.47R over 11 trades: not working so far |

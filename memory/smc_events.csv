@@ -51587,3 +51587,10 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-10 15:30,ZEC,15m,FVG_FILLED,bull,,761.5,766.29,,Silver Bullet,1h,RANGE,,smc-1.0,Binance
 2026-12-10 15:30,ZEC,15m,FVG,bear,,776.92,783.7,0.659,Silver Bullet,1h,RANGE,,smc-1.0,Binance
 2026-12-10 15:45,ZEC,15m,FVG,bear,,770.45,773.47,0.292,Silver Bullet,1h,RANGE,,smc-1.0,Binance
+2026-12-10 16:30,BTC,30m,BREAKER_RETEST,bear,,47433.15,47743.95,,,1h,WEAK_BEAR,failed order block retested from the other side,smc-1.0,Binance
+2026-12-10 16:30,ETH,15m,FVG_FILLED,bear,,1466.5,1469.0,,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-10 17:00,SOL,1h,BREAKER_RETEST,bear,,59.35,59.78,,,4h,UNCLEAR,failed order block retested from the other side,smc-1.0,Binance
+2026-12-10 16:30,XRP,30m,BOS,bear,0.7966,,,0.161,,1h,WEAK_BEAR,no displacement,smc-1.0,Binance
+2026-12-10 16:45,XRP,15m,OB_INVALID,bull,,0.7955,0.7981,,,1h,WEAK_BEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-10 17:00,XRP,15m,BREAKER_RETEST,bear,,0.7955,0.7981,,,1h,WEAK_BEAR,failed order block retested from the other side,smc-1.0,Binance
+2026-12-10 17:00,ZEC,1h,FVG,bear,,767.82,781.03,0.737,,4h,RANGE,,smc-1.0,Binance
