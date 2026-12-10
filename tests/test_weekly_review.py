@@ -145,6 +145,26 @@ class Review(unittest.TestCase):
         self.assertEqual(WR.build(NOW, lg, program(), {}, {f"X{i}@1.0|1h": ["BTC"] for i in range(5)}, [], [], None,
                                   [], None, S)["promote"], [])                                        # paper full
 
+    def test_research_queue_and_delayed_snapshot(self):
+        history = [dict(date=(NOW.date() - dt.timedelta(days=i)).isoformat()) for i in range(1, 7)]
+        self.assertIsNone(WR.research_health(NOW.replace(hour=1), history)[0])
+        self.assertIn("overdue", WR.research_health(NOW, history)[1])
+        today = dict(date="2026-10-25", run_utc="2026-10-25 04:30")
+        with mock.patch.dict(os.environ, GITHUB_ACTIONS="true"), mock.patch.object(sc, "read_json", return_value=history), \
+                mock.patch.object(sc.requests, "get") as get:
+            sc.weekly_research_runs(NOW, True)
+            get.assert_not_called()
+            get.return_value.json.return_value = [today, today, dict(date="2026-10-26"), None]
+            runs, verified = sc.weekly_research_runs(NOW, False)
+            self.assertTrue(verified)
+            ok, text = WR.research_health(NOW, runs)
+            self.assertTrue(ok)
+            self.assertIn("7 of the last 7", text)
+            self.assertIn("started late", text)
+            get.side_effect = sc.requests.Timeout()
+            self.assertEqual(sc.weekly_research_runs(NOW, False), (history, False))
+        self.assertIn("2026-10-24", WR.research_health(NOW, history[1:] + [today])[1])
+
     def test_ideas_and_5m_and_system(self):
         lg = log(rows(K1, "BTC", [-1.0] * 6 + [0.5] * 4, market="CHOPPY (1D RANGE, 4H RANGE, 1H RANGE)", fees=0.6),
                  rows(K1, "ETH", [2.0, -1.0] * 5))

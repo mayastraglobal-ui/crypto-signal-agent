@@ -3474,19 +3474,43 @@ def track_record(now, logdf, cfg, offline, registry=None):
         return None
 
 
+def weekly_research_runs(now, offline):
+    """An hourly job may have queued before the research commit reached main."""
+    local = read_json("research_counts", offline) or []
+    if not isinstance(local, list):
+        local = []
+    if offline or not os.getenv("GITHUB_ACTIONS") or any(
+            isinstance(r, dict) and r.get("date") == now.date().isoformat() for r in local):
+        return local, True
+    try:
+        url = f"https://raw.githubusercontent.com/{repo_slug()}/main/reports/research_counts.json"
+        response = requests.get(url, timeout=5)
+        response.raise_for_status()
+        recent = response.json()
+        if isinstance(recent, list) and any(isinstance(r, dict) and r.get("date") for r in recent):
+            return local + recent, True
+    except (requests.RequestException, ValueError) as exc:
+        log(f"Weekly research check using local snapshot: {exc}")
+    return local, False
+
+
 def weekly_review(now, logdf, registry, cfg, offline):
     """PR 3: reports/weekly_review.json / .md - the program's live results, promotion candidates, demotions, ideas,
     5m comparison and system check (engine/weekly_review.py). Written every hour (final on Sunday from 04:00 UTC,
     when the live watcher sends it to Telegram). Never fatal."""
     try:
         st = read_json("promotions_state", offline) or {}
+        runs, verified = weekly_research_runs(now, offline)
         rv = wrv.build(now, logdf, program_with_library(cfg, offline, write=False), registry["cells"],
                        st.get("active") or {},
                        st.get("demoted"), st.get("refused"), read_json("journal_review", False),
-                       read_json("research_counts", offline), now.strftime("%Y-%m-%d %H:%M"),
+                       runs, now.strftime("%Y-%m-%d %H:%M"),
                        wrv.settings(cfg.get("weekly_review")), read_json("failure_lab", offline),
                        read_json("watcher_health", False), read_json("shocks_review", False),
                        track=read_json("track_record", offline), alerts=alert_pairs(cfg, offline, registry))
+        if not verified:
+            rv["system"][0].update(ok=None, text="Research refresh unavailable. Local snapshot only · "
+                                   + rv["system"][0]["text"])
     except Exception as e:
         log(f"weekly review not built ({type(e).__name__}: {e})")
         return None
