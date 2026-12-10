@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-10 16:18",
+ "generated_utc": "2026-12-10 16:27",
  "book": {
-  "utc": "2026-12-10 16:18",
-  "beijing": "2026-12-11 00:18",
+  "utc": "2026-12-10 16:27",
+  "beijing": "2026-12-11 00:27",
   "active": [],
   "awaiting": [],
   "paper": [
@@ -120,7 +120,7 @@
   "empty": false
  },
  "text": [
-  "POSITION BOOK \u2014 2026-12-10 16:18 UTC / 2026-12-11 00:18 Beijing",
+  "POSITION BOOK \u2014 2026-12-10 16:27 UTC / 2026-12-11 00:27 Beijing",
   "Active:    none",
   "Awaiting:  none",
   "Paper:     BNB \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-S2 v1.0 \u00b7 entry 430.4700 \u00b7 stop 469.8235 \u00b7 open -0.29R \u00b7 HOLD (PAPER_TRADING) | BNB \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST v1.0 \u00b7 entry 440.3084 \u00b7 stop 479.6619 \u00b7 open -0.04R \u00b7 HOLD (PAPER_TRADING) | BNB \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-FRETEST v1.0 \u00b7 entry 440.3084 \u00b7 stop 479.6619 \u00b7 open -0.04R \u00b7 HOLD (PAPER_TRADING) | BNB \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 430.4700 \u00b7 stop 469.8235 \u00b7 open -0.29R \u00b7 HOLD (VALIDATION) | BNB \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-S4 v1.0 \u00b7 entry 430.4800 \u00b7 stop 469.8335 \u00b7 open -0.29R \u00b7 HOLD (PAPER_TRADING)",
@@ -999,45 +999,5 @@
    "missing": "close < 0"
   }
  ],
- "events_this_run": [
-  {
-   "time_utc": "2026-12-10 16:18",
-   "id": "ZEC-1h-P12-LEADER-V3-2026-12-10 02:59",
-   "coin": "ZEC",
-   "tf": "1h",
-   "strategy": "P12-LEADER-V3",
-   "version": "1.0",
-   "stage": "TEST",
-   "from_state": "POSITION_ACTIVE",
-   "to_state": "CLOSED",
-   "price": null,
-   "note": "SL -1.04R"
-  },
-  {
-   "time_utc": "2026-12-10 16:18",
-   "id": "XRP-30m-P04-MACD-SUPERTREND-V5-2026-12-10 15:29",
-   "coin": "XRP",
-   "tf": "30m",
-   "strategy": "P04-MACD-SUPERTREND-V5",
-   "version": "1.0",
-   "stage": "TEST",
-   "from_state": "",
-   "to_state": "ENTRY_TRIGGERED",
-   "price": 0.7982,
-   "note": "30m signal candle closed"
-  },
-  {
-   "time_utc": "2026-12-10 16:18",
-   "id": "XRP-30m-P04-MACD-SUPERTREND-V5-2026-12-10 15:29",
-   "coin": "XRP",
-   "tf": "30m",
-   "strategy": "P04-MACD-SUPERTREND-V5",
-   "version": "1.0",
-   "stage": "TEST",
-   "from_state": "ENTRY_TRIGGERED",
-   "to_state": "POSITION_ACTIVE",
-   "price": 0.7982,
-   "note": ""
-  }
- ]
+ "events_this_run": []
 }
