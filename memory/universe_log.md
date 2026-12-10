@@ -1927,3 +1927,7 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 ## 2026-12-10 05:16 UTC
 - **ELIGIBLE** SUI - passes every rule again
 - **EXCLUDED** ENA - 7-day average volume $46M < $50M
+
+## 2026-12-10 06:11 UTC
+- **FLAG** ETH - possible wash volume: 24h volume is 1,061x the 1% order-book depth (flag only, not excluded)
+- **JOIN** SUI - on your coin list and passes every rule (2 runs in a row)

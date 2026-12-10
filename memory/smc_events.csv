@@ -50987,3 +50987,334 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-10 05:15,XRP,15m,FVG_RETRACE,bull,,0.8131,0.8142,,,1h,RANGE,first retrace into the gap,smc-1.0,Binance
 2026-12-10 05:00,ZEC,15m,FVG_FILLED,bull,,793.6,798.52,,Asia,1h,RANGE,,smc-1.0,Binance
 2026-12-10 05:15,ZEC,15m,FVG,bear,,794.91,797.38,0.258,,1h,RANGE,,smc-1.0,Binance
+2026-12-10 05:30,BTC,30m,BOS,bear,48733.93,,,0.189,,1h,TRANSITION,no displacement,smc-1.0,Binance
+2026-12-10 05:30,BTC,15m,BOS,bear,48668.16,,,0.077,,1h,TRANSITION,no displacement,smc-1.0,Binance
+2026-12-10 05:45,ETH,15m,SWEEP,bull,1475.96,,,0.251,,1h,RANGE,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-10 05:30,XRP,15m,FVG_FILLED,bull,,0.8131,0.8142,,,1h,RANGE,,smc-1.0,Binance
+2026-12-10 05:30,ZEC,30m,FVG,bear,,795.11,800.1,0.374,,1h,RANGE,,smc-1.0,Binance
+2026-12-10 05:30,ZEC,15m,FVG_RETRACE,bear,,794.91,797.38,,,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-07 16:00,SUI,4h,FVG_RETRACE,bull,,0.5712,0.5787,,,1d,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-07 16:00,SUI,4h,FVG_FILLED,bull,,0.5712,0.5787,,,1d,WEAK_BEAR,,smc-1.0,Binance
+2026-12-09 16:00,SUI,4h,BOS,bull,0.6037,,,0.254,,1d,STRONG_BEAR,with displacement,smc-1.0,Binance
+2026-12-09 16:00,SUI,4h,ORDER_BLOCK,bull,,0.5834,0.5962,,,1d,STRONG_BEAR,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-09 20:00,SUI,4h,SWEEP,bull,0.5823,,,0.122,,1d,STRONG_BEAR,sell-side liquidity swept (PDL),smc-1.0,Binance
+2026-12-09 20:00,SUI,4h,OB_RETEST,bull,,0.5834,0.5962,,,1d,STRONG_BEAR,first return into the order block,smc-1.0,Binance
+2026-12-06 23:00,SUI,1h,FVG_RETRACE,bull,,0.5832,0.5866,,,4h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-06 23:00,SUI,1h,FVG_FILLED,bull,,0.5832,0.5866,,,4h,TRANSITION,,smc-1.0,Binance
+2026-12-06 23:00,SUI,1h,FVG,bear,,0.5888,0.592,0.307,,4h,TRANSITION,,smc-1.0,Binance
+2026-12-07 01:00,SUI,1h,FVG_RETRACE,bear,,0.5888,0.592,,,4h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-07 03:00,SUI,1h,FVG_FILLED,bear,,0.5888,0.592,,Asia,4h,TRANSITION,,smc-1.0,Binance
+2026-12-07 06:00,SUI,1h,SWEEP,bear,0.5981,,,0.237,,4h,TRANSITION,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-07 08:00,SUI,1h,SWEEP,bear,0.6034,,,0.108,London,4h,TRANSITION,"buy-side liquidity swept (PDH, swing high)",smc-1.0,Binance
+2026-12-07 09:00,SUI,1h,WEAK_BREAK,bull,0.5981,,,0.526,London,4h,TRANSITION,no displacement,smc-1.0,Binance
+2026-12-07 12:00,SUI,1h,FVG,bear,,0.5957,0.5989,0.361,,4h,TRANSITION,,smc-1.0,Binance
+2026-12-07 15:00,SUI,1h,SWEEP,bull,0.58,,,1.231,NY AM,4h,TRANSITION,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-08 04:00,SUI,1h,SWEEP,bear,0.5956,,,0.112,Asia,4h,TRANSITION,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-08 04:00,SUI,1h,FVG_RETRACE,bear,,0.5957,0.5989,,Asia,4h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-08 06:00,SUI,1h,WEAK_BREAK,bull,0.5956,,,0.039,,4h,TRANSITION,no displacement,smc-1.0,Binance
+2026-12-08 07:00,SUI,1h,FVG_FILLED,bear,,0.5957,0.5989,,,4h,TRANSITION,,smc-1.0,Binance
+2026-12-08 15:00,SUI,1h,BOS,bear,0.5876,,,0.404,NY AM,4h,TRANSITION,no displacement,smc-1.0,Binance
+2026-12-08 16:00,SUI,1h,FVG,bear,,0.5881,0.593,0.675,Silver Bullet,4h,TRANSITION,,smc-1.0,Binance
+2026-12-08 18:00,SUI,1h,FVG_RETRACE,bear,,0.5881,0.593,,,4h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-08 19:00,SUI,1h,FVG_FILLED,bear,,0.5881,0.593,,,4h,TRANSITION,,smc-1.0,Binance
+2026-12-08 19:00,SUI,1h,FVG,bull,,0.5872,0.59,0.386,,4h,TRANSITION,,smc-1.0,Binance
+2026-12-08 20:00,SUI,1h,FVG_RETRACE,bull,,0.5872,0.59,,,4h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-09 02:00,SUI,1h,FVG_FILLED,bull,,0.5872,0.59,,Asia,4h,TRANSITION,,smc-1.0,Binance
+2026-12-09 04:00,SUI,1h,SWEEP,bull,0.5823,,,0.532,Asia,4h,TRANSITION,"sell-side liquidity swept (PDL, swing low)",smc-1.0,Binance
+2026-12-09 14:00,SUI,1h,SWEEP,bear,0.5994,,,0.36,NY AM,4h,TRANSITION,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-09 14:00,SUI,1h,FVG,bull,,0.5912,0.5966,0.792,NY AM,4h,TRANSITION,,smc-1.0,Binance
+2026-12-09 15:00,SUI,1h,CHOCH,bull,0.5994,,,1.687,NY AM,4h,TRANSITION,with displacement,smc-1.0,Binance
+2026-12-09 15:00,SUI,1h,ORDER_BLOCK,bull,,0.5871,0.5912,,NY AM,4h,TRANSITION,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-09 16:00,SUI,1h,FVG,bull,,0.6019,0.607,0.679,Silver Bullet,4h,TRANSITION,,smc-1.0,Binance
+2026-12-09 17:00,SUI,1h,FVG_RETRACE,bull,,0.6019,0.607,,,4h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-09 17:00,SUI,1h,FVG_FILLED,bull,,0.6019,0.607,,,4h,TRANSITION,,smc-1.0,Binance
+2026-12-09 18:00,SUI,1h,FVG_RETRACE,bull,,0.5912,0.5966,,,4h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-09 18:00,SUI,1h,FVG,bear,,0.6029,0.607,0.531,,4h,TRANSITION,,smc-1.0,Binance
+2026-12-09 20:00,SUI,1h,OB_RETEST,bull,,0.5871,0.5912,,,4h,TRANSITION,first return into the order block,smc-1.0,Binance
+2026-12-09 20:00,SUI,1h,FVG_FILLED,bull,,0.5912,0.5966,,,4h,TRANSITION,,smc-1.0,Binance
+2026-12-06 22:30,SUI,30m,SWEEP,bull,0.5868,,,0.295,,1h,UNCLEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-06 22:30,SUI,30m,FVG_RETRACE,bull,,0.5832,0.5863,,,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-06 22:30,SUI,30m,FVG,bear,,0.5888,0.5908,0.337,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-06 23:00,SUI,30m,WEAK_BREAK,bear,0.5868,,,0.623,,1h,UNCLEAR,no displacement,smc-1.0,Binance
+2026-12-06 23:00,SUI,30m,FVG_FILLED,bull,,0.5832,0.5863,,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-06 23:00,SUI,30m,FVG,bear,,0.5868,0.5885,0.283,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-06 23:30,SUI,30m,FVG_RETRACE,bear,,0.5868,0.5885,,,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-07 00:00,SUI,30m,FVG_FILLED,bear,,0.5868,0.5885,,,1h,RANGE,,smc-1.0,Binance
+2026-12-07 00:30,SUI,30m,FVG_RETRACE,bear,,0.5888,0.5908,,,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-07 02:30,SUI,30m,BOS,bull,0.5904,,,0.215,Asia,1h,RANGE,no displacement,smc-1.0,Binance
+2026-12-07 02:30,SUI,30m,FVG_FILLED,bear,,0.5888,0.5908,,Asia,1h,RANGE,,smc-1.0,Binance
+2026-12-07 03:00,SUI,30m,FVG,bull,,0.5875,0.5894,0.333,Asia,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-07 03:30,SUI,30m,FVG_RETRACE,bull,,0.5875,0.5894,,Asia,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-07 05:30,SUI,30m,BOS,bull,0.598,,,0.018,,1h,COMPRESSION,no displacement,smc-1.0,Binance
+2026-12-07 05:30,SUI,30m,FVG,bull,,0.5924,0.5939,0.267,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-07 06:00,SUI,30m,FVG_RETRACE,bull,,0.5924,0.5939,,,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-07 06:00,SUI,30m,FVG_FILLED,bull,,0.5924,0.5939,,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-07 07:30,SUI,30m,SWEEP,bear,0.6034,,,0.171,London,1h,COMPRESSION,"buy-side liquidity swept (PDH, swing high)",smc-1.0,Binance
+2026-12-07 09:00,SUI,30m,FVG,bull,,0.5978,0.5994,0.284,London,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-07 10:00,SUI,30m,FVG_RETRACE,bull,,0.5978,0.5994,,London,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-07 10:30,SUI,30m,FVG_FILLED,bull,,0.5978,0.5994,,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-07 11:30,SUI,30m,FVG,bear,,0.5955,0.5978,0.447,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-07 12:00,SUI,30m,FVG_RETRACE,bear,,0.5955,0.5978,,,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-07 12:30,SUI,30m,FVG_FILLED,bull,,0.5875,0.5894,,NY AM,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-07 14:30,SUI,30m,WEAK_BREAK,bear,0.5809,,,0.301,NY AM,1h,COMPRESSION,no displacement,smc-1.0,Binance
+2026-12-07 16:00,SUI,30m,FVG,bull,,0.5817,0.5843,0.406,Silver Bullet,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-07 16:30,SUI,30m,FVG_RETRACE,bull,,0.5817,0.5843,,,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-07 16:30,SUI,30m,FVG_FILLED,bull,,0.5817,0.5843,,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-08 04:00,SUI,30m,SWEEP,bear,0.5956,,,0.17,Asia,1h,COMPRESSION,"buy-side liquidity swept (equal highs, swing high)",smc-1.0,Binance
+2026-12-08 05:00,SUI,30m,BOS,bull,0.5949,,,0.119,Asia,1h,COMPRESSION,no displacement,smc-1.0,Binance
+2026-12-08 06:00,SUI,30m,SWEEP,bear,0.5965,,,0.287,,1h,COMPRESSION,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-08 06:00,SUI,30m,FVG_FILLED,bear,,0.5955,0.5978,,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-08 06:30,SUI,30m,BOS,bull,0.5965,,,0.475,,1h,COMPRESSION,no displacement,smc-1.0,Binance
+2026-12-08 07:30,SUI,30m,SWEEP,bull,0.5903,,,0.286,London,1h,COMPRESSION,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-08 08:00,SUI,30m,FVG,bear,,0.5929,0.596,0.628,London,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-08 08:30,SUI,30m,WEAK_BREAK,bear,0.5903,,,0.405,London,1h,COMPRESSION,no displacement,smc-1.0,Binance
+2026-12-08 09:00,SUI,30m,FVG_RETRACE,bear,,0.5929,0.596,,London,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-08 09:00,SUI,30m,FVG_FILLED,bear,,0.5929,0.596,,London,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-08 10:30,SUI,30m,SWEEP,bear,0.5995,,,0.236,,1h,COMPRESSION,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-08 12:30,SUI,30m,BOS,bull,0.5995,,,0.152,NY AM,1h,RANGE,no displacement,smc-1.0,Binance
+2026-12-08 15:00,SUI,30m,CHOCH,bear,0.5876,,,0.608,NY AM,1h,COMPRESSION,with displacement,smc-1.0,Binance
+2026-12-08 15:00,SUI,30m,ORDER_BLOCK,bear,,0.5971,0.6037,,NY AM,1h,COMPRESSION,last bullish candle before the displacement,smc-1.0,Binance
+2026-12-08 15:00,SUI,30m,AMD,bear,,,,,NY AM,1h,COMPRESSION,consolidation -> sweep (9 candle(s) ago) -> CHoCH,smc-1.0,Binance
+2026-12-08 15:30,SUI,30m,FVG,bear,,0.5881,0.5931,0.966,Silver Bullet,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-08 17:30,SUI,30m,FVG_RETRACE,bear,,0.5881,0.5931,,,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-08 18:30,SUI,30m,OB_RETEST,bear,,0.5971,0.6037,,,1h,COMPRESSION,first return into the order block,smc-1.0,Binance
+2026-12-08 18:30,SUI,30m,FVG_FILLED,bear,,0.5881,0.5931,,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-08 18:30,SUI,30m,FVG,bull,,0.5884,0.59,0.309,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-08 19:00,SUI,30m,FVG,bull,,0.5908,0.5924,0.313,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-08 19:30,SUI,30m,FVG_RETRACE,bull,,0.5884,0.59,,,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-08 19:30,SUI,30m,FVG_RETRACE,bull,,0.5908,0.5924,,,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-08 19:30,SUI,30m,FVG_FILLED,bull,,0.5908,0.5924,,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-09 01:30,SUI,30m,BOS,bear,0.5895,,,0.403,Asia,1h,COMPRESSION,no displacement,smc-1.0,Binance
+2026-12-09 01:30,SUI,30m,FVG_FILLED,bull,,0.5884,0.59,,Asia,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-09 03:30,SUI,30m,FVG,bear,,0.5833,0.586,0.658,Asia,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-09 04:00,SUI,30m,FVG_RETRACE,bear,,0.5833,0.586,,Asia,1h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-09 04:30,SUI,30m,FVG_FILLED,bear,,0.5833,0.586,,Asia,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-09 08:00,SUI,30m,FVG,bull,,0.5853,0.5871,0.405,London,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-09 08:30,SUI,30m,FVG_RETRACE,bull,,0.5853,0.5871,,London,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-09 08:30,SUI,30m,FVG_FILLED,bull,,0.5853,0.5871,,London,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-09 10:30,SUI,30m,SWEEP,bear,0.5947,,,0.334,,1h,COMPRESSION,buy-side liquidity swept (equal highs),smc-1.0,Binance
+2026-12-09 11:00,SUI,30m,FVG,bull,,0.5861,0.5891,0.628,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-09 11:30,SUI,30m,FVG_RETRACE,bull,,0.5861,0.5891,,,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-09 13:00,SUI,30m,CHOCH,bull,0.5962,,,0.607,NY AM,1h,COMPRESSION,with displacement,smc-1.0,Binance
+2026-12-09 13:00,SUI,30m,ORDER_BLOCK,bull,,0.5871,0.5907,,NY AM,1h,COMPRESSION,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-09 13:30,SUI,30m,FVG,bull,,0.5912,0.5966,1.085,NY AM,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-09 15:00,SUI,30m,OB_INVALID,bear,,0.5971,0.6037,,NY AM,1h,RANGE,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-09 15:30,SUI,30m,FVG,bull,,0.6019,0.6074,0.958,Silver Bullet,1h,RANGE,,smc-1.0,Binance
+2026-12-09 16:00,SUI,30m,FVG_RETRACE,bull,,0.6019,0.6074,,Silver Bullet,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-09 16:30,SUI,30m,BREAKER_RETEST,bull,,0.5971,0.6037,,,1h,UNCLEAR,failed order block retested from the other side,smc-1.0,Binance
+2026-12-09 17:00,SUI,30m,FVG_FILLED,bull,,0.6019,0.6074,,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-09 18:00,SUI,30m,FVG_RETRACE,bull,,0.5912,0.5966,,,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-09 18:00,SUI,30m,FVG,bear,,0.5986,0.6005,0.338,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-09 18:30,SUI,30m,FVG_RETRACE,bear,,0.5986,0.6005,,,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-09 19:00,SUI,30m,FVG_FILLED,bear,,0.5986,0.6005,,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-09 19:30,SUI,30m,CHOCH,bear,0.5867,,,0.111,,1h,UNCLEAR,with displacement,smc-1.0,Binance
+2026-12-09 19:30,SUI,30m,ORDER_BLOCK,bear,,0.596,0.6,,,1h,UNCLEAR,last bullish candle before the displacement,smc-1.0,Binance
+2026-12-09 19:30,SUI,30m,OB_INVALID,bull,,0.5871,0.5907,,,1h,UNCLEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-09 19:30,SUI,30m,FVG_FILLED,bull,,0.5861,0.5891,,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-09 19:30,SUI,30m,FVG_FILLED,bull,,0.5912,0.5966,,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-09 20:00,SUI,30m,SWEEP,bull,0.5816,,,0.264,,1h,UNCLEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-09 20:00,SUI,30m,BREAKER_RETEST,bear,,0.5871,0.5907,,,1h,UNCLEAR,failed order block retested from the other side,smc-1.0,Binance
+2026-12-09 20:00,SUI,30m,FVG,bear,,0.5935,0.5962,0.41,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-09 20:30,SUI,30m,OB_RETEST,bear,,0.596,0.6,,,1h,UNCLEAR,first return into the order block,smc-1.0,Binance
+2026-12-09 20:30,SUI,30m,FVG_RETRACE,bear,,0.5935,0.5962,,,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-09 20:30,SUI,30m,FVG_FILLED,bear,,0.5935,0.5962,,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-10 00:00,SUI,30m,OB_INVALID,bear,,0.596,0.6,,,1h,RANGE,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-10 00:30,SUI,30m,BREAKER_RETEST,bull,,0.596,0.6,,,1h,RANGE,failed order block retested from the other side,smc-1.0,Binance
+2026-12-10 02:00,SUI,30m,FVG,bear,,0.5924,0.5949,0.416,Asia,1h,RANGE,,smc-1.0,Binance
+2026-12-10 02:30,SUI,30m,FVG_RETRACE,bear,,0.5924,0.5949,,Asia,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-10 03:00,SUI,30m,FVG_FILLED,bear,,0.5924,0.5949,,Asia,1h,RANGE,,smc-1.0,Binance
+2026-12-06 17:15,SUI,15m,FVG,bear,,0.5959,0.599,0.568,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-06 18:30,SUI,15m,WEAK_BREAK,bear,0.5899,,,0.123,,1h,UNCLEAR,no displacement,smc-1.0,Binance
+2026-12-06 20:00,SUI,15m,FVG,bull,,0.5895,0.5911,0.375,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-06 20:45,SUI,15m,BOS,bull,0.5954,,,0.025,,1h,UNCLEAR,no displacement,smc-1.0,Binance
+2026-12-06 20:45,SUI,15m,FVG_RETRACE,bear,,0.5959,0.599,,,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-06 21:15,SUI,15m,FVG_RETRACE,bull,,0.5895,0.5911,,,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-06 21:30,SUI,15m,FVG,bear,,0.5925,0.594,0.402,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-06 21:45,SUI,15m,FVG_RETRACE,bear,,0.5925,0.594,,,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-06 22:00,SUI,15m,FVG_FILLED,bull,,0.5895,0.5911,,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-06 22:15,SUI,15m,SWEEP,bull,0.5866,,,0.443,,1h,UNCLEAR,sell-side liquidity swept (equal lows),smc-1.0,Binance
+2026-12-06 22:15,SUI,15m,FVG_RETRACE,bull,,0.5845,0.5863,,,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-06 22:15,SUI,15m,FVG,bear,,0.5888,0.5908,0.551,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-06 22:45,SUI,15m,WEAK_BREAK,bear,0.5868,,,0.675,,1h,UNCLEAR,no displacement,smc-1.0,Binance
+2026-12-06 22:45,SUI,15m,FVG_FILLED,bull,,0.5845,0.5863,,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-06 23:00,SUI,15m,FVG,bear,,0.5847,0.5859,0.316,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-06 23:15,SUI,15m,FVG_RETRACE,bear,,0.5847,0.5859,,,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-06 23:15,SUI,15m,FVG_FILLED,bear,,0.5847,0.5859,,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-07 00:15,SUI,15m,FVG_RETRACE,bear,,0.5888,0.5908,,,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-07 01:15,SUI,15m,FVG,bear,,0.5852,0.5866,0.4,Asia,1h,RANGE,,smc-1.0,Binance
+2026-12-07 01:30,SUI,15m,FVG_RETRACE,bear,,0.5852,0.5866,,Asia,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-07 01:30,SUI,15m,FVG_FILLED,bear,,0.5852,0.5866,,Asia,1h,RANGE,,smc-1.0,Binance
+2026-12-07 02:15,SUI,15m,BOS,bull,0.5904,,,0.14,Asia,1h,RANGE,no displacement,smc-1.0,Binance
+2026-12-07 02:15,SUI,15m,FVG_FILLED,bear,,0.5925,0.594,,Asia,1h,RANGE,,smc-1.0,Binance
+2026-12-07 02:15,SUI,15m,FVG_FILLED,bear,,0.5888,0.5908,,Asia,1h,RANGE,,smc-1.0,Binance
+2026-12-07 02:30,SUI,15m,FVG,bull,,0.5875,0.5894,0.482,Asia,1h,RANGE,,smc-1.0,Binance
+2026-12-07 02:45,SUI,15m,FVG_RETRACE,bull,,0.5875,0.5894,,Asia,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-07 03:15,SUI,15m,SWEEP,bear,0.5953,,,0.691,Asia,1h,COMPRESSION,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-07 05:30,SUI,15m,BOS,bull,0.598,,,0.027,,1h,COMPRESSION,no displacement,smc-1.0,Binance
+2026-12-07 05:30,SUI,15m,FVG_FILLED,bear,,0.5959,0.599,,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-07 06:00,SUI,15m,FVG,bear,,0.5943,0.5969,0.68,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-07 06:15,SUI,15m,FVG_RETRACE,bear,,0.5943,0.5969,,,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-07 06:15,SUI,15m,FVG_FILLED,bear,,0.5943,0.5969,,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-07 07:00,SUI,15m,SWEEP,bear,0.6003,,,0.31,,1h,COMPRESSION,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-07 07:15,SUI,15m,SWEEP,bear,0.6034,,,0.247,London,1h,COMPRESSION,"buy-side liquidity swept (PDH, swing high)",smc-1.0,Binance
+2026-12-07 08:45,SUI,15m,SWEEP,bear,0.6044,,,0.13,London,1h,COMPRESSION,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-07 09:00,SUI,15m,FVG,bull,,0.6001,0.6017,0.417,London,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-07 09:30,SUI,15m,FVG_RETRACE,bull,,0.6001,0.6017,,London,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-07 09:45,SUI,15m,FVG_FILLED,bull,,0.6001,0.6017,,London,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-07 10:45,SUI,15m,SWEEP,bull,0.5945,,,0.369,,1h,COMPRESSION,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-07 12:00,SUI,15m,SWEEP,bull,0.5888,,,0.169,,1h,COMPRESSION,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-07 12:00,SUI,15m,WEAK_BREAK,bear,0.5931,,,0.141,,1h,COMPRESSION,no displacement,smc-1.0,Binance
+2026-12-07 12:30,SUI,15m,FVG_FILLED,bull,,0.5875,0.5894,,NY AM,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-07 14:30,SUI,15m,WEAK_BREAK,bear,0.5819,,,0.714,NY AM,1h,COMPRESSION,no displacement,smc-1.0,Binance
+2026-12-07 15:15,SUI,15m,SWEEP,bear,0.5861,,,0.535,Silver Bullet,1h,COMPRESSION,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-07 15:30,SUI,15m,FVG,bull,,0.5817,0.583,0.291,Silver Bullet,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-07 15:45,SUI,15m,BOS,bull,0.5861,,,1.209,Silver Bullet,1h,COMPRESSION,no displacement,smc-1.0,Binance
+2026-12-07 16:00,SUI,15m,FVG,bull,,0.5858,0.5881,0.469,Silver Bullet,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-07 16:15,SUI,15m,FVG_RETRACE,bull,,0.5858,0.5881,,,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-07 16:30,SUI,15m,FVG_RETRACE,bull,,0.5817,0.583,,,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-07 16:30,SUI,15m,FVG_FILLED,bull,,0.5817,0.583,,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-07 16:30,SUI,15m,FVG_FILLED,bull,,0.5858,0.5881,,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-07 16:45,SUI,15m,FVG,bear,,0.5838,0.5862,0.5,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-07 17:45,SUI,15m,FVG_RETRACE,bear,,0.5838,0.5862,,,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-07 18:15,SUI,15m,FVG_FILLED,bear,,0.5838,0.5862,,,1h,RANGE,,smc-1.0,Binance
+2026-12-07 18:30,SUI,15m,FVG,bull,,0.5851,0.5885,0.687,,1h,RANGE,,smc-1.0,Binance
+2026-12-07 19:00,SUI,15m,FVG_RETRACE,bull,,0.5851,0.5885,,,1h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-07 19:15,SUI,15m,FVG_FILLED,bull,,0.5851,0.5885,,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-07 21:15,SUI,15m,SWEEP,bear,0.5919,,,0.173,,1h,RANGE,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-07 21:30,SUI,15m,BOS,bull,0.5919,,,0.349,,1h,RANGE,no displacement,smc-1.0,Binance
+2026-12-07 23:30,SUI,15m,BOS,bull,0.5937,,,0.304,,1h,RANGE,no displacement,smc-1.0,Binance
+2026-12-08 01:00,SUI,15m,FVG,bear,,0.5892,0.5908,0.451,,1h,RANGE,,smc-1.0,Binance
+2026-12-08 01:15,SUI,15m,FVG_RETRACE,bear,,0.5892,0.5908,,Asia,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-08 01:30,SUI,15m,FVG_FILLED,bear,,0.5892,0.5908,,Asia,1h,RANGE,,smc-1.0,Binance
+2026-12-08 02:30,SUI,15m,FVG,bull,,0.5902,0.5911,0.255,Asia,1h,RANGE,,smc-1.0,Binance
+2026-12-08 03:00,SUI,15m,FVG_RETRACE,bull,,0.5902,0.5911,,Asia,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-08 03:00,SUI,15m,FVG_FILLED,bull,,0.5902,0.5911,,Asia,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-08 03:45,SUI,15m,SWEEP,bear,0.5956,,,0.268,Asia,1h,COMPRESSION,buy-side liquidity swept (equal highs),smc-1.0,Binance
+2026-12-08 06:00,SUI,15m,SWEEP,bear,0.5965,,,0.444,,1h,COMPRESSION,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-08 06:15,SUI,15m,FVG,bull,,0.5932,0.5956,0.727,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-08 06:30,SUI,15m,BOS,bull,0.5965,,,0.727,,1h,COMPRESSION,no displacement,smc-1.0,Binance
+2026-12-08 06:30,SUI,15m,FVG_RETRACE,bull,,0.5932,0.5956,,,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-08 07:30,SUI,15m,SWEEP,bull,0.59,,,0.341,London,1h,COMPRESSION,sell-side liquidity swept (equal lows),smc-1.0,Binance
+2026-12-08 07:30,SUI,15m,FVG_FILLED,bull,,0.5932,0.5956,,London,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-08 07:30,SUI,15m,FVG,bear,,0.5941,0.596,0.563,London,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-08 07:45,SUI,15m,FVG,bear,,0.5929,0.5942,0.392,London,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-08 08:30,SUI,15m,WEAK_BREAK,bear,0.5889,,,0.188,London,1h,COMPRESSION,no displacement,smc-1.0,Binance
+2026-12-08 09:00,SUI,15m,FVG_RETRACE,bear,,0.5941,0.596,,London,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-08 09:00,SUI,15m,FVG_FILLED,bear,,0.5941,0.596,,London,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-08 09:00,SUI,15m,FVG_RETRACE,bear,,0.5929,0.5942,,London,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-08 09:00,SUI,15m,FVG_FILLED,bear,,0.5929,0.5942,,London,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-08 09:15,SUI,15m,FVG,bull,,0.5907,0.5929,0.662,London,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-08 09:45,SUI,15m,SWEEP,bear,0.5995,,,0.148,London,1h,COMPRESSION,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-08 09:45,SUI,15m,FVG,bull,,0.5953,0.5977,0.727,London,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-08 10:00,SUI,15m,FVG_RETRACE,bull,,0.5953,0.5977,,London,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-08 11:45,SUI,15m,BOS,bull,0.5995,,,0.031,,1h,COMPRESSION,no displacement,smc-1.0,Binance
+2026-12-08 12:30,SUI,15m,SWEEP,bear,0.6016,,,0.668,NY AM,1h,RANGE,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-08 13:00,SUI,15m,WEAK_BREAK,bear,0.5962,,,0.126,NY AM,1h,COMPRESSION,no displacement,smc-1.0,Binance
+2026-12-08 13:00,SUI,15m,FVG,bear,,0.5985,0.5998,0.411,NY AM,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-08 13:15,SUI,15m,FVG_FILLED,bull,,0.5953,0.5977,,NY AM,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-08 14:45,SUI,15m,WEAK_BREAK,bear,0.593,,,0.903,NY AM,1h,COMPRESSION,no displacement,smc-1.0,Binance
+2026-12-08 14:45,SUI,15m,FVG_RETRACE,bull,,0.5907,0.5929,,NY AM,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-08 14:45,SUI,15m,FVG_FILLED,bull,,0.5907,0.5929,,NY AM,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-08 15:00,SUI,15m,FVG,bear,,0.5903,0.5931,0.778,NY AM,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-08 17:45,SUI,15m,FVG_RETRACE,bear,,0.5903,0.5931,,,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-08 18:15,SUI,15m,BOS,bull,0.5971,,,0.281,,1h,COMPRESSION,with displacement,smc-1.0,Binance
+2026-12-08 18:15,SUI,15m,ORDER_BLOCK,bull,,0.5867,0.5908,,,1h,COMPRESSION,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-08 18:15,SUI,15m,FVG_RETRACE,bear,,0.5985,0.5998,,,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-08 18:15,SUI,15m,FVG_FILLED,bear,,0.5903,0.5931,,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-08 18:30,SUI,15m,FVG,bull,,0.5903,0.594,0.925,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-08 18:45,SUI,15m,FVG_RETRACE,bull,,0.5903,0.594,,,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-08 19:30,SUI,15m,OB_RETEST,bull,,0.5867,0.5908,,,1h,COMPRESSION,first return into the order block,smc-1.0,Binance
+2026-12-08 19:30,SUI,15m,FVG_FILLED,bull,,0.5903,0.594,,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-08 22:15,SUI,15m,FVG,bear,,0.5914,0.5924,0.324,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-08 22:30,SUI,15m,FVG_RETRACE,bear,,0.5914,0.5924,,,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-08 23:00,SUI,15m,FVG_FILLED,bear,,0.5914,0.5924,,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-09 01:15,SUI,15m,SWEEP,bull,0.5888,,,0.304,Asia,1h,COMPRESSION,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-09 01:15,SUI,15m,WEAK_BREAK,bear,0.5895,,,0.228,Asia,1h,COMPRESSION,no displacement,smc-1.0,Binance
+2026-12-09 01:15,SUI,15m,FVG,bear,,0.5906,0.5915,0.342,Asia,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-09 02:15,SUI,15m,FVG_RETRACE,bear,,0.5906,0.5915,,Asia,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-09 02:15,SUI,15m,FVG_FILLED,bear,,0.5906,0.5915,,Asia,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-09 02:30,SUI,15m,OB_INVALID,bull,,0.5867,0.5908,,Asia,1h,COMPRESSION,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-09 02:45,SUI,15m,FVG,bear,,0.5861,0.5878,0.616,Asia,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-09 03:00,SUI,15m,FVG,bear,,0.5848,0.586,0.436,Asia,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-09 03:15,SUI,15m,SWEEP,bull,0.5823,,,0.291,Asia,1h,WEAK_BEAR,"sell-side liquidity swept (PDL, swing low)",smc-1.0,Binance
+2026-12-09 04:00,SUI,15m,FVG_RETRACE,bear,,0.5848,0.586,,Asia,1h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-09 04:15,SUI,15m,FVG_RETRACE,bear,,0.5861,0.5878,,Asia,1h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-09 04:15,SUI,15m,FVG_FILLED,bear,,0.5848,0.586,,Asia,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-09 04:15,SUI,15m,FVG,bull,,0.5826,0.5836,0.344,Asia,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-09 04:30,SUI,15m,FVG_RETRACE,bull,,0.5826,0.5836,,Asia,1h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-09 05:00,SUI,15m,BREAKER_RETEST,bear,,0.5867,0.5908,,Asia,1h,WEAK_BEAR,failed order block retested from the other side,smc-1.0,Binance
+2026-12-09 06:45,SUI,15m,WEAK_BREAK,bear,0.5833,,,0.43,,1h,WEAK_BEAR,no displacement,smc-1.0,Binance
+2026-12-09 06:45,SUI,15m,FVG_FILLED,bull,,0.5826,0.5836,,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-09 07:15,SUI,15m,SWEEP,bear,0.5921,,,0.915,London,1h,WEAK_BEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-09 07:15,SUI,15m,BOS,bull,0.5873,,,1.144,London,1h,WEAK_BEAR,with displacement,smc-1.0,Binance
+2026-12-09 07:15,SUI,15m,ORDER_BLOCK,bull,,0.5821,0.5853,,London,1h,WEAK_BEAR,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-09 07:15,SUI,15m,FVG_FILLED,bear,,0.5861,0.5878,,London,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-09 07:30,SUI,15m,FVG,bull,,0.5845,0.5876,0.949,London,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-09 08:00,SUI,15m,FVG_RETRACE,bull,,0.5845,0.5876,,London,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-09 08:15,SUI,15m,OB_RETEST,bull,,0.5821,0.5853,,London,1h,COMPRESSION,first return into the order block,smc-1.0,Binance
+2026-12-09 08:15,SUI,15m,FVG_FILLED,bull,,0.5845,0.5876,,London,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-09 09:00,SUI,15m,FVG,bull,,0.5865,0.5881,0.497,London,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-09 09:30,SUI,15m,FVG_RETRACE,bull,,0.5865,0.5881,,London,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-09 09:30,SUI,15m,FVG_FILLED,bull,,0.5865,0.5881,,London,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-09 09:45,SUI,15m,FVG,bear,,0.5861,0.5886,0.774,London,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-09 10:15,SUI,15m,FVG_RETRACE,bear,,0.5861,0.5886,,,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-09 10:15,SUI,15m,FVG_FILLED,bear,,0.5861,0.5886,,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-09 10:30,SUI,15m,SWEEP,bear,0.5947,,,0.468,,1h,COMPRESSION,"buy-side liquidity swept (equal highs, swing high)",smc-1.0,Binance
+2026-12-09 10:30,SUI,15m,FVG,bull,,0.5859,0.588,0.59,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-09 11:30,SUI,15m,FVG_RETRACE,bull,,0.5859,0.588,,,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-09 12:45,SUI,15m,BOS,bull,0.5962,,,0.232,NY AM,1h,COMPRESSION,with displacement,smc-1.0,Binance
+2026-12-09 12:45,SUI,15m,ORDER_BLOCK,bull,,0.5871,0.589,,NY AM,1h,COMPRESSION,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-09 12:45,SUI,15m,FVG,bull,,0.5882,0.5895,0.387,NY AM,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-09 13:00,SUI,15m,SWEEP,bear,0.5994,,,0.119,NY AM,1h,COMPRESSION,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-09 13:00,SUI,15m,FVG_FILLED,bear,,0.5985,0.5998,,NY AM,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-09 13:00,SUI,15m,FVG,bull,,0.5912,0.595,1.099,NY AM,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-09 14:45,SUI,15m,BOS,bull,0.6019,,,1.865,NY AM,1h,RANGE,with displacement,smc-1.0,Binance
+2026-12-09 14:45,SUI,15m,ORDER_BLOCK,bull,,0.5987,0.6018,,NY AM,1h,RANGE,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-09 15:00,SUI,15m,FVG,bull,,0.6018,0.6072,1.277,NY AM,1h,RANGE,,smc-1.0,Binance
+2026-12-09 16:00,SUI,15m,FVG_RETRACE,bull,,0.6018,0.6072,,Silver Bullet,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-09 17:00,SUI,15m,OB_RETEST,bull,,0.5987,0.6018,,,1h,UNCLEAR,first return into the order block,smc-1.0,Binance
+2026-12-09 17:00,SUI,15m,FVG_FILLED,bull,,0.6018,0.6072,,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-09 17:30,SUI,15m,OB_INVALID,bull,,0.5987,0.6018,,,1h,UNCLEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-09 17:45,SUI,15m,WEAK_BREAK,bear,0.5971,,,0.269,,1h,UNCLEAR,no displacement,smc-1.0,Binance
+2026-12-09 17:45,SUI,15m,FVG_RETRACE,bull,,0.5912,0.595,,,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-09 17:45,SUI,15m,FVG,bear,,0.5972,0.6,0.701,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-09 18:00,SUI,15m,FVG_RETRACE,bear,,0.5972,0.6,,,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-09 18:15,SUI,15m,BREAKER_RETEST,bear,,0.5987,0.6018,,,1h,UNCLEAR,failed order block retested from the other side,smc-1.0,Binance
+2026-12-09 18:15,SUI,15m,FVG_FILLED,bear,,0.5972,0.6,,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-09 19:15,SUI,15m,SWEEP,bull,0.5834,,,0.159,,1h,UNCLEAR,"sell-side liquidity swept (equal lows, swing low)",smc-1.0,Binance
+2026-12-09 19:15,SUI,15m,CHOCH,bear,0.5944,,,2.07,,1h,UNCLEAR,with displacement,smc-1.0,Binance
+2026-12-09 19:15,SUI,15m,ORDER_BLOCK,bear,,0.5964,0.5993,,,1h,UNCLEAR,last bullish candle before the displacement,smc-1.0,Binance
+2026-12-09 19:15,SUI,15m,OB_INVALID,bull,,0.5871,0.589,,,1h,UNCLEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-09 19:15,SUI,15m,FVG_FILLED,bull,,0.5859,0.588,,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-09 19:15,SUI,15m,FVG_RETRACE,bull,,0.5882,0.5895,,,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-09 19:15,SUI,15m,FVG_FILLED,bull,,0.5882,0.5895,,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-09 19:15,SUI,15m,FVG_FILLED,bull,,0.5912,0.595,,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-09 19:30,SUI,15m,BREAKER_RETEST,bear,,0.5871,0.589,,,1h,UNCLEAR,failed order block retested from the other side,smc-1.0,Binance
+2026-12-09 19:30,SUI,15m,FVG,bear,,0.5894,0.5964,1.532,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-09 19:45,SUI,15m,SWEEP,bull,0.5816,,,0.35,,1h,UNCLEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-09 19:45,SUI,15m,FVG_RETRACE,bear,,0.5894,0.5964,,,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-09 20:15,SUI,15m,OB_RETEST,bear,,0.5964,0.5993,,,1h,UNCLEAR,first return into the order block,smc-1.0,Binance
+2026-12-09 20:15,SUI,15m,FVG_FILLED,bear,,0.5894,0.5964,,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-09 22:45,SUI,15m,SWEEP,bear,0.5983,,,0.178,,1h,RANGE,buy-side liquidity swept (equal highs),smc-1.0,Binance
+2026-12-09 23:45,SUI,15m,WEAK_BREAK,bull,0.5983,,,0.506,,1h,RANGE,no displacement,smc-1.0,Binance
+2026-12-09 23:45,SUI,15m,OB_INVALID,bear,,0.5964,0.5993,,,1h,RANGE,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-10 00:00,SUI,15m,FVG,bull,,0.5967,0.5999,0.725,,1h,RANGE,,smc-1.0,Binance
+2026-12-10 00:15,SUI,15m,BREAKER_RETEST,bull,,0.5964,0.5993,,,1h,RANGE,failed order block retested from the other side,smc-1.0,Binance
+2026-12-10 00:15,SUI,15m,FVG_RETRACE,bull,,0.5967,0.5999,,,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-10 00:30,SUI,15m,FVG_FILLED,bull,,0.5967,0.5999,,,1h,RANGE,,smc-1.0,Binance
+2026-12-10 00:30,SUI,15m,FVG,bear,,0.5985,0.5999,0.339,,1h,RANGE,,smc-1.0,Binance
+2026-12-10 01:15,SUI,15m,BOS,bear,0.5936,,,0.446,Asia,1h,RANGE,no displacement,smc-1.0,Binance
+2026-12-10 01:30,SUI,15m,FVG,bear,,0.5929,0.5949,0.551,Asia,1h,RANGE,,smc-1.0,Binance
+2026-12-10 02:00,SUI,15m,SWEEP,bull,0.5875,,,0.474,Asia,1h,RANGE,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-10 02:00,SUI,15m,FVG,bear,,0.5898,0.5911,0.359,Asia,1h,RANGE,,smc-1.0,Binance
+2026-12-10 02:15,SUI,15m,FVG_RETRACE,bear,,0.5898,0.5911,,Asia,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-10 02:30,SUI,15m,FVG_RETRACE,bear,,0.5929,0.5949,,Asia,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-10 02:30,SUI,15m,FVG_FILLED,bear,,0.5898,0.5911,,Asia,1h,RANGE,,smc-1.0,Binance
+2026-12-10 02:45,SUI,15m,FVG_FILLED,bear,,0.5929,0.5949,,Asia,1h,RANGE,,smc-1.0,Binance
+2026-12-10 02:45,SUI,15m,FVG,bull,,0.5909,0.5924,0.428,Asia,1h,RANGE,,smc-1.0,Binance
+2026-12-10 03:00,SUI,15m,FVG_RETRACE,bull,,0.5909,0.5924,,Asia,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-10 03:30,SUI,15m,FVG_RETRACE,bear,,0.5985,0.5999,,Asia,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-10 03:45,SUI,15m,FVG_FILLED,bear,,0.5985,0.5999,,Asia,1h,RANGE,,smc-1.0,Binance
+2026-12-10 03:45,SUI,15m,FVG,bull,,0.5958,0.5972,0.398,Asia,1h,RANGE,,smc-1.0,Binance
+2026-12-10 04:00,SUI,15m,FVG_RETRACE,bull,,0.5958,0.5972,,Asia,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-10 05:15,SUI,15m,SWEEP,bear,0.6015,,,0.162,,1h,RANGE,buy-side liquidity swept (swing high),smc-1.0,Binance

@@ -2450,3 +2450,35 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
   - at entry: session NY AM, conditions: range_market
   - what happened: false_breakout
   - root cause / fix: (review)
+
+### SUI SHORT 4h donchian_breakout-VEXIT-FRETEST v1.0 - exit-rule -0.64R
+- timestamp: 2026-12-10 06:11 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: PAPER_TRADING result -0.64R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: donchian_breakout-VEXIT-FRETEST v1.0 · asset: SUI · timeframe: 4h · regime: WEAK_BEAR · review: 2026-12-17
+  - signal 2026-12-04 23:59 UTC, closed 2026-12-09 15:59 UTC, stage PAPER_TRADING
+  - MAE -0.71R / MFE +0.93R
+  - at entry: session -, conditions: overextended_entry, no_displacement
+  - what happened: regime_mismatch
+  - root cause / fix: (review)
+
+### SUI SHORT 4h P01-BREAKOUT-V1 v1.0 - exit-rule -0.76R
+- timestamp: 2026-12-10 06:11 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: TEST result -0.76R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P01-BREAKOUT-V1 v1.0 · asset: SUI · timeframe: 4h · regime: WEAK_BEAR · review: 2026-12-17
+  - signal 2026-12-04 23:59 UTC, closed 2026-12-09 15:59 UTC, stage TEST
+  - MAE -0.84R / MFE +0.81R
+  - at entry: session -, conditions: overextended_entry, no_displacement
+  - what happened: regime_mismatch
+  - root cause / fix: (review)
+
+### SUI SHORT 4h P01-BREAKOUT-V3 v1.0 - exit-rule -0.89R
+- timestamp: 2026-12-10 06:11 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: VALIDATION result -0.89R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P01-BREAKOUT-V3 v1.0 · asset: SUI · timeframe: 4h · regime: WEAK_BEAR · review: 2026-12-17
+  - signal 2026-12-04 23:59 UTC, closed 2026-12-09 15:59 UTC, stage VALIDATION
+  - MAE -0.96R / MFE +0.68R
+  - at entry: session -, conditions: overextended_entry, no_displacement
+  - what happened: regime_mismatch
+  - root cause / fix: (review)
+
+### SUI SHORT 4h donchian_breakout-VEXIT-S4 v1.0 - exit-rule -0.89R
+- timestamp: 2026-12-10 06:11 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: PAPER_TRADING result -0.89R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: donchian_breakout-VEXIT-S4 v1.0 · asset: SUI · timeframe: 4h · regime: WEAK_BEAR · review: 2026-12-17
+  - signal 2026-12-04 23:59 UTC, closed 2026-12-09 15:59 UTC, stage PAPER_TRADING
+  - MAE -0.96R / MFE +0.69R
+  - at entry: session -, conditions: overextended_entry, no_displacement
+  - what happened: regime_mismatch
+  - root cause / fix: (review)

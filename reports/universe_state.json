@@ -4,16 +4,15 @@
   "ETH",
   "SOL",
   "XRP",
-  "ZEC"
+  "ZEC",
+  "SUI"
  ],
- "in_streak": {
-  "SUI": 1
- },
+ "in_streak": {},
  "out_streak": {},
  "suspended": {
   "EDEN": "2026-12-10"
  },
- "runs": 1662,
+ "runs": 1663,
  "last_eligibility": {
   "BTC": [],
   "ETH": [],
@@ -212,7 +211,9 @@
   "BTC": [
    "wash_volume"
   ],
-  "ETH": [],
+  "ETH": [
+   "wash_volume"
+  ],
   "ZEC": [],
   "XRP": [],
   "SOL": [],
