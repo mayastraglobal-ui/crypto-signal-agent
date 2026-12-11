@@ -9,7 +9,7 @@
  "in_streak": {},
  "out_streak": {},
  "suspended": {},
- "runs": 1695,
+ "runs": 1696,
  "last_eligibility": {
   "BTC": [],
   "ETH": [],
@@ -153,7 +153,6 @@
   ],
   "SOXLB": [
    "history",
-   "thin_book",
    "volume_7d"
   ],
   "BMT": [
@@ -209,7 +208,9 @@
   ]
  },
  "last_flags": {
-  "BTC": [],
+  "BTC": [
+   "wash_volume"
+  ],
   "ETH": [],
   "ZEC": [],
   "XRP": [],
