@@ -1,13 +1,13 @@
 # Weekly review · 2026-W50
 
-Made 2026-12-10 23:17 UTC by the hourly scan (engine/weekly_review.py). Live = the program's 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
+Made 2026-12-11 00:25 UTC by the hourly scan (engine/weekly_review.py). Live = the program's 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
 
 ## System check
 
-- ✅ nightly research ran on 7 of the last 7 days (last 2026-12-10 13:56 UTC) · today's run started late
-- ✅ hourly scan: last run 2026-12-10 23:17 UTC
+- ⚪ nightly research ran on 6 of the last 7 days (last 2026-12-10 13:56 UTC) · today pending
+- ✅ hourly scan: last run 2026-12-11 00:25 UTC
 - ✅ program rotation: 93 of 93 strategy / timeframe tests re-tested in the last 7 days
-- ✅ live watcher: last heartbeat 2026-12-10 22:00 UTC (13 min ago)
+- ✅ live watcher: last heartbeat 2026-12-10 23:06 UTC (12 min ago)
 - ✅ TEST setups closed this week (GitHub record): 52
 
 ## Totals
@@ -28,10 +28,10 @@ Made 2026-12-10 23:17 UTC by the hourly scan (engine/weekly_review.py). Live = t
 
 ## With vs without the 5m check (before fees)
 
-- watcher alerts (5m-confirmed): 18 plan results, +1.04R a trade
+- watcher alerts (5m-confirmed): 19 plan results, +0.93R a trade
 - every TEST setup (GitHub, no 5m check - your alerts and the silent records): 330, +0.16R a trade
 - the same setups side by side (live watcher twins, `confirm_5m.compare_tfs`):
-  - 4h: every setup without the 5m check -1.00R over 2 · the ones the 5m check passed none yet · the ones it rejected -1.00R over 2 · alerts sent (5m entry) +0.76R over 59 (plan results, before fees)
+  - 4h: every setup without the 5m check -1.00R over 2 · the ones the 5m check passed none yet · the ones it rejected -1.00R over 2 · alerts sent (5m entry) +0.73R over 60 (plan results, before fees)
 
 ## 📈 Live track record and drift monitor
 

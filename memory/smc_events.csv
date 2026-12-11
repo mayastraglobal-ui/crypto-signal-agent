@@ -51685,3 +51685,24 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-10 22:45,ZEC,15m,ORDER_BLOCK,bear,,757.72,762.03,,,1h,WEAK_BEAR,last bullish candle before the displacement,smc-1.0,Binance
 2026-12-10 23:00,ZEC,15m,FVG,bear,,748.48,757.3,1.101,,1h,WEAK_BEAR,,smc-1.0,Binance
 2026-12-10 23:15,ZEC,15m,FVG_RETRACE,bear,,748.48,757.3,,,1h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-11 00:00,BTC,1h,SWEEP,bull,46830.64,,,0.253,,4h,UNCLEAR,"sell-side liquidity swept (PDL, swing low)",smc-1.0,Binance
+2026-12-11 00:00,BTC,1h,BREAKER_RETEST,bear,,47000.01,47838.98,,,4h,UNCLEAR,failed order block retested from the other side,smc-1.0,Binance
+2026-12-10 23:30,BTC,30m,SWEEP,bull,46830.64,,,0.397,,1h,WEAK_BEAR,"sell-side liquidity swept (PDL, swing low)",smc-1.0,Binance
+2026-12-10 23:30,BTC,30m,FVG_RETRACE,bull,,46582.94,46761.16,,,1h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-11 00:00,BTC,15m,FVG,bear,,47049.61,47109.75,0.252,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-11 00:00,ETH,4h,OB_RETEST,bull,,1402.65,1439.73,,,1d,STRONG_BEAR,first return into the order block,smc-1.0,Binance
+2026-12-11 00:00,ETH,1h,SWEEP,bull,1446.35,,,0.549,,4h,RANGE,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-10 23:30,ETH,30m,SWEEP,bull,1440.0,,,0.263,,1h,WEAK_BEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-10 23:30,ETH,30m,FVG,bear,,1455.65,1460.2,0.395,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-11 00:00,SOL,4h,BOS,bear,58.58,,,0.341,,1d,WEAK_BEAR,no displacement,smc-1.0,Binance
+2026-12-11 00:00,SOL,1h,FVG,bear,,58.25,58.67,0.598,,4h,UNCLEAR,,smc-1.0,Binance
+2026-12-10 23:30,SOL,30m,FVG_RETRACE,bull,,57.6,58.01,,,1h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-10 23:30,SOL,30m,FVG,bear,,58.25,58.72,0.993,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-11 00:00,XRP,4h,SWEEP,bull,0.7801,,,0.165,,1d,STRONG_BEAR,"sell-side liquidity swept (PDL, swing low)",smc-1.0,Binance
+2026-12-11 00:00,XRP,4h,OB_INVALID,bull,,0.7946,0.8102,,,1d,STRONG_BEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-11 00:00,XRP,1h,SWEEP,bull,0.7801,,,0.393,,4h,UNCLEAR,"sell-side liquidity swept (PDL, swing low)",smc-1.0,Binance
+2026-12-11 00:00,XRP,1h,FVG,bear,,0.7839,0.7862,0.269,,4h,UNCLEAR,,smc-1.0,Binance
+2026-12-10 23:30,XRP,30m,SWEEP,bull,0.7801,,,0.591,,1h,WEAK_BEAR,"sell-side liquidity swept (PDL, swing low)",smc-1.0,Binance
+2026-12-10 23:30,XRP,30m,BREAKER_RETEST,bear,,0.7829,0.7869,,,1h,WEAK_BEAR,failed order block retested from the other side,smc-1.0,Binance
+2026-12-10 23:30,XRP,30m,FVG,bear,,0.7839,0.7876,0.632,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-10 23:30,ZEC,30m,FVG,bear,,753.35,757.3,0.343,,1h,WEAK_BEAR,,smc-1.0,Binance
