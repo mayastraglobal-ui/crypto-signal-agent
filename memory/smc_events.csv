@@ -51807,3 +51807,10 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-11 05:15,ZEC,15m,FVG_FILLED,bull,,742.41,746.0,,,1h,WEAK_BEAR,,smc-1.0,Binance
 2026-12-11 05:30,ZEC,15m,FVG,bear,,740.59,743.45,0.435,,1h,WEAK_BEAR,,smc-1.0,Binance
 2026-12-11 06:00,ZEC,15m,BOS,bear,736.61,,,0.348,,1h,WEAK_BEAR,no displacement,smc-1.0,Binance
+2026-12-11 07:00,BTC,15m,FVG,bull,,46675.94,46843.05,0.78,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-11 07:00,ETH,15m,FVG,bull,,1445.02,1448.69,0.53,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-11 06:30,SOL,30m,SWEEP,bull,57.45,,,0.2,,1h,WEAK_BEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-11 06:45,SOL,15m,FVG_RETRACE,bear,,57.77,57.85,,,1h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-11 06:45,SOL,15m,FVG_FILLED,bear,,57.77,57.85,,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-11 06:30,ZEC,15m,OB_INVALID,bull,,733.0,738.06,,,1h,WEAK_BEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-11 06:45,ZEC,15m,BREAKER_RETEST,bear,,733.0,738.06,,,1h,WEAK_BEAR,failed order block retested from the other side,smc-1.0,Binance
