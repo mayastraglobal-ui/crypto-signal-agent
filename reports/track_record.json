@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-11 21:12",
+ "utc": "2026-12-11 22:12",
  "settings": {
   "enabled": true,
   "streak_p": 0.05,
@@ -10,13 +10,13 @@
   "curve_points": 60
  },
  "total": {
-  "n": 500,
-  "wins": 206,
-  "win_rate": 41.2,
-  "avg_r": 0.202,
-  "total_r": 100.93,
+  "n": 501,
+  "wins": 207,
+  "win_rate": 41.3,
+  "avg_r": 0.205,
+  "total_r": 102.85,
   "max_dd_r": 59.47,
-  "cur_loss_run": 6,
+  "cur_loss_run": 0,
   "max_loss_run": 30,
   "sd": 1.494
  },
@@ -32,29 +32,29 @@
   "sd": 1.447
  },
  "silent": {
-  "n": 268,
-  "wins": 96,
-  "win_rate": 35.8,
-  "avg_r": 0.062,
-  "total_r": 16.67,
+  "n": 269,
+  "wins": 97,
+  "win_rate": 36.1,
+  "avg_r": 0.069,
+  "total_r": 18.59,
   "max_dd_r": 42.06,
-  "cur_loss_run": 2,
+  "cur_loss_run": 0,
   "max_loss_run": 17,
-  "sd": 1.504
+  "sd": 1.505
  },
  "alerts_known": true,
  "by_stage": {
   "TEST": {
    "label": "\ud83d\udd35 TEST",
-   "n": 330,
-   "wins": 122,
-   "win_rate": 37.0,
-   "avg_r": 0.118,
-   "total_r": 39.0,
+   "n": 331,
+   "wins": 123,
+   "win_rate": 37.2,
+   "avg_r": 0.124,
+   "total_r": 40.92,
    "max_dd_r": 47.91,
-   "cur_loss_run": 3,
+   "cur_loss_run": 0,
    "max_loss_run": 20,
-   "sd": 1.516
+   "sd": 1.517
   },
   "PAPER_TRADING": {
    "label": "\ud83d\udfe1 PAPER",
@@ -700,15 +700,15 @@
    "stage": "TEST",
    "label": "\ud83d\udd35 TEST",
    "live": {
-    "n": 16,
-    "wins": 6,
-    "win_rate": 37.5,
-    "avg_r": 0.181,
-    "total_r": 2.9,
+    "n": 17,
+    "wins": 7,
+    "win_rate": 41.2,
+    "avg_r": 0.283,
+    "total_r": 4.82,
     "max_dd_r": 5.69,
-    "cur_loss_run": 1,
+    "cur_loss_run": 0,
     "max_loss_run": 4,
-    "sd": 1.655
+    "sd": 1.657
    },
    "backtest": {
     "n": 503,
@@ -717,7 +717,7 @@
    },
    "verdict": "ok",
    "why": [],
-   "last_utc": "2026-12-05 17:29",
+   "last_utc": "2026-12-11 21:29",
    "sent": false
   },
   {
@@ -3317,8 +3317,8 @@
    "r": 103.9
   },
   {
-   "t": "2026-12-10 15:59",
-   "r": 100.93
+   "t": "2026-12-11 21:29",
+   "r": 102.85
   }
  ],
  "note": "Every TEST / PAPER / LIVE setup the hourly scan recorded (entry at the signal close, after fees). 'Your alerts' = the setups that could reach your Telegram (versions of one setup counted once); the silent research records are the other positive program pairs GitHub keeps for the research. The alerts actually sent and your \u2705 / \u274c are in the journal review."
