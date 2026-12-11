@@ -1,13 +1,13 @@
 # Weekly review · 2026-W50
 
-Made 2026-12-11 04:17 UTC by the hourly scan (engine/weekly_review.py). Live = the program's 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
+Made 2026-12-11 05:11 UTC by the hourly scan (engine/weekly_review.py). Live = the program's 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
 
 ## System check
 
 - ⚠️ nightly research ran on 6 of the last 7 days (last 2026-12-10 13:56 UTC) · today overdue
-- ✅ hourly scan: last run 2026-12-11 04:17 UTC
+- ✅ hourly scan: last run 2026-12-11 05:11 UTC
 - ✅ program rotation: 93 of 93 strategy / timeframe tests re-tested in the last 7 days
-- ✅ live watcher: last heartbeat 2026-12-11 02:21 UTC (56 min ago)
+- ✅ live watcher: last heartbeat 2026-12-11 03:28 UTC (50 min ago)
 - ✅ TEST setups closed this week (GitHub record): 52
 
 ## Totals
