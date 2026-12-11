@@ -51706,3 +51706,24 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-10 23:30,XRP,30m,BREAKER_RETEST,bear,,0.7829,0.7869,,,1h,WEAK_BEAR,failed order block retested from the other side,smc-1.0,Binance
 2026-12-10 23:30,XRP,30m,FVG,bear,,0.7839,0.7876,0.632,,1h,WEAK_BEAR,,smc-1.0,Binance
 2026-12-10 23:30,ZEC,30m,FVG,bear,,753.35,757.3,0.343,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-11 00:30,BTC,15m,FVG_RETRACE,bear,,47049.61,47109.75,,,1h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-11 00:45,BTC,15m,FVG_FILLED,bear,,47049.61,47109.75,,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-11 01:00,BTC,15m,OB_RETEST,bear,,47377.25,47467.56,,,1h,WEAK_BEAR,first return into the order block,smc-1.0,Binance
+2026-12-11 01:00,BTC,15m,FVG_FILLED,bear,,47148.36,47377.25,,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-11 01:00,ETH,30m,FVG_RETRACE,bear,,1455.65,1460.2,,,1h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-11 01:00,ETH,30m,FVG_FILLED,bear,,1455.65,1460.2,,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-11 01:00,ETH,15m,FVG_FILLED,bear,,1453.57,1461.01,,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-11 01:00,SOL,1h,BREAKER_RETEST,bear,,58.58,59.25,,,4h,UNCLEAR,failed order block retested from the other side,smc-1.0,Binance
+2026-12-11 01:00,SOL,1h,FVG_RETRACE,bear,,58.25,58.67,,,4h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-11 01:00,SOL,1h,FVG_FILLED,bear,,58.25,58.67,,,4h,UNCLEAR,,smc-1.0,Binance
+2026-12-11 01:00,SOL,30m,FVG_RETRACE,bear,,58.25,58.72,,,1h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-11 01:00,SOL,15m,FVG_RETRACE,bear,,58.37,58.84,,,1h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-11 01:00,SOL,15m,FVG,bull,,58.06,58.19,0.399,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-11 01:00,XRP,1h,FVG_RETRACE,bear,,0.7839,0.7862,,,4h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-11 01:00,XRP,30m,FVG_RETRACE,bear,,0.7839,0.7876,,,1h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-11 00:45,XRP,15m,SWEEP,bull,0.7767,,,0.133,,1h,WEAK_BEAR,"sell-side liquidity swept (PDL, swing low)",smc-1.0,Binance
+2026-12-11 01:00,ZEC,30m,OB_RETEST,bear,,754.46,762.11,,,1h,WEAK_BEAR,first return into the order block,smc-1.0,Binance
+2026-12-11 01:00,ZEC,30m,FVG_RETRACE,bear,,753.35,757.3,,,1h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-11 01:00,ZEC,30m,FVG_FILLED,bear,,753.35,757.3,,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-11 01:00,ZEC,15m,OB_RETEST,bear,,757.72,762.03,,,1h,WEAK_BEAR,first return into the order block,smc-1.0,Binance
+2026-12-11 01:00,ZEC,15m,FVG_FILLED,bear,,748.48,757.3,,,1h,WEAK_BEAR,,smc-1.0,Binance
