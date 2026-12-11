@@ -1945,3 +1945,6 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 ## 2026-12-11 16:28 UTC
 - **FLAG** BTC - possible wash volume: 24h volume is 1,386x the 1% order-book depth (flag only, not excluded)
 - **EXCLUDED** SOXLB - only 157 days of history (need 180); 7-day average volume $41M < $50M
+
+## 2026-12-11 21:12 UTC
+- **EXCLUDED** PREDICT - only 0 days of history (need 180); 7-day average volume $0k < $50M; 24h move +209.1% is beyond ±25% - suspended for the rest of the UTC day; order book too thin: $15k within 1% (need $250k); price data UNSAFE

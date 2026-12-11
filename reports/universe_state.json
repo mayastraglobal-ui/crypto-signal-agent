@@ -8,8 +8,10 @@
  ],
  "in_streak": {},
  "out_streak": {},
- "suspended": {},
- "runs": 1700,
+ "suspended": {
+  "PREDICT": "2026-12-11"
+ },
+ "runs": 1701,
  "last_eligibility": {
   "BTC": [],
   "ETH": [],
@@ -205,6 +207,13 @@
    "big_move",
    "thin_book",
    "volume_7d"
+  ],
+  "PREDICT": [
+   "big_move",
+   "data_unsafe",
+   "history",
+   "thin_book",
+   "volume_7d"
   ]
  },
  "last_flags": {
@@ -280,6 +289,7 @@
   "ALGO": [],
   "EDEN": [
    "data_degraded"
-  ]
+  ],
+  "PREDICT": []
  }
 }
