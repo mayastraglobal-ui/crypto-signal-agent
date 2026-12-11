@@ -1,13 +1,13 @@
 # Weekly review · 2026-W50
 
-Made 2026-12-11 16:28 UTC by the hourly scan (engine/weekly_review.py). Live = the program's 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
+Made 2026-12-11 17:12 UTC by the hourly scan (engine/weekly_review.py). Live = the program's 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
 
 ## System check
 
 - ✅ nightly research ran on 7 of the last 7 days (last 2026-12-11 15:42 UTC) · today's run started late
-- ✅ hourly scan: last run 2026-12-11 16:28 UTC
+- ✅ hourly scan: last run 2026-12-11 17:12 UTC
 - ✅ program rotation: 93 of 93 strategy / timeframe tests re-tested in the last 7 days
-- ✅ live watcher: last heartbeat 2026-12-11 14:16 UTC (62 min ago)
+- ✅ live watcher: last heartbeat 2026-12-11 16:25 UTC (4 min ago)
 - ✅ TEST setups closed this week (GitHub record): 51
 
 ## Totals
@@ -123,7 +123,7 @@ Made 2026-12-11 16:28 UTC by the hourly scan (engine/weekly_review.py). Live = t
 | P01-BREAKOUT-V2 | 1h | SOL | TEST | silent | 4 | 0 | -0.92R | -0.89R | 1 (-0.5R) | +0.03R | -0.92R over 4 trades: too early to say anything |
 | P01-BREAKOUT-V2 | 30m | SUI | TEST | silent | 4 | 0 | -1.06R | -1.02R | 1 (-1.0R) | +0.11R | -1.06R over 4 trades: too early to say anything |
 | P01-BREAKOUT-V4 | 4h | ETH | TEST | silent | 4 | 50 | +0.31R | +0.35R | 0 (+0.0R) | +0.21R | +0.31R over 4 trades: too early to say anything |
-| P04-MACD-SUPERTREND-V2 | 30m | XRP | TEST | silent | 4 | 75 | +1.18R | +1.25R | 2 (+1.4R) | +0.16R | +1.18R over 4 trades: too early to say anything |
+| P04-MACD-SUPERTREND-V2 | 30m | XRP | TEST | silent | 4 | 75 | +1.18R | +1.25R | 2 (+1.4R) | +0.17R | +1.18R over 4 trades: too early to say anything |
 | P12-LEADER-V3 | 1h | ZEC | TEST | silent | 4 | 0 | -1.04R | -1.01R | 2 (-2.1R) | +0.27R | -1.04R over 4 trades: too early to say anything |
 | TRD-H4-BREAKOUT-S3 | 1h | SUI | TEST | silent | 4 | 50 | +0.35R | +0.37R | 0 (+0.0R) | +0.07R | +0.35R over 4 trades: too early to say anything |
 | P04-MACD-SUPERTREND-V2 | 1h | SOL | TEST | silent | 3 | 33 | +0.10R | +0.15R | 0 (+0.0R) | +0.04R | +0.10R over 3 trades: too early to say anything |
