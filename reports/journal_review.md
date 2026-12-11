@@ -2,13 +2,13 @@
 
 From journal/my_trades.csv on the branch `journal` (the live watcher's Telegram buttons, the plan result of every alert and your /result replies). Plan = the backtest rules followed on 5m candles, before fees. Report only: nothing here changes a strategy, a gate or a cost.
 
-Last journal entry: 2026-12-10 23:05 UTC
-- Last 30 days: 80 alerts · took 74 · skipped 1 · no answer 5
-  - plan result: took +0.62R avg over 64 · skipped +2.50R avg over 1 · no answer +0.40R avg over 5
-  - your real results: +0.90R avg over 61 · gap to the plan +0.29R per trade (61)
+Last journal entry: 2026-12-11 03:34 UTC
+- Last 30 days: 79 alerts · took 73 · skipped 1 · no answer 5
+  - plan result: took +0.59R avg over 63 · skipped +2.50R avg over 1 · no answer +0.40R avg over 5
+  - your real results: +0.82R avg over 62 · gap to the plan +0.26R per trade (62)
 - All time: 97 alerts · took 90 · skipped 1 · no answer 6
   - plan result: took +0.72R avg over 79 · skipped +2.50R avg over 1 · no answer +0.17R avg over 6
-  - your real results: +0.92R avg over 75 · gap to the plan +0.22R per trade (75)
+  - your real results: +0.87R avg over 77 · gap to the plan +0.19R per trade (77)
 - Per strategy (all time): cell · alerts · took · plan avg · your avg
   - P01-BREAKOUT-V1 4h · 1 · 1 · -1.00R (1) · -1.20R (1)
   - P01-BREAKOUT-V2 30m · 4 · 2 · +1.62R (4) · +2.50R (2)
@@ -20,9 +20,9 @@ Last journal entry: 2026-12-10 23:05 UTC
   - P07-SQUEEZE-RETEST-V1 4h · 2 · 2 · +2.50R (2) · +2.50R (2)
   - P07-SQUEEZE-RETEST-V3 4h · 2 · 2 · +2.50R (1) · +2.50R (1)
   - P12-LEADER-V1 4h · 1 · 1 · -1.00R (1) · -1.20R (1)
-  - P12-LEADER-V2 4h · 4 · 4 · -0.60R (3) · -0.40R (2)
+  - P12-LEADER-V2 4h · 4 · 4 · -0.60R (3) · -0.60R (3)
   - TRD-H4-BREAKOUT-S3 1h · 16 · 16 · +0.77R (16) · +0.80R (14)
-  - donchian_breakout-VEXIT 4h · 16 · 14 · +0.60R (15) · +1.12R (12)
+  - donchian_breakout-VEXIT 4h · 16 · 14 · +0.60R (15) · +0.96R (13)
   - donchian_breakout-VEXIT-FDISP 4h · 17 · 17 · +1.69R (17) · +2.02R (17)
   - donchian_breakout-VEXIT-FDISP-FRETEST 4h · 2 · 2 · +2.50R (2) · +2.50R (2)
   - donchian_breakout-VEXIT-FDISP-S2 4h · 6 · 4 · -0.42R (6) · -1.00R (4)
@@ -31,7 +31,7 @@ Last journal entry: 2026-12-10 23:05 UTC
 - With vs without the 5m check (the same setups):
   - 4h: every setup without the 5m check -1.00R over 2 · the ones the 5m check passed none yet · the ones it rejected -1.00R over 2 · alerts sent (5m entry) +0.73R over 60 (plan results, before fees)
 - Findings:
-  - Your real results are +0.22R per trade above the plan (75 trades) - your execution adds to the strategy.
+  - Your real results are +0.19R per trade above the plan (77 trades) - your execution adds to the strategy.
 
 ## LIVE scanner and watcher comparison
 
@@ -54,7 +54,7 @@ Latest 30 of 28 records, UTC. Scanner R includes modeled fees. Watcher plan R is
 | 2026-12-04 23:59 / — | BNB SHORT donchian_breakout-VEXIT 1.0 4h | scanner only / correlated | 430.47 / NO_TRADE / 2026-12-05 01:17 / — | — / — / — / — | — |
 | 2026-12-04 23:59 / — | BNB SHORT donchian_breakout-VEXIT-FDISP 1.0 4h | scanner only / correlated | 430.47 / NO_TRADE / 2026-12-05 01:17 / — | — / — / — / — | — |
 | 2026-12-04 23:59 / — | SUI SHORT donchian_breakout-VEXIT 1.0 4h | scanner only / correlated | 0.5556 / NO_TRADE / 2026-12-05 01:17 / — | — / — / — / — | — |
-| 2026-12-04 19:59 / 2026-12-04 20:00 | BTC SHORT donchian_breakout-VEXIT 1.0 4h | blocked by scanner / correlated | 48786.33 / NO_TRADE / 2026-12-04 20:11 / — | 48761.4 / plan / 2026-12-09 10:25 / 1.0 | — |
+| 2026-12-04 19:59 / 2026-12-04 20:00 | BTC SHORT donchian_breakout-VEXIT 1.0 4h | blocked by scanner / correlated | 48786.33 / NO_TRADE / 2026-12-04 20:11 / — | 48761.4 / plan / 2026-12-09 10:25 / 1.0 | -1.0 |
 | 2026-12-04 19:59 / — | BTC SHORT donchian_breakout 1.0 4h | scanner only / correlated;rr_tp1 | 48786.33 / NO_TRADE / 2026-12-04 20:11 / — | — / — / — / — | — |
 | 2026-12-04 19:59 / — | SOL SHORT donchian_breakout 1.0 4h | scanner only / correlated;rr_tp1;path | 62.13 / NO_TRADE / 2026-12-04 20:11 / — | — / — / — / — | — |
 | 2026-12-04 19:59 / — | SOL SHORT donchian_breakout-VEXIT 1.0 4h | scanner only / correlated;path | 62.13 / NO_TRADE / 2026-12-04 20:11 / — | — / — / — / — | — |

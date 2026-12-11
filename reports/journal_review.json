@@ -1,5 +1,5 @@
 {
- "last_entry_utc": "2026-12-10 23:05",
+ "last_entry_utc": "2026-12-11 03:34",
  "days": 30,
  "all": {
   "alerts": 97,
@@ -31,15 +31,15 @@
    "wins": 46
   },
   "yours": {
-   "n": 75,
-   "total_r": 69.22,
-   "avg_r": 0.923,
+   "n": 77,
+   "total_r": 67.22,
+   "avg_r": 0.873,
    "wins": 46
   },
   "gap": {
-   "n": 75,
-   "total_r": 16.774,
-   "avg_r": 0.224,
+   "n": 77,
+   "total_r": 14.774,
+   "avg_r": 0.192,
    "wins": 9
   },
   "early": {
@@ -57,18 +57,18 @@
     "wins": 0
    }
   },
-  "missing_result": 5
+  "missing_result": 3
  },
  "recent": {
-  "alerts": 80,
-  "took": 74,
+  "alerts": 79,
+  "took": 73,
   "skipped": 1,
   "no_answer": 5,
   "plan_took": {
-   "n": 64,
-   "total_r": 39.772,
-   "avg_r": 0.621,
-   "wins": 34
+   "n": 63,
+   "total_r": 37.272,
+   "avg_r": 0.592,
+   "wins": 33
   },
   "plan_skipped": {
    "n": 1,
@@ -83,21 +83,21 @@
    "wins": 2
   },
   "plan_all": {
-   "n": 70,
-   "total_r": 44.272,
-   "avg_r": 0.632,
-   "wins": 37
+   "n": 69,
+   "total_r": 41.772,
+   "avg_r": 0.605,
+   "wins": 36
   },
   "yours": {
-   "n": 61,
-   "total_r": 55.1,
-   "avg_r": 0.903,
-   "wins": 38
+   "n": 62,
+   "total_r": 50.6,
+   "avg_r": 0.816,
+   "wins": 37
   },
   "gap": {
-   "n": 61,
-   "total_r": 17.828,
-   "avg_r": 0.292,
+   "n": 62,
+   "total_r": 15.828,
+   "avg_r": 0.255,
    "wins": 7
   },
   "early": {
@@ -115,7 +115,7 @@
     "wins": 0
    }
   },
-  "missing_result": 4
+  "missing_result": 2
  },
  "per_strategy": [
   {
@@ -225,8 +225,8 @@
    "skipped": 0,
    "plan_avg_r": -0.6,
    "plan_n": 3,
-   "your_avg_r": -0.4,
-   "your_n": 2
+   "your_avg_r": -0.6,
+   "your_n": 3
   },
   {
    "cell": "TRD-H4-BREAKOUT-S3 1h",
@@ -245,8 +245,8 @@
    "skipped": 0,
    "plan_avg_r": 0.6,
    "plan_n": 15,
-   "your_avg_r": 1.125,
-   "your_n": 12
+   "your_avg_r": 0.962,
+   "your_n": 13
   },
   {
    "cell": "donchian_breakout-VEXIT-FDISP 4h",
@@ -370,7 +370,7 @@
   }
  },
  "findings": [
-  "Your real results are +0.22R per trade above the plan (75 trades) - your execution adds to the strategy."
+  "Your real results are +0.19R per trade above the plan (77 trades) - your execution adds to the strategy."
  ],
  "decisions": [
   {
@@ -753,7 +753,7 @@
    "watcher_status": "plan",
    "scanner_net_r": "",
    "watcher_plan_r": "1.0",
-   "reported_r": null
+   "reported_r": "-1.0"
   },
   {
    "match": "scanner only",
