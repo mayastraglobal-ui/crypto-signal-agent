@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-12 19:11",
+ "generated_utc": "2026-12-12 20:16",
  "book": {
-  "utc": "2026-12-12 19:11",
-  "beijing": "2026-12-13 03:11",
+  "utc": "2026-12-12 20:16",
+  "beijing": "2026-12-13 04:16",
   "active": [],
   "awaiting": [],
   "paper": [
@@ -20,7 +20,7 @@
     "tp1": 351.7629736971451,
     "sim_tf": "4h",
     "since": "2026-12-04 23:59",
-    "open_r": -0.55,
+    "open_r": -0.5,
     "next_action": "HOLD"
    },
    {
@@ -37,7 +37,7 @@
     "tp1": 361.601351985002,
     "sim_tf": "4h",
     "since": "2026-12-05 04:00",
-    "open_r": -0.3,
+    "open_r": -0.25,
     "next_action": "HOLD"
    },
    {
@@ -54,7 +54,7 @@
     "tp1": 361.601351985002,
     "sim_tf": "4h",
     "since": "2026-12-05 04:00",
-    "open_r": -0.3,
+    "open_r": -0.25,
     "next_action": "HOLD"
    },
    {
@@ -71,7 +71,7 @@
     "tp1": 351.7629736971451,
     "sim_tf": "4h",
     "since": "2026-12-04 23:59",
-    "open_r": -0.55,
+    "open_r": -0.5,
     "next_action": "HOLD"
    },
    {
@@ -88,7 +88,7 @@
     "tp1": 351.7729736971451,
     "sim_tf": "4h",
     "since": "2026-12-04 23:59",
-    "open_r": -0.55,
+    "open_r": -0.5,
     "next_action": "HOLD"
    }
   ],
@@ -106,10 +106,10 @@
   "empty": false
  },
  "text": [
-  "POSITION BOOK \u2014 2026-12-12 19:11 UTC / 2026-12-13 03:11 Beijing",
+  "POSITION BOOK \u2014 2026-12-12 20:16 UTC / 2026-12-13 04:16 Beijing",
   "Active:    none",
   "Awaiting:  none",
-  "Paper:     BNB \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-S2 v1.0 \u00b7 entry 430.4700 \u00b7 stop 469.8235 \u00b7 open -0.55R \u00b7 HOLD (PAPER_TRADING) | BNB \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST v1.0 \u00b7 entry 440.3084 \u00b7 stop 479.6619 \u00b7 open -0.30R \u00b7 HOLD (PAPER_TRADING) | BNB \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-FRETEST v1.0 \u00b7 entry 440.3084 \u00b7 stop 479.6619 \u00b7 open -0.30R \u00b7 HOLD (PAPER_TRADING) | BNB \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 430.4700 \u00b7 stop 469.8235 \u00b7 open -0.55R \u00b7 HOLD (VALIDATION) | BNB \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-S4 v1.0 \u00b7 entry 430.4800 \u00b7 stop 469.8335 \u00b7 open -0.55R \u00b7 HOLD (PAPER_TRADING)",
+  "Paper:     BNB \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-S2 v1.0 \u00b7 entry 430.4700 \u00b7 stop 469.8235 \u00b7 open -0.50R \u00b7 HOLD (PAPER_TRADING) | BNB \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST v1.0 \u00b7 entry 440.3084 \u00b7 stop 479.6619 \u00b7 open -0.25R \u00b7 HOLD (PAPER_TRADING) | BNB \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-FRETEST v1.0 \u00b7 entry 440.3084 \u00b7 stop 479.6619 \u00b7 open -0.25R \u00b7 HOLD (PAPER_TRADING) | BNB \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V3 v1.0 \u00b7 entry 430.4700 \u00b7 stop 469.8235 \u00b7 open -0.50R \u00b7 HOLD (VALIDATION) | BNB \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-S4 v1.0 \u00b7 entry 430.4800 \u00b7 stop 469.8335 \u00b7 open -0.50R \u00b7 HOLD (PAPER_TRADING)",
   "Closed:    none",
   "Day: +0.00R (limit -3R) \u00b7 Week: -0.53R (limit -6R) \u00b7 Heat: 0/3",
   "Risk:      no halt \u00b7 risk per trade 0.5%"
@@ -255,7 +255,7 @@
    "stage": "VALIDATION",
    "direction": "LONG",
    "state": "WATCH",
-   "rules_true": "1/4",
+   "rules_true": "0/4",
    "missing": null
   },
   {
@@ -387,7 +387,7 @@
    "stage": "VALIDATION",
    "direction": "LONG",
    "state": "WATCH",
-   "rules_true": "1/4",
+   "rules_true": "0/4",
    "missing": null
   },
   {
@@ -442,7 +442,7 @@
    "stage": "VALIDATION",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "2/5",
+   "rules_true": "1/5",
    "missing": null
   },
   {
@@ -453,7 +453,7 @@
    "stage": "VALIDATION",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "2/4",
+   "rules_true": "1/4",
    "missing": null
   },
   {
@@ -728,7 +728,7 @@
    "stage": "VALIDATION",
    "direction": "LONG",
    "state": "WATCH",
-   "rules_true": "1/4",
+   "rules_true": "0/4",
    "missing": null
   },
   {
@@ -849,7 +849,7 @@
    "stage": "VALIDATION",
    "direction": "LONG",
    "state": "WATCH",
-   "rules_true": "1/4",
+   "rules_true": "0/4",
    "missing": null
   },
   {
