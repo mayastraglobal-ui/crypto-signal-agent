@@ -647,3 +647,11 @@ BACKTESTING = tested, not good enough yet · VALIDATION = passed the backtest ga
 
 ## 2026-12-11 15:42 UTC
 - **donchian_breakout-VEXIT-S4@1.0 4h**: PAPER_TRADING → **RETIRED** (last 20 paper signals average -0.42R (limit -0.10R))
+
+## 2026-12-12 15:02 UTC
+- **P01-BREAKOUT-V5-FRETEST@1.0 30m**: FAILED → **BACKTESTING** (avg +0.00R/trade (needs +0.10R); profit factor 1.01; recovery factor 0.10 (net +7.8R / max drawdown 75.6R) - needs 3; Monte Carlo 95% worst drawdown per 100 trades 27.2R - limit 17R; longest drawdown 1095 days = 60% of the tested period (limit 55%); not profitable in BOTH train and unseen test)
+- **P07-SQUEEZE-RETEST-V2@1.0 1h**: BACKTESTING → **FAILED** (avg +0.01R/trade (needs +0.10R); profit factor 1.02; recovery factor 0.17 (net +10.5R / max drawdown 62.6R) - needs 3; Monte Carlo 95% worst drawdown per 100 trades 29.4R - limit 17R; not profitable in BOTH train and unseen test)
+- **donchian_breakout-VEXIT-FDISP@1.0 30m**: FAILED → **BACKTESTING** (avg +0.00R/trade (needs +0.10R); profit factor 1.01; recovery factor 0.06 (net +4.6R / max drawdown 75.1R) - needs 3; Monte Carlo 95% worst drawdown per 100 trades 30.1R - limit 17R; longest drawdown 1621 days = 90% of the tested period (limit 55%); not profitable in BOTH train and unseen test)
+- **donchian_breakout-VEXIT-FDISP-S1@1.0 30m**: FAILED → **BACKTESTING** (avg +0.00R/trade (needs +0.10R); profit factor 1.01; recovery factor 0.07 (net +5.4R / max drawdown 81.1R) - needs 3; Monte Carlo 95% worst drawdown per 100 trades 29.7R - limit 17R; longest drawdown 1656 days = 92% of the tested period (limit 55%); not profitable in BOTH train and unseen test)
+- **donchian_breakout-VEXIT-FDISP-S1@1.0 4h**: BACKTESTING → **PAPER_TRADING** (passed every Phase 8 test - paper signals start (logged, PAPER emails))
+- **donchian_breakout-VEXIT-S4-FDISP@1.0 4h**: BACKTESTING → **VALIDATION** (multiple-testing bar: t-statistic 3.66 of the average trade, needs 3.79 after 674 trials; HIGH OVERFITTING RISK: 53% of the profit from window 5)
