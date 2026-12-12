@@ -52265,3 +52265,22 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-12 16:45,ZEC,15m,FVG,bear,,732.76,734.23,0.323,,1h,UNCLEAR,,smc-1.0,Binance
 2026-12-12 17:00,ZEC,15m,FVG_RETRACE,bear,,732.76,734.23,,,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
 2026-12-12 17:00,ZEC,15m,FVG_FILLED,bear,,732.76,734.23,,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-12 17:30,BTC,30m,FVG,bear,,47987.64,48054.95,0.31,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-12 17:15,BTC,15m,FVG_FILLED,bull,,47889.91,47952.3,,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-12 17:15,BTC,15m,FVG,bear,,47987.64,48071.8,0.542,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-12 18:00,ETH,1h,BREAKER_RETEST,bull,,1453.25,1464.21,,,4h,RANGE,failed order block retested from the other side,smc-1.0,Binance
+2026-12-12 18:00,ETH,1h,FVG,bear,,1467.19,1470.53,0.361,,4h,RANGE,,smc-1.0,Binance
+2026-12-12 17:30,ETH,30m,OB_INVALID,bull,,1465.75,1472.87,,,1h,UNCLEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-12 17:30,ETH,30m,FVG,bear,,1467.19,1471.06,0.68,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-12 18:00,ETH,30m,BREAKER_RETEST,bear,,1465.75,1472.87,,,1h,UNCLEAR,failed order block retested from the other side,smc-1.0,Binance
+2026-12-12 18:00,SOL,30m,SWEEP,bull,57.76,,,0.327,,1h,COMPRESSION,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-12 17:15,SOL,15m,BOS,bear,57.83,,,0.195,,1h,COMPRESSION,no displacement,smc-1.0,Binance
+2026-12-12 17:45,SOL,15m,SWEEP,bull,57.76,,,0.456,,1h,COMPRESSION,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-12 17:15,XRP,15m,BOS,bear,0.7834,,,0.136,,1h,UNCLEAR,no displacement,smc-1.0,Binance
+2026-12-12 17:30,XRP,15m,FVG,bear,,0.7837,0.7845,0.361,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-12 17:45,XRP,15m,FVG_RETRACE,bear,,0.7837,0.7845,,,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-12 17:45,XRP,15m,FVG_FILLED,bear,,0.7837,0.7845,,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-12 18:00,ZEC,1h,BREAKER_RETEST,bull,,717.9,726.12,,,4h,WEAK_BEAR,failed order block retested from the other side,smc-1.0,Binance
+2026-12-12 17:30,ZEC,30m,FVG_RETRACE,bull,,726.45,728.49,,,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-12 18:00,ZEC,30m,FVG_FILLED,bull,,726.45,728.49,,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-12 17:45,ZEC,15m,FVG_RETRACE,bull,,724.98,727.35,,,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
