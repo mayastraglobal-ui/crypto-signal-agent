@@ -37,7 +37,7 @@
   "paused": []
  },
  "week": "2026-W50",
- "utc": "2026-12-12 15:47",
+ "utc": "2026-12-12 16:11",
  "final": false,
  "rows": [
   {
@@ -1271,7 +1271,7 @@
     }
    },
    "backtest": {
-    "n": 706,
+    "n": 707,
     "avg_r": 0.021,
     "win_rate": 34.8
    },
@@ -1370,9 +1370,9 @@
     }
    },
    "backtest": {
-    "n": 271,
-    "avg_r": 0.068,
-    "win_rate": 33.6
+    "n": 272,
+    "avg_r": 0.064,
+    "win_rate": 33.5
    },
    "confidence": "-0.57R over 7 trades: too early to say anything",
    "sent": false
@@ -1614,9 +1614,9 @@
     }
    },
    "backtest": {
-    "n": 652,
-    "avg_r": 0.036,
-    "win_rate": 36.5
+    "n": 653,
+    "avg_r": 0.034,
+    "win_rate": 36.4
    },
    "confidence": "+0.13R over 10 trades: still uncertain - could be luck",
    "sent": false
@@ -1667,9 +1667,9 @@
     }
    },
    "backtest": {
-    "n": 356,
-    "avg_r": 0.028,
-    "win_rate": 38.2
+    "n": 357,
+    "avg_r": 0.025,
+    "win_rate": 38.1
    },
    "confidence": "+0.23R over 7 trades: too early to say anything",
    "sent": false
@@ -3845,7 +3845,7 @@
   },
   {
    "ok": true,
-   "text": "hourly scan: last run 2026-12-12 15:47 UTC"
+   "text": "hourly scan: last run 2026-12-12 16:11 UTC"
   },
   {
    "ok": true,
@@ -3853,7 +3853,7 @@
   },
   {
    "ok": true,
-   "text": "live watcher: last heartbeat 2026-12-12 14:05 UTC (12 min ago)"
+   "text": "live watcher: last heartbeat 2026-12-12 15:40 UTC (8 min ago)"
   },
   {
    "ok": true,
@@ -3899,11 +3899,11 @@
   "new": 0,
   "retired": [],
   "lines": [
-   "P01-BREAKOUT-V2-FDISP-FNOTEXT@1.0 30m (NOTEXT for overextended_entry): +0.26R vs parent +0.03R, unseen +0.47R vs +0.17R - helped",
-   "P01-BREAKOUT-V2-FDISP-FRETEST@1.0 30m (RETEST for overextended_entry): +0.12R vs parent +0.03R, unseen +0.28R vs +0.17R - helped",
-   "P01-BREAKOUT-V2-FDISP@1.0 30m (DISP for false_breakout): +0.03R vs parent -0.01R, unseen +0.17R vs +0.11R - helped",
-   "P01-BREAKOUT-V2-FRETEST@1.0 30m (RETEST for false_breakout): +0.05R vs parent -0.01R, unseen +0.16R vs +0.11R - helped",
-   "P01-BREAKOUT-V5-FDISP-FRETEST@1.0 15m (RETEST for false_breakout): +0.01R vs parent -0.14R, unseen +0.04R vs -0.10R - helped",
+   "P01-BREAKOUT-V2-FDISP-FNOTEXT@1.0 30m (NOTEXT for overextended_entry): +0.28R vs parent +0.05R, unseen +0.47R vs +0.19R - helped",
+   "P01-BREAKOUT-V2-FDISP-FRETEST@1.0 30m (RETEST for overextended_entry): +0.14R vs parent +0.05R, unseen +0.29R vs +0.19R - helped",
+   "P01-BREAKOUT-V2-FDISP@1.0 30m (DISP for false_breakout): +0.05R vs parent +0.01R, unseen +0.19R vs +0.12R - helped",
+   "P01-BREAKOUT-V2-FRETEST@1.0 30m (RETEST for false_breakout): +0.07R vs parent +0.01R, unseen +0.17R vs +0.12R - helped",
+   "P01-BREAKOUT-V5-FDISP-FRETEST@1.0 15m (RETEST for false_breakout): +0.01R vs parent -0.13R, unseen +0.03R vs -0.10R - helped",
    "repair record: RETEST helped 12 of 12, DISP helped 6 of 9, NOTEXT helped 5 of 5, HTF helped 0 of 1"
   ]
  },
@@ -3971,7 +3971,7 @@
     "caught": false
    }
   ],
-  "checked_utc": "2026-12-12 14:17",
+  "checked_utc": "2026-12-12 15:48",
   "lines": [
    "27 shock(s) this week, 23 sent to Telegram (the rest: over the daily cap, paused or /shock off)",
    "by kind: fast move 6, broke yesterday's high 11, volume spike 13",
