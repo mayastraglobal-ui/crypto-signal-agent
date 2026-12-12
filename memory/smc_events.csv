@@ -52330,3 +52330,22 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-12 22:00,XRP,30m,FVG_FILLED,bear,,0.7809,0.7834,,,1h,COMPRESSION,,smc-1.0,Binance
 2026-12-12 21:15,XRP,15m,FVG_FILLED,bull,,0.7808,0.7816,,,1h,COMPRESSION,,smc-1.0,Binance
 2026-12-12 21:45,XRP,15m,FVG_FILLED,bear,,0.7826,0.7838,,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-12 23:00,BTC,1h,FVG,bull,,47875.39,47969.58,0.323,,4h,RANGE,,smc-1.0,Binance
+2026-12-12 22:15,BTC,15m,FVG_RETRACE,bull,,47940.11,47993.8,,,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-12 23:15,BTC,15m,CHOCH,bear,47722.58,,,1.725,,1h,TRANSITION,with displacement,smc-1.0,Binance
+2026-12-12 23:15,BTC,15m,ORDER_BLOCK,bear,,47994.11,48163.44,,,1h,TRANSITION,last bullish candle before the displacement,smc-1.0,Binance
+2026-12-12 23:15,BTC,15m,FVG_FILLED,bull,,47940.11,47993.8,,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-12 22:30,ETH,30m,FVG_FILLED,bear,,1467.19,1471.06,,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-12 22:30,ETH,30m,FVG,bull,,1465.5,1466.76,0.25,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-12 22:15,ETH,15m,FVG_RETRACE,bull,,1465.5,1467.18,,,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-12 22:30,ETH,15m,FVG_FILLED,bear,,1469.43,1471.28,,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-12 23:15,ETH,15m,SWEEP,bull,1453.48,,,0.159,,1h,COMPRESSION,"sell-side liquidity swept (equal lows, swing low)",smc-1.0,Binance
+2026-12-12 23:15,ETH,15m,BOS,bear,1461.9,,,2.284,,1h,COMPRESSION,with displacement,smc-1.0,Binance
+2026-12-12 23:15,ETH,15m,ORDER_BLOCK,bear,,1467.51,1471.46,,,1h,COMPRESSION,last bullish candle before the displacement,smc-1.0,Binance
+2026-12-12 23:15,ETH,15m,FVG_FILLED,bull,,1465.5,1467.18,,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-12 23:15,SOL,15m,BOS,bear,57.42,,,2.365,,1h,COMPRESSION,with displacement,smc-1.0,Binance
+2026-12-12 23:15,SOL,15m,ORDER_BLOCK,bear,,57.55,57.71,,,1h,COMPRESSION,last bullish candle before the displacement,smc-1.0,Binance
+2026-12-12 23:15,XRP,15m,BOS,bear,0.7802,,,2.596,,1h,COMPRESSION,with displacement,smc-1.0,Binance
+2026-12-12 23:15,XRP,15m,ORDER_BLOCK,bear,,0.7824,0.784,,,1h,COMPRESSION,last bullish candle before the displacement,smc-1.0,Binance
+2026-12-12 23:15,ZEC,15m,BOS,bear,722.9,,,1.495,,1h,UNCLEAR,with displacement,smc-1.0,Binance
+2026-12-12 23:15,ZEC,15m,ORDER_BLOCK,bear,,725.19,727.37,,,1h,UNCLEAR,last bullish candle before the displacement,smc-1.0,Binance
