@@ -139,12 +139,13 @@ def channel_on_5m(m5, card, n, d, from_ms=0):
     line = lo.rolling(n, min_periods=n).min() if d == 1 else lo.rolling(n, min_periods=n).max()
     c = card["close"].astype(float)
     beyond = ((c < line.shift(1)) if d == 1 else (c > line.shift(1))).to_numpy()
-    m = tfm.align_higher(m5, pd.DataFrame({"close_time": card["close_time"].to_numpy(), "ln": line.to_numpy()}), ["ln"])
-    ends = card["close_time"].to_numpy(dtype=np.int64)[beyond]
-    ends = ends[ends >= int(from_ms)]
-    ct5 = m5["close_time"].to_numpy(dtype=np.int64)
-    return dict(chan_line=m["ln"].to_numpy(dtype=float),
-                chan_exit=ct5 >= ends.min() if len(ends) else np.zeros(len(m5), dtype=bool))
+    times = card["close_time"].to_numpy(dtype=np.int64)
+    # Keep the crossing time so a pending limit can ignore breaks before its fill, even during catch-up.
+    crossings = np.maximum.accumulate(np.where(beyond, times, -1))
+    levels = pd.DataFrame(dict(close_time=times, ln=line.to_numpy(), crossing=crossings))
+    aligned = tfm.align_higher(m5, levels, ["ln", "crossing"])
+    last = aligned["crossing"].fillna(-1).to_numpy(dtype=np.int64)
+    return dict(chan_line=aligned["ln"].to_numpy(dtype=float), chan_exit=last >= from_ms, chan_exit_ms=last)
 
 
 def log(*a):
@@ -710,6 +711,7 @@ class Watcher:
                 if f"{sspec.key(s)}|{tf}" in self.tests and (sspec.key(s), tf) not in have:
                     self.watch.append((s, tf, "TEST"))
         self.cards = {sspec.key(s): s for s in cards}
+        self._restore_channel_exits()
         self.cell_avg = {k: float(c["avg_r"]) for k, c in reg["cells"].items()   # merging PAPER / LIVE alerts
                          if str(c.get("avg_r", "")).strip() not in ("", "nan", "None")}
         try:
@@ -1096,6 +1098,22 @@ class Watcher:
             log(f"WATCH {a['coin']} {a['tf']} {a['strategy']}: " + ("sent" if ok else f"NOT sent ({err})"))
         return ok
 
+    def _restore_channel_exits(self):
+        """Recover the channel omitted by older watchers using the exact saved strategy version."""
+        for group in ("alerts", "trades", "shadow"):
+            for item in self.state[group].values():
+                if item.get("chan_n") is not None or item.get("closed") or item.get("choice") in ("done", "closed"):
+                    continue
+                card = self.cards.get(f"{item.get('strategy')}@{item.get('version')}")
+                if not card or item.get("tf") not in card["timeframes"] or item.get("d") not in (1, -1):
+                    continue
+                n = fl.channel_exit(card, item["d"])
+                if n:
+                    item["chan_n"] = n
+                    if group != "alerts":
+                        # Never turn a previously processed candle into a new exit on upgrade.
+                        item["chan_from"] = max(item.get("chan_from") or 0, item["checked_ms"])
+
     def _remember(self, a):
         """Keep what the buttons and the follow-up need; returns the alert id (in the buttons' data)."""
         self.state["next_id"] = int(self.state["next_id"]) + 1
@@ -1103,7 +1121,7 @@ class Watcher:
         self.state["alerts"][aid] = dict({k: a.get(k) for k in ("label", "coin", "inst", "d", "tf", "strategy",
                                           "version", "entry", "R", "tps", "split", "max_hold", "close_ms", "sent_ms",
                                           "limit_bars", "manage", "inval", "be_frac", "test", "program", "market", "gate",
-                                          "against")},
+                                          "against", "chan_n")},
                                          choice=None, msg_id=None)
         if a["label"] == "LIVE":
             # Freeze the actual modeled allocation after the leverage cap.
@@ -1138,6 +1156,7 @@ class Watcher:
         side = "LONG" if a["d"] == 1 else "SHORT"
         if pe:
             what = {"stop": "hit its stop", "tp": "reached its targets", "time": "reached its time stop",
+                    "channel": "reached its trend exit",
                     "expired": "expired (the limit order was not filled)"}.get(pe.get("kind"), "finished")
             return (f"⏰ <b>Too late</b> - this {side} {a['coin']} setup already {what} at {lv.bj(pe['at_ms'])}"
                     + (f" (plan {pe['r']:+.2f}R)" if pe.get("r") is not None else "")
@@ -1971,7 +1990,7 @@ class Watcher:
         self.state["next_id"] = int(self.state["next_id"]) + 1
         sid = f"n5{int(now_ms) // 1000:x}{self.state['next_id'] % 1000:03d}"
         a = {k: p.get(k) for k in ("label", "coin", "inst", "d", "tf", "strategy", "version", "entry", "R", "tps",
-                                   "split", "max_hold", "close_ms", "limit_bars", "manage", "inval", "be_frac")}
+                                   "split", "max_hold", "close_ms", "limit_bars", "manage", "inval", "be_frac", "chan_n")}
         t = fl.open_trade(a, sid, int(p["close_ms"]) + 1, self.cfg.get("trade_plan"))
         t.update(no5m=True, five_min=None)
         self.state["shadow"][sid] = t

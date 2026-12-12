@@ -34,6 +34,29 @@ def bars(rows, start=T0):
 
 
 class Follow(unittest.TestCase):
+    def test_channel_only_closes_remainder_after_tp1_and_stop_still_wins(self):
+        trade = fl.open_trade(dict(alert(), chan_n=10), "a", T0)
+        fl.step(trade, bars([(100, 102, 99.5, 101)]))
+        self.assertEqual(trade["remaining"], 0.5)
+        stopped = copy.deepcopy(trade)
+        bar = bars([(101, 101.2, 100.2, 100.5)], start=T0 + M5)[0]
+        events = fl.step(trade, [dict(bar, chan_exit=True)])
+        self.assertEqual(events[0]["kind"], "channel")
+        self.assertAlmostEqual(events[0]["result_r"], 1.25)
+        events = fl.step(stopped, [dict(bar, low=99.9, chan_exit=True)])
+        self.assertEqual(events[0]["kind"], "stop")
+
+    def test_channel_break_before_limit_fill_does_not_close_trade(self):
+        trade = fl.open_trade(dict(alert(), chan_n=2, limit_bars=5), "a", T0)
+        prior = bars([(102, 103, 101.5, 102)] * 2, start=T0 - 2*M5)
+        series = prior + bars([(102, 102, 100.5, 101), (101, 101, 99.8, 100),
+                               (100, 101, 100, 100.5), (100.5, 101, 99.5, 99.6)])
+        df = pd.DataFrame(series)
+        marked = df.assign(**LW.channel_on_5m(df, df, 2, 1, T0)).to_dict("records")
+        self.assertEqual([ev["kind"] for ev in fl.step(trade, marked[:-1])], ["fill", "line"])
+        self.assertFalse(trade["closed"])
+        self.assertEqual(fl.step(trade, marked[-1:])[0]["kind"], "channel")
+
     def test_tp1_moves_the_stop_to_entry_then_stopped_at_entry(self):
         t = fl.open_trade(alert(), "a1", T0, TP_CFG)
         ev = fl.step(t, bars([(100, 101, 99.5, 100.5), (100.5, 102.2, 100.4, 101.5), (101.5, 101.6, 99.9, 100.2)]))
@@ -255,6 +278,63 @@ class Bot(unittest.TestCase):
         self.assertEqual(self.w.state["shadow"], {})
         self.w.on_update(self.press(f"skip|{aid}"), self.now)                  # finished: the choice is final
         self.assertEqual(self.w.state["alerts"][aid]["choice"], "done")
+
+    def test_channel_exit_from_live_alert_to_telegram_and_journal(self):
+        h4 = 48 * M5
+        end = T0 + h4
+        for name in ("donchian_breakout", "donchian_breakout-VEXIT", "donchian_breakout-VEXIT-FDISP"):
+            for d in (1, -1):
+                with self.subTest(strategy=name, direction=d):
+                    card = self.w.cards[f"{name}@1.0"]
+                    n = fl.channel_exit(card, d)
+                    self.assertEqual(n, 10)
+                    live = dict(alert(d=d, tf="4h", label="LIVE", tps=[100 + 2 * d, 100 + 3 * d]),
+                                strategy=name, chan_n=n, size={}, risk_pct=0.5, zone_r=0.2, regimes={}, warnings=[])
+                    self.w.deliver([live], self.now)
+                    aid = self.sent[-1][1]["inline_keyboard"][0][0]["callback_data"].split("|")[1]
+                    self.w.on_update(self.press(f"took|{aid}"), self.now)
+                    self.assertEqual(self.w.state["trades"][aid]["chan_n"], n)
+                    self.assertEqual(self.w.state["shadow"][aid]["chan_n"], n)
+                    # Ten previous bars span 99.8 to 100.2. Cross the channel without hitting the stop.
+                    close = 100 - d * 0.5
+                    higher = pd.DataFrame(dict(close_time=[end - i * h4 - 1 for i in range(n, -1, -1)],
+                                               low=[99.8] * n + [min(99.8, close)],
+                                               high=[100.2] * n + [max(100.2, close)], close=[100] * n + [close]))
+                    lower = pd.DataFrame(bars([(100, 100.6, 99.4, close)] * 2, start=end - 2 * M5))
+                    frames = {"5m": lower, "4h": higher}
+                    with mock.patch.object(self.w, "update", side_effect=lambda coin, tf, now: frames[tf]):
+                        self.w.follow(end - M5)
+                        self.assertIn(aid, self.w.state["trades"])
+                        self.w.follow(end)
+                        self.w.follow(end + M5)
+                    self.assertNotIn(aid, self.w.state["trades"])
+                    self.assertNotIn(aid, self.w.state["shadow"])
+                    self.assertIn("Trend exit", self.sent[-1][0])
+                    self.assertEqual(self.w.state["results"][-1]["r"], -0.5)
+                    with open(LW.JOURNAL) as f:
+                        rows = [r for r in LW.jr.read(f.read()) if r["alert_id"] == aid]
+                    self.assertEqual([r["event"] for r in rows], ["alert", "took", "channel", "plan"])
+                    self.assertEqual(LW.jr.trades(rows)[0]["follow_r"], -0.5)
+
+    def test_restore_channel_for_pre_upgrade_trades_on_restart(self):
+        old = dict(alert(tf="4h", label="LIVE"), strategy="donchian_breakout-VEXIT")
+        aid = self.w._remember(old)
+        self.w.state["alerts"][aid].pop("chan_n", None)
+        trade = fl.open_trade(old, aid, self.now)
+        trade.update(checked_ms=T0 + 48 * M5, hit=1, remaining=0.5, stop=100)
+        self.w.state["trades"][aid] = trade
+        self.w.state["shadow"][aid] = dict(trade)
+        self.w.state["shadow"]["other"] = dict(trade, version="9.9")
+        self.w.state["shadow"]["saved"] = dict(trade, chan_n=20)
+        self.w._save_state()
+        restored = LW.Watcher(LW.SyntheticSwap(), send=True, git=False, now_fn=lambda: self.now)
+        self.assertEqual(restored.state["alerts"][aid]["chan_n"], 10)
+        for group in ("trades", "shadow"):
+            self.assertEqual(restored.state[group][aid], dict(trade, chan_n=10, chan_from=trade["checked_ms"]))
+        self.assertIsNone(restored.state["shadow"]["other"]["chan_n"])
+        self.assertEqual(restored.state["shadow"]["saved"]["chan_n"], 20)
+        sid = restored.twin_5m(dict(old, chan_n=10), self.now)
+        self.assertEqual(restored.state["shadow"][sid]["chan_n"], 10)
 
     def test_skip_and_closed_it(self):
         self.w.deliver([dict(alert(), size={}, risk_pct=0.5, zone_r=0.2, regimes={}, warnings=[])], self.now)

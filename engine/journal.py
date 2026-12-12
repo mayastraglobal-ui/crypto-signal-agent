@@ -26,7 +26,7 @@ GAP_R = 0.15              # real result this much below the plan (per trade) -> 
 SKIP_R = 0.20             # skipped alerts this much better / worse than the taken ones -> a finding
 COLS = ["time_utc", "alert_id", "event", "label", "coin", "side", "tf", "strategy", "version", "entry", "stop",
         "tp1", "tp2", "tp3", "price", "result_r"]
-FOLLOW_FINAL = ("tp1", "tp2", "tp3", "stop", "time", "invalid")
+FOLLOW_FINAL = ("tp1", "tp2", "tp3", "stop", "time", "invalid", "channel")
 TWIN_EVENT = "plan no5m"     # 2026-10-13: the watcher's silent twin of a 4H setup, entered without the 5m check
 
 
