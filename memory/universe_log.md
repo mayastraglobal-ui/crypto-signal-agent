@@ -1954,3 +1954,6 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 - **EXCLUDED** SUI - 24h volume $28M < $50M; 7-day average volume $46M < $50M
 - **EXCLUDED** PREDICT - only 1 days of history (need 180); 24h move +203.0% is beyond ±25% - suspended for the rest of the UTC day; order book too thin: $16k within 1% (need $250k)
 - **EXCLUDED** AT - 7-day average volume $7M < $50M; 24h move +274.2% is beyond ±25% - suspended for the rest of the UTC day; spread 0.129% > 0.1%; order book too thin: $33k within 1% (need $250k)
+
+## 2026-12-12 02:12 UTC
+- **EXCLUDED** AT - 7-day average volume $7M < $50M; 24h move +264.8% is beyond ±25% - suspended for the rest of the UTC day; order book too thin: $22k within 1% (need $250k)
