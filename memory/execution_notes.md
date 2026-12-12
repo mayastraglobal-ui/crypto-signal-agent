@@ -338,3 +338,7 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
 ### START PREDICT 1d data: UNSAFE: no closed candles
 - timestamp: 2026-12-11 21:12 UTC · source: engine: hourly scan (data check) · evidence: FACT: measured by engine/data_quality.py · confidence: measured · strategy: - · asset: PREDICT · timeframe: - · regime: - · review: 2027-01-10
   - signals from this data are blocked while it lasts
+
+### END PREDICT 1d data: UNSAFE: no closed candles
+- timestamp: 2026-12-12 00:11 UTC · source: engine: hourly scan (data check) · evidence: FACT: the data passes the checks again · confidence: measured · strategy: - · asset: PREDICT · timeframe: - · regime: - · review: 2027-01-11
+  - problem first seen 2026-12-11 21:12 UTC UTC

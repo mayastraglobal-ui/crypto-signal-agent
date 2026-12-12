@@ -9,9 +9,10 @@
  "in_streak": {},
  "out_streak": {},
  "suspended": {
-  "PREDICT": "2026-12-11"
+  "PREDICT": "2026-12-12",
+  "AT": "2026-12-12"
  },
- "runs": 1703,
+ "runs": 1704,
  "last_eligibility": {
   "BTC": [],
   "ETH": [],
@@ -30,14 +31,16 @@
    "volume_7d"
   ],
   "BNB": [
-   "volume_24h"
+   "volume_24h",
+   "volume_7d"
   ],
   "UNI": [
    "thin_book",
    "volume_7d"
   ],
   "SUI": [
-   "volume_24h"
+   "volume_24h",
+   "volume_7d"
   ],
   "AVAX": [
    "volume_7d"
@@ -210,8 +213,12 @@
   ],
   "PREDICT": [
    "big_move",
-   "data_unsafe",
    "history",
+   "thin_book"
+  ],
+  "AT": [
+   "big_move",
+   "spread",
    "thin_book",
    "volume_7d"
   ]
@@ -290,6 +297,7 @@
   "EDEN": [
    "data_degraded"
   ],
-  "PREDICT": []
+  "PREDICT": [],
+  "AT": []
  }
 }

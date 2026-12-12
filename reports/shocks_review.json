@@ -1,50 +1,26 @@
 {
- "n": 31,
- "sent": 25,
- "done": 31,
- "kept": 15,
- "reversed": 16,
+ "n": 28,
+ "sent": 24,
+ "done": 28,
+ "kept": 14,
+ "reversed": 14,
  "avg_after_4h": -0.09,
  "caught": 3,
  "by_coin": {
-  "ETH": 8,
-  "SOL": 5,
-  "XRP": 5,
   "BTC": 6,
   "BNB": 1,
+  "ETH": 7,
+  "XRP": 4,
+  "SOL": 4,
   "SUI": 1,
   "ZEC": 5
  },
  "by_kind": {
-  "move": 9,
   "volume": 14,
-  "sweep_high": 11
+  "sweep_high": 11,
+  "move": 6
  },
  "biggest": [
-  {
-   "time_utc": "2026-12-04 23:25",
-   "coin": "XRP",
-   "side": "UP",
-   "move_pct": 7.33,
-   "after_4h": 1.96,
-   "caught": false
-  },
-  {
-   "time_utc": "2026-12-04 23:24",
-   "coin": "SOL",
-   "side": "UP",
-   "move_pct": 6.35,
-   "after_4h": -0.93,
-   "caught": false
-  },
-  {
-   "time_utc": "2026-12-04 23:23",
-   "coin": "ETH",
-   "side": "UP",
-   "move_pct": 5.78,
-   "after_4h": -1.28,
-   "caught": false
-  },
   {
    "time_utc": "2026-12-05 10:33",
    "coin": "BTC",
@@ -60,19 +36,43 @@
    "move_pct": 4.02,
    "after_4h": -0.07,
    "caught": false
+  },
+  {
+   "time_utc": "2026-12-10 03:26",
+   "coin": "ZEC",
+   "side": "UP",
+   "move_pct": 3.39,
+   "after_4h": -3.12,
+   "caught": false
+  },
+  {
+   "time_utc": "2026-12-06 12:32",
+   "coin": "BTC",
+   "side": "UP",
+   "move_pct": 2.78,
+   "after_4h": 0.76,
+   "caught": false
+  },
+  {
+   "time_utc": "2026-12-09 19:08",
+   "coin": "BTC",
+   "side": "DOWN",
+   "move_pct": -2.57,
+   "after_4h": -1.35,
+   "caught": false
   }
  ],
- "checked_utc": "2026-12-11 23:13",
+ "checked_utc": "2026-12-12 00:13",
  "lines": [
-  "31 shock(s) this week, 25 sent to Telegram (the rest: over the daily cap, paused or /shock off)",
-  "by kind: fast move 9, broke yesterday's high 11, volume spike 14",
-  "by coin: ETH 8, BTC 6, SOL 5, XRP 5, ZEC 5, BNB 1, SUI 1",
-  "4 hours later: 15 kept going, 16 reversed (average -0.09% in the shock's direction)",
-  "followed by a strategy alert in the same direction within 4h: 3 of 31 - the strategies missed most shocks: material for the research (a reversal or sweep version)",
-  "  2026-12-04 23:25 UTC XRP UP +7.3% -> 4h later +2.0% (no strategy alert)",
-  "  2026-12-04 23:24 UTC SOL UP +6.3% -> 4h later -0.9% (no strategy alert)",
-  "  2026-12-04 23:23 UTC ETH UP +5.8% -> 4h later -1.3% (no strategy alert)",
+  "28 shock(s) this week, 24 sent to Telegram (the rest: over the daily cap, paused or /shock off)",
+  "by kind: fast move 6, broke yesterday's high 11, volume spike 14",
+  "by coin: ETH 7, BTC 6, ZEC 5, XRP 4, SOL 4, BNB 1, SUI 1",
+  "4 hours later: 14 kept going, 14 reversed (average -0.09% in the shock's direction)",
+  "followed by a strategy alert in the same direction within 4h: 3 of 28 - the strategies missed most shocks: material for the research (a reversal or sweep version)",
   "  2026-12-05 10:33 UTC BTC DOWN -4.8% -> 4h later -2.2% (a strategy alerted)",
-  "  2026-12-06 12:41 UTC ZEC UP +4.0% -> 4h later -0.1% (no strategy alert)"
+  "  2026-12-06 12:41 UTC ZEC UP +4.0% -> 4h later -0.1% (no strategy alert)",
+  "  2026-12-10 03:26 UTC ZEC UP +3.4% -> 4h later -3.1% (no strategy alert)",
+  "  2026-12-06 12:32 UTC BTC UP +2.8% -> 4h later +0.8% (no strategy alert)",
+  "  2026-12-09 19:08 UTC BTC DOWN -2.6% -> 4h later -1.4% (no strategy alert)"
  ]
 }
