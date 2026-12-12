@@ -4,8 +4,8 @@ Trade follow-up for the live watcher (roadmap step 4, operator request 2026-10-0
 After the operator presses "✅ Took it" under an alert, the watcher follows that trade on 5m candles with the SAME
 management rules as the backtests (scanner.simulate_trade): stop first when the stop and a target are touched in
 one candle, TP1 -> stop to entry, TP2 -> stop to TP1, the last target closes the rest, and the time stop at the
-strategy's max hold. At each step it tells the operator on Telegram what to do. The strategy's own early-exit rule
-is not followed here (the alert's max hold is).
+strategy's max hold. At each step it tells the operator on Telegram what to do. Single channel exits apply
+both to trend riders and to the remaining quantity on strategies with fixed targets.
 A limit-entry alert (roadmap step 2B) first waits for the fill: price back at the limit within the card's
 valid_bars candles -> filled (only the stop counts in the fill candle, as in the backtest); otherwise -> expired, no
 trade.
@@ -47,6 +47,7 @@ def open_trade(a, aid, taken_ms, tp_cfg=None):
     'Took it' (never before the entry candle). The time stop counts from the entry candle, as in the backtests."""
     tp_cfg = tp_cfg or {}
     start = a["close_ms"] + 1
+    first_check = max(start, taken_ms // FIVE * FIVE)
     tps = [float(x) for x in a["tps"]]
     split = list(a.get("split") or [1.0 / len(tps)] * len(tps)) if tps else []
     lim = a.get("limit_bars")
@@ -57,13 +58,13 @@ def open_trade(a, aid, taken_ms, tp_cfg=None):
                  progress=man.get("progress"), trailing=bool(man.get("trail")), trail_cfg=man.get("trail"),
                  last_trail=None, told_stop=None,
                  inval=a.get("inval"), inval_every_ms=tfm.TF_MS[iv_every] if iv_every else None, bars_in=0, mfe=0.0,
-                 chan_n=a.get("chan_n"), chan_from=start, told_line=None)
+                 chan_n=a.get("chan_n"), chan_from=first_check, told_line=None)
     return dict(extra, id=aid, label=a["label"], coin=a["coin"], inst=a.get("inst", a["coin"]), d=int(a["d"]), tf=a["tf"],
                 filled=not lim, fill_by_ms=start + int(lim) * tfm.TF_MS[a["tf"]] if lim else None,
                 max_hold=int(a["max_hold"]) if a.get("max_hold") else None,
                 strategy=a["strategy"], version=a.get("version"), entry=float(a["entry"]), R=float(a["R"]),
                 stop=float(a["entry"]) - int(a["d"]) * float(a["R"]), tps=tps, split=split, hit=0, remaining=1.0,
-                realized=0.0, checked_ms=max(start, taken_ms // FIVE * FIVE),
+                realized=0.0, checked_ms=first_check,
                 end_ms=start + int(a["max_hold"]) * tfm.TF_MS[a["tf"]] if a.get("max_hold") else None,
                 taken_ms=taken_ms, be=bool(tp_cfg.get("move_stop_to_breakeven_after_tp1", True)),
                 trail=bool(tp_cfg.get("move_stop_to_tp1_after_tp2", True)), closed=False)
@@ -86,6 +87,7 @@ def step(t, bars):
         if not t.get("filled", True):                                              # a limit order still waiting
             if (d == 1 and l <= t["entry"]) or (d == -1 and h >= t["entry"]):
                 t["filled"], fill_bar = True, True
+                t["chan_from"] = at
                 step_ms = tfm.TF_MS[t["tf"]]
                 if t.get("max_hold"):                    # the time stop counts from the fill candle (backtest)
                     t["end_ms"] = ot // step_ms * step_ms + t["max_hold"] * step_ms
@@ -137,7 +139,7 @@ def step(t, bars):
         if t["hit"] > 0 and ((d == 1 and c <= t["stop"]) or (d == -1 and c >= t["stop"])):
             out.append(_close(t, "stop", t["stop"], at))                         # back through the moved stop
             continue
-        if t.get("chan_n") and b.get("chan_exit"):
+        if t.get("chan_n") and b.get("chan_exit") and b.get("chan_exit_ms", at) >= t.get("chan_from", 0):
             out.append(_close(t, "channel", c, at))                              # strategy 13: the trend is over
             continue
         ln = b.get("chan_line")
