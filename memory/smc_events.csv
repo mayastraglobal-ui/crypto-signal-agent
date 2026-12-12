@@ -52144,3 +52144,9 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-12 03:00,SOL,1h,BREAKER_RETEST,bull,,57.18,57.54,,Asia,4h,TRANSITION,failed order block retested from the other side,smc-1.0,Binance
 2026-12-12 03:00,ZEC,30m,WEAK_BREAK,bull,721.84,,,0.416,Asia,1h,TRANSITION,no displacement,smc-1.0,Binance
 2026-12-12 03:00,ZEC,15m,WEAK_BREAK,bull,724.49,,,0.148,Asia,1h,TRANSITION,no displacement,smc-1.0,Binance
+2026-12-12 04:00,SOL,1h,WEAK_BREAK,bull,57.62,,,0.145,Asia,4h,WEAK_BEAR,no displacement,smc-1.0,Binance
+2026-12-12 04:00,ZEC,1h,WEAK_BREAK,bull,728.0,,,0.111,Asia,4h,WEAK_BEAR,no displacement,smc-1.0,Binance
+2026-12-12 04:00,ZEC,1h,OB_INVALID,bear,,717.9,726.12,,Asia,4h,WEAK_BEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-12 04:00,ZEC,1h,FVG_FILLED,bear,,724.71,731.0,,Asia,4h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-12 04:00,ZEC,30m,FVG_FILLED,bear,,719.03,728.12,,Asia,1h,TRANSITION,,smc-1.0,Binance
+2026-12-12 04:00,ZEC,15m,FVG,bull,,724.98,727.35,0.457,Asia,1h,TRANSITION,,smc-1.0,Binance

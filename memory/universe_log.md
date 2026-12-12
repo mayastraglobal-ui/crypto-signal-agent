@@ -1957,3 +1957,6 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 
 ## 2026-12-12 02:12 UTC
 - **EXCLUDED** AT - 7-day average volume $7M < $50M; 24h move +264.8% is beyond ±25% - suspended for the rest of the UTC day; order book too thin: $22k within 1% (need $250k)
+
+## 2026-12-12 04:11 UTC
+- **EXCLUDED** AT - 7-day average volume $7M < $50M; 24h move +268.9% is beyond ±25% - suspended for the rest of the UTC day; spread 0.131% > 0.1%; order book too thin: $23k within 1% (need $250k)
