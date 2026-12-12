@@ -52104,3 +52104,27 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-11 23:15,ETH,15m,WEAK_BREAK,bull,1446.25,,,0.122,,1h,WEAK_BEAR,no displacement,smc-1.0,Binance
 2026-12-12 00:00,ETH,15m,WEAK_BREAK,bull,1448.56,,,0.204,,1h,WEAK_BEAR,no displacement,smc-1.0,Binance
 2026-12-11 23:15,SOL,15m,WEAK_BREAK,bull,57.19,,,0.274,,1h,STRONG_BEAR,no displacement,smc-1.0,Binance
+2026-12-12 01:00,BTC,1h,WEAK_BREAK,bull,47066.84,,,0.246,,4h,UNCLEAR,no displacement,smc-1.0,Binance
+2026-12-12 01:00,BTC,1h,OB_INVALID,bear,,46787.0,47141.31,,,4h,UNCLEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-12 00:30,BTC,30m,WEAK_BREAK,bull,47066.84,,,0.667,,1h,WEAK_BEAR,no displacement,smc-1.0,Binance
+2026-12-12 00:30,BTC,30m,OB_INVALID,bear,,46787.0,47141.31,,,1h,WEAK_BEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-12 01:00,BTC,30m,FVG,bull,,47003.93,47160.84,0.53,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-12 00:30,BTC,15m,FVG,bull,,47003.93,47109.35,0.534,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-12 01:15,BTC,15m,SWEEP,bear,47357.33,,,0.383,Asia,1h,TRANSITION,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-12 01:00,ETH,1h,SWEEP,bear,1452.45,,,0.434,,4h,RANGE,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-12 01:00,ETH,1h,OB_RETEST,bear,,1453.25,1464.21,,,4h,RANGE,first return into the order block,smc-1.0,Binance
+2026-12-12 00:30,ETH,30m,WEAK_BREAK,bull,1452.45,,,0.127,,1h,WEAK_BEAR,no displacement,smc-1.0,Binance
+2026-12-12 00:30,ETH,30m,FVG_FILLED,bear,,1454.3,1457.78,,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-12 00:15,ETH,15m,SWEEP,bear,1454.68,,,0.791,,1h,WEAK_BEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-12 01:00,SOL,1h,SWEEP,bear,57.62,,,0.106,,4h,TRANSITION,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-12 00:30,SOL,30m,SWEEP,bear,57.62,,,0.162,,1h,WEAK_BEAR,"buy-side liquidity swept (equal highs, swing high)",smc-1.0,Binance
+2026-12-12 00:30,SOL,30m,WEAK_BREAK,bull,57.36,,,0.462,,1h,WEAK_BEAR,no displacement,smc-1.0,Binance
+2026-12-12 00:30,SOL,30m,OB_INVALID,bear,,57.16,57.52,,,1h,WEAK_BEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-12 01:00,SOL,30m,BREAKER_RETEST,bull,,57.16,57.52,,,1h,WEAK_BEAR,failed order block retested from the other side,smc-1.0,Binance
+2026-12-12 00:15,SOL,15m,SWEEP,bear,57.62,,,0.261,,1h,WEAK_BEAR,"buy-side liquidity swept (equal highs, swing high)",smc-1.0,Binance
+2026-12-12 01:15,SOL,15m,SWEEP,bear,57.69,,,0.23,Asia,1h,WEAK_BEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-12 00:15,XRP,15m,SWEEP,bear,0.778,,,0.478,,1h,WEAK_BEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-12 00:15,XRP,15m,WEAK_BREAK,bull,0.7755,,,0.034,,1h,WEAK_BEAR,no displacement,smc-1.0,Binance
+2026-12-12 00:15,XRP,15m,FVG_FILLED,bear,,0.7777,0.7785,,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-12 00:30,ZEC,30m,SWEEP,bear,721.84,,,0.212,,1h,WEAK_BEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-12 00:15,ZEC,15m,SWEEP,bear,721.84,,,0.333,,1h,WEAK_BEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
