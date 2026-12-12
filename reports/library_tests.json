@@ -6,10 +6,10 @@
    "version": "1.0",
    "tf": "1h",
    "status": "PAPER_TRADING",
-   "trades": 984,
-   "avg_r": 0.161,
-   "test_avg_r": 0.282,
-   "tested_utc": "2026-12-11 15:42",
+   "trades": 975,
+   "avg_r": 0.169,
+   "test_avg_r": 0.295,
+   "tested_utc": "2026-12-12 15:02",
    "library": true,
    "coins": {
     "BTC": {
@@ -67,14 +67,6 @@
      "test_n": 0,
      "test_avg_r": null,
      "positive": true
-    },
-    "NVDAB": {
-     "n": 9,
-     "avg_r": -0.8,
-     "win_rate": 11.1,
-     "test_n": 0,
-     "test_avg_r": null,
-     "positive": false
     }
    }
   }

@@ -1,5 +1,5 @@
 {
- "last_entry_utc": "2026-12-11 03:34",
+ "last_entry_utc": "2026-12-12 15:40",
  "days": 30,
  "all": {
   "alerts": 97,
@@ -60,15 +60,15 @@
   "missing_result": 3
  },
  "recent": {
-  "alerts": 79,
-  "took": 73,
+  "alerts": 78,
+  "took": 72,
   "skipped": 1,
   "no_answer": 5,
   "plan_took": {
-   "n": 63,
-   "total_r": 37.272,
-   "avg_r": 0.592,
-   "wins": 33
+   "n": 62,
+   "total_r": 34.772,
+   "avg_r": 0.561,
+   "wins": 32
   },
   "plan_skipped": {
    "n": 1,
@@ -83,21 +83,21 @@
    "wins": 2
   },
   "plan_all": {
-   "n": 69,
-   "total_r": 41.772,
-   "avg_r": 0.605,
-   "wins": 36
+   "n": 68,
+   "total_r": 39.272,
+   "avg_r": 0.578,
+   "wins": 35
   },
   "yours": {
-   "n": 62,
-   "total_r": 50.6,
-   "avg_r": 0.816,
-   "wins": 37
+   "n": 61,
+   "total_r": 48.1,
+   "avg_r": 0.789,
+   "wins": 36
   },
   "gap": {
-   "n": 62,
+   "n": 61,
    "total_r": 15.828,
-   "avg_r": 0.255,
+   "avg_r": 0.259,
    "wins": 7
   },
   "early": {
