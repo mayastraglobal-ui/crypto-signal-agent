@@ -12,7 +12,7 @@
   "PREDICT": "2026-12-12",
   "AT": "2026-12-12"
  },
- "runs": 1717,
+ "runs": 1718,
  "last_eligibility": {
   "BTC": [],
   "ETH": [],
@@ -223,7 +223,9 @@
   ]
  },
  "last_flags": {
-  "BTC": [],
+  "BTC": [
+   "wash_volume"
+  ],
   "ETH": [],
   "ZEC": [],
   "XRP": [],

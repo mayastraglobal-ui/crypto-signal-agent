@@ -1963,3 +1963,6 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 
 ## 2026-12-12 05:11 UTC
 - **EXCLUDED** AT - 7-day average volume $7M < $50M; 24h move +272.0% is beyond ±25% - suspended for the rest of the UTC day; order book too thin: $28k within 1% (need $250k)
+
+## 2026-12-12 14:16 UTC
+- **FLAG** BTC - possible wash volume: 24h volume is 1,248x the 1% order-book depth (flag only, not excluded)

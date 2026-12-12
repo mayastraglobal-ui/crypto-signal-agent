@@ -52218,3 +52218,17 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-12 12:15,XRP,15m,WEAK_BREAK,bull,0.7822,,,0.403,NY AM,1h,UNCLEAR,no displacement,smc-1.0,Binance
 2026-12-12 13:00,ZEC,30m,SWEEP,bull,739.0,,,0.629,NY AM,1h,UNCLEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
 2026-12-12 12:45,ZEC,15m,SWEEP,bull,739.0,,,0.995,NY AM,1h,TRANSITION,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-12 14:00,BTC,1h,SWEEP,bear,47857.14,,,0.424,NY AM,4h,RANGE,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-12 13:30,BTC,30m,WEAK_BREAK,bull,47857.14,,,0.077,NY AM,1h,TRANSITION,no displacement,smc-1.0,Binance
+2026-12-12 13:30,BTC,15m,CHOCH,bull,47795.05,,,0.612,NY AM,1h,TRANSITION,with displacement,smc-1.0,Binance
+2026-12-12 13:30,BTC,15m,ORDER_BLOCK,bull,,47700.0,47788.46,,NY AM,1h,TRANSITION,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-12 13:45,BTC,15m,OB_RETEST,bull,,47700.0,47788.46,,NY AM,1h,TRANSITION,first return into the order block,smc-1.0,Binance
+2026-12-12 14:00,ETH,1h,SWEEP,bear,1470.42,,,0.251,NY AM,4h,RANGE,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-12 14:00,ETH,30m,SWEEP,bear,1470.42,,,0.46,NY AM,1h,COMPRESSION,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-12 13:45,ETH,15m,SWEEP,bear,1470.42,,,0.693,NY AM,1h,COMPRESSION,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-12 14:15,ETH,15m,WEAK_BREAK,bull,1470.42,,,0.575,NY AM,1h,COMPRESSION,no displacement,smc-1.0,Binance
+2026-12-12 14:15,SOL,15m,WEAK_BREAK,bull,58.19,,,0.203,NY AM,1h,RANGE,no displacement,smc-1.0,Binance
+2026-12-12 14:00,XRP,1h,SWEEP,bear,0.7853,,,0.15,NY AM,4h,UNCLEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-12 14:00,XRP,30m,SWEEP,bear,0.7853,,,0.255,NY AM,1h,UNCLEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-12 13:45,XRP,15m,SWEEP,bear,0.7853,,,0.366,NY AM,1h,UNCLEAR,buy-side liquidity swept (equal highs),smc-1.0,Binance
+2026-12-12 14:00,ZEC,30m,BOS,bear,739.0,,,0.008,NY AM,1h,UNCLEAR,no displacement,smc-1.0,Binance
