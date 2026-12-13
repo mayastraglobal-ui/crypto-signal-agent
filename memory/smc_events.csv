@@ -52460,3 +52460,35 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-13 04:30,XRP,15m,WEAK_BREAK,bull,0.7847,,,0.256,Asia,1h,COMPRESSION,no displacement,smc-1.0,Binance
 2026-12-13 04:45,XRP,15m,FVG,bull,,0.7838,0.7845,0.361,Asia,1h,COMPRESSION,,smc-1.0,Binance
 2026-12-13 05:00,XRP,15m,FVG_RETRACE,bull,,0.7838,0.7845,,Asia,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-13 05:30,BTC,30m,WEAK_BREAK,bull,48165.78,,,1.474,,1h,COMPRESSION,no displacement,smc-1.0,Binance
+2026-12-13 05:30,BTC,30m,OB_INVALID,bear,,47969.58,48163.44,,,1h,COMPRESSION,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-13 05:30,BTC,30m,FVG,bull,,48011.28,48104.95,0.442,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-13 05:15,BTC,15m,SWEEP,bear,48699.99,,,0.394,,1h,COMPRESSION,"buy-side liquidity swept (PDH, equal highs, swing high)",smc-1.0,Binance
+2026-12-13 05:15,BTC,15m,WEAK_BREAK,bull,48145.33,,,2.528,,1h,COMPRESSION,no displacement,smc-1.0,Binance
+2026-12-13 05:15,BTC,15m,OB_INVALID,bear,,47994.11,48163.44,,,1h,COMPRESSION,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-13 05:15,BTC,15m,FVG,bull,,48043.33,48104.95,0.405,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-13 05:30,BTC,15m,FVG,bull,,48141.9,48388.08,1.656,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-13 05:30,ETH,30m,SWEEP,bear,1494.52,,,0.669,,1h,COMPRESSION,"buy-side liquidity swept (PDH, equal highs, swing high)",smc-1.0,Binance
+2026-12-13 05:30,ETH,30m,FVG_FILLED,bear,,1491.0,1496.25,,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-13 05:30,ETH,30m,FVG,bull,,1473.31,1474.89,0.255,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-13 05:15,ETH,15m,SWEEP,bear,1494.52,,,1.02,,1h,COMPRESSION,"buy-side liquidity swept (PDH, equal highs, swing high)",smc-1.0,Binance
+2026-12-13 05:15,ETH,15m,WEAK_BREAK,bull,1476.47,,,3.014,,1h,COMPRESSION,no displacement,smc-1.0,Binance
+2026-12-13 05:30,ETH,15m,FVG,bull,,1476.68,1484.81,1.794,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-13 05:30,SOL,30m,SWEEP,bear,58.4,,,1.139,,1h,RANGE,"buy-side liquidity swept (PDH, equal highs)",smc-1.0,Binance
+2026-12-13 05:30,SOL,30m,OB_INVALID,bear,,57.94,58.16,,,1h,RANGE,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-13 05:15,SOL,15m,SWEEP,bear,58.4,,,1.8,,1h,RANGE,"buy-side liquidity swept (PDH, equal highs)",smc-1.0,Binance
+2026-12-13 05:30,SOL,15m,FVG,bull,,57.99,58.25,1.191,,1h,RANGE,,smc-1.0,Binance
+2026-12-13 05:30,XRP,30m,OB_INVALID,bear,,0.7834,0.7853,,,1h,COMPRESSION,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-13 05:30,XRP,30m,FVG_FILLED,bear,,0.7904,0.7932,,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-13 05:15,XRP,15m,OB_INVALID,bear,,0.7882,0.79,,,1h,COMPRESSION,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-13 05:15,XRP,15m,FVG_FILLED,bear,,0.7904,0.7917,,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-13 05:15,XRP,15m,FVG_FILLED,bear,,0.7835,0.7882,,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-13 05:30,XRP,15m,BREAKER_RETEST,bull,,0.7882,0.79,,,1h,COMPRESSION,failed order block retested from the other side,smc-1.0,Binance
+2026-12-13 05:30,XRP,15m,FVG,bull,,0.786,0.7896,1.449,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-13 05:30,ZEC,30m,CHOCH,bull,726.96,,,1.215,,1h,WEAK_BEAR,with displacement,smc-1.0,Binance
+2026-12-13 05:30,ZEC,30m,ORDER_BLOCK,bull,,716.58,725.14,,,1h,WEAK_BEAR,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-13 05:30,ZEC,30m,OB_INVALID,bear,,722.9,727.97,,,1h,WEAK_BEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-13 05:15,ZEC,15m,CHOCH,bull,726.96,,,1.508,,1h,WEAK_BEAR,with displacement,smc-1.0,Binance
+2026-12-13 05:15,ZEC,15m,ORDER_BLOCK,bull,,719.17,721.99,,,1h,WEAK_BEAR,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-13 05:15,ZEC,15m,OB_INVALID,bear,,725.19,727.37,,,1h,WEAK_BEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-13 05:30,ZEC,15m,FVG,bull,,723.71,731.18,1.826,,1h,WEAK_BEAR,,smc-1.0,Binance
