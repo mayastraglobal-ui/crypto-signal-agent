@@ -1,5 +1,5 @@
 {
- "checked_utc": "2026-12-13 10:16",
+ "checked_utc": "2026-12-13 11:11",
  "coins": {
   "BTC": {
    "state": "GOOD",
@@ -8,8 +8,8 @@
     "binance": 1662,
     "binance_files": 10536
    },
-   "age_h": -0.7,
-   "hours": 2612,
+   "age_h": -0.8,
+   "hours": 2613,
    "first_utc": "2026-08-26",
    "gaps_7d": 0,
    "invalid": 0,
@@ -17,11 +17,11 @@
     "okx"
    ],
    "funding_rows": 337,
-   "funding_age_h": 2.3,
+   "funding_age_h": 3.2,
    "last": {
-    "oi_usd": 2289022729.3394,
-    "ls_ratio": 1.97,
-    "taker_ratio": 0.5142913421434131,
+    "oi_usd": 2253702532.8276,
+    "ls_ratio": 2.0,
+    "taker_ratio": 2.0546596841740037,
     "funding_pct": 1.335438184e-05
    },
    "problems": [],
@@ -39,10 +39,10 @@
     ]
    },
    "liquidations": {
-    "buckets": 5396,
+    "buckets": 5401,
     "first_utc": "2026-10-27 01:50",
-    "long_24h_usd": 5835284.0,
-    "short_24h_usd": 5938081.0
+    "long_24h_usd": 7149617.0,
+    "short_24h_usd": 5992561.0
    }
   },
   "ETH": {
@@ -52,8 +52,8 @@
     "binance": 1662,
     "binance_files": 10536
    },
-   "age_h": -0.7,
-   "hours": 2612,
+   "age_h": -0.8,
+   "hours": 2613,
    "first_utc": "2026-08-26",
    "gaps_7d": 0,
    "invalid": 0,
@@ -61,11 +61,11 @@
     "okx"
    ],
    "funding_rows": 337,
-   "funding_age_h": 2.3,
+   "funding_age_h": 3.2,
    "last": {
-    "oi_usd": 1310995135.9329,
-    "ls_ratio": 2.32,
-    "taker_ratio": 0.6645864875145994,
+    "oi_usd": 1300090428.7179,
+    "ls_ratio": 2.31,
+    "taker_ratio": 0.7895456101908781,
     "funding_pct": -0.0010029307706
    },
    "problems": [],
@@ -83,10 +83,10 @@
     ]
    },
    "liquidations": {
-    "buckets": 5719,
+    "buckets": 5723,
     "first_utc": "2026-10-27 01:05",
-    "long_24h_usd": 1927318.0,
-    "short_24h_usd": 2582823.0
+    "long_24h_usd": 2640093.0,
+    "short_24h_usd": 2088963.0
    }
   },
   "SOL": {
@@ -96,8 +96,8 @@
     "binance": 1662,
     "binance_files": 10536
    },
-   "age_h": -0.7,
-   "hours": 2612,
+   "age_h": -0.8,
+   "hours": 2613,
    "first_utc": "2026-08-26",
    "gaps_7d": 0,
    "invalid": 0,
@@ -105,11 +105,11 @@
     "okx"
    ],
    "funding_rows": 337,
-   "funding_age_h": 2.3,
+   "funding_age_h": 3.2,
    "last": {
-    "oi_usd": 187565935.2413,
-    "ls_ratio": 3.6,
-    "taker_ratio": 2.05361636577967,
+    "oi_usd": 188055136.8218,
+    "ls_ratio": 3.55,
+    "taker_ratio": 1.6028986575641166,
     "funding_pct": 0.00630146041915
    },
    "problems": [],
@@ -127,10 +127,10 @@
     ]
    },
    "liquidations": {
-    "buckets": 4610,
+    "buckets": 4613,
     "first_utc": "2026-10-27 02:25",
-    "long_24h_usd": 868850.0,
-    "short_24h_usd": 645028.0
+    "long_24h_usd": 1067935.0,
+    "short_24h_usd": 642532.0
    }
   },
   "XRP": {
@@ -140,8 +140,8 @@
     "binance": 1662,
     "binance_files": 10536
    },
-   "age_h": -0.7,
-   "hours": 2612,
+   "age_h": -0.8,
+   "hours": 2613,
    "first_utc": "2026-08-26",
    "gaps_7d": 0,
    "invalid": 0,
@@ -149,11 +149,11 @@
     "okx"
    ],
    "funding_rows": 337,
-   "funding_age_h": 2.3,
+   "funding_age_h": 3.2,
    "last": {
-    "oi_usd": 71468122.2552,
-    "ls_ratio": 2.7,
-    "taker_ratio": 0.765720049425515,
+    "oi_usd": 71241532.9568,
+    "ls_ratio": 2.68,
+    "taker_ratio": 0.8523071470995255,
     "funding_pct": 0.00610137723404
    },
    "problems": [],
@@ -171,9 +171,9 @@
     ]
    },
    "liquidations": {
-    "buckets": 3465,
+    "buckets": 3467,
     "first_utc": "2026-10-27 01:20",
-    "long_24h_usd": 322651.0,
+    "long_24h_usd": 335980.0,
     "short_24h_usd": 134868.0
    }
   },
@@ -184,8 +184,8 @@
     "binance": 1662,
     "binance_files": 10536
    },
-   "age_h": -0.7,
-   "hours": 2612,
+   "age_h": -0.8,
+   "hours": 2613,
    "first_utc": "2026-08-26",
    "gaps_7d": 0,
    "invalid": 0,
@@ -193,11 +193,11 @@
     "okx"
    ],
    "funding_rows": 337,
-   "funding_age_h": 2.3,
+   "funding_age_h": 3.2,
    "last": {
-    "oi_usd": 127124019.8591,
-    "ls_ratio": 1.99,
-    "taker_ratio": 0.46716406716340986,
+    "oi_usd": 126709745.3695,
+    "ls_ratio": 1.95,
+    "taker_ratio": NaN,
     "funding_pct": 0.006956176667060001
    },
    "problems": [],
@@ -215,10 +215,10 @@
     ]
    },
    "liquidations": {
-    "buckets": 5837,
+    "buckets": 5841,
     "first_utc": "2026-10-27 01:05",
-    "long_24h_usd": 1228879.0,
-    "short_24h_usd": 317360.0
+    "long_24h_usd": 1609181.0,
+    "short_24h_usd": 315779.0
    }
   },
   "BNB": {
@@ -228,8 +228,8 @@
     "binance": 1586,
     "binance_files": 10512
    },
-   "age_h": -0.7,
-   "hours": 2612,
+   "age_h": -0.8,
+   "hours": 2613,
    "first_utc": "2026-08-26",
    "gaps_7d": 0,
    "invalid": 0,
@@ -237,11 +237,11 @@
     "okx"
    ],
    "funding_rows": 337,
-   "funding_age_h": 2.3,
+   "funding_age_h": 3.2,
    "last": {
-    "oi_usd": 26438890.478,
-    "ls_ratio": 2.4,
-    "taker_ratio": 0.5300534645832329,
+    "oi_usd": 26503177.568,
+    "ls_ratio": 2.38,
+    "taker_ratio": 1.5615282614489412,
     "funding_pct": 0.0071973061866199995
    },
    "problems": [],
@@ -259,9 +259,9 @@
     ]
    },
    "liquidations": {
-    "buckets": 786,
+    "buckets": 787,
     "first_utc": "2026-10-27 06:45",
-    "long_24h_usd": 13827.0,
+    "long_24h_usd": 52217.0,
     "short_24h_usd": 37005.0
    }
   },
@@ -272,8 +272,8 @@
     "binance": 1662,
     "binance_files": 10536
    },
-   "age_h": -0.7,
-   "hours": 2612,
+   "age_h": -0.8,
+   "hours": 2613,
    "first_utc": "2026-08-26",
    "gaps_7d": 0,
    "invalid": 0,
@@ -281,11 +281,11 @@
     "okx"
    ],
    "funding_rows": 337,
-   "funding_age_h": 2.3,
+   "funding_age_h": 3.2,
    "last": {
-    "oi_usd": 18146104.0484,
-    "ls_ratio": 2.57,
-    "taker_ratio": 0.31660207078449826,
+    "oi_usd": NaN,
+    "ls_ratio": 2.56,
+    "taker_ratio": NaN,
     "funding_pct": 0.00558066646645
    },
    "problems": [],
