@@ -655,3 +655,6 @@ BACKTESTING = tested, not good enough yet · VALIDATION = passed the backtest ga
 - **donchian_breakout-VEXIT-FDISP-S1@1.0 30m**: FAILED → **BACKTESTING** (avg +0.00R/trade (needs +0.10R); profit factor 1.01; recovery factor 0.07 (net +5.4R / max drawdown 81.1R) - needs 3; Monte Carlo 95% worst drawdown per 100 trades 29.7R - limit 17R; longest drawdown 1656 days = 92% of the tested period (limit 55%); not profitable in BOTH train and unseen test)
 - **donchian_breakout-VEXIT-FDISP-S1@1.0 4h**: BACKTESTING → **PAPER_TRADING** (passed every Phase 8 test - paper signals start (logged, PAPER emails))
 - **donchian_breakout-VEXIT-S4-FDISP@1.0 4h**: BACKTESTING → **VALIDATION** (multiple-testing bar: t-statistic 3.66 of the average trade, needs 3.79 after 674 trials; HIGH OVERFITTING RISK: 53% of the profit from window 5)
+
+## 2026-12-13 05:51 UTC
+- **P07-SQUEEZE-RETEST-V1-S2@1.0 4h**: FORMALIZED → **BACKTESTING** (avg +0.08R/trade (needs +0.10R); profit factor 1.15; Monte Carlo 95% worst drawdown per 100 trades 21.6R - limit 17R)
