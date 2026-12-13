@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-13 05:38",
+ "utc": "2026-12-13 06:48",
  "settings": {
   "enabled": true,
   "streak_p": 0.05,
@@ -108,34 +108,6 @@
     "8 losses in a row - in its backtest (35% won) a run that long shows up in 3% of 8-trade periods"
    ],
    "last_utc": "2026-11-24 18:29",
-   "sent": false
-  },
-  {
-   "key": "P12-LEADER-V3@1.0|1h",
-   "coin": "ZEC",
-   "stage": "TEST",
-   "label": "\ud83d\udd35 TEST",
-   "live": {
-    "n": 5,
-    "wins": 0,
-    "win_rate": 0.0,
-    "avg_r": -1.043,
-    "total_r": -5.22,
-    "max_dd_r": 5.22,
-    "cur_loss_run": 5,
-    "max_loss_run": 5,
-    "sd": 0.009
-   },
-   "backtest": {
-    "n": 179,
-    "avg_r": 0.272,
-    "win_rate": 45.3
-   },
-   "verdict": "drift",
-   "why": [
-    "5 losses in a row - in its backtest (45% won) a run that long shows up in 5% of 5-trade periods"
-   ],
-   "last_utc": "2026-12-12 23:59",
    "sent": false
   },
   {
@@ -388,6 +360,34 @@
     "5 losses in a row - in its backtest (34% won) a run that long shows up in 13% of 5-trade periods"
    ],
    "last_utc": "2026-12-06 03:59",
+   "sent": false
+  },
+  {
+   "key": "P12-LEADER-V3@1.0|1h",
+   "coin": "ZEC",
+   "stage": "TEST",
+   "label": "\ud83d\udd35 TEST",
+   "live": {
+    "n": 5,
+    "wins": 0,
+    "win_rate": 0.0,
+    "avg_r": -1.043,
+    "total_r": -5.22,
+    "max_dd_r": 5.22,
+    "cur_loss_run": 5,
+    "max_loss_run": 5,
+    "sd": 0.009
+   },
+   "backtest": {
+    "n": 180,
+    "avg_r": 0.265,
+    "win_rate": 45.0
+   },
+   "verdict": "watch",
+   "why": [
+    "5 losses in a row - in its backtest (45% won) a run that long shows up in 5% of 5-trade periods"
+   ],
+   "last_utc": "2026-12-12 23:59",
    "sent": false
   },
   {

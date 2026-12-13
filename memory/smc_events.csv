@@ -52492,3 +52492,24 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-13 05:15,ZEC,15m,ORDER_BLOCK,bull,,719.17,721.99,,,1h,WEAK_BEAR,last bearish candle before the displacement,smc-1.0,Binance
 2026-12-13 05:15,ZEC,15m,OB_INVALID,bear,,725.19,727.37,,,1h,WEAK_BEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
 2026-12-13 05:30,ZEC,15m,FVG,bull,,723.71,731.18,1.826,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-13 06:00,BTC,1h,WEAK_BREAK,bull,48165.78,,,0.956,,4h,WEAK_BEAR,no displacement,smc-1.0,Binance
+2026-12-13 06:00,BTC,1h,OB_INVALID,bear,,47969.58,48165.78,,,4h,WEAK_BEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-13 06:00,BTC,30m,FVG,bull,,48141.9,48365.1,1.066,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-13 05:45,BTC,15m,FVG_RETRACE,bull,,48141.9,48388.08,,,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-13 06:00,ETH,1h,SWEEP,bear,1494.52,,,0.406,,4h,COMPRESSION,"buy-side liquidity swept (PDH, equal highs, swing high)",smc-1.0,Binance
+2026-12-13 06:00,ETH,1h,FVG_FILLED,bear,,1487.19,1496.25,,,4h,COMPRESSION,,smc-1.0,Binance
+2026-12-13 06:00,ETH,30m,FVG,bull,,1476.68,1485.97,1.543,,1h,RANGE,,smc-1.0,Binance
+2026-12-13 06:00,SOL,1h,SWEEP,bear,58.36,,,0.845,,4h,STRONG_BEAR,"buy-side liquidity swept (PDH, swing high)",smc-1.0,Binance
+2026-12-13 06:00,SOL,30m,BREAKER_RETEST,bull,,57.94,58.16,,,1h,RANGE,failed order block retested from the other side,smc-1.0,Binance
+2026-12-13 05:45,SOL,15m,FVG_RETRACE,bull,,57.99,58.25,,,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-13 06:00,XRP,1h,BOS,bull,0.785,,,1.296,,4h,WEAK_BEAR,no displacement,smc-1.0,Binance
+2026-12-13 06:00,XRP,1h,FVG_RETRACE,bear,,0.7907,0.7941,,,4h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-13 06:00,XRP,1h,FVG_FILLED,bear,,0.7907,0.7941,,,4h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-13 06:00,XRP,30m,FVG,bull,,0.7864,0.7901,1.127,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-13 06:30,XRP,30m,FVG_RETRACE,bull,,0.7864,0.7901,,,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-13 06:00,ZEC,1h,CHOCH,bull,728.75,,,0.316,,4h,WEAK_BEAR,with displacement,smc-1.0,Binance
+2026-12-13 06:00,ZEC,1h,ORDER_BLOCK,bull,,716.58,725.14,,,4h,WEAK_BEAR,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-13 06:00,ZEC,30m,FVG,bull,,723.71,729.07,0.904,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-13 06:30,ZEC,30m,FVG_RETRACE,bull,,723.71,729.07,,,1h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-13 05:45,ZEC,15m,FVG_RETRACE,bull,,723.71,731.18,,,1h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-13 06:45,ZEC,15m,BREAKER_RETEST,bull,,725.19,727.37,,,1h,WEAK_BEAR,failed order block retested from the other side,smc-1.0,Binance
