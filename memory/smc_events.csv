@@ -52707,3 +52707,33 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-13 16:45,ZEC,15m,FVG_FILLED,bull,,721.62,723.81,,,1h,COMPRESSION,,smc-1.0,Binance
 2026-12-13 16:45,ZEC,15m,FVG,bear,,724.46,726.69,0.552,,1h,COMPRESSION,,smc-1.0,Binance
 2026-12-13 17:00,ZEC,15m,FVG,bear,,721.4,722.79,0.353,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-13 17:15,BTC,15m,FVG_RETRACE,bear,,47676.8,47727.79,,,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-13 17:30,BTC,15m,BREAKER_RETEST,bear,,47700.0,47851.81,,,1h,RANGE,failed order block retested from the other side,smc-1.0,Binance
+2026-12-13 17:30,BTC,15m,FVG_FILLED,bear,,47676.8,47727.79,,,1h,RANGE,,smc-1.0,Binance
+2026-12-13 17:45,BTC,15m,FVG,bull,,47697.62,47789.99,0.512,,1h,RANGE,,smc-1.0,Binance
+2026-12-13 17:30,ETH,30m,FVG_RETRACE,bear,,1475.78,1478.77,,,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-13 18:00,ETH,30m,FVG_FILLED,bear,,1475.78,1478.77,,,1h,RANGE,,smc-1.0,Binance
+2026-12-13 17:15,ETH,15m,FVG_RETRACE,bear,,1470.27,1474.4,,,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-13 17:30,ETH,15m,BREAKER_RETEST,bear,,1471.79,1474.29,,,1h,RANGE,failed order block retested from the other side,smc-1.0,Binance
+2026-12-13 17:30,ETH,15m,FVG_FILLED,bear,,1470.27,1474.4,,,1h,RANGE,,smc-1.0,Binance
+2026-12-13 17:45,ETH,15m,FVG,bull,,1471.75,1473.93,0.39,,1h,RANGE,,smc-1.0,Binance
+2026-12-13 17:30,SOL,30m,SWEEP,bear,57.75,,,0.352,,1h,RANGE,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-13 18:00,SOL,30m,WEAK_BREAK,bull,57.75,,,0.465,,1h,RANGE,no displacement,smc-1.0,Binance
+2026-12-13 17:30,SOL,15m,SWEEP,bear,57.75,,,0.493,,1h,RANGE,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-13 18:00,SOL,15m,WEAK_BREAK,bull,57.75,,,0.655,,1h,RANGE,no displacement,smc-1.0,Binance
+2026-12-13 18:15,SOL,15m,FVG,bull,,57.68,57.76,0.351,,1h,RANGE,,smc-1.0,Binance
+2026-12-13 17:30,XRP,30m,SWEEP,bear,0.7864,,,0.637,,1h,RANGE,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-13 17:30,XRP,30m,FVG_FILLED,bear,,0.7824,0.787,,,1h,RANGE,,smc-1.0,Binance
+2026-12-13 18:00,XRP,30m,WEAK_BREAK,bull,0.7864,,,0.741,,1h,RANGE,no displacement,smc-1.0,Binance
+2026-12-13 18:00,XRP,30m,FVG,bull,,0.7831,0.7849,0.525,,1h,RANGE,,smc-1.0,Binance
+2026-12-13 17:30,XRP,15m,SWEEP,bear,0.7864,,,0.855,,1h,RANGE,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-13 17:30,XRP,15m,FVG_FILLED,bear,,0.7858,0.7872,,,1h,RANGE,,smc-1.0,Binance
+2026-12-13 18:00,XRP,15m,WEAK_BREAK,bull,0.7864,,,1.027,,1h,RANGE,no displacement,smc-1.0,Binance
+2026-12-13 18:15,XRP,15m,FVG,bull,,0.7861,0.7877,0.658,,1h,RANGE,,smc-1.0,Binance
+2026-12-13 18:00,ZEC,30m,FVG_RETRACE,bear,,724.46,726.37,,,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-13 18:00,ZEC,30m,FVG_FILLED,bear,,724.46,726.37,,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-13 17:15,ZEC,15m,FVG_RETRACE,bear,,721.4,722.79,,,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-13 17:30,ZEC,15m,FVG_FILLED,bear,,721.4,722.79,,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-13 17:45,ZEC,15m,FVG_RETRACE,bear,,724.46,726.69,,,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-13 18:00,ZEC,15m,FVG_FILLED,bear,,724.46,726.69,,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-13 18:15,ZEC,15m,FVG,bull,,724.93,727.35,0.579,,1h,COMPRESSION,,smc-1.0,Binance
