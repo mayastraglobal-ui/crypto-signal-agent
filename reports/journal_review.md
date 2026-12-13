@@ -3,12 +3,17 @@
 From journal/my_trades.csv on the branch `journal` (the live watcher's Telegram buttons, the plan result of every alert and your /result replies). Plan = the backtest rules followed on 5m candles, before fees. Report only: nothing here changes a strategy, a gate or a cost.
 
 Last journal entry: 2026-12-12 15:40 UTC
+- Telegram journal by alert label, all time. Plans are before fees. /result is self-reported.
+  - LIVE · 8 alerts · plan +0.79R avg over 7 · 8 taken · /result +0.50R avg over 7
+  - PAPER · 68 alerts · plan +0.61R avg over 60 · 61 taken · /result +0.89R avg over 52
+  - TEST · 21 alerts · plan +0.93R avg over 19 · 21 taken · /result +0.97R avg over 18
+- Combined journal labels below.
 - Last 30 days: 70 alerts · took 64 · skipped 1 · no answer 5
   - plan result: took +0.43R avg over 54 · skipped +2.50R avg over 1 · no answer +0.40R avg over 5
-  - your real results: +0.61R avg over 53 · gap to the plan +0.22R per trade (53)
+  - self-reported results: +0.61R avg over 53 · gap to the plan +0.22R per trade (53)
 - All time: 97 alerts · took 90 · skipped 1 · no answer 6
   - plan result: took +0.72R avg over 79 · skipped +2.50R avg over 1 · no answer +0.17R avg over 6
-  - your real results: +0.87R avg over 77 · gap to the plan +0.19R per trade (77)
+  - self-reported results: +0.87R avg over 77 · gap to the plan +0.19R per trade (77)
 - Per strategy (all time): cell · alerts · took · plan avg · your avg
   - P01-BREAKOUT-V1 4h · 1 · 1 · -1.00R (1) · -1.20R (1)
   - P01-BREAKOUT-V2 30m · 4 · 2 · +1.62R (4) · +2.50R (2)
@@ -31,39 +36,43 @@ Last journal entry: 2026-12-12 15:40 UTC
 - With vs without the 5m check (the same setups):
   - 4h: every setup without the 5m check -1.00R over 2 · the ones the 5m check passed none yet · the ones it rejected -1.00R over 2 · alerts sent (5m entry) +0.73R over 60 (plan results, before fees)
 - Findings:
-  - Your real results are +0.19R per trade above the plan (77 trades) - your execution adds to the strategy.
+  - Self-reported results are above the plan (+0.19R per trade across 77 paired results). The gap alone cannot identify the cause. You control cost assumptions and the agent never changes them.
 
 ## LIVE scanner and watcher comparison
 
+paired 2 · blocked by scanner 5 · watcher only 1 · scanner only 20 · ambiguous 0
+Blocked matches by reason group — correlated 4, rr_tp1 1
+These counts describe matching records. Unmatched records do not imply a loss or a missed alert.
+
 Latest 30 of 28 records, UTC. Scanner R includes modeled fees. Watcher plan R is before fees. Reported R comes from Telegram. A missing match can reflect merged alerts or different exchange feeds.
 
-| Signal / alert | Setup | Match | Scanner entry / exit / net R | Watcher entry / exit / plan R | Reported R |
-|---|---|---|---|---|---|
-| 2026-12-05 15:59 / — | ETH SHORT donchian_breakout 1.0 4h | scanner only / correlated;rr_tp1 | 1288.06 / NO_TRADE / 2026-12-05 17:03 / — | — / — / — / — | — |
-| 2026-12-05 15:59 / — | ETH SHORT donchian_breakout-VEXIT 1.0 4h | scanner only / correlated | 1288.06 / NO_TRADE / 2026-12-05 17:03 / — | — / — / — / — | — |
-| 2026-12-05 15:59 / — | ETH SHORT donchian_breakout-VEXIT-FDISP 1.0 4h | scanner only / correlated | 1288.06 / NO_TRADE / 2026-12-05 17:03 / — | — / — / — / — | — |
-| 2026-12-04 23:59 / 2026-12-05 00:01 | BTC SHORT donchian_breakout-VEXIT 1.0 4h | paired / — | 45500.0 / exit-rule / 2026-12-07 07:59 / -0.533 | 45463.2 / plan / 2026-12-09 14:40 / -1.0 | -1.0 |
-| 2026-12-04 23:59 / 2026-12-05 00:01 | ETH SHORT donchian_breakout-VEXIT 1.0 4h | blocked by scanner / correlated | 1414.43 / NO_TRADE / 2026-12-05 00:12 / — | 1413.83 / plan / 2026-12-09 15:40 / -1.0 | -1.0 |
-| 2026-12-04 23:59 / 2026-12-05 00:01 | SOL SHORT donchian_breakout-VEXIT 1.0 4h | blocked by scanner / correlated | 57.61 / NO_TRADE / 2026-12-05 00:12 / — | 57.55 / — / — / — | — |
-| 2026-12-04 23:59 / 2026-12-05 00:01 | XRP SHORT donchian_breakout-VEXIT 1.0 4h | blocked by scanner / correlated | 0.7356 / NO_TRADE / 2026-12-05 00:12 / — | 0.7349 / plan / 2026-12-07 08:40 / -1.0 | -1.0 |
-| 2026-12-04 23:59 / — | BTC SHORT donchian_breakout 1.0 4h | scanner only / coin;rr_tp1 | 45500.0 / NO_TRADE / 2026-12-05 00:12 / — | — / — / — / — | — |
-| 2026-12-04 23:59 / — | ETH SHORT donchian_breakout 1.0 4h | scanner only / correlated;rr_tp1 | 1414.43 / NO_TRADE / 2026-12-05 00:12 / — | — / — / — / — | — |
-| 2026-12-04 23:59 / — | SOL SHORT donchian_breakout 1.0 4h | scanner only / correlated;rr_tp1 | 57.61 / NO_TRADE / 2026-12-05 00:12 / — | — / — / — / — | — |
-| 2026-12-04 23:59 / — | XRP SHORT donchian_breakout 1.0 4h | scanner only / correlated;rr_tp1 | 0.7356 / NO_TRADE / 2026-12-05 00:12 / — | — / — / — / — | — |
-| 2026-12-04 23:59 / — | BNB SHORT donchian_breakout 1.0 4h | scanner only / correlated;rr_tp1 | 430.47 / NO_TRADE / 2026-12-05 01:17 / — | — / — / — / — | — |
-| 2026-12-04 23:59 / — | BNB SHORT donchian_breakout-VEXIT 1.0 4h | scanner only / correlated | 430.47 / NO_TRADE / 2026-12-05 01:17 / — | — / — / — / — | — |
-| 2026-12-04 23:59 / — | BNB SHORT donchian_breakout-VEXIT-FDISP 1.0 4h | scanner only / correlated | 430.47 / NO_TRADE / 2026-12-05 01:17 / — | — / — / — / — | — |
-| 2026-12-04 23:59 / — | SUI SHORT donchian_breakout-VEXIT 1.0 4h | scanner only / correlated | 0.5556 / NO_TRADE / 2026-12-05 01:17 / — | — / — / — / — | — |
-| 2026-12-04 19:59 / 2026-12-04 20:00 | BTC SHORT donchian_breakout-VEXIT 1.0 4h | blocked by scanner / correlated | 48786.33 / NO_TRADE / 2026-12-04 20:11 / — | 48761.4 / plan / 2026-12-09 10:25 / 1.0 | -1.0 |
-| 2026-12-04 19:59 / — | BTC SHORT donchian_breakout 1.0 4h | scanner only / correlated;rr_tp1 | 48786.33 / NO_TRADE / 2026-12-04 20:11 / — | — / — / — / — | — |
-| 2026-12-04 19:59 / — | SOL SHORT donchian_breakout 1.0 4h | scanner only / correlated;rr_tp1;path | 62.13 / NO_TRADE / 2026-12-04 20:11 / — | — / — / — / — | — |
-| 2026-12-04 19:59 / — | SOL SHORT donchian_breakout-VEXIT 1.0 4h | scanner only / correlated;path | 62.13 / NO_TRADE / 2026-12-04 20:11 / — | — / — / — / — | — |
-| — / 2026-12-04 08:00 | XRP SHORT donchian_breakout-VEXIT 1.0 4h | watcher only / — | — / — / — / — | 0.8298 / plan / 2026-12-04 23:10 / 2.5 | 2.5 |
-| 2026-12-04 07:59 / — | BTC SHORT donchian_breakout 1.0 4h | scanner only / correlated;rr_tp1 | 50624.86 / NO_TRADE / 2026-12-04 08:11 / — | — / — / — / — | — |
-| 2026-12-04 07:59 / — | BTC SHORT donchian_breakout-VEXIT 1.0 4h | scanner only / correlated | 50624.86 / NO_TRADE / 2026-12-04 08:11 / — | — / — / — / — | — |
-| 2026-12-03 19:59 / 2026-12-03 20:00 | XRP SHORT donchian_breakout-VEXIT-FDISP 1.0 4h | paired / — | 0.8452 / TP2 / 2026-12-04 23:59 / 2.481 | 0.8448 / plan / 2026-12-04 22:50 / 2.5 | 2.5 |
-| 2026-12-03 19:59 / — | XRP SHORT donchian_breakout 1.0 4h | scanner only / coin;rr_tp1 | 0.8452 / NO_TRADE / 2026-12-03 20:12 / — | — / — / — / — | — |
-| 2026-12-03 19:59 / — | XRP SHORT donchian_breakout-VEXIT 1.0 4h | scanner only / coin | 0.8452 / NO_TRADE / 2026-12-03 20:12 / — | — / — / — / — | — |
-| 2026-12-03 11:59 / 2026-12-03 12:00 | BTC SHORT donchian_breakout-VEXIT-FDISP 1.0 4h | blocked by scanner / rr_tp1 | 52510.76 / NO_TRADE / 2026-12-03 12:12 / — | 52493.4 / plan / 2026-12-04 23:10 / 2.5 | 2.5 |
-| 2026-12-03 11:59 / — | BTC SHORT donchian_breakout 1.0 4h | scanner only / rr_tp1 | 52510.76 / NO_TRADE / 2026-12-03 12:12 / — | — / — / — / — | — |
-| 2026-12-03 11:59 / — | BTC SHORT donchian_breakout-VEXIT 1.0 4h | scanner only / rr_tp1 | 52510.76 / NO_TRADE / 2026-12-03 12:12 / — | — / — / — / — | — |
+| Signal / alert | Setup | Match | Scanner entry / exit / net R | Watcher entry / exit / plan R | Reported R | Alert ID |
+|---|---|---|---|---|---|---|
+| 2026-12-05 15:59 / — | ETH SHORT donchian_breakout 1.0 4h | scanner only / correlated;rr_tp1 | 1288.06 / NO_TRADE / 2026-12-05 17:03 / — | — / — / — / — | — | — |
+| 2026-12-05 15:59 / — | ETH SHORT donchian_breakout-VEXIT 1.0 4h | scanner only / correlated | 1288.06 / NO_TRADE / 2026-12-05 17:03 / — | — / — / — / — | — | — |
+| 2026-12-05 15:59 / — | ETH SHORT donchian_breakout-VEXIT-FDISP 1.0 4h | scanner only / correlated | 1288.06 / NO_TRADE / 2026-12-05 17:03 / — | — / — / — / — | — | — |
+| 2026-12-04 23:59 / 2026-12-05 00:01 | BTC SHORT donchian_breakout-VEXIT 1.0 4h | paired / — | 45500.0 / exit-rule / 2026-12-07 07:59 / -0.533 | 45463.2 / plan / 2026-12-09 14:40 / -1.0 | -1.0 | 6b135446086 |
+| 2026-12-04 23:59 / 2026-12-05 00:01 | ETH SHORT donchian_breakout-VEXIT 1.0 4h | blocked by scanner / correlated | 1414.43 / NO_TRADE / 2026-12-05 00:12 / — | 1413.83 / plan / 2026-12-09 15:40 / -1.0 | -1.0 | 6b135447088 |
+| 2026-12-04 23:59 / 2026-12-05 00:01 | SOL SHORT donchian_breakout-VEXIT 1.0 4h | blocked by scanner / correlated | 57.61 / NO_TRADE / 2026-12-05 00:12 / — | 57.55 / — / — / — | — | 6b135448090 |
+| 2026-12-04 23:59 / 2026-12-05 00:01 | XRP SHORT donchian_breakout-VEXIT 1.0 4h | blocked by scanner / correlated | 0.7356 / NO_TRADE / 2026-12-05 00:12 / — | 0.7349 / plan / 2026-12-07 08:40 / -1.0 | -1.0 | 6b135448092 |
+| 2026-12-04 23:59 / — | BTC SHORT donchian_breakout 1.0 4h | scanner only / coin;rr_tp1 | 45500.0 / NO_TRADE / 2026-12-05 00:12 / — | — / — / — / — | — | — |
+| 2026-12-04 23:59 / — | ETH SHORT donchian_breakout 1.0 4h | scanner only / correlated;rr_tp1 | 1414.43 / NO_TRADE / 2026-12-05 00:12 / — | — / — / — / — | — | — |
+| 2026-12-04 23:59 / — | SOL SHORT donchian_breakout 1.0 4h | scanner only / correlated;rr_tp1 | 57.61 / NO_TRADE / 2026-12-05 00:12 / — | — / — / — / — | — | — |
+| 2026-12-04 23:59 / — | XRP SHORT donchian_breakout 1.0 4h | scanner only / correlated;rr_tp1 | 0.7356 / NO_TRADE / 2026-12-05 00:12 / — | — / — / — / — | — | — |
+| 2026-12-04 23:59 / — | BNB SHORT donchian_breakout 1.0 4h | scanner only / correlated;rr_tp1 | 430.47 / NO_TRADE / 2026-12-05 01:17 / — | — / — / — / — | — | — |
+| 2026-12-04 23:59 / — | BNB SHORT donchian_breakout-VEXIT 1.0 4h | scanner only / correlated | 430.47 / NO_TRADE / 2026-12-05 01:17 / — | — / — / — / — | — | — |
+| 2026-12-04 23:59 / — | BNB SHORT donchian_breakout-VEXIT-FDISP 1.0 4h | scanner only / correlated | 430.47 / NO_TRADE / 2026-12-05 01:17 / — | — / — / — / — | — | — |
+| 2026-12-04 23:59 / — | SUI SHORT donchian_breakout-VEXIT 1.0 4h | scanner only / correlated | 0.5556 / NO_TRADE / 2026-12-05 01:17 / — | — / — / — / — | — | — |
+| 2026-12-04 19:59 / 2026-12-04 20:00 | BTC SHORT donchian_breakout-VEXIT 1.0 4h | blocked by scanner / correlated | 48786.33 / NO_TRADE / 2026-12-04 20:11 / — | 48761.4 / plan / 2026-12-09 10:25 / 1.0 | -1.0 | 6b131bd1082 |
+| 2026-12-04 19:59 / — | BTC SHORT donchian_breakout 1.0 4h | scanner only / correlated;rr_tp1 | 48786.33 / NO_TRADE / 2026-12-04 20:11 / — | — / — / — / — | — | — |
+| 2026-12-04 19:59 / — | SOL SHORT donchian_breakout 1.0 4h | scanner only / correlated;rr_tp1;path | 62.13 / NO_TRADE / 2026-12-04 20:11 / — | — / — / — / — | — | — |
+| 2026-12-04 19:59 / — | SOL SHORT donchian_breakout-VEXIT 1.0 4h | scanner only / correlated;path | 62.13 / NO_TRADE / 2026-12-04 20:11 / — | — / — / — / — | — | — |
+| — / 2026-12-04 08:00 | XRP SHORT donchian_breakout-VEXIT 1.0 4h | watcher only / — | — / — / — / — | 0.8298 / plan / 2026-12-04 23:10 / 2.5 | 2.5 | 6b127312079 |
+| 2026-12-04 07:59 / — | BTC SHORT donchian_breakout 1.0 4h | scanner only / correlated;rr_tp1 | 50624.86 / NO_TRADE / 2026-12-04 08:11 / — | — / — / — / — | — | — |
+| 2026-12-04 07:59 / — | BTC SHORT donchian_breakout-VEXIT 1.0 4h | scanner only / correlated | 50624.86 / NO_TRADE / 2026-12-04 08:11 / — | — / — / — / — | — | — |
+| 2026-12-03 19:59 / 2026-12-03 20:00 | XRP SHORT donchian_breakout-VEXIT-FDISP 1.0 4h | paired / — | 0.8452 / TP2 / 2026-12-04 23:59 / 2.481 | 0.8448 / plan / 2026-12-04 22:50 / 2.5 | 2.5 | 6b11ca50077 |
+| 2026-12-03 19:59 / — | XRP SHORT donchian_breakout 1.0 4h | scanner only / coin;rr_tp1 | 0.8452 / NO_TRADE / 2026-12-03 20:12 / — | — / — / — / — | — | — |
+| 2026-12-03 19:59 / — | XRP SHORT donchian_breakout-VEXIT 1.0 4h | scanner only / coin | 0.8452 / NO_TRADE / 2026-12-03 20:12 / — | — / — / — / — | — | — |
+| 2026-12-03 11:59 / 2026-12-03 12:00 | BTC SHORT donchian_breakout-VEXIT-FDISP 1.0 4h | blocked by scanner / rr_tp1 | 52510.76 / NO_TRADE / 2026-12-03 12:12 / — | 52493.4 / plan / 2026-12-04 23:10 / 2.5 | 2.5 | 6b1159d5072 |
+| 2026-12-03 11:59 / — | BTC SHORT donchian_breakout 1.0 4h | scanner only / rr_tp1 | 52510.76 / NO_TRADE / 2026-12-03 12:12 / — | — / — / — / — | — | — |
+| 2026-12-03 11:59 / — | BTC SHORT donchian_breakout-VEXIT 1.0 4h | scanner only / rr_tp1 | 52510.76 / NO_TRADE / 2026-12-03 12:12 / — | — / — / — / — | — | — |

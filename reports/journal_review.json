@@ -117,6 +117,182 @@
   },
   "missing_result": 2
  },
+ "by_label": {
+  "LIVE": {
+   "alerts": 8,
+   "took": 8,
+   "skipped": 0,
+   "no_answer": 0,
+   "plan_took": {
+    "n": 7,
+    "total_r": 5.5,
+    "avg_r": 0.786,
+    "wins": 4
+   },
+   "plan_skipped": {
+    "n": 0,
+    "total_r": 0.0,
+    "avg_r": null,
+    "wins": 0
+   },
+   "plan_no_answer": {
+    "n": 0,
+    "total_r": 0.0,
+    "avg_r": null,
+    "wins": 0
+   },
+   "plan_all": {
+    "n": 7,
+    "total_r": 5.5,
+    "avg_r": 0.786,
+    "wins": 4
+   },
+   "yours": {
+    "n": 7,
+    "total_r": 3.5,
+    "avg_r": 0.5,
+    "wins": 3
+   },
+   "gap": {
+    "n": 7,
+    "total_r": -2.0,
+    "avg_r": -0.286,
+    "wins": 0
+   },
+   "early": {
+    "n": 0,
+    "plan": {
+     "n": 0,
+     "total_r": 0.0,
+     "avg_r": null,
+     "wins": 0
+    },
+    "yours": {
+     "n": 0,
+     "total_r": 0.0,
+     "avg_r": null,
+     "wins": 0
+    }
+   },
+   "missing_result": 1
+  },
+  "PAPER": {
+   "alerts": 68,
+   "took": 61,
+   "skipped": 1,
+   "no_answer": 6,
+   "plan_took": {
+    "n": 53,
+    "total_r": 33.368,
+    "avg_r": 0.63,
+    "wins": 28
+   },
+   "plan_skipped": {
+    "n": 1,
+    "total_r": 2.5,
+    "avg_r": 2.5,
+    "wins": 1
+   },
+   "plan_no_answer": {
+    "n": 6,
+    "total_r": 1.0,
+    "avg_r": 0.167,
+    "wins": 2
+   },
+   "plan_all": {
+    "n": 60,
+    "total_r": 36.868,
+    "avg_r": 0.614,
+    "wins": 31
+   },
+   "yours": {
+    "n": 52,
+    "total_r": 46.3,
+    "avg_r": 0.89,
+    "wins": 32
+   },
+   "gap": {
+    "n": 52,
+    "total_r": 15.432,
+    "avg_r": 0.297,
+    "wins": 7
+   },
+   "early": {
+    "n": 0,
+    "plan": {
+     "n": 0,
+     "total_r": 0.0,
+     "avg_r": null,
+     "wins": 0
+    },
+    "yours": {
+     "n": 0,
+     "total_r": 0.0,
+     "avg_r": null,
+     "wins": 0
+    }
+   },
+   "missing_result": 1
+  },
+  "TEST": {
+   "alerts": 21,
+   "took": 21,
+   "skipped": 0,
+   "no_answer": 0,
+   "plan_took": {
+    "n": 19,
+    "total_r": 17.753,
+    "avg_r": 0.934,
+    "wins": 11
+   },
+   "plan_skipped": {
+    "n": 0,
+    "total_r": 0.0,
+    "avg_r": null,
+    "wins": 0
+   },
+   "plan_no_answer": {
+    "n": 0,
+    "total_r": 0.0,
+    "avg_r": null,
+    "wins": 0
+   },
+   "plan_all": {
+    "n": 19,
+    "total_r": 17.753,
+    "avg_r": 0.934,
+    "wins": 11
+   },
+   "yours": {
+    "n": 18,
+    "total_r": 17.42,
+    "avg_r": 0.968,
+    "wins": 11
+   },
+   "gap": {
+    "n": 18,
+    "total_r": 1.342,
+    "avg_r": 0.075,
+    "wins": 2
+   },
+   "early": {
+    "n": 0,
+    "plan": {
+     "n": 0,
+     "total_r": 0.0,
+     "avg_r": null,
+     "wins": 0
+    },
+    "yours": {
+     "n": 0,
+     "total_r": 0.0,
+     "avg_r": null,
+     "wins": 0
+    }
+   },
+   "missing_result": 1
+  }
+ },
  "per_strategy": [
   {
    "cell": "P01-BREAKOUT-V1 4h",
@@ -370,7 +546,7 @@
   }
  },
  "findings": [
-  "Your real results are +0.19R per trade above the plan (77 trades) - your execution adds to the strategy."
+  "Self-reported results are above the plan (+0.19R per trade across 77 paired results). The gap alone cannot identify the cause. You control cost assumptions and the agent never changes them."
  ],
  "decisions": [
   {
@@ -412,6 +588,8 @@
  "live_comparison": [
   {
    "match": "scanner only",
+   "trade_id": "scan:ETH-4h-donchian_breakout-2026-12-05 15:59",
+   "signal_id": "ETH-4h-donchian_breakout-2026-12-05 15:59",
    "coin": "ETH",
    "strategy": "donchian_breakout",
    "version": "1.0",
@@ -434,6 +612,8 @@
   },
   {
    "match": "scanner only",
+   "trade_id": "scan:ETH-4h-donchian_breakout-VEXIT-2026-12-05 15:59",
+   "signal_id": "ETH-4h-donchian_breakout-VEXIT-2026-12-05 15:59",
    "coin": "ETH",
    "strategy": "donchian_breakout-VEXIT",
    "version": "1.0",
@@ -456,6 +636,8 @@
   },
   {
    "match": "scanner only",
+   "trade_id": "scan:ETH-4h-donchian_breakout-VEXIT-FDISP-2026-12-05 15:59",
+   "signal_id": "ETH-4h-donchian_breakout-VEXIT-FDISP-2026-12-05 15:59",
    "coin": "ETH",
    "strategy": "donchian_breakout-VEXIT-FDISP",
    "version": "1.0",
@@ -478,6 +660,8 @@
   },
   {
    "match": "paired",
+   "trade_id": "scan:BTC-4h-donchian_breakout-VEXIT-2026-12-04 23:59",
+   "signal_id": "BTC-4h-donchian_breakout-VEXIT-2026-12-04 23:59",
    "coin": "BTC",
    "strategy": "donchian_breakout-VEXIT",
    "version": "1.0",
@@ -500,6 +684,8 @@
   },
   {
    "match": "blocked by scanner",
+   "trade_id": "scan:ETH-4h-donchian_breakout-VEXIT-2026-12-04 23:59",
+   "signal_id": "ETH-4h-donchian_breakout-VEXIT-2026-12-04 23:59",
    "coin": "ETH",
    "strategy": "donchian_breakout-VEXIT",
    "version": "1.0",
@@ -522,6 +708,8 @@
   },
   {
    "match": "blocked by scanner",
+   "trade_id": "scan:SOL-4h-donchian_breakout-VEXIT-2026-12-04 23:59",
+   "signal_id": "SOL-4h-donchian_breakout-VEXIT-2026-12-04 23:59",
    "coin": "SOL",
    "strategy": "donchian_breakout-VEXIT",
    "version": "1.0",
@@ -544,6 +732,8 @@
   },
   {
    "match": "blocked by scanner",
+   "trade_id": "scan:XRP-4h-donchian_breakout-VEXIT-2026-12-04 23:59",
+   "signal_id": "XRP-4h-donchian_breakout-VEXIT-2026-12-04 23:59",
    "coin": "XRP",
    "strategy": "donchian_breakout-VEXIT",
    "version": "1.0",
@@ -566,6 +756,8 @@
   },
   {
    "match": "scanner only",
+   "trade_id": "scan:BTC-4h-donchian_breakout-2026-12-04 23:59",
+   "signal_id": "BTC-4h-donchian_breakout-2026-12-04 23:59",
    "coin": "BTC",
    "strategy": "donchian_breakout",
    "version": "1.0",
@@ -588,6 +780,8 @@
   },
   {
    "match": "scanner only",
+   "trade_id": "scan:ETH-4h-donchian_breakout-2026-12-04 23:59",
+   "signal_id": "ETH-4h-donchian_breakout-2026-12-04 23:59",
    "coin": "ETH",
    "strategy": "donchian_breakout",
    "version": "1.0",
@@ -610,6 +804,8 @@
   },
   {
    "match": "scanner only",
+   "trade_id": "scan:SOL-4h-donchian_breakout-2026-12-04 23:59",
+   "signal_id": "SOL-4h-donchian_breakout-2026-12-04 23:59",
    "coin": "SOL",
    "strategy": "donchian_breakout",
    "version": "1.0",
@@ -632,6 +828,8 @@
   },
   {
    "match": "scanner only",
+   "trade_id": "scan:XRP-4h-donchian_breakout-2026-12-04 23:59",
+   "signal_id": "XRP-4h-donchian_breakout-2026-12-04 23:59",
    "coin": "XRP",
    "strategy": "donchian_breakout",
    "version": "1.0",
@@ -654,6 +852,8 @@
   },
   {
    "match": "scanner only",
+   "trade_id": "scan:BNB-4h-donchian_breakout-2026-12-04 23:59",
+   "signal_id": "BNB-4h-donchian_breakout-2026-12-04 23:59",
    "coin": "BNB",
    "strategy": "donchian_breakout",
    "version": "1.0",
@@ -676,6 +876,8 @@
   },
   {
    "match": "scanner only",
+   "trade_id": "scan:BNB-4h-donchian_breakout-VEXIT-2026-12-04 23:59",
+   "signal_id": "BNB-4h-donchian_breakout-VEXIT-2026-12-04 23:59",
    "coin": "BNB",
    "strategy": "donchian_breakout-VEXIT",
    "version": "1.0",
@@ -698,6 +900,8 @@
   },
   {
    "match": "scanner only",
+   "trade_id": "scan:BNB-4h-donchian_breakout-VEXIT-FDISP-2026-12-04 23:59",
+   "signal_id": "BNB-4h-donchian_breakout-VEXIT-FDISP-2026-12-04 23:59",
    "coin": "BNB",
    "strategy": "donchian_breakout-VEXIT-FDISP",
    "version": "1.0",
@@ -720,6 +924,8 @@
   },
   {
    "match": "scanner only",
+   "trade_id": "scan:SUI-4h-donchian_breakout-VEXIT-2026-12-04 23:59",
+   "signal_id": "SUI-4h-donchian_breakout-VEXIT-2026-12-04 23:59",
    "coin": "SUI",
    "strategy": "donchian_breakout-VEXIT",
    "version": "1.0",
@@ -742,6 +948,8 @@
   },
   {
    "match": "blocked by scanner",
+   "trade_id": "scan:BTC-4h-donchian_breakout-VEXIT-2026-12-04 19:59",
+   "signal_id": "BTC-4h-donchian_breakout-VEXIT-2026-12-04 19:59",
    "coin": "BTC",
    "strategy": "donchian_breakout-VEXIT",
    "version": "1.0",
@@ -764,6 +972,8 @@
   },
   {
    "match": "scanner only",
+   "trade_id": "scan:BTC-4h-donchian_breakout-2026-12-04 19:59",
+   "signal_id": "BTC-4h-donchian_breakout-2026-12-04 19:59",
    "coin": "BTC",
    "strategy": "donchian_breakout",
    "version": "1.0",
@@ -786,6 +996,8 @@
   },
   {
    "match": "scanner only",
+   "trade_id": "scan:SOL-4h-donchian_breakout-2026-12-04 19:59",
+   "signal_id": "SOL-4h-donchian_breakout-2026-12-04 19:59",
    "coin": "SOL",
    "strategy": "donchian_breakout",
    "version": "1.0",
@@ -808,6 +1020,8 @@
   },
   {
    "match": "scanner only",
+   "trade_id": "scan:SOL-4h-donchian_breakout-VEXIT-2026-12-04 19:59",
+   "signal_id": "SOL-4h-donchian_breakout-VEXIT-2026-12-04 19:59",
    "coin": "SOL",
    "strategy": "donchian_breakout-VEXIT",
    "version": "1.0",
@@ -830,6 +1044,8 @@
   },
   {
    "match": "watcher only",
+   "trade_id": "alert:6b127312079",
+   "signal_id": null,
    "coin": "XRP",
    "strategy": "donchian_breakout-VEXIT",
    "version": "1.0",
@@ -852,6 +1068,8 @@
   },
   {
    "match": "scanner only",
+   "trade_id": "scan:BTC-4h-donchian_breakout-2026-12-04 07:59",
+   "signal_id": "BTC-4h-donchian_breakout-2026-12-04 07:59",
    "coin": "BTC",
    "strategy": "donchian_breakout",
    "version": "1.0",
@@ -874,6 +1092,8 @@
   },
   {
    "match": "scanner only",
+   "trade_id": "scan:BTC-4h-donchian_breakout-VEXIT-2026-12-04 07:59",
+   "signal_id": "BTC-4h-donchian_breakout-VEXIT-2026-12-04 07:59",
    "coin": "BTC",
    "strategy": "donchian_breakout-VEXIT",
    "version": "1.0",
@@ -896,6 +1116,8 @@
   },
   {
    "match": "paired",
+   "trade_id": "scan:XRP-4h-donchian_breakout-VEXIT-FDISP-2026-12-03 19:59",
+   "signal_id": "XRP-4h-donchian_breakout-VEXIT-FDISP-2026-12-03 19:59",
    "coin": "XRP",
    "strategy": "donchian_breakout-VEXIT-FDISP",
    "version": "1.0",
@@ -918,6 +1140,8 @@
   },
   {
    "match": "scanner only",
+   "trade_id": "scan:XRP-4h-donchian_breakout-2026-12-03 19:59",
+   "signal_id": "XRP-4h-donchian_breakout-2026-12-03 19:59",
    "coin": "XRP",
    "strategy": "donchian_breakout",
    "version": "1.0",
@@ -940,6 +1164,8 @@
   },
   {
    "match": "scanner only",
+   "trade_id": "scan:XRP-4h-donchian_breakout-VEXIT-2026-12-03 19:59",
+   "signal_id": "XRP-4h-donchian_breakout-VEXIT-2026-12-03 19:59",
    "coin": "XRP",
    "strategy": "donchian_breakout-VEXIT",
    "version": "1.0",
@@ -962,6 +1188,8 @@
   },
   {
    "match": "blocked by scanner",
+   "trade_id": "scan:BTC-4h-donchian_breakout-VEXIT-FDISP-2026-12-03 11:59",
+   "signal_id": "BTC-4h-donchian_breakout-VEXIT-FDISP-2026-12-03 11:59",
    "coin": "BTC",
    "strategy": "donchian_breakout-VEXIT-FDISP",
    "version": "1.0",
@@ -984,6 +1212,8 @@
   },
   {
    "match": "scanner only",
+   "trade_id": "scan:BTC-4h-donchian_breakout-2026-12-03 11:59",
+   "signal_id": "BTC-4h-donchian_breakout-2026-12-03 11:59",
    "coin": "BTC",
    "strategy": "donchian_breakout",
    "version": "1.0",
@@ -1006,6 +1236,8 @@
   },
   {
    "match": "scanner only",
+   "trade_id": "scan:BTC-4h-donchian_breakout-VEXIT-2026-12-03 11:59",
+   "signal_id": "BTC-4h-donchian_breakout-VEXIT-2026-12-03 11:59",
    "coin": "BTC",
    "strategy": "donchian_breakout-VEXIT",
    "version": "1.0",
@@ -1026,5 +1258,11 @@
    "watcher_plan_r": null,
    "reported_r": null
   }
- ]
+ ],
+ "live_match_counts": {
+  "scanner only": 20,
+  "paired": 2,
+  "blocked by scanner": 5,
+  "watcher only": 1
+ }
 }

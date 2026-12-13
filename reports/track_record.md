@@ -1,15 +1,28 @@
-# 📈 Live track record
+# 📈 Signal performance
 
-Updated 2026-12-13 09:11 UTC by the hourly scan (engine/track_record.py). Every TEST / PAPER / LIVE setup the hourly scan recorded (entry at the signal close, after fees). 'Your alerts' = the setups that could reach your Telegram (versions of one setup counted once); the silent research records are the other positive program pairs GitHub keeps for the research. The alerts actually sent and your ✅ / ❌ are in the journal review.
+Updated 2026-12-13 10:16 UTC by the hourly scan.
 
-| Stage | Closed | Win % | Average | Total | Worst drawdown | Longest losing run |
+**Scanner models · all history**. LIVE counts approved signals at entry. These results do not establish account profit. See the journal for Telegram records and /fills on your PC.
+
+| Stage | Logged | Open | Pending | Blocked | Unfilled | Unresolved | Closed | Win % | Avg R | Net R | Max DD |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| LIVE | 27 | 0 | 0 | 25 | 0 | 0 | 2 | 50.0% | +0.97R | +1.95R | 0.53R |
+| PAPER | 180 | 4 | 0 | 0 | 8 | 0 | 168 | 49.4% | +0.36R | +59.98R | 34.80R |
+| VALIDATION | 30 | 1 | 0 | 0 | 0 | 0 | 29 | 48.3% | +0.21R | +6.22R | 6.43R |
+| TEST | 360 | 3 | 0 | 0 | 24 | 0 | 333 | 36.9% | +0.12R | +38.73R | 47.91R |
+
+597 raw rows · 532 closed across stages · 0 duplicate rows · 0 conflicting rows · 0 unknown stage rows. The last three groups are excluded.
+Only closed results count. Net R includes modeled costs. Drawdown uses close order within each stage.
+
+## Drift monitor coverage
+
+The drift monitor covers TEST, PAPER and LIVE. VALIDATION is tracked separately. 'Your alerts' = the setups that could reach your Telegram (versions of one setup counted once); the silent research records are the other positive program pairs GitHub keeps for the research. The alerts actually sent and your ✅ / ❌ are in the journal review.
+
+| Scope | Closed | Win % | Average | Total | Worst drawdown | Longest losing run |
 |---|---:|---:|---:|---:|---:|---:|
 | **Your alerts** (could reach your Telegram) | 72 | 53 | +0.42R | +30.09R | 8.57R | 9 |
 | Silent research records (never sent to you) | 271 | 36 | +0.06R | +16.40R | 42.06R | 17 |
-| 🔵 TEST | 333 | 37 | +0.12R | +38.73R | 47.91R | 20 |
-| 🟡 PAPER | 168 | 49 | +0.36R | +59.98R | 34.80R | 19 |
-| 🟢 LIVE | 2 | 50 | +0.97R | +1.95R | 0.53R | 1 |
-| **All** | 503 | 41 | +0.20R | +100.66R | 59.47R | 30 |
+| Monitor universe (excludes VALIDATION) | 503 | 41 | +0.20R | +100.66R | 59.47R | 30 |
 
 ## 🚨 Drift monitor
 
@@ -36,9 +49,9 @@ Warning signs (no pause yet):
 - donchian_breakout-VEXIT-FRETEST@1.0 4h on ETH: 3 losses in a row - in its backtest (48% won) a run that long shows up in 14% of 3-trade periods
 - donchian_breakout-VEXIT-FRETEST@1.0 4h on SUI: 3 losses in a row - in its backtest (28% won) a run that long shows up in 37% of 3-trade periods
 
-## Per strategy and coin (live vs 5-year backtest)
+## Per strategy and coin (pooled drift sample vs 5-year backtest)
 
-| Strategy | TF | Coin | Stage | Sent to you | Closed | Win % | Live avg | Backtest avg | Total | Worst DD | Check |
+| Strategy | TF | Coin | Latest stage | Eligible | Closed | Win % | Model avg | Backtest avg | Total | Worst DD | Check |
 |---|---|---|---|---|---:|---:|---:|---:|---:|---:|---|
 | donchian_breakout-VEXIT | 4h | BTC | 🟢 LIVE | ✅ yes | 10 | 50 | +0.78R | +0.53R | +7.82R | 3.33R | ⚠️ watch |
 | donchian_breakout-VEXIT-FDISP | 4h | BTC | 🟡 PAPER | ✅ yes | 9 | 56 | +0.93R | +0.55R | +8.35R | 2.80R | ⚠️ watch |
@@ -154,7 +167,7 @@ Warning signs (no pause yet):
 | P08-SESSION-BREAKOUT-V3 | 1h | SOL | 🔵 TEST | silent | 1 | 100 | +1.53R | +0.19R | +1.53R | 0.00R | ✅ |
 | P08-SESSION-BREAKOUT-V4 | 1h | XRP | 🔵 TEST | silent | 1 | 0 | -1.07R | +0.08R | -1.07R | 1.07R | ✅ |
 
-## Equity curve (all stages, R after fees)
+## Monitor sample (excludes VALIDATION, modeled R)
 
 | Closed | Running total |
 |---|---:|

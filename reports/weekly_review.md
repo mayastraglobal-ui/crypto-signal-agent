@@ -1,13 +1,13 @@
 # Weekly review · 2026-W50
 
-Made 2026-12-13 09:11 UTC by the hourly scan (engine/weekly_review.py). Live = the program's 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
+Made 2026-12-13 10:16 UTC by the hourly scan (engine/weekly_review.py). Forward Test Program only. Weekly totals cover 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
 
 ## System check
 
 - ✅ nightly research ran on 7 of the last 7 days (last 2026-12-13 05:51 UTC) · today's run started late
-- ✅ hourly scan: last run 2026-12-13 09:11 UTC
+- ✅ hourly scan: last run 2026-12-13 10:16 UTC
 - ✅ program rotation: 93 of 93 strategy / timeframe tests re-tested in the last 7 days
-- ✅ live watcher: last heartbeat 2026-12-13 07:55 UTC (22 min ago)
+- ✅ live watcher: last heartbeat 2026-12-13 09:00 UTC (12 min ago)
 - ✅ TEST setups closed this week (GitHub record): 14
 
 ## Totals
@@ -33,7 +33,14 @@ None this week (each needs 10+ closed live TEST setups, positive after fees, and
 - the same setups side by side (live watcher twins, `confirm_5m.compare_tfs`):
   - 4h: every setup without the 5m check -1.00R over 2 · the ones the 5m check passed none yet · the ones it rejected -1.00R over 2 · alerts sent (5m entry) +0.73R over 60 (plan results, before fees)
 
-## 📈 Live track record and drift monitor
+## 📈 Scanner models and drift monitor
+
+- LIVE · all history · 2 closed · +0.97R average · +1.95R net after modeled costs
+- PAPER · all history · 168 closed · +0.36R average · +59.98R net after modeled costs
+- VALIDATION · all history · 29 closed · +0.21R average · +6.22R net after modeled costs
+- TEST · all history · 333 closed · +0.12R average · +38.73R net after modeled costs
+
+Alert eligibility combines TEST, PAPER and LIVE with overlapping versions counted once.
 
 - **your alerts**: 72 closed, +0.42R a trade, +30.09R, worst drawdown 8.57R (after fees)
 - silent research records: 271 closed, +0.06R a trade
@@ -56,11 +63,11 @@ None this week (each needs 10+ closed live TEST setups, positive after fees, and
 
 ## ⚡ Shock alarm (sudden moves between candle closes, information only)
 
-- 32 shock(s) this week, 24 sent to Telegram (the rest: over the daily cap, paused or /shock off)
-- by kind: fast move 8, broke yesterday's high 11, volume spike 17
-- by coin: ETH 8, BTC 6, ZEC 6, XRP 5, SOL 5, BNB 1, SUI 1
-- 4 hours later: 14 kept going, 18 reversed (average -0.17% in the shock's direction)
-- followed by a strategy alert in the same direction within 4h: 2 of 32 - the strategies missed most shocks: material for the research (a reversal or sweep version)
+- 36 shock(s) this week, 27 sent to Telegram (the rest: over the daily cap, paused or /shock off)
+- by kind: fast move 10, broke yesterday's high 15, volume spike 20
+- by coin: ETH 9, BTC 7, XRP 6, SOL 6, ZEC 6, BNB 1, SUI 1
+- 4 hours later: 14 kept going, 22 reversed (average -0.21% in the shock's direction)
+- followed by a strategy alert in the same direction within 4h: 2 of 36 - the strategies missed most shocks: material for the research (a reversal or sweep version)
 -   2026-12-06 12:41 UTC ZEC UP +4.0% -> 4h later -0.1% (no strategy alert)
 -   2026-12-10 03:26 UTC ZEC UP +3.4% -> 4h later -3.1% (no strategy alert)
 -   2026-12-06 12:32 UTC BTC UP +2.8% -> 4h later +0.8% (no strategy alert)

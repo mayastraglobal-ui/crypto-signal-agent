@@ -1,5 +1,104 @@
 {
- "utc": "2026-12-13 09:11",
+ "utc": "2026-12-13 10:16",
+ "performance": {
+  "by_stage": {
+   "APPROVED": {
+    "label": "LIVE",
+    "logged": 27,
+    "blocked": 25,
+    "unfilled": 0,
+    "pending": 0,
+    "open": 0,
+    "unresolved": 0,
+    "n": 2,
+    "wins": 1,
+    "win_rate": 50.0,
+    "avg_r": 0.974,
+    "total_r": 1.95,
+    "max_dd_r": 0.53,
+    "cur_loss_run": 1,
+    "max_loss_run": 1,
+    "sd": 2.131,
+    "fees_known": 2,
+    "fees_r": 0.036
+   },
+   "PAPER_TRADING": {
+    "label": "PAPER",
+    "logged": 180,
+    "blocked": 0,
+    "unfilled": 8,
+    "pending": 0,
+    "open": 4,
+    "unresolved": 0,
+    "n": 168,
+    "wins": 83,
+    "win_rate": 49.4,
+    "avg_r": 0.357,
+    "total_r": 59.98,
+    "max_dd_r": 34.8,
+    "cur_loss_run": 7,
+    "max_loss_run": 19,
+    "sd": 1.438,
+    "fees_known": 168,
+    "fees_r": 5.653
+   },
+   "VALIDATION": {
+    "label": "VALIDATION",
+    "logged": 30,
+    "blocked": 0,
+    "unfilled": 0,
+    "pending": 0,
+    "open": 1,
+    "unresolved": 0,
+    "n": 29,
+    "wins": 14,
+    "win_rate": 48.3,
+    "avg_r": 0.215,
+    "total_r": 6.22,
+    "max_dd_r": 6.43,
+    "cur_loss_run": 2,
+    "max_loss_run": 6,
+    "sd": 1.401,
+    "fees_known": 29,
+    "fees_r": 0.905
+   },
+   "TEST": {
+    "label": "TEST",
+    "logged": 360,
+    "blocked": 0,
+    "unfilled": 24,
+    "pending": 0,
+    "open": 3,
+    "unresolved": 0,
+    "n": 333,
+    "wins": 123,
+    "win_rate": 36.9,
+    "avg_r": 0.116,
+    "total_r": 38.73,
+    "max_dd_r": 47.91,
+    "cur_loss_run": 2,
+    "max_loss_run": 20,
+    "sd": 1.515,
+    "fees_known": 333,
+    "fees_r": 15.476
+   }
+  },
+  "approved_cells": {
+   "donchian_breakout-VEXIT@1.0|4h": {
+    "n": 1,
+    "avg_r": -0.533
+   },
+   "donchian_breakout-VEXIT-FDISP@1.0|4h": {
+    "n": 1,
+    "avg_r": 2.481
+   }
+  },
+  "rows": 597,
+  "duplicates": 0,
+  "conflicts": 0,
+  "unknown": 0,
+  "closed": 532
+ },
  "settings": {
   "enabled": true,
   "streak_p": 0.05,
@@ -3321,5 +3420,5 @@
    "r": 100.66
   }
  ],
- "note": "Every TEST / PAPER / LIVE setup the hourly scan recorded (entry at the signal close, after fees). 'Your alerts' = the setups that could reach your Telegram (versions of one setup counted once); the silent research records are the other positive program pairs GitHub keeps for the research. The alerts actually sent and your \u2705 / \u274c are in the journal review."
+ "note": "The drift monitor covers TEST, PAPER and LIVE. VALIDATION is tracked separately. 'Your alerts' = the setups that could reach your Telegram (versions of one setup counted once); the silent research records are the other positive program pairs GitHub keeps for the research. The alerts actually sent and your \u2705 / \u274c are in the journal review."
 }
