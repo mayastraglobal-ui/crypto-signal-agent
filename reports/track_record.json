@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-12 23:16",
+ "utc": "2026-12-13 00:12",
  "settings": {
   "enabled": true,
   "streak_p": 0.05,
@@ -10,13 +10,13 @@
   "curve_points": 60
  },
  "total": {
-  "n": 502,
+  "n": 503,
   "wins": 207,
   "win_rate": 41.2,
-  "avg_r": 0.203,
-  "total_r": 101.72,
+  "avg_r": 0.2,
+  "total_r": 100.66,
   "max_dd_r": 59.47,
-  "cur_loss_run": 1,
+  "cur_loss_run": 2,
   "max_loss_run": 30,
   "sd": 1.494
  },
@@ -32,29 +32,29 @@
   "sd": 1.447
  },
  "silent": {
-  "n": 270,
+  "n": 271,
   "wins": 97,
-  "win_rate": 35.9,
-  "avg_r": 0.065,
-  "total_r": 17.46,
+  "win_rate": 35.8,
+  "avg_r": 0.061,
+  "total_r": 16.4,
   "max_dd_r": 42.06,
-  "cur_loss_run": 1,
+  "cur_loss_run": 2,
   "max_loss_run": 17,
-  "sd": 1.504
+  "sd": 1.503
  },
  "alerts_known": true,
  "by_stage": {
   "TEST": {
    "label": "\ud83d\udd35 TEST",
-   "n": 332,
+   "n": 333,
    "wins": 123,
-   "win_rate": 37.0,
-   "avg_r": 0.12,
-   "total_r": 39.79,
+   "win_rate": 36.9,
+   "avg_r": 0.116,
+   "total_r": 38.73,
    "max_dd_r": 47.91,
-   "cur_loss_run": 1,
+   "cur_loss_run": 2,
    "max_loss_run": 20,
-   "sd": 1.516
+   "sd": 1.515
   },
   "PAPER_TRADING": {
    "label": "\ud83d\udfe1 PAPER",
@@ -108,6 +108,34 @@
     "8 losses in a row - in its backtest (35% won) a run that long shows up in 3% of 8-trade periods"
    ],
    "last_utc": "2026-11-24 18:29",
+   "sent": false
+  },
+  {
+   "key": "P12-LEADER-V3@1.0|1h",
+   "coin": "ZEC",
+   "stage": "TEST",
+   "label": "\ud83d\udd35 TEST",
+   "live": {
+    "n": 5,
+    "wins": 0,
+    "win_rate": 0.0,
+    "avg_r": -1.043,
+    "total_r": -5.22,
+    "max_dd_r": 5.22,
+    "cur_loss_run": 5,
+    "max_loss_run": 5,
+    "sd": 0.009
+   },
+   "backtest": {
+    "n": 179,
+    "avg_r": 0.272,
+    "win_rate": 45.3
+   },
+   "verdict": "drift",
+   "why": [
+    "5 losses in a row - in its backtest (45% won) a run that long shows up in 5% of 5-trade periods"
+   ],
+   "last_utc": "2026-12-12 23:59",
    "sent": false
   },
   {
@@ -444,34 +472,6 @@
     "4 losses in a row - in its backtest (38% won) a run that long shows up in 15% of 4-trade periods"
    ],
    "last_utc": "2026-12-05 14:29",
-   "sent": false
-  },
-  {
-   "key": "P12-LEADER-V3@1.0|1h",
-   "coin": "ZEC",
-   "stage": "TEST",
-   "label": "\ud83d\udd35 TEST",
-   "live": {
-    "n": 4,
-    "wins": 0,
-    "win_rate": 0.0,
-    "avg_r": -1.039,
-    "total_r": -4.16,
-    "max_dd_r": 4.16,
-    "cur_loss_run": 4,
-    "max_loss_run": 4,
-    "sd": 0.001
-   },
-   "backtest": {
-    "n": 179,
-    "avg_r": 0.272,
-    "win_rate": 45.3
-   },
-   "verdict": "watch",
-   "why": [
-    "4 losses in a row - in its backtest (45% won) a run that long shows up in 9% of 4-trade periods"
-   ],
-   "last_utc": "2026-12-10 15:59",
    "sent": false
   },
   {
@@ -3317,8 +3317,8 @@
    "r": 103.9
   },
   {
-   "t": "2026-12-12 00:29",
-   "r": 101.72
+   "t": "2026-12-12 23:59",
+   "r": 100.66
   }
  ],
  "note": "Every TEST / PAPER / LIVE setup the hourly scan recorded (entry at the signal close, after fees). 'Your alerts' = the setups that could reach your Telegram (versions of one setup counted once); the silent research records are the other positive program pairs GitHub keeps for the research. The alerts actually sent and your \u2705 / \u274c are in the journal review."

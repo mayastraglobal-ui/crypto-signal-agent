@@ -1,15 +1,15 @@
 # 📈 Live track record
 
-Updated 2026-12-12 23:16 UTC by the hourly scan (engine/track_record.py). Every TEST / PAPER / LIVE setup the hourly scan recorded (entry at the signal close, after fees). 'Your alerts' = the setups that could reach your Telegram (versions of one setup counted once); the silent research records are the other positive program pairs GitHub keeps for the research. The alerts actually sent and your ✅ / ❌ are in the journal review.
+Updated 2026-12-13 00:12 UTC by the hourly scan (engine/track_record.py). Every TEST / PAPER / LIVE setup the hourly scan recorded (entry at the signal close, after fees). 'Your alerts' = the setups that could reach your Telegram (versions of one setup counted once); the silent research records are the other positive program pairs GitHub keeps for the research. The alerts actually sent and your ✅ / ❌ are in the journal review.
 
 | Stage | Closed | Win % | Average | Total | Worst drawdown | Longest losing run |
 |---|---:|---:|---:|---:|---:|---:|
 | **Your alerts** (could reach your Telegram) | 72 | 53 | +0.42R | +30.09R | 8.57R | 9 |
-| Silent research records (never sent to you) | 270 | 36 | +0.07R | +17.46R | 42.06R | 17 |
-| 🔵 TEST | 332 | 37 | +0.12R | +39.79R | 47.91R | 20 |
+| Silent research records (never sent to you) | 271 | 36 | +0.06R | +16.40R | 42.06R | 17 |
+| 🔵 TEST | 333 | 37 | +0.12R | +38.73R | 47.91R | 20 |
 | 🟡 PAPER | 168 | 49 | +0.36R | +59.98R | 34.80R | 19 |
 | 🟢 LIVE | 2 | 50 | +0.97R | +1.95R | 0.53R | 1 |
-| **All** | 502 | 41 | +0.20R | +101.72R | 59.47R | 30 |
+| **All** | 503 | 41 | +0.20R | +100.66R | 59.47R | 30 |
 
 ## 🚨 Drift monitor
 
@@ -28,7 +28,6 @@ Warning signs (no pause yet):
 - donchian_breakout-VEXIT-S4@1.0 4h on SUI: 3 losses in a row - in its backtest (38% won) a run that long shows up in 56% of 5-trade periods
 - P01-BREAKOUT-V2@1.0 1h on SOL: 4 losses in a row - in its backtest (34% won) a run that long shows up in 19% of 4-trade periods
 - P01-BREAKOUT-V2@1.0 30m on SUI: 4 losses in a row - in its backtest (38% won) a run that long shows up in 15% of 4-trade periods
-- P12-LEADER-V3@1.0 1h on ZEC: 4 losses in a row - in its backtest (45% won) a run that long shows up in 9% of 4-trade periods
 - P01-BREAKOUT-V3@1.0 4h on BTC: 3 losses in a row - in its backtest (51% won) a run that long shows up in 12% of 3-trade periods
 - P01-BREAKOUT-V3@1.0 4h on ETH: 3 losses in a row - in its backtest (43% won) a run that long shows up in 19% of 3-trade periods
 - donchian_breakout-VEXIT-FDISP-S2@1.0 4h on ETH: 3 losses in a row - in its backtest (46% won) a run that long shows up in 15% of 3-trade periods
@@ -101,6 +100,7 @@ Warning signs (no pause yet):
 | donchian_breakout-VEXIT | 4h | ZEC | 🟡 PAPER | ✅ yes | 1 | 0 | -1.01R | +0.06R | -1.01R | 1.01R | ✅ |
 | donchian_breakout | 4h | BNB | 🟡 PAPER | ✅ yes | 1 | 100 | +1.24R | +0.21R | +1.24R | 0.00R | ✅ |
 | P01-BREAKOUT-V5 | 30m | SUI | 🔵 TEST | silent | 8 | 0 | -0.98R | +0.01R | -7.86R | 7.86R | 🚨 paused |
+| P12-LEADER-V3 | 1h | ZEC | 🔵 TEST | silent | 5 | 0 | -1.04R | +0.27R | -5.22R | 5.22R | 🚨 paused |
 | TRD-H4-BREAKOUT-S3 | 1h | ETH | 🔵 TEST | silent | 15 | 33 | +0.11R | +0.06R | +1.61R | 3.17R | ⚠️ watch |
 | P01-BREAKOUT-V2 | 1h | BTC | 🔵 TEST | silent | 12 | 33 | -0.18R | +0.12R | -2.21R | 4.24R | ⚠️ watch |
 | P01-BREAKOUT-V2 | 30m | SOL | 🔵 TEST | silent | 11 | 18 | -0.47R | +0.08R | -5.14R | 5.14R | ⚠️ watch |
@@ -108,7 +108,6 @@ Warning signs (no pause yet):
 | P01-BREAKOUT-V5 | 1h | ETH | 🔵 TEST | silent | 5 | 0 | -0.92R | +0.01R | -4.59R | 4.59R | ⚠️ watch |
 | P01-BREAKOUT-V2 | 1h | SOL | 🔵 TEST | silent | 4 | 0 | -0.92R | +0.03R | -3.68R | 3.68R | ⚠️ watch |
 | P01-BREAKOUT-V2 | 30m | SUI | 🔵 TEST | silent | 4 | 0 | -1.06R | +0.11R | -4.23R | 4.23R | ⚠️ watch |
-| P12-LEADER-V3 | 1h | ZEC | 🔵 TEST | silent | 4 | 0 | -1.04R | +0.27R | -4.16R | 4.16R | ⚠️ watch |
 | P04-MACD-SUPERTREND-V5 | 30m | XRP | 🔵 TEST | silent | 18 | 39 | +0.20R | +0.02R | +3.69R | 5.69R | ✅ |
 | TRD-H4-BREAKOUT-S3 | 1h | XRP | 🔵 TEST | silent | 18 | 56 | +0.83R | +0.32R | +15.00R | 4.20R | ✅ |
 | P01-BREAKOUT-V2 | 15m | BTC | 🔵 TEST | silent | 15 | 40 | -0.04R | +0.12R | -0.54R | 7.88R | ✅ |
@@ -177,4 +176,4 @@ Warning signs (no pause yet):
 | 2026-12-06 19:59 | +104.98R |
 | 2026-12-07 07:59 | +105.14R |
 | 2026-12-09 15:59 | +103.90R |
-| 2026-12-12 00:29 | +101.72R |
+| 2026-12-12 23:59 | +100.66R |
