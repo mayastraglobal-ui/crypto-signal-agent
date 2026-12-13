@@ -1183,7 +1183,7 @@ def lab_status(spec, status):
     return "PAPER_TRADING" if spec.get("lab") and status == "APPROVED" else status
 
 
-def board_row(x, tf, status, reg_cell, rc, per_coin, gc, live, now_ms, RC):
+def board_row(x, tf, status, reg_cell, rc, per_coin, gc, now_ms, RC):
     """One scoreboard line: lifecycle status, Layers B/C from research (rc), Layer A from this run."""
     gc = gc or dict(raw=0, regime=0, permission=0, stop=0, target=0, cost=0)
     la = rs.layer_a([t for tr in per_coin.values() for t in tr], now_ms, RC["layer_a_days"], RC["layer_a_split_day"])
@@ -1213,7 +1213,6 @@ def board_row(x, tf, status, reg_cell, rc, per_coin, gc, live, now_ms, RC):
                 skipped_stop=gc["stop"], skipped_target=gc["target"], confirm_5m=bool(x.get("confirm_5m")),
                 skipped_5m_expired=gc.get("5m_expired", 0), skipped_5m_invalidated=gc.get("5m_invalidated", 0),
                 skipped_limit_unfilled=gc.get("limit_unfilled", 0), skipped_fee_cost=gc.get("cost", 0),
-                live_signals=live["n"] if live else 0, live_avg_r=round(live["exp_r"], 3) if live else None,
                 twin_of=x.get("twin_of"), control_twin=x.get("control_twin"),
                 note=(rc or {}).get("note", ""),
                 attribution=_attribution_brief((rc or {}).get("attribution")),
@@ -2814,7 +2813,6 @@ def main():
     logdf = resolve_pending(load_log(log_path(args.offline)), m5_by_coin, cfg, events, now_txt)
     logdf = resolve_limits(logdf, data, quality, cfg, events, now_txt)
     logdf, closed_now = update_forward(logdf, data, quality, feed, cfg, cards, rg_series, exits, mon, events, now_txt)
-    fwd = forward_stats(logdf)
 
     # ---------- scoreboard: status + Layers B/C from the daily research run, Layer A from this run ----------
     V, RC = cfg["validation"], cfg["research"]
@@ -2829,7 +2827,7 @@ def main():
             status = lab_status(x, registry["cells"].get(ck, {}).get("status") or "FORMALIZED")
             verdict[k3] = status
             board.append(board_row(x, tf, status, registry["cells"].get(ck, {}), cells.get(ck),
-                                   per.get(k3, {}), gate_counts.get(k3), fwd.get(k3), now_ms, RC))
+                                   per.get(k3, {}), gate_counts.get(k3), now_ms, RC))
     rows = {(b["strategy"], b["tf"]): b for b in board}
     for b in board:                         # control-twin numbers next to each SMC strategy
         tw = rows.get((b["control_twin"], b["tf"])) if b["control_twin"] else None
@@ -3089,7 +3087,7 @@ def main():
     daily = mail.daily(view["signal"], snap, watching, [p for p in plans if p["stage"] != "TEST"], book, btc, fg,
                        sys_state,
                        (research or {}).get("changes", []), (research or {}).get("run_utc"), risk_out, len(final))
-    track_record(started, logdf, cfg, args.offline, registry)           # 📈 the live track record + drift monitor
+    track = track_record(started, logdf, cfg, args.offline, registry)           # 📈 the live track record + drift monitor
     weekly_review(started, logdf, registry, cfg, args.offline)          # PR 3: the Forward Test Program review
     weekly = None
     if digest.is_weekly_time(started):
@@ -3211,7 +3209,9 @@ def main():
 
     # ---------- write reports ----------
     closed = logdf[logdf["status"] != "OPEN"].dropna(subset=["result_r"])
-    fwd_total = dict(signals=int(len(logdf)), closed=int(len(closed)),
+    performance = (track or {}).get("performance")
+    # Preserve the raw diagnostic for existing consumers. All new views use performance.
+    fwd_total = dict(scope="raw scanner log across all stages", signals=int(len(logdf)), closed=int(len(closed)),
                      open=int((logdf["status"] == "OPEN").sum()),
                      win_rate=float((closed["result_r"].astype(float) > 0).mean()) if len(closed) else None,
                      avg_r=float(closed["result_r"].astype(float).mean()) if len(closed) else None,
@@ -3226,7 +3226,8 @@ def main():
                memory=memory_out, state_changes=events, email_events=email_events, daily=daily,
                weekly=weekly,
                reminders=mail.reminders(board, int(cfg["signals"].get("scan_interval_minutes", 60))),
-               signals=final, validation_signals=watch, strategy_scoreboard=board, forward_test=fwd_total,
+               signals=final, validation_signals=watch, strategy_scoreboard=trk.approved_board(board, performance),
+               forward_test=fwd_total, performance=performance,
                lifecycle=dict(registry=os.path.relpath(REGISTRY, ROOT), experiments=len(registry["versions"]),
                               changes=(research or {}).get("changes", []),
                               approval=(research or {}).get("approval") or {},
@@ -3462,6 +3463,8 @@ def track_record(now, logdf, cfg, offline, registry=None):
         tr = trk.build(logdf, now.strftime("%Y-%m-%d %H:%M"), read_json("research", offline),
                        program_with_library(cfg, offline, write=False), read_json("track_record", offline),
                        trk.settings(cfg.get("track_record")), alerts=alert_pairs(cfg, offline, registry))
+        if not tr.get("performance"):
+            log("Stage accounting unavailable. Drift monitoring continues.")
         with open(os.path.join(REPORTS, f"track_record{sfx}.json"), "w") as f:
             json.dump(tr, f, indent=1, default=float)
         with open(os.path.join(REPORTS, f"track_record{sfx}.md"), "w") as f:
@@ -4052,10 +4055,10 @@ def render_scoreboard(o, w):
       "results broke the limits; only a new version can be tested again.\n")
     w("| Strategy | Ver | TF | Status | Trades | Win % | Avg R | PF | Max DD | Develop / validate R | Long / short R "
       "| Walk-fwd | Costs +50% | Costs +100% (shown only) | ±20% worst | Coins + | Cost/trade "
-      "| Layer A: trades, R (days 1-10 / 11-15) | Stood down (regime / permission) | Paper+live signals | Why not |")
+      "| Layer A: trades, R (days 1-10 / 11-15) | Stood down (regime / permission) | Closed LIVE models (avg R) | Why not |")
     w("|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|")
     for b in o["strategy_scoreboard"]:
-        live = f"{b['live_signals']} ({b['live_avg_r']:+.2f})" if b["live_signals"] else "0"
+        live = f"{b['live_signals']} ({b['live_avg_r']:+.2f})" if b["live_signals"] else ("0" if o.get("performance") else "-")
         stable = "-" if b["perturb_stable"] is None else ("stable" if b["perturb_stable"] else "✗ ") + \
             (f" {b['perturb_worst']}" if not b["perturb_stable"] and b["perturb_worst"] else "")
         wf = "-" if b["walk_forward"] is None else b["walk_forward"] + ("" if b["walk_forward_passed"] else " ✗")
@@ -4252,14 +4255,12 @@ def render_md(o, cfg):
     render_research(o["lifecycle"], w)
     render_attribution(o["lifecycle"], o["strategy_scoreboard"], w)
     render_memory(o.get("memory"), w)
-    f = o["forward_test"]
-    w("## 4. Live track record (real signals, checked after they happened)")
-    if f["closed"]:
-        w(f"- {f['signals']} signals logged · {f['closed']} finished · {f['open']} still open")
-        w(f"- Win rate **{f['win_rate']*100:.0f}%**, average **{f['avg_r']:+.2f}R** per trade, total **{f['total_r']:+.1f}R** "
-          f"(at {o['settings']['risk_pct']}% risk, +1R = +{o['settings']['risk_pct']}% of account)")
+    w("## 4. Signal performance by stage")
+    if o.get("performance"):
+        for line in trk.performance_lines(o["performance"]):
+            w(line)
     else:
-        w(f"- {f['signals']} signals logged, none finished yet. Give it a few weeks before trusting anything.")
+        w("Stage accounting unavailable for this scan.")
     w("\n**Costs used in every backtest:** " + ("LONG and SHORT = OKX futures fees + funding (always charged, "
       "never received)" if market_type(1, cfg) == "futures" else
       "LONG = spot fees; SHORT = futures fees + funding (shorts are **futures only**)")

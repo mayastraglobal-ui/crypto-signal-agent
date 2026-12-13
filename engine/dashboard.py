@@ -345,8 +345,20 @@ def render(inp):
           + " ".join(f'<span class="badge {"ok" if k == "APPROVED" else "warn" if k in ("PAPER_TRADING", "VALIDATION") else ""}">'
                      f'{esc(k)} {v}</span>' for k, v in sorted(counts.items(), key=lambda kv: STATUS_ORDER.index(kv[0])
                                                                if kv[0] in STATUS_ORDER else 99))
-          + '</p><p class="small mut">BACKTEST = history (Layer B, all coins together). LIVE = real signals of approved '
-            "strategies. They are never added together.</p>"]
+          + '</p><p class="small mut">BACKTEST uses historical data. LIVE counts only scanner signals approved at '
+            "entry. These are modeled outcomes, separate from personal fills.</p>"]
+    stages = (rep.get("performance") or {}).get("by_stage") or {}
+    if stages:
+        st.append("<h3>Scanner results by stage · all history</h3>")
+        st.append(table(["Stage", "Closed", "Won", "Avg R", "Net R", "Max drawdown", "Open", "Pending",
+                         "Blocked", "Unfilled", "Unresolved"],
+                        [[esc(s["label"]), esc(s["n"]), fnum(s["win_rate"], "{:.1f}%"), fr(s["avg_r"]),
+                          fr(s["total_r"]) if s["n"] else "-", fnum(s["max_dd_r"], "{:.2f}R") if s["n"] else "-",
+                          esc(s["open"]), esc(s["pending"]), esc(s["blocked"]), esc(s["unfilled"]), esc(s["unresolved"])]
+                         for s in stages.values()]))
+        st.append('<p class="small mut">Net R includes modeled costs. Each row uses the stage recorded at entry.</p>')
+    else:
+        st.append('<p class="small mut">Waiting for a scan with stage-level results.</p>')
     order = lambda x: (STATUS_ORDER.index(x["status"]) if x["status"] in STATUS_ORDER else 99, x["strategy"], x["tf"])
     charted = {(c["strategy"], str(c["version"]), c["tf"]) for c in (inp.get("charts") or {}).get("cells") or []}
 
@@ -359,7 +371,8 @@ def render(inp):
         rows.append([f'{esc(x["strategy"])} v{esc(x["version"])}', esc(x["tf"]), esc(x["status"]),
                      fnum(x.get("trades"), "{:.0f}"), f'<span class="{_rclass(x.get("avg_r"))}">{fr(x.get("avg_r"))}</span>',
                      fnum(x.get("profit_factor"), "{:.2f}"), esc(x.get("walk_forward") or "-"),
-                     esc(x.get("live_signals") or 0), fr(x.get("live_avg_r")), chart_link(x)])
+                     esc(x.get("live_signals") or 0) if stages else "-", fr(x.get("live_avg_r")) if stages else "-",
+                     chart_link(x)])
     top = [r for r, x in zip(rows, sorted(board, key=order)) if x["status"] in ("APPROVED", "PAPER_TRADING", "VALIDATION")]
     rest = [r for r, x in zip(rows, sorted(board, key=order)) if x["status"] not in ("APPROVED", "PAPER_TRADING", "VALIDATION")]
     hdr = ["Strategy", "TF", "Status", "BACKTEST trades", "BACKTEST avg", "PF", "Walk-forward", "LIVE signals", "LIVE avg",

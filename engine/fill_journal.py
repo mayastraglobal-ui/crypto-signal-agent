@@ -20,7 +20,8 @@ SCHEMA = """CREATE TABLE IF NOT EXISTS fills (
 )"""
 
 
-def comparison(alert, fill, plan_r):
+def metrics(alert, fill):
+    """Net return on one manually recorded fill. Execution prices already include slippage."""
     side = {"LONG": 1, "SHORT": -1}[alert["side"]]
     planned = float(alert["entry"])
     stop = float(alert["stop"])
@@ -34,6 +35,13 @@ def comparison(alert, fill, plan_r):
     adverse_bps = side * (entry - planned) / planned * 10000
     if not all(math.isfinite(v) for v in (net, net_r, adverse_bps, quantity * unit_risk)):
         raise ValueError("Prices, quantity or costs are outside the supported range.")
+    return net, net_r, adverse_bps
+
+
+def comparison(alert, fill, plan_r):
+    net, net_r, adverse_bps = metrics(alert, fill)
+    planned = float(alert["entry"])
+    entry, exit_price, quantity, fees, funding = fill[2:]
     delay = dt.datetime.fromisoformat(fill[1]) - dt.datetime.fromisoformat(alert["time_utc"])
     gap = f" · gap {net_r - plan_r:+.2f}R" if plan_r is not None else ""
     plan = f"{plan_r:+.2f}R" if plan_r is not None else "pending/unavailable"
@@ -87,9 +95,24 @@ def command(cmd, arg, now_ms, journal_path):
         if parts:
             return comparison(alerts[aid], fills[aid], plans.get(aid)) if aid in fills else f"No fill yet for {aid}."
         ids = [aid for aid in reversed(alerts) if aid in taken]
-        recorded = sum(aid in fills for aid in ids)
-        lines = [f"LIVE fills on this PC: {recorded} of {len(ids)} taken alerts recorded.",
-                 "Recent IDs · /fills ID for details · /fill for entry instructions"]
+        recorded = [aid for aid in ids if aid in fills]
+        lines = [f"LIVE fills on this PC: {len(recorded)} of {len(ids)} taken alerts recorded."]
+        results = []
+        for aid in recorded:
+            try:
+                results.append((*metrics(alerts[aid], fills[aid]), *fills[aid][5:]))
+            except (ValueError, OverflowError, KeyError, TypeError):
+                continue
+        if len(recorded) != len(results):
+            lines.append(f"Excluded {len(recorded)-len(results)} invalid entries. Check individual fills.")
+        if results:
+            n = len(results)
+            net, total_r, bps, fees, funding = map(math.fsum, zip(*results))
+            wins = sum(r[0] > 0 for r in results)
+            lines += [f"Manual entries only · {wins}/{n} wins ({100*wins/n:.1f}%) · avg {total_r/n:+.2f}R",
+                      f"Net {net:+.4f} USDT ({total_r:+.2f}R) including fees {fees:g} and funding {funding:g} USDT",
+                      f"Mean entry difference {bps/n:+.1f} bps (positive = worse, already in prices)"]
+        lines.append("Recent IDs · /fills ID for details · /fill for entry instructions")
         for aid in ids[:10]:
             status = "recorded" if aid in fills else "awaiting fill"
             lines.append(f"{alerts[aid]['time_utc']} UTC · {alerts[aid]['coin']} · {aid} · {status}")
