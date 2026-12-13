@@ -24,6 +24,7 @@ import os
 import subprocess
 import sys
 import time
+from collections import Counter
 
 from engine import journal as jr
 
@@ -122,7 +123,9 @@ def reconcile(rows, signals):
     def comparison(s, a, state):
         aid = a.get("alert_id")
         plan = plans.get(aid, {})
-        return dict(match=state, coin=(s or a).get("coin"), strategy=(s or a).get("strategy"),
+        sid = s.get("id")
+        trade_id = f"scan:{sid}" if sid else f"alert:{aid}" if aid else None
+        return dict(match=state, trade_id=trade_id, signal_id=sid, coin=(s or a).get("coin"), strategy=(s or a).get("strategy"),
                     version=(s or a).get("version"), tf=(s or a).get("tf"), side=s.get("direction") or a.get("side"),
                     signal_utc=s.get("signal_time_utc"), sent_utc=a.get("time_utc"), alert_id=aid,
                     scanner_entry=s.get("entry"), watcher_entry=a.get("entry"),
@@ -131,10 +134,10 @@ def reconcile(rows, signals):
                     watcher_exit=plan.get("time_utc"), watcher_status=plan.get("event"),
                     scanner_net_r=s.get("result_r"), watcher_plan_r=plan.get("result_r"), reported_r=actual.get(aid))
 
-    candidates = [i for ids in matches.values() for i in ids]
+    candidates = Counter(i for ids in matches.values() for i in ids)
     for aid, a in alerts.items():
         ids = matches.get(aid, [])
-        if len(ids) == 1 and candidates.count(ids[0]) == 1:
+        if len(ids) == 1 and candidates[ids[0]] == 1:
             i = ids[0]
             used.add(i)
             state = "blocked by scanner" if scans[i].get("status") == "NO_TRADE" else "paired"
@@ -151,19 +154,25 @@ def comparison_lines(rv):
     if "live_comparison" not in rv:
         return []
     pairs = rv["live_comparison"]
+    counts = Counter(r["match"] for r in pairs)
+    reasons = Counter(r.get("risk_blocks") or "unspecified" for r in pairs if r["match"] == "blocked by scanner")
     lines = ["", "## LIVE scanner and watcher comparison", "",
+             " · ".join(f"{k} {counts[k]}" for k in
+                        ("paired", "blocked by scanner", "watcher only", "scanner only", "ambiguous")),
+             "Blocked matches by reason group — " + (", ".join(f"{k} {v}" for k, v in sorted(reasons.items())) or "none"),
+             "These counts describe matching records. Unmatched records do not imply a loss or a missed alert.", "",
              f"Latest 30 of {len(pairs)} records, UTC. Scanner R includes modeled fees. Watcher plan R is before fees. "
              "Reported R comes from Telegram. A missing match can reflect merged alerts or different exchange feeds.",
-             "", "| Signal / alert | Setup | Match | Scanner entry / exit / net R | Watcher entry / exit / plan R | Reported R |",
-             "|---|---|---|---|---|---|"]
+             "", "| Signal / alert | Setup | Match | Scanner entry / exit / net R | Watcher entry / exit / plan R | Reported R | Alert ID |",
+             "|---|---|---|---|---|---|---|"]
     for r in pairs[:30]:
         def cell(*keys):
-            return " / ".join(str(r[k] or "—").replace("|", ", ") for k in keys)
+            return " / ".join(str(r[k] if r.get(k) not in ("", None) else "—").replace("|", ", ") for k in keys)
         setup = " ".join(str(r[k] or "—") for k in ("coin", "side", "strategy", "version", "tf"))
         scanner = cell("scanner_entry", "scanner_status", "scanner_exit", "scanner_net_r")
         watcher = cell("watcher_entry", "watcher_status", "watcher_exit", "watcher_plan_r")
         lines.append(f"| {cell('signal_utc', 'sent_utc')} | {setup} | {cell('match', 'risk_blocks')} "
-                     f"| {scanner} | {watcher} | {cell('reported_r')} |")
+                     f"| {scanner} | {watcher} | {cell('reported_r')} | {cell('alert_id')} |")
     return lines
 
 
@@ -204,6 +213,7 @@ def main():
     try:
         with open(os.path.join(ROOT, "reports", "signals_log.csv"), encoding="utf-8", newline="") as stream:
             rv["live_comparison"] = reconcile(rows, csv.DictReader(stream))
+            rv["live_match_counts"] = dict(Counter(r["match"] for r in rv["live_comparison"]))
     except (OSError, csv.Error, UnicodeError) as exc:
         print(f"Scanner comparison unavailable: {exc}")
     write(rv)

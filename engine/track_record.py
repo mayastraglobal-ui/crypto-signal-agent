@@ -1,7 +1,7 @@
 """
 📈 Live track record + 🚨 drift monitor (operator request 2026-10-13: "build track record ... perfectly safe way").
 
-The track record: every 🔵 TEST, 🟡 PAPER and 🟢 LIVE setup the hourly scan recorded (reports/signals_log.csv - entry at
+The drift sample covers every 🔵 TEST, 🟡 PAPER and 🟢 LIVE setup the hourly scan recorded (reports/signals_log.csv - entry at
 the signal candle close, the same plan rules for every setup, results AFTER fees), per strategy / version /
 timeframe / coin: trades, win %, average R, total R, worst drawdown, losing streaks, the equity curve - next to what
 the 5-year backtest says for that coin (reports/research.json by_coin). One honest scorecard.
@@ -68,6 +68,84 @@ def stats(r):
     return dict(n=n, wins=int(sum(1 for x in r if x > 0)), win_rate=round(100.0 * sum(1 for x in r if x > 0) / n, 1),
                 avg_r=round(float(np.mean(r)), 3), total_r=round(float(eq[-1]), 2), max_dd_r=round(max(dd, 0.0), 2),
                 cur_loss_run=cur, max_loss_run=best, sd=round(float(np.std(r, ddof=1)), 3) if n > 1 else None)
+
+
+REPORT_STAGES = {"APPROVED": "LIVE", "PAPER_TRADING": "PAPER", "VALIDATION": "VALIDATION", "TEST": "TEST"}
+LEGACY_EXITS = {"SL", "TP1", "TP2", "TP3", "TP1+stop", "TP2+stop", "exit-rule", "time", "CLOSED"}
+
+
+def accounting(logdf):
+    """Classify each model at signal time, separately from the monitor and all trading decisions."""
+    d = pd.DataFrame() if logdf is None else logdf.copy().reset_index(drop=True)
+    for col in ("id", "stage", "status", "state", "signal_time_utc", "closed_time_utc", "fees_r", "result_r"):
+        if col not in d:
+            d[col] = None
+    # Older records without an ID remain distinct. Exclude conflicting copies rather than choosing one.
+    identified = d["id"].fillna("").astype(str).str.strip().ne("")
+    duplicate = identified & d.duplicated()
+    d = d[~duplicate].copy()
+    conflict = identified.loc[d.index] & d["id"].duplicated(keep=False)
+    unknown = ~d["stage"].isin(REPORT_STAGES) & ~conflict
+    d = d[~(conflict | unknown)].copy()
+    for col in ("result_r", "fees_r"):
+        d[col] = pd.to_numeric(d[col], errors="coerce").replace([np.inf, -np.inf], np.nan)
+    state, status = (d[c].fillna("").astype(str) for c in ("state", "status"))
+    d["_bucket"] = np.select([
+        state.eq("NO_TRADE") | status.eq("NO_TRADE"),
+        state.isin(["EXPIRED", "INVALIDATED"]) | status.isin(["EXPIRED", "INVALIDATED"]),
+        state.isin(["AWAITING_5M", "AWAITING_FILL"]) | status.isin(["AWAITING_5M", "AWAITING_FILL"]),
+        state.isin(["POSITION_ACTIVE", "ENTRY_TRIGGERED", "TP1_HIT"]) | status.eq("OPEN"),
+        (state.eq("CLOSED") | (state.eq("") & status.isin(LEGACY_EXITS))) & d["result_r"].notna()
+    ], ["blocked", "unfilled", "pending", "open", "closed"], default="unresolved")
+    closed = d[d["_bucket"] == "closed"].copy()
+    closed["_time"] = pd.to_datetime(closed["closed_time_utc"].replace("", None).fillna(closed["signal_time_utc"]),
+                                     utc=True, errors="coerce")
+    closed = closed.sort_values("_time", kind="stable")
+    stages = {}
+    for stage, label in REPORT_STAGES.items():
+        g = closed[closed["stage"] == stage]
+        counts = d.loc[d["stage"] == stage, "_bucket"].value_counts()
+        other = {k: int(counts.get(k, 0)) for k in ("blocked", "unfilled", "pending", "open", "unresolved")}
+        stages[stage] = dict(label=label, logged=int(counts.sum()), **other, **stats(g["result_r"]),
+                             fees_known=int(g["fees_r"].count()),
+                             fees_r=round(float(g["fees_r"].sum()), 3) if g["fees_r"].notna().any() else None)
+    approved = closed[closed["stage"] == "APPROVED"].copy()
+    cells = {}
+    if len(approved) and {"strategy", "tf"} <= set(approved):
+        approved["version"] = approved["version"].fillna("1.0").astype(str) if "version" in approved else "1.0"
+        for (sid, v, tf), g in approved.groupby(["strategy", "version", "tf"]):
+            cells[f"{sid}@{v}|{tf}"] = dict(n=len(g), avg_r=round(float(g["result_r"].mean()), 3))
+    return dict(by_stage=stages, approved_cells=cells, rows=len(logdf) if logdf is not None else 0,
+                duplicates=int(duplicate.sum()), conflicts=int(conflict.sum()), unknown=int(unknown.sum()),
+                closed=len(closed))
+
+
+def approved_board(board, perf):
+    """Populate the outgoing report without editing any strategy inputs."""
+    cells = (perf or {}).get("approved_cells", {})
+    out = []
+    for row in board:
+        cell = cells.get(f"{row['strategy']}@{row['version']}|{row['tf']}", {})
+        out.append(dict(row, live_signals=cell.get("n", 0) if perf else None, live_avg_r=cell.get("avg_r")))
+    return out
+
+
+def performance_lines(perf):
+    """Common table for the scanner and track record."""
+    lines = ["**Scanner models · all history**. LIVE counts approved signals at entry. "
+             "These results do not establish account profit. See the journal for Telegram records and /fills on your PC.",
+             "", "| Stage | Logged | Open | Pending | Blocked | Unfilled | Unresolved | Closed | Win % | Avg R | Net R | Max DD |",
+             "|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|"]
+    for s in perf["by_stage"].values():
+        results = (f"{s['win_rate']:.1f}% | {_r(s['avg_r'])} | {_r(s['total_r'])} | {s['max_dd_r']:.2f}R"
+                   if s["n"] else "— | — | — | —")
+        lines.append(f"| {s['label']} | {s['logged']} | {s['open']} | {s['pending']} | {s['blocked']} | "
+                     f"{s['unfilled']} | {s['unresolved']} | {s['n']} | {results} |")
+    lines += ["", f"{perf['rows']} raw rows · {perf['closed']} closed across stages · "
+              f"{perf['duplicates']} duplicate rows · {perf['conflicts']} conflicting rows · "
+              f"{perf['unknown']} unknown stage rows. The last three groups are excluded.",
+              "Only closed results count. Net R includes modeled costs. Drawdown uses close order within each stage."]
+    return lines
 
 
 def drift(live, bt, S):
@@ -163,9 +241,15 @@ def build(logdf, now_utc, research=None, program=None, prev=None, S=None, alerts
         yours, silent = stats(y["result_r"].tolist()), stats(d.loc[~mine, "result_r"].tolist())
     pairs.sort(key=lambda p: ({"drift": 0, "watch": 1, "ok": 2}[p["verdict"]], -p["live"]["n"]))
     resumed = [dict(key=k, coin=c) for (k, c) in prev_paused if (k, c) not in {(p["key"], p["coin"]) for p in paused}]
-    return dict(utc=now_utc, settings=S, total=total, yours=yours, silent=silent, alerts_known=alerts is not None,
+    # Reporting errors must not suppress drift pauses.
+    try:
+        performance = accounting(logdf)
+    except (ValueError, TypeError, KeyError, OverflowError):
+        performance = None
+    return dict(utc=now_utc, performance=performance, settings=S, total=total, yours=yours, silent=silent,
+                alerts_known=alerts is not None,
                 by_stage=by_stage, pairs=pairs, paused=paused, resumed=resumed, curve=curve_rows,
-                note="Every TEST / PAPER / LIVE setup the hourly scan recorded (entry at the signal close, after fees). "
+                note="The drift monitor covers TEST, PAPER and LIVE. VALIDATION is tracked separately. "
                      "'Your alerts' = the setups that could reach your Telegram (versions of one setup counted once); "
                      "the silent research records are the other positive program pairs GitHub keeps for the research. "
                      "The alerts actually sent and your ✅ / ❌ are in the journal review.")
@@ -178,11 +262,15 @@ def _r(x):
 def md_lines(tr):
     """reports/track_record.md."""
     t = tr["total"]
-    L = ["# 📈 Live track record", "",
-         f"Updated {tr['utc']} UTC by the hourly scan (engine/track_record.py). {tr['note']}", "",
-         "| Stage | Closed | Win % | Average | Total | Worst drawdown | Longest losing run |",
-         "|---|---:|---:|---:|---:|---:|---:|"]
-    rows = list(tr["by_stage"].values()) + [dict(t, label="**All**")]
+    L = ["# 📈 Signal performance", "", f"Updated {tr['utc']} UTC by the hourly scan.", ""]
+    if tr.get("performance"):
+        L += performance_lines(tr["performance"]) + [""]
+    else:
+        L += ["Stage accounting unavailable. Drift results are shown separately.", ""]
+    L += ["## Drift monitor coverage", "", tr["note"], "",
+          "| Scope | Closed | Win % | Average | Total | Worst drawdown | Longest losing run |",
+          "|---|---:|---:|---:|---:|---:|---:|"]
+    rows = [dict(t, label="Monitor universe (excludes VALIDATION)")]
     if tr.get("alerts_known"):                     # 2026-10-18: your alerts first, the silent records apart
         rows = [dict(tr["yours"], label="**Your alerts** (could reach your Telegram)"),
                 dict(tr["silent"], label="Silent research records (never sent to you)")] + rows
@@ -202,8 +290,8 @@ def md_lines(tr):
     if watch:
         L += ["", "Warning signs (no pause yet):"] + [f"- {p['key'].replace('|', ' ')} on {p['coin']}: "
                                                       + "; ".join(p["why"]) for p in watch]
-    L += ["", "## Per strategy and coin (live vs 5-year backtest)", "",
-          "| Strategy | TF | Coin | Stage | Sent to you | Closed | Win % | Live avg | Backtest avg | Total | Worst DD | Check |",
+    L += ["", "## Per strategy and coin (pooled drift sample vs 5-year backtest)", "",
+          "| Strategy | TF | Coin | Latest stage | Eligible | Closed | Win % | Model avg | Backtest avg | Total | Worst DD | Check |",
           "|---|---|---|---|---|---:|---:|---:|---:|---:|---:|---|"]
     for p in sorted(tr["pairs"], key=lambda p: p.get("sent") is False):
         lv, bt = p["live"], p["backtest"] or {}
@@ -214,7 +302,7 @@ def md_lines(tr):
     if not tr["pairs"]:
         L.append("| - | - | - | - | - | 0 | - | - | - | - | - | no closed live setup yet |")
     if tr["curve"]:
-        L += ["", "## Equity curve (all stages, R after fees)", "", "| Closed | Running total |", "|---|---:|"]
+        L += ["", "## Monitor sample (excludes VALIDATION, modeled R)", "", "| Closed | Running total |", "|---|---:|"]
         L += [f"| {c['t']} | {c['r']:+.2f}R |" for c in tr["curve"][-20:]]
     return L
 
@@ -223,6 +311,17 @@ def telegram(tr, limit=8):
     """/track: the scorecard in a few lines."""
     t = tr["total"]
     L = [f"📈 <b>Live track record</b> · {tr['utc']} UTC"]
+    if tr.get("performance"):
+        L.append("<b>Scanner models after costs</b> · closed only")
+        for row in tr["performance"]["by_stage"].values():
+            result = (f"{row['n']} closed · {row['win_rate']:.1f}% won · {_r(row['total_r'])} · "
+                      f"DD {row['max_dd_r']:.2f}R" if row["n"] else "no closed results")
+            L.append(f"<b>{row['label']}</b> · {result}")
+        L.append("LIVE = approved signals. Personal fills on your PC → /fills")
+    else:
+        L.append("Stage accounting unavailable.")
+    L.append("Alert eligibility across stages (overlaps merged)" if tr.get("alerts_known") else
+             "Drift sample excluding VALIDATION")
     if tr.get("alerts_known"):                     # 2026-10-18: your alerts are the headline
         y, s0 = tr["yours"], tr["silent"]
         L.append(f"<b>Your alerts</b>: {y['n']} closed · {_r(y['avg_r'])} a trade · total {y['total_r']:+.2f}R · "
@@ -234,7 +333,7 @@ def telegram(tr, limit=8):
     else:
         L.append(f"All: {t['n']} closed · {_r(t['avg_r'])} a trade · total {t['total_r']:+.2f}R · worst drawdown "
                  f"{t['max_dd_r']:.2f}R (after fees)")
-        for s in tr["by_stage"].values():
+        for s in ([] if tr.get("performance") else tr["by_stage"].values()):
             if s["n"]:
                 L.append(f"{s['label']}: {s['n']} · {s['win_rate']:.0f}% won · {_r(s['avg_r'])} · {s['total_r']:+.2f}R")
     if tr["paused"]:
@@ -242,7 +341,7 @@ def telegram(tr, limit=8):
         L += [f"• {p['key'].split('@')[0]} {p['key'].split('|')[1]} {p['coin']}: {p['why'][0]}" for p in tr["paused"]]
     top = [p for p in tr["pairs"] if p["live"]["n"] and p.get("sent") is not False][:limit]
     if top:
-        L += ["", "Your alerts, live vs backtest:" if tr.get("alerts_known") else "Live vs backtest:"]
+        L += ["", "Drift sample vs backtest (stages pooled)"]
         L += [f"{dict(drift='🚨', watch='⚠️', ok='✅')[p['verdict']]} {p['key'].split('@')[0]} {p['key'].split('|')[1]} "
               f"{p['coin']}: {p['live']['n']} · {_r(p['live']['avg_r'])} (backtest {_r((p['backtest'] or {}).get('avg_r'))})"
               for p in top]

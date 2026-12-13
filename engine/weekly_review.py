@@ -258,7 +258,9 @@ def build(now, logdf, program, reg_cells, promos_active, demoted, refused, journ
                                 f"{float(cd['backtest']['avg_r']):+.2f}R over {cd['backtest']['n']} trades"))
     tk = None
     if track:                                         # 📈 2026-10-13: the live track record in one line
-        tk = dict(total=track.get("total"), yours=track.get("yours"), silent=track.get("silent"),
+        same_scan = track.get("utc") == now.strftime("%Y-%m-%d %H:%M")
+        tk = dict(by_stage=(track.get("performance") or {}).get("by_stage") if same_scan else None,
+                  total=track.get("total"), yours=track.get("yours"), silent=track.get("silent"),
                   alerts_known=track.get("alerts_known"), paused=[f"{p['key'].split('@')[0]} {p['key'].split('|')[1]} {p['coin']}"
                                                     for p in track.get("paused") or []])
     return dict(track=tk, week=f"{now.isocalendar()[0]}-W{now.isocalendar()[1]:02d}", utc=now.strftime("%Y-%m-%d %H:%M"),
@@ -435,7 +437,7 @@ def render(rv):
     """reports/weekly_review.md."""
     t = rv["totals"]
     L = [f"# Weekly review · {rv['week']}", "",
-         f"Made {rv['utc']} UTC by the hourly scan (engine/weekly_review.py). Live = the program's 🔵 TEST setups (the "
+         f"Made {rv['utc']} UTC by the hourly scan (engine/weekly_review.py). Forward Test Program only. Weekly totals cover 🔵 TEST setups (the "
          "GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. "
          "Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.", "",
          "## System check", ""]
@@ -475,14 +477,18 @@ def render(rv):
         ([f"  - {x}" for x in cl] or ["  - none yet (each 4H setup that waits for its 5m candle adds one)"])
     tk = rv.get("track") or {}
     t2 = tk.get("total") or {}
-    L += ["", "## 📈 Live track record and drift monitor", ""]
+    L += ["", "## 📈 Scanner models and drift monitor", ""]
+    for s in (tk.get("by_stage") or {}).values():
+        L.append(f"- {s['label']} · all history · {s['n']} closed · {_r(s['avg_r'])} average · "
+                 f"{_r(s['total_r']) if s['n'] else '—'} net after modeled costs")
+    L += ["", "Alert eligibility combines TEST, PAPER and LIVE with overlapping versions counted once.", ""]
     if tk.get("alerts_known"):
         y, s0 = tk.get("yours") or {}, tk.get("silent") or {}
         L += [(f"- **your alerts**: {y['n']} closed, {_r(y['avg_r'])} a trade, {y['total_r']:+.2f}R, worst drawdown "
                f"{y['max_dd_r']:.2f}R (after fees)" if y.get("n") else "- **your alerts**: no closed setup yet"),
               f"- silent research records: {s0.get('n', 0)} closed, {_r(s0.get('avg_r'))} a trade"]
     else:
-        L.append(f"- every live setup: {t2['n']} closed, {_r(t2['avg_r'])} a trade, {t2['total_r']:+.2f}R, worst "
+        L.append(f"- drift sample: {t2['n']} closed, {_r(t2['avg_r'])} a trade, {t2['total_r']:+.2f}R, worst "
                  f"drawdown {t2['max_dd_r']:.2f}R (after fees)" if t2.get("n") else "- no closed live setup yet")
     L += ["- paused by the drift monitor: " + (", ".join(tk.get("paused") or []) or "nothing"),
           "- the full table: reports/track_record.md"]
@@ -520,7 +526,7 @@ def render(rv):
 def telegram(rv):
     """The weekly Telegram message (the watcher adds one ✅ Promote button per candidate)."""
     t = rv["totals"]
-    L = [f"📊 <b>Weekly review · {rv['week']}</b>"]
+    L = [f"📊 <b>Weekly review · {rv['week']}</b>", "Forward Test Program only"]
     if t.get("known"):                               # 2026-10-18: your alerts are the headline
         y, s0 = t["YOURS"], t["SILENT"]
         L += [f"🔵 <b>Your TEST alerts</b>: {y['week_n']} closed this week ({y['week_total_r']:+.1f}R) · {y['n']} since "
@@ -555,6 +561,10 @@ def telegram(rv):
                   + (f" · 4h later {sv['kept']} kept going, {sv['reversed']} reversed" if sv.get("done") else "")
                   + f" · a strategy alert followed {sv['caught']}"]
     tk = rv.get("track")
+    if (tk or {}).get("by_stage"):
+        L += ["", "Scanner models · all history · closed after costs",
+              " · ".join(f"{s['label']} {s['n']} ({_r(s['total_r']) if s['n'] else '—'})"
+                         for s in tk["by_stage"].values())]
     if tk and tk.get("alerts_known") and (tk.get("yours") or {}).get("n"):
         t2 = tk["yours"]
         L += ["", f"📈 Track record (your alerts, after fees): {t2['n']} closed · {_r(t2['avg_r'])} a trade · "
@@ -562,7 +572,7 @@ def telegram(rv):
               + (f" · 🚨 paused: {', '.join(tk['paused'])}" if tk.get("paused") else "") + " (/track)"]
     elif tk and not tk.get("alerts_known") and tk.get("total") and tk["total"].get("n"):
         t2 = tk["total"]
-        L += ["", f"📈 Track record (all live setups, after fees): {t2['n']} closed · {_r(t2['avg_r'])} a trade · "
+        L += ["", f"📈 Track record (drift sample, after fees): {t2['n']} closed · {_r(t2['avg_r'])} a trade · "
                   f"{t2['total_r']:+.1f}R · worst drawdown {t2['max_dd_r']:.1f}R"
               + (f" · 🚨 paused: {', '.join(tk['paused'])}" if tk.get("paused") else "") + " (/track)"]
     for tf, c in ((rv.get("five_min") or {}).get("side_by_side") or {}).items():

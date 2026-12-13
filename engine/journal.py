@@ -20,6 +20,7 @@ Pure: no internet, no files.
 import csv
 import datetime as dt
 import io
+import math
 
 MIN_N = 5                 # trades in a group before a finding is written
 GAP_R = 0.15              # real result this much below the plan (per trade) -> "the backtest is too optimistic for you"
@@ -35,7 +36,7 @@ def _num(x):
         v = float(x)
     except (TypeError, ValueError):
         return None
-    return v if v == v else None
+    return v if math.isfinite(v) else None
 
 
 def read(text):
@@ -65,13 +66,13 @@ def trades(rows):
         elif ev == "plan":
             t["plan_state"], t["plan_r"] = "done", _num(r.get("result_r"))
         elif ev == "plan not filled":
-            t["plan_state"] = "not filled"
+            t["plan_state"], t["plan_r"] = "not filled", None
         elif ev == "your result":
             t["your_r"] = _num(r.get("result_r"))
         elif ev in FOLLOW_FINAL and _num(r.get("result_r")) is not None:
             t["follow_r"] = _num(r.get("result_r"))
     for t in out.values():
-        if t["plan_r"] is None and t["follow_r"] is not None:   # older journals: the follow-up's result is the plan's
+        if t["plan_state"] is None and t["follow_r"] is not None:   # older journals: the follow-up's result is the plan's
             t["plan_r"] = t["follow_r"]
     return list(out.values())
 
@@ -107,25 +108,18 @@ def findings(g):
         diff = ps["avg_r"] - pt["avg_r"]
         if diff >= SKIP_R:
             out.append(f"The alerts you skipped did better than the ones you took ({ps['avg_r']:+.2f}R vs "
-                       f"{pt['avg_r']:+.2f}R per trade by the plan, {ps['n']} vs {pt['n']} trades): your own filter is "
-                       "costing you. Consider taking every alert of the strategies you follow.")
+                       f"{pt['avg_r']:+.2f}R per trade by the plan, {ps['n']} vs {pt['n']} trades). "
+                       "Review the reasons for skipping before drawing conclusions.")
         elif diff <= -SKIP_R:
             out.append(f"Your skips helped: the alerts you skipped did worse ({ps['avg_r']:+.2f}R vs "
                        f"{pt['avg_r']:+.2f}R per trade by the plan). Note what made you skip them - it may become a "
                        "filter worth testing.")
     gp = g["gap"]
     if gp["n"] >= MIN_N:
-        if gp["avg_r"] <= -GAP_R:
-            out.append(f"Your real results are {gp['avg_r']:+.2f}R per trade below the plan ({gp['n']} trades). "
-                       "That is fees, slippage, late entries or early exits the backtest does not see: enter close to "
-                       "the alert price, use the limit entries, keep the stop and TPs on OKX. If it stays, the "
-                       "backtest costs may be too low for you - a decision for you, the agent never changes them.")
-        elif gp["avg_r"] >= GAP_R:
-            out.append(f"Your real results are {gp['avg_r']:+.2f}R per trade above the plan ({gp['n']} trades) - "
-                       "your execution adds to the strategy.")
-        else:
-            out.append(f"Your real results match the plan ({gp['avg_r']:+.2f}R per trade difference, {gp['n']} "
-                       "trades): the backtest's numbers hold for you.")
+        direction = "below" if gp["avg_r"] <= -GAP_R else "above" if gp["avg_r"] >= GAP_R else "close to"
+        out.append(f"Self-reported results are {direction} the plan ({gp['avg_r']:+.2f}R per trade across "
+                   f"{gp['n']} paired results). The gap alone cannot identify the cause. "
+                   "You control cost assumptions and the agent never changes them.")
     e = g["early"]
     if e["n"] >= MIN_N:
         d = e["yours"]["avg_r"] - e["plan"]["avg_r"]
@@ -163,7 +157,12 @@ def review(rows, now_ms, days=30):
             x["n"] += 1
             x["sum"] += float(t["plan_r"])
     tests = {k: dict(n=x["n"], avg_r=round(x["sum"] / x["n"], 3)) for k, x in sorted(tests.items())}
-    return dict(last_entry_utc=last, days=days, all=a, recent=r, per_strategy=per, tests=tests,
+    labels = ("LIVE", "PAPER", "TEST")
+    by_label = {label: _group([t for t in ts if t["label"] == label]) for label in labels}
+    other = [t for t in ts if t["label"] not in labels]
+    if other:
+        by_label["OTHER"] = _group(other)
+    return dict(last_entry_utc=last, days=days, all=a, recent=r, by_label=by_label, per_strategy=per, tests=tests,
                 compare_5m=compare_5m(rows),
                 findings=findings(a) or ([] if ts else ["No alert in your journal yet."]))
 
@@ -222,14 +221,21 @@ def lines(rv):
     if not rv:
         return ["- journal sync is not set up (no branch `journal` on GitHub)"]
     out = [f"Last journal entry: {rv.get('last_entry_utc') or 'none'} UTC"]
+    def f(s):
+        return f"{s['avg_r']:+.2f}R avg over {s['n']}" if s["n"] else "no result yet"
+
+    if rv.get("by_label"):
+        out.append("- Telegram journal by alert label, all time. Plans are before fees. /result is self-reported.")
+        for label, g in rv["by_label"].items():
+            out.append(f"  - {label} · {g['alerts']} alerts · plan {f(g['plan_all'])} · "
+                       f"{g['took']} taken · /result {f(g['yours'])}")
+        out.append("- Combined journal labels below.")
     for name, g in ((f"Last {rv['days']} days", rv["recent"]), ("All time", rv["all"])):
-        def f(s):
-            return f"{s['avg_r']:+.2f}R avg over {s['n']}" if s["n"] else "no result yet"
         out += [f"- {name}: {g['alerts']} alerts · took {g['took']} · skipped {g['skipped']} · no answer "
                 f"{g['no_answer']}",
                 f"  - plan result: took {f(g['plan_took'])} · skipped {f(g['plan_skipped'])} · no answer "
                 f"{f(g['plan_no_answer'])}",
-                f"  - your real results: {f(g['yours'])}" + (f" · gap to the plan {g['gap']['avg_r']:+.2f}R per "
+                f"  - self-reported results: {f(g['yours'])}" + (f" · gap to the plan {g['gap']['avg_r']:+.2f}R per "
                                                               f"trade ({g['gap']['n']})" if g["gap"]["n"] else "")]
     if rv.get("per_strategy"):
         out += ["- Per strategy (all time): cell · alerts · took · plan avg · your avg"]
