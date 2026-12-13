@@ -52768,3 +52768,41 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-13 22:00,ZEC,15m,SWEEP,bull,725.1,,,0.405,,1h,COMPRESSION,sell-side liquidity swept (swing low),smc-1.0,Binance
 2026-12-13 22:00,ZEC,15m,FVG_FILLED,bull,,724.93,727.35,,,1h,COMPRESSION,,smc-1.0,Binance
 2026-12-13 22:00,ZEC,15m,FVG,bear,,727.61,728.63,0.306,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-13 22:15,BTC,15m,WEAK_BREAK,bear,47875.0,,,1.209,,1h,RANGE,no displacement,smc-1.0,Binance
+2026-12-13 22:30,BTC,15m,FVG_FILLED,bull,,47697.62,47789.99,,,1h,RANGE,,smc-1.0,Binance
+2026-12-13 23:00,BTC,15m,FVG,bull,,47745.55,47785.0,0.3,,1h,RANGE,,smc-1.0,Binance
+2026-12-13 23:15,BTC,15m,FVG_RETRACE,bull,,47745.55,47785.0,,,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-13 23:15,BTC,15m,FVG_FILLED,bull,,47745.55,47785.0,,,1h,RANGE,,smc-1.0,Binance
+2026-12-13 22:30,ETH,30m,WEAK_BREAK,bear,1473.44,,,0.559,,1h,RANGE,no displacement,smc-1.0,Binance
+2026-12-13 22:15,ETH,15m,CHOCH,bear,1473.44,,,0.843,,1h,RANGE,with displacement,smc-1.0,Binance
+2026-12-13 22:15,ETH,15m,ORDER_BLOCK,bear,,1477.12,1478.82,,,1h,RANGE,last bullish candle before the displacement,smc-1.0,Binance
+2026-12-13 22:15,ETH,15m,FVG_FILLED,bull,,1471.75,1473.93,,,1h,RANGE,,smc-1.0,Binance
+2026-12-13 22:30,ETH,15m,FVG,bear,,1470.07,1473.65,0.803,,1h,RANGE,,smc-1.0,Binance
+2026-12-13 22:45,ETH,15m,FVG_RETRACE,bear,,1470.07,1473.65,,,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-13 22:45,ETH,15m,FVG_FILLED,bear,,1470.07,1473.65,,,1h,RANGE,,smc-1.0,Binance
+2026-12-13 23:00,ETH,15m,FVG,bull,,1470.07,1471.78,0.382,,1h,RANGE,,smc-1.0,Binance
+2026-12-13 23:15,ETH,15m,SWEEP,bear,1481.13,,,0.288,,1h,RANGE,buy-side liquidity swept (equal highs),smc-1.0,Binance
+2026-12-13 23:15,ETH,15m,OB_RETEST,bear,,1477.12,1478.82,,,1h,RANGE,first return into the order block,smc-1.0,Binance
+2026-12-13 23:15,ETH,15m,FVG_RETRACE,bull,,1470.07,1471.78,,,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-13 22:15,SOL,15m,BOS,bear,57.63,,,0.893,,1h,COMPRESSION,no displacement,smc-1.0,Binance
+2026-12-13 22:30,SOL,15m,FVG,bear,,57.46,57.62,0.786,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-13 22:45,SOL,15m,FVG_RETRACE,bear,,57.46,57.62,,,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-13 22:45,SOL,15m,FVG_FILLED,bear,,57.46,57.62,,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-13 23:00,SOL,15m,FVG,bull,,57.46,57.55,0.435,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-13 23:15,SOL,15m,FVG_RETRACE,bear,,57.85,57.92,,,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-13 23:15,SOL,15m,FVG_FILLED,bear,,57.85,57.92,,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-13 23:15,SOL,15m,FVG_RETRACE,bull,,57.46,57.55,,,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-13 23:00,XRP,1h,FVG_RETRACE,bull,,0.7839,0.7874,,,4h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-13 23:00,XRP,1h,FVG_FILLED,bull,,0.7839,0.7874,,,4h,COMPRESSION,,smc-1.0,Binance
+2026-12-13 22:30,XRP,30m,FVG_RETRACE,bull,,0.7831,0.7849,,,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-13 22:15,XRP,15m,BOS,bear,0.7884,,,1.011,,1h,RANGE,no displacement,smc-1.0,Binance
+2026-12-13 22:15,XRP,15m,FVG_FILLED,bull,,0.7861,0.7877,,,1h,RANGE,,smc-1.0,Binance
+2026-12-13 22:30,XRP,15m,FVG,bear,,0.7863,0.7881,0.781,,1h,RANGE,,smc-1.0,Binance
+2026-12-13 22:45,XRP,15m,FVG_RETRACE,bear,,0.7863,0.7881,,,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-13 23:15,XRP,15m,FVG_FILLED,bear,,0.7863,0.7881,,,1h,RANGE,,smc-1.0,Binance
+2026-12-13 22:30,ZEC,30m,FVG_FILLED,bull,,723.33,725.78,,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-13 23:00,ZEC,30m,FVG_RETRACE,bear,,729.23,730.72,,,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-13 23:00,ZEC,30m,FVG_FILLED,bear,,729.23,730.72,,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-13 22:15,ZEC,15m,BOS,bear,725.1,,,0.505,,1h,COMPRESSION,no displacement,smc-1.0,Binance
+2026-12-13 23:00,ZEC,15m,FVG_RETRACE,bear,,727.61,728.63,,,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-13 23:00,ZEC,15m,FVG_FILLED,bear,,727.61,728.63,,,1h,COMPRESSION,,smc-1.0,Binance
