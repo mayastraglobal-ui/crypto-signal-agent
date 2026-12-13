@@ -151,8 +151,16 @@ higher than the backtest's" is for you to decide on.
 every run that started worked - the schedule itself was late). With the token above the watcher checks every **5
 minutes** (since 2026-10-31; was 20): when no scan waits or runs and none started since this hour's minute 7, it starts
 one (the same as pressing "Run workflow" on GitHub) - so the scan runs at about :07-:12 **every hour** while the PC is
-on. The same for the Brain's hourly check (minute 47: the late briefing / review email), and the nightly research when
-it is 26 hours late. `/status` shows **Late-scan kick: …**. **When the PC is off** GitHub's own schedule is all there
+on. The Brain's hourly check runs at minute 47 for late briefings and reviews.
+
+**Daily research recovery.** GitHub schedules research at 00:40 UTC. Starting at **01:15 UTC (09:15 Beijing)**,
+the watcher checks for today's run every five minutes. It waits for a busy scan and queued or running research.
+Yesterday's late start cannot move today's deadline. After a failed, timed-out or cancelled run, the watcher waits
+45 minutes before trying again. It stops dispatching after two runs are visible for the UTC day or one succeeds.
+A delayed scheduled job skips the backtests when today's published report is available. Manual runs remain possible.
+After merging this change, run `windows\4_update.bat` once and restart the watcher. No new token permissions are needed.
+
+`/status` shows **Late-scan kick: …**. **When the PC is off** GitHub's own schedule is all there
 is: since 2026-10-31 it has four chances an hour (minutes 7, 22, 37, 52), and a scheduled run scans only when the last
 scan saved 45+ minutes ago (otherwise it cancels itself). **A token made before 26 Oct has no Actions permission:** open
 https://github.com/settings/personal-access-tokens, click the token → **Edit** → Repository permissions →

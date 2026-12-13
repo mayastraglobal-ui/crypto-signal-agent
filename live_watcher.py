@@ -574,8 +574,9 @@ class ScanKick(JournalSync):
     check_min (5) minutes, an hourly workflow whose newest run started before this hour's minute (scan :07, the Brain's
     watchdog :47 - their cron minutes; a run up to SLACK_MIN before it counts) is started -> the scan runs at about
     :07-:12 every hour while the PC is on. The Brain is kicked too, so its late-email backstop comes on time."""
-    WORKFLOWS = (("scan.yml", 7, None), ("brain.yml", 47, None),       # (file, minute of the hour, minutes late)
-                 ("research.yml", None, 26 * 60))                       # research: once a day, by age
+    WORKFLOWS = (("scan.yml", 7), ("brain.yml", 47), ("research.yml", None))
+    RESEARCH_DUE = dt.time(1, 15)  # allow the 00:40 UTC schedule 35 minutes to start
+    RESEARCH_RETRY = dt.timedelta(minutes=45)
     SLACK_MIN = 10
 
     def __init__(self, http=None, check_min=5):
@@ -583,7 +584,21 @@ class ScanKick(JournalSync):
         self.check_ms = int(check_min) * 60_000
         self.next_ms = 0
         self.denied_until = 0
+        self.research_retry_ms = 0
         self.last = None          # (ms, ok, note)
+
+    def research_due(self, runs, now):
+        """At most two starts per UTC day. A previous afternoon's run cannot delay today's check."""
+        if now.time() < self.RESEARCH_DUE or any(r["status"] != "completed" for r in runs):
+            return False
+        today = [r for r in runs if r["created_at"][:10] == now.date().isoformat()]
+        if len(today) >= 2 or any(r.get("conclusion") not in ("cancelled", "failure", "timed_out") for r in today):
+            return False
+        if today:
+            finished = dt.datetime.fromisoformat((today[0].get("updated_at") or today[0]["created_at"]).replace("Z", "+00:00"))
+            if now - finished < self.RESEARCH_RETRY:
+                return False
+        return True
 
     def check(self, now_ms):
         """Start the late workflows. Returns a list of notes (empty = nothing to say); never raises."""
@@ -591,42 +606,53 @@ class ScanKick(JournalSync):
             return []
         self.next_ms = now_ms + self.check_ms
         notes = []
+        scan_busy = False
         try:
-            for wf, minute, late_min in self.WORKFLOWS:
-                code, body = self._call("GET", f"/actions/workflows/{wf}/runs?per_page=1&branch=main")
+            now = dt.datetime.fromtimestamp(now_ms / 1000, dt.timezone.utc)
+            for wf, minute in self.WORKFLOWS:
+                daily = wf == "research.yml"
+                if daily and now_ms < self.research_retry_ms:
+                    continue
+                count = 10 if daily else 1
+                code, body = self._call("GET", f"/actions/workflows/{wf}/runs?per_page={count}&branch=main")
                 if code in (401, 403, 404):
                     self.denied_until = now_ms + 6 * 3_600_000
                     self.last = (now_ms, False, "the token needs Actions: Read and write")
                     return [f"scan kick off: GitHub answered HTTP {code} - give the journal token Actions: Read and write"]
                 if code != 200:
                     raise RuntimeError(f"HTTP {code} {body.get('message', '')}".strip())
-                runs = body.get("workflow_runs") or []
-                if runs and runs[0].get("status") != "completed":
-                    continue                                   # one is waiting or running
-                t0 = None
-                if runs:
-                    t0 = dt.datetime.strptime(runs[0]["created_at"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=dt.timezone.utc)
-                if minute is not None:
-                    now = dt.datetime.fromtimestamp(now_ms / 1000, dt.timezone.utc)
+                runs = body["workflow_runs"]
+                if daily:
+                    if not self.research_due(runs, now):
+                        continue
+                    # The scan and research share a queue. Give a just-dispatched scan time to start.
+                    if scan_busy:
+                        continue
+                    why = f"daily research overdue for {now:%Y-%m-%d} UTC"
+                    self.research_retry_ms = now_ms + int(self.RESEARCH_RETRY.total_seconds() * 1000)
+                else:
+                    if runs and runs[0].get("status") != "completed":
+                        if wf == "scan.yml":
+                            scan_busy = True
+                        continue
                     due = now.replace(minute=minute, second=0, microsecond=0)
                     if due > now:
                         due -= dt.timedelta(hours=1)
-                    if t0 is not None and t0 >= due - dt.timedelta(minutes=self.SLACK_MIN):
-                        continue                               # this hour's run started (or one just before it)
+                    if runs:
+                        started = dt.datetime.fromisoformat(runs[0]["created_at"].replace("Z", "+00:00"))
+                        if started >= due - dt.timedelta(minutes=self.SLACK_MIN):
+                            continue
                     why = f"no run since {due:%H:%M} UTC"
-                else:
-                    age = (now_ms - t0.timestamp() * 1000) / 60_000 if t0 is not None else None
-                    if age is not None and age < late_min:
-                        continue
-                    why = f"GitHub's schedule was {round(age) if age is not None else '?'} min late"
                 code, body = self._call("POST", f"/actions/workflows/{wf}/dispatches", json=dict(ref="main"))
                 if code in (401, 403, 404):
                     self.denied_until = now_ms + 6 * 3_600_000
                     self.last = (now_ms, False, "the token needs Actions: Read and write")
                     return [f"scan kick off: GitHub answered HTTP {code} - give the journal token Actions: Read and write"]
-                if code != 204:
+                if code not in (200, 204):
                     raise RuntimeError(f"start {wf}: HTTP {code} {body.get('message', '')}".strip())
                 notes.append(f"started {wf} ({why})")
+                if wf == "scan.yml":
+                    scan_busy = True
             self.last = (now_ms, True, "; ".join(notes) or "on time")
         except Exception as e:
             self.last = (now_ms, False, str(e)[:120])

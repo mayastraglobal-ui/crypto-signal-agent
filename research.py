@@ -418,6 +418,21 @@ def save_counts(counts, offline):
         json.dump(keep, f, indent=1)
 
 
+def scheduled_duplicate(started):
+    """The watcher may have finished the UTC day's research before GitHub starts its delayed cron."""
+    if os.environ.get("GITHUB_EVENT_NAME") != "schedule":
+        return False
+    # The workflow restores live-reports after acquiring the shared scan lock. A queued checkout
+    # can predate the recovery commit, so also consult the restored, published run timestamp.
+    previous = sc.read_json("research") or {}
+    stamp = previous.get("run_utc") if isinstance(previous, dict) else None
+    try:
+        run = dt.datetime.strptime(stamp, "%Y-%m-%d %H:%M").replace(tzinfo=dt.timezone.utc)
+    except (TypeError, ValueError):
+        return False
+    return run.date() == started.date() and run <= started
+
+
 def main():
     ap_ = argparse.ArgumentParser()
     ap_.add_argument("--offline", action="store_true", help="use synthetic data (code test)")
@@ -427,12 +442,15 @@ def main():
                      "batch, the default), all, none, or numbers like 1,4")
     args = ap_.parse_args()
 
+    started = dt.datetime.now(dt.timezone.utc)
+    if not args.offline and scheduled_duplicate(started):
+        log(f"Daily research already published for {started:%Y-%m-%d} UTC. Skipping delayed schedule.")
+        return
     t_start = time.time()
     cfg = yaml.safe_load(open(os.path.join(sc.ROOT, "config.yaml")))
     R, V = cfg["research"], cfg["validation"]
     V_all = V
     A = att.settings(cfg.get("attribution"))
-    started = dt.datetime.now(dt.timezone.utc)
     now_ms = int(started.timestamp() * 1000)
     now_txt = started.strftime("%Y-%m-%d %H:%M")
     dq_cfg = dq.settings(cfg.get("data_quality"))

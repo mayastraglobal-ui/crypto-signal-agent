@@ -1,7 +1,7 @@
 """2026-10-26 (operator: "no scan for 2 hours"): GitHub started the hourly scan only every 3-5 hours. The live watcher
 (always on) starts a workflow (workflow_dispatch on main) when none waits or runs and - since 2026-10-31 ("hourly scan
-is too late") - the hourly ones (scan :07, Brain :47) have no run since this hour's minute (the research: 26 hours
-old); it checks every 5 minutes; without Actions permission it is off."""
+is too late") - the hourly ones (scan :07, Brain :47) have no run since this hour's minute.
+Research uses a daily deadline. The watcher checks every 5 minutes with Actions permission."""
 import datetime as dt
 import os
 import sys
@@ -97,12 +97,55 @@ class Kick(unittest.TestCase):
         LW.ScanKick(http=gh).check(NOW)
         self.assertNotIn("scan.yml", self.dispatched(gh))
 
-    def test_research_after_26_hours(self):
+    def test_research_after_missed_day(self):
         gh = FakeGitHub({"scan.yml": [dict(status="completed", created_at=iso(10))],
                          "brain.yml": [dict(status="completed", created_at=iso(10))],
                          "research.yml": [dict(status="completed", created_at=iso(27 * 60))]})
         LW.ScanKick(http=gh).check(NOW)
         self.assertEqual(self.dispatched(gh), ["research.yml"])
+
+    def test_daily_deadline_does_not_drift(self):
+        kick = LW.ScanKick()
+        now = dt.datetime(2026, 10, 26, 1, 15, tzinfo=dt.timezone.utc)
+        yesterday = [dict(status="completed", conclusion="success", created_at=iso(17 * 60))]
+        self.assertFalse(kick.research_due(yesterday, now - dt.timedelta(minutes=1)))
+        self.assertTrue(kick.research_due(yesterday, now))
+        self.assertFalse(kick.research_due(yesterday + [dict(status="queued")], now))
+
+    def test_research_failure_backoff_and_cap(self):
+        kick = LW.ScanKick()
+        now = dt.datetime.fromtimestamp(NOW / 1000, dt.timezone.utc)
+        run = dict(status="completed", conclusion="failure", created_at=iso(90), updated_at=iso(44))
+        self.assertFalse(kick.research_due([run], now))
+        run["updated_at"] = iso(45)
+        self.assertTrue(kick.research_due([run], now))
+        self.assertFalse(kick.research_due([run, dict(run, created_at=iso(150))], now))
+        self.assertFalse(kick.research_due([dict(run, conclusion="success")], now))
+
+    def test_research_yields_to_scan_and_waits_for_api(self):
+        for state in ("queued", "in_progress", "completed"):
+            gh = FakeGitHub({"scan.yml": [dict(status=state, created_at=iso(5))], "brain.yml": FRESH},
+                            dispatch_code=200)
+            k = LW.ScanKick(http=gh)
+            k.check(NOW)
+            k.check(NOW + 5 * 60_000)
+            self.assertEqual(self.dispatched(gh).count("research.yml"), int(state == "completed"))
+        gh = FakeGitHub({"brain.yml": FRESH})
+        LW.ScanKick(http=gh).check(NOW)
+        self.assertEqual(self.dispatched(gh), ["scan.yml"])
+
+    def test_delayed_schedule_skips_only_published_same_day(self):
+        import research
+        now = dt.datetime.fromtimestamp(NOW / 1000, dt.timezone.utc)
+        with mock.patch.dict(os.environ, GITHUB_EVENT_NAME="schedule"), mock.patch.object(
+                research.sc, "read_json") as read:
+            for stamp in (None, "invalid", "2026-10-25 21:15", "2026-10-26 12:00"):
+                read.return_value = {"run_utc": stamp}
+                self.assertFalse(research.scheduled_duplicate(now))
+            read.return_value = {"run_utc": "2026-10-26 01:15"}
+            self.assertTrue(research.scheduled_duplicate(now))
+            os.environ["GITHUB_EVENT_NAME"] = "workflow_dispatch"
+            self.assertFalse(research.scheduled_duplicate(now))
 
     def test_without_actions_permission_it_is_off_and_says_so(self):
         gh = FakeGitHub({"scan.yml": [dict(status="completed", created_at=iso(250))]}, dispatch_code=403)
