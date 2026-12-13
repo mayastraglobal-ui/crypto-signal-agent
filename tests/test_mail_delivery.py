@@ -86,6 +86,23 @@ class Delivery(unittest.TestCase):
         self.assertEqual(self.primary.return_value.send_message.call_count, 2)
         self.assertEqual(n.load(self.history, None), [])
 
+    def test_setup_sends_one_message_and_keeps_history_before_install(self):
+        history = [dict(utc="2026-12-13 04:13", subject="Weekly", error="closed")]
+        n.save(self.history, history)
+        with mock.patch.object(sys, "argv", ["notify.py", "test"]), mock.patch.dict(
+                sys.modules, {"numpy": None, "engine.btcharts": None}):
+            n.main()
+        self.primary.return_value.send_message.assert_called_once()
+        self.assertEqual(n.load(self.history, []), history)
+
+    def test_recovery_login_failure_does_not_undo_original_delivery(self):
+        history = [dict(utc="2026-12-13 04:13", subject="Weekly", error="closed")]
+        n.save(self.history, history)
+        self.primary.return_value.login.side_effect = [None, smtplib.SMTPAuthenticationError(535, b"refused")]
+        self.assertTrue(n.send_mail(MAIL))
+        self.assertEqual(n.load(self.history, []), history)
+        self.primary.return_value.send_message.assert_called_once()
+
     def test_late_brain_file_after_scan_briefing_does_not_duplicate(self):
         n.save(n.FALLBACK_SENT, {"briefing": "2026-12-13"})
         result = n.rp("result.json")

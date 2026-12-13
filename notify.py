@@ -267,7 +267,8 @@ def send_mail(m):
         print(f"::warning::Email delivery unconfirmed ({failure}). Check the {OWNER} email log.")
         return False
     print(f"Email accepted by Gmail: {m['subject']}")
-    if lost and not m.get("_email_alert"):
+    # Setup runs before dependencies are installed. Leave recovery to the next regular message.
+    if lost and not m.get("_email_alert") and not m.get("_setup_check"):
         alert = dict(em.alert(dict(
             title="Email sending recovered", impact=f"{len(lost)} unconfirmed attempt(s)",
             since_utc=lost[0]["utc"], utc=utc_text(now_utc()), auto="it works again now",
@@ -276,9 +277,14 @@ def send_mail(m):
             impact_long="A report may appear more than once below if the agent retried it.",
             tried="Gmail accepted a later email.", open_trades=open_trades(latest()),
             meaning="Check the dashboard for current signals before acting on any delayed mail.",
-            details=[x["subject"] for x in lost], buttons=[("Dashboard", pages_base())])), _email_alert=True)
-        if send_mail(alert):
-            save(history, [])
+            details=[x["subject"] for x in lost],
+            buttons=[("Latest report", repo_link("/blob/main/reports/latest.md"))])), _email_alert=True)
+        try:
+            if send_mail(alert):
+                save(history, [])
+        except smtplib.SMTPAuthenticationError:
+            # The original message was already accepted. Preserve its sent marker and the history.
+            print("::warning::Gmail refused login for the recovery notice. Check the mail settings.")
     return True
 
 
@@ -1094,7 +1100,7 @@ def main():
     mode = sys.argv[1] if len(sys.argv) > 1 else "signals"
     try:
         if mode == "test":
-            if not send_mail(setup_check()):
+            if not send_mail(dict(setup_check(), _setup_check=True)):
                 sys.exit("Email test failed. Check the setup message or SMTP warning above.")
         elif mode in WORKFLOWS or mode == "tests_failed":
             failed_email(mode)
