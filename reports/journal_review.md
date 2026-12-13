@@ -3,9 +3,9 @@
 From journal/my_trades.csv on the branch `journal` (the live watcher's Telegram buttons, the plan result of every alert and your /result replies). Plan = the backtest rules followed on 5m candles, before fees. Report only: nothing here changes a strategy, a gate or a cost.
 
 Last journal entry: 2026-12-12 15:40 UTC
-- Last 30 days: 74 alerts · took 68 · skipped 1 · no answer 5
-  - plan result: took +0.49R avg over 58 · skipped +2.50R avg over 1 · no answer +0.40R avg over 5
-  - your real results: +0.69R avg over 57 · gap to the plan +0.24R per trade (57)
+- Last 30 days: 70 alerts · took 64 · skipped 1 · no answer 5
+  - plan result: took +0.43R avg over 54 · skipped +2.50R avg over 1 · no answer +0.40R avg over 5
+  - your real results: +0.61R avg over 53 · gap to the plan +0.22R per trade (53)
 - All time: 97 alerts · took 90 · skipped 1 · no answer 6
   - plan result: took +0.72R avg over 79 · skipped +2.50R avg over 1 · no answer +0.17R avg over 6
   - your real results: +0.87R avg over 77 · gap to the plan +0.19R per trade (77)

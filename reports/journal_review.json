@@ -60,15 +60,15 @@
   "missing_result": 3
  },
  "recent": {
-  "alerts": 74,
-  "took": 68,
+  "alerts": 70,
+  "took": 64,
   "skipped": 1,
   "no_answer": 5,
   "plan_took": {
-   "n": 58,
-   "total_r": 28.272,
-   "avg_r": 0.487,
-   "wins": 29
+   "n": 54,
+   "total_r": 23.272,
+   "avg_r": 0.431,
+   "wins": 26
   },
   "plan_skipped": {
    "n": 1,
@@ -83,22 +83,22 @@
    "wins": 2
   },
   "plan_all": {
-   "n": 64,
-   "total_r": 32.772,
-   "avg_r": 0.512,
-   "wins": 32
+   "n": 60,
+   "total_r": 27.772,
+   "avg_r": 0.463,
+   "wins": 29
   },
   "yours": {
-   "n": 57,
-   "total_r": 39.4,
-   "avg_r": 0.691,
-   "wins": 32
+   "n": 53,
+   "total_r": 32.2,
+   "avg_r": 0.608,
+   "wins": 28
   },
   "gap": {
-   "n": 57,
-   "total_r": 13.628,
-   "avg_r": 0.239,
-   "wins": 6
+   "n": 53,
+   "total_r": 11.428,
+   "avg_r": 0.216,
+   "wins": 5
   },
   "early": {
    "n": 0,
