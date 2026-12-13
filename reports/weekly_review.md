@@ -1,13 +1,13 @@
 # Weekly review · 2026-W50
 
-Made 2026-12-13 06:48 UTC by the hourly scan (engine/weekly_review.py). Live = the program's 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
+Made 2026-12-13 07:11 UTC by the hourly scan (engine/weekly_review.py). Live = the program's 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
 
 ## System check
 
 - ✅ nightly research ran on 7 of the last 7 days (last 2026-12-13 05:51 UTC) · today's run started late
-- ✅ hourly scan: last run 2026-12-13 06:48 UTC
+- ✅ hourly scan: last run 2026-12-13 07:11 UTC
 - ✅ program rotation: 93 of 93 strategy / timeframe tests re-tested in the last 7 days
-- ✅ live watcher: last heartbeat 2026-12-13 05:35 UTC (4 min ago)
+- ✅ live watcher: last heartbeat 2026-12-13 05:50 UTC (59 min ago)
 - ✅ TEST setups closed this week (GitHub record): 14
 
 ## Totals
@@ -19,12 +19,12 @@ Made 2026-12-13 06:48 UTC by the hourly scan (engine/weekly_review.py). Live = t
 
 ## Promote to 🟡 PAPER (your tap)
 
-1. TRD-H4-BREAKOUT-S3 1.0 1h on XRP - 18 live TEST setups, +0.83R a trade after fees (56% won); 5-year backtest on XRP +0.32R over 121 trades. +0.83R over 18 trades: strong so far (live results can still change).
+None this week (each needs 10+ closed live TEST setups, positive after fees, and a positive backtest on that coin).
 
 ## In paper
 - P01-BREAKOUT-V2@1.0 30m on BTC
 - P03-FIB-PULLBACK-V5@1.0 1h on SOL
-- TRD-H4-BREAKOUT-S3@1.0 1h on BTC, ETH
+- TRD-H4-BREAKOUT-S3@1.0 1h on BTC, ETH, XRP
 
 ## With vs without the 5m check (before fees)
 
@@ -46,6 +46,7 @@ Made 2026-12-13 06:48 UTC by the hourly scan (engine/weekly_review.py). Live = t
 
 ## Failure Lab (repairs for the loss causes)
 
+- new repair P01-BREAKOUT-V4-FRETEST: P01-BREAKOUT-V4@1.0 4h lost on false_breakout - testing RETEST
 - P01-BREAKOUT-V2-FDISP-FNOTEXT@1.0 30m (NOTEXT for overextended_entry): +0.28R vs parent +0.05R, unseen +0.47R vs +0.19R - helped
 - P01-BREAKOUT-V2-FDISP-FRETEST@1.0 30m (RETEST for overextended_entry): +0.14R vs parent +0.05R, unseen +0.29R vs +0.19R - helped
 - P01-BREAKOUT-V2-FDISP@1.0 30m (DISP for false_breakout): +0.05R vs parent +0.01R, unseen +0.19R vs +0.12R - helped
