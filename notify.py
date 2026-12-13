@@ -45,6 +45,7 @@ import re
 import smtplib
 import ssl
 import sys
+from contextlib import suppress
 from email.message import EmailMessage
 from email.utils import make_msgid
 
@@ -198,6 +199,42 @@ def build_message(m, sender, to):
     return msg
 
 
+def smtp_delivery(msg, user, pw):
+    """Return a safe diagnostic on failure. Never retry an ambiguous submission on another port."""
+    context = ssl.create_default_context()
+    for port in (465, 587):
+        server, phase = None, "connect"
+        try:
+            if port == 465:
+                server = smtplib.SMTP_SSL("smtp.gmail.com", port, context=context, timeout=15)
+            else:
+                server = smtplib.SMTP("smtp.gmail.com", port, timeout=15)
+                phase = "STARTTLS"
+                server.starttls(context=context)
+            phase = "login"
+            server.login(user, pw)
+            phase = "submit"
+            server.send_message(msg)
+            return None
+        except smtplib.SMTPAuthenticationError:
+            raise
+        except OSError as exc:  # includes SMTPException. Never put server responses in reports.
+            code = getattr(exc, "smtp_code", None)
+            reason = f"{port} {phase} {type(exc).__name__}" + (f" {code}" if isinstance(code, int) else "")
+            transient = (isinstance(exc, smtplib.SMTPServerDisconnected)
+                         or (isinstance(code, int) and 400 <= code < 500)
+                         or not isinstance(exc, (smtplib.SMTPException, ssl.SSLCertVerificationError)))
+            if port == 465 and phase != "submit" and transient:
+                print(f"::warning::Gmail {reason}. Trying port 587 with required STARTTLS.")
+                continue
+            return reason
+        finally:
+            if server is not None:
+                # Once Gmail accepted the message, a socket close error cannot undo that.
+                with suppress(OSError):
+                    server.close()
+
+
 def send_mail(m):
     """Send one email dict (subject, text, html, chart, thread). True = sent (or printed in a dry run).
     A send that fails (not the login) is written down; the next email that goes through reports it (ALERT)."""
@@ -220,30 +257,34 @@ def send_mail(m):
         print("Email alerts not set up (no GMAIL_USER / GMAIL_APP_PASSWORD secret) - skipping.")
         return False
     msg = build_message(m, user, to)
-    try:
-        with smtplib.SMTP_SSL("smtp.gmail.com", 465, context=ssl.create_default_context(), timeout=30) as s:
-            s.login(user, pw)
-            s.send_message(msg)
-    except smtplib.SMTPAuthenticationError:
-        raise
-    except (smtplib.SMTPException, OSError) as e:
-        lost = load(rp(f"email_failed_{OWNER}.json"), [])
-        save(rp(f"email_failed_{OWNER}.json"), (lost + [dict(utc=utc_text(now_utc()), subject=m["subject"], error=str(e)[:120])])[-50:])
-        print(f"Email NOT sent ({e}): {m['subject']}")
+    failure = smtp_delivery(msg, user, pw)
+    history = rp(f"email_failed_{OWNER}.json")
+    lost = load(history, [])
+    if failure:
+        if not m.get("_email_alert"):
+            entry = dict(utc=utc_text(now_utc()), subject=m["subject"], error=failure)
+            save(history, (lost + [entry])[-50:])
+        print(f"::warning::Email delivery unconfirmed ({failure}). Check the {OWNER} email log.")
         return False
-    print(f"Email sent to {to}: {m['subject']}")
-    lost = load(rp(f"email_failed_{OWNER}.json"), [])
-    if lost and not m.get("_email_alert"):
-        save(rp(f"email_failed_{OWNER}.json"), [])
-        send_mail(dict(em.alert(dict(
-            title="Email sending failed", impact=f"{len(lost)} email{'s' if len(lost) != 1 else ''} lost",
+    print(f"Email accepted by Gmail: {m['subject']}")
+    # Setup runs before dependencies are installed. Leave recovery to the next regular message.
+    if lost and not m.get("_email_alert") and not m.get("_setup_check"):
+        alert = dict(em.alert(dict(
+            title="Email sending recovered", impact=f"{len(lost)} unconfirmed attempt(s)",
             since_utc=lost[0]["utc"], utc=utc_text(now_utc()), auto="it works again now",
-            nothing="Email works again. The lost emails are listed below – the dashboard has their numbers.",
-            broke=f"Gmail refused or dropped {len(lost)} email(s): {lost[-1]['error']}",
-            impact_long="Those emails never arrived. Signals, trades and reports were not affected.",
-            tried="Each email is tried once; the next one worked.", open_trades=open_trades(latest()),
-            meaning="Some emails were lost on the way. Check the dashboard for anything you missed.",
-            details=[x["subject"] for x in lost], buttons=[("Dashboard", pages_base())])), _email_alert=True))
+            nothing="Gmail accepted a new message. Check the dashboard for any missed updates.",
+            broke=f"Last unconfirmed attempt: {lost[-1]['error']}",
+            impact_long="A report may appear more than once below if the agent retried it.",
+            tried="Gmail accepted a later email.", open_trades=open_trades(latest()),
+            meaning="Check the dashboard for current signals before acting on any delayed mail.",
+            details=[x["subject"] for x in lost],
+            buttons=[("Latest report", repo_link("/blob/main/reports/latest.md"))])), _email_alert=True)
+        try:
+            if send_mail(alert):
+                save(history, [])
+        except smtplib.SMTPAuthenticationError:
+            # The original message was already accepted. Preserve its sent marker and the history.
+            print("::warning::Gmail refused login for the recovery notice. Check the mail settings.")
     return True
 
 
@@ -600,6 +641,8 @@ def brain_email(result_path):
             ok = None
             if m:
                 slot = f"{m.group(2)}:{m.group(3)}"
+                if slot == "08:20" and done.get("briefing") == m.group(1):
+                    continue
                 ok = send_mail(briefing_mail(path, rep, slot, rep.get("generated_utc"), "brain"))
                 if ok:
                     save_snapshot("brain", rep, slot)
@@ -1057,8 +1100,8 @@ def main():
     mode = sys.argv[1] if len(sys.argv) > 1 else "signals"
     try:
         if mode == "test":
-            if not send_mail(setup_check()):
-                sys.exit("Test failed: add the GMAIL_USER and GMAIL_APP_PASSWORD secrets first.")
+            if not send_mail(dict(setup_check(), _setup_check=True)):
+                sys.exit("Email test failed. Check the setup message or SMTP warning above.")
         elif mode in WORKFLOWS or mode == "tests_failed":
             failed_email(mode)
         elif mode == "recovered":
