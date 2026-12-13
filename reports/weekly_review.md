@@ -1,20 +1,20 @@
 # Weekly review · 2026-W50
 
-Made 2026-12-13 15:11 UTC by the hourly scan (engine/weekly_review.py). Forward Test Program only. Weekly totals cover 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
+Made 2026-12-13 16:11 UTC by the hourly scan (engine/weekly_review.py). Forward Test Program only. Weekly totals cover 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
 
 ## System check
 
 - ✅ nightly research ran on 7 of the last 7 days (last 2026-12-13 05:51 UTC) · today's run started late
-- ✅ hourly scan: last run 2026-12-13 15:11 UTC
+- ✅ hourly scan: last run 2026-12-13 16:11 UTC
 - ✅ program rotation: 93 of 93 strategy / timeframe tests re-tested in the last 7 days
-- ✅ live watcher: last heartbeat 2026-12-13 13:20 UTC (52 min ago)
-- ✅ TEST setups closed this week (GitHub record): 12
+- ✅ live watcher: last heartbeat 2026-12-13 14:25 UTC (47 min ago)
+- ✅ TEST setups closed this week (GitHub record): 11
 
 ## Totals
 
-- **Your alerts** (setups that could reach your Telegram): 74 closed since the start, +0.39R a trade; this week 4 (-0.31R)
+- **Your alerts** (setups that could reach your Telegram): 74 closed since the start, +0.39R a trade; this week 3 (+0.70R)
 - Silent research records (strategies NOT sent to you, kept to check the research): 271 closed, +0.06R a trade; this week 9 (-0.14R)
-- TEST: 333 closed setups since the start, +0.12R a trade; this week 12 (-0.50R) (both groups)
+- TEST: 333 closed setups since the start, +0.12R a trade; this week 11 (+0.51R) (both groups)
 - PAPER: 12 closed signals, +0.56R a trade; this week 1 (+0.05R)
 
 ## Promote to 🟡 PAPER (your tap)
@@ -90,7 +90,7 @@ Alert eligibility combines TEST, PAPER and LIVE with overlapping versions counte
 | P01-BREAKOUT-V2 | 30m | BTC | PAPER | ✅ yes | 1 | 0 | -1.03R | -1.01R | 0 (+0.0R) | +0.11R | -1.03R over 1 trade: too early to say anything |
 | P01-BREAKOUT-V1 | 4h | BTC | TEST | ✅ yes | 11 | 54 | +0.84R | +0.89R | 1 (+1.4R) | +0.38R | +0.84R over 11 trades: promising, not proven |
 | P01-BREAKOUT-V3 | 4h | XRP | TEST | ✅ yes | 8 | 62 | +1.17R | +1.21R | 0 (+0.0R) | +0.27R | +1.17R over 8 trades: too early to say anything |
-| P01-BREAKOUT-V1 | 4h | ETH | TEST | ✅ yes | 7 | 29 | -0.25R | -0.22R | 1 (-1.0R) | +0.24R | -0.25R over 7 trades: too early to say anything |
+| P01-BREAKOUT-V1 | 4h | ETH | TEST | ✅ yes | 7 | 29 | -0.25R | -0.22R | 0 (+0.0R) | +0.24R | -0.25R over 7 trades: too early to say anything |
 | P01-BREAKOUT-V1 | 4h | SUI | TEST | ✅ yes | 5 | 20 | -0.31R | -0.29R | 1 (-0.8R) | +0.19R | -0.31R over 5 trades: too early to say anything |
 | P01-BREAKOUT-V3 | 4h | SUI | TEST | ✅ yes | 4 | 25 | -0.20R | -0.17R | 0 (+0.0R) | +0.34R | -0.20R over 4 trades: too early to say anything |
 | P01-BREAKOUT-V3 | 4h | BTC | TEST | ✅ yes | 3 | 0 | -0.84R | -0.81R | 0 (+0.0R) | +0.56R | -0.84R over 3 trades: too early to say anything |
