@@ -52447,3 +52447,16 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-13 03:30,XRP,15m,BREAKER_RETEST,bull,,0.7824,0.784,,Asia,1h,COMPRESSION,failed order block retested from the other side,smc-1.0,Binance
 2026-12-13 04:00,ZEC,15m,BOS,bear,721.57,,,0.672,Asia,1h,WEAK_BEAR,no displacement,smc-1.0,Binance
 2026-12-13 04:00,ZEC,15m,FVG_RETRACE,bull,,716.54,718.91,,Asia,1h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-13 05:00,ETH,1h,WEAK_BREAK,bull,1471.46,,,0.423,Asia,4h,COMPRESSION,no displacement,smc-1.0,Binance
+2026-12-13 05:00,SOL,1h,WEAK_BREAK,bull,57.84,,,0.049,Asia,4h,STRONG_BEAR,no displacement,smc-1.0,Binance
+2026-12-13 05:00,SOL,1h,OB_INVALID,bear,,57.54,57.71,,Asia,4h,STRONG_BEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-13 04:30,SOL,30m,OB_INVALID,bear,,57.54,57.71,,Asia,1h,COMPRESSION,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-13 05:00,SOL,30m,WEAK_BREAK,bull,57.84,,,0.073,Asia,1h,RANGE,no displacement,smc-1.0,Binance
+2026-12-13 05:00,SOL,30m,OB_RETEST,bear,,57.94,58.16,,Asia,1h,RANGE,first return into the order block,smc-1.0,Binance
+2026-12-13 05:00,SOL,15m,WEAK_BREAK,bull,57.85,,,0.058,Asia,1h,RANGE,no displacement,smc-1.0,Binance
+2026-12-13 05:00,XRP,1h,SWEEP,bear,0.785,,,0.317,Asia,4h,WEAK_BEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-13 04:30,XRP,30m,WEAK_BREAK,bull,0.785,,,0.071,Asia,1h,COMPRESSION,no displacement,smc-1.0,Binance
+2026-12-13 04:30,XRP,30m,OB_INVALID,bear,,0.7818,0.784,,Asia,1h,COMPRESSION,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-13 04:30,XRP,15m,WEAK_BREAK,bull,0.7847,,,0.256,Asia,1h,COMPRESSION,no displacement,smc-1.0,Binance
+2026-12-13 04:45,XRP,15m,FVG,bull,,0.7838,0.7845,0.361,Asia,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-13 05:00,XRP,15m,FVG_RETRACE,bull,,0.7838,0.7845,,Asia,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
