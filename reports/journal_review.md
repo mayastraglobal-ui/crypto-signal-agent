@@ -2,24 +2,24 @@
 
 From journal/my_trades.csv on the branch `journal` (the live watcher's Telegram buttons, the plan result of every alert and your /result replies). Plan = the backtest rules followed on 5m candles, before fees. Report only: nothing here changes a strategy, a gate or a cost.
 
-Last journal entry: 2026-12-14 15:05 UTC
+Last journal entry: 2026-12-14 15:17 UTC
 - Telegram journal by alert label, all time. Plans are before fees. /result is self-reported.
   - LIVE · 8 alerts · plan +0.79R avg over 7 · 8 taken · /result +0.50R avg over 7
-  - PAPER · 69 alerts · plan +0.59R avg over 61 · 62 taken · /result +0.89R avg over 52
+  - PAPER · 69 alerts · plan +0.59R avg over 61 · 62 taken · /result +0.85R avg over 53
   - TEST · 21 alerts · plan +0.93R avg over 19 · 21 taken · /result +0.97R avg over 18
 - Combined journal labels below.
-- Last 30 days: 66 alerts · took 60 · skipped 1 · no answer 5
-  - plan result: took +0.26R avg over 50 · skipped +2.50R avg over 1 · no answer +0.40R avg over 5
-  - self-reported results: +0.47R avg over 48 · gap to the plan +0.24R per trade (48)
+- Last 30 days: 62 alerts · took 56 · skipped 1 · no answer 5
+  - plan result: took +0.12R avg over 46 · skipped +2.50R avg over 1 · no answer +0.40R avg over 5
+  - self-reported results: +0.33R avg over 45 · gap to the plan +0.25R per trade (45)
 - All time: 98 alerts · took 91 · skipped 1 · no answer 6
   - plan result: took +0.69R avg over 80 · skipped +2.50R avg over 1 · no answer +0.17R avg over 6
-  - self-reported results: +0.87R avg over 77 · gap to the plan +0.19R per trade (77)
+  - self-reported results: +0.85R avg over 78 · gap to the plan +0.19R per trade (78)
 - Per strategy (all time): cell · alerts · took · plan avg · your avg
   - P01-BREAKOUT-V1 4h · 1 · 1 · -1.00R (1) · -1.20R (1)
   - P01-BREAKOUT-V2 30m · 4 · 2 · +1.62R (4) · +2.50R (2)
   - P01-BREAKOUT-V5 1h · 1 · 1 · -1.00R (1) · -1.20R (1)
   - P02-EMA-PULLBACK-V4 4h · 1 · 1 · +3.88R (1) · +3.90R (1)
-  - P03-FIB-PULLBACK-V5 1h · 5 · 5 · -0.30R (5) · -0.12R (4)
+  - P03-FIB-PULLBACK-V5 1h · 5 · 5 · -0.30R (5) · -0.30R (5)
   - P04-MACD-SUPERTREND-V5 30m · 1 · 1 · -1.00R (1) · -1.08R (1)
   - P05-RANGE-REVERSAL-V4 4h · 1 · 1 · -1.00R (1) · -1.20R (1)
   - P07-SQUEEZE-RETEST-V1 4h · 2 · 2 · +2.50R (2) · +2.50R (2)
@@ -36,7 +36,7 @@ Last journal entry: 2026-12-14 15:05 UTC
 - With vs without the 5m check (the same setups):
   - 4h: every setup without the 5m check -1.00R over 2 · the ones the 5m check passed none yet · the ones it rejected -1.00R over 2 · alerts sent (5m entry) +0.73R over 60 (plan results, before fees)
 - Findings:
-  - Self-reported results are above the plan (+0.19R per trade across 77 paired results). The gap alone cannot identify the cause. You control cost assumptions and the agent never changes them.
+  - Self-reported results are above the plan (+0.19R per trade across 78 paired results). The gap alone cannot identify the cause. You control cost assumptions and the agent never changes them.
 
 ## LIVE scanner and watcher comparison
 
