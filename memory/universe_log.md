@@ -1981,3 +1981,6 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 
 ## 2026-12-14 15:11 UTC
 - **EXCLUDED** HYPE - only 81 days of history (need 180); 7-day average volume $40M < $50M
+
+## 2026-12-14 19:16 UTC
+- **FLAG** BTC - possible wash volume: 24h volume is 1,112x the 1% order-book depth (flag only, not excluded)

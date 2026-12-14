@@ -53136,3 +53136,8 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-14 17:30,XRP,30m,FVG,bear,,0.7687,0.7704,0.378,,1h,WEAK_BEAR,,smc-1.0,Binance
 2026-12-14 17:15,XRP,15m,FVG_RETRACE,bear,,0.7676,0.7704,,,1h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
 2026-12-14 17:30,ZEC,30m,FVG,bear,,694.14,696.65,0.288,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-14 18:30,BTC,30m,BREAKER_RETEST,bear,,46600.0,47026.85,,,1h,WEAK_BEAR,failed order block retested from the other side,smc-1.0,Binance
+2026-12-14 18:15,BTC,15m,SWEEP,bull,46505.42,,,0.169,,1h,WEAK_BEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-14 18:15,BTC,15m,BREAKER_RETEST,bear,,46600.0,46852.27,,,1h,WEAK_BEAR,failed order block retested from the other side,smc-1.0,Binance
+2026-12-14 18:15,ETH,15m,SWEEP,bull,1437.04,,,0.3,,1h,RANGE,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-14 18:45,ETH,15m,FVG,bull,,1441.07,1443.14,0.263,,1h,RANGE,,smc-1.0,Binance
