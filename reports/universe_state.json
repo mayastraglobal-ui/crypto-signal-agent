@@ -8,8 +8,10 @@
  ],
  "in_streak": {},
  "out_streak": {},
- "suspended": {},
- "runs": 1775,
+ "suspended": {
+  "EDEN": "2026-12-14"
+ },
+ "runs": 1776,
  "last_eligibility": {
   "BTC": [],
   "ETH": [],
@@ -221,7 +223,9 @@
   ]
  },
  "last_flags": {
-  "BTC": [],
+  "BTC": [
+   "wash_volume"
+  ],
   "ETH": [],
   "ZEC": [],
   "XRP": [],
