@@ -1,13 +1,13 @@
-# Weekly review · 2026-W50
+# Weekly review · 2026-W51
 
-Made 2026-12-13 23:16 UTC by the hourly scan (engine/weekly_review.py). Forward Test Program only. Weekly totals cover 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
+Made 2026-12-14 00:12 UTC by the hourly scan (engine/weekly_review.py). Forward Test Program only. Weekly totals cover 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
 
 ## System check
 
-- ✅ nightly research ran on 7 of the last 7 days (last 2026-12-13 05:51 UTC) · today's run started late
-- ✅ hourly scan: last run 2026-12-13 23:16 UTC
+- ⚪ nightly research ran on 6 of the last 7 days (last 2026-12-13 05:51 UTC) · today pending
+- ✅ hourly scan: last run 2026-12-14 00:12 UTC
 - ✅ program rotation: 93 of 93 strategy / timeframe tests re-tested in the last 7 days
-- ✅ live watcher: last heartbeat 2026-12-13 22:00 UTC (12 min ago)
+- ✅ live watcher: last heartbeat 2026-12-13 23:05 UTC (13 min ago)
 - ✅ TEST setups closed this week (GitHub record): 11
 
 ## Totals
