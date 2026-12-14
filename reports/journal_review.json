@@ -1,5 +1,5 @@
 {
- "last_entry_utc": "2026-12-14 10:20",
+ "last_entry_utc": "2026-12-14 15:05",
  "days": 30,
  "all": {
   "alerts": 98,
@@ -7,9 +7,9 @@
   "skipped": 1,
   "no_answer": 6,
   "plan_took": {
-   "n": 79,
-   "total_r": 56.621,
-   "avg_r": 0.717,
+   "n": 80,
+   "total_r": 55.621,
+   "avg_r": 0.695,
    "wins": 43
   },
   "plan_skipped": {
@@ -25,9 +25,9 @@
    "wins": 2
   },
   "plan_all": {
-   "n": 86,
-   "total_r": 60.121,
-   "avg_r": 0.699,
+   "n": 87,
+   "total_r": 59.121,
+   "avg_r": 0.68,
    "wins": 46
   },
   "yours": {
@@ -60,15 +60,15 @@
   "missing_result": 4
  },
  "recent": {
-  "alerts": 68,
-  "took": 62,
+  "alerts": 66,
+  "took": 60,
   "skipped": 1,
   "no_answer": 5,
   "plan_took": {
-   "n": 51,
-   "total_r": 18.772,
-   "avg_r": 0.368,
-   "wins": 23
+   "n": 50,
+   "total_r": 12.772,
+   "avg_r": 0.255,
+   "wins": 21
   },
   "plan_skipped": {
    "n": 1,
@@ -83,21 +83,21 @@
    "wins": 2
   },
   "plan_all": {
-   "n": 57,
-   "total_r": 23.272,
-   "avg_r": 0.408,
-   "wins": 26
+   "n": 56,
+   "total_r": 17.272,
+   "avg_r": 0.308,
+   "wins": 24
   },
   "yours": {
-   "n": 50,
-   "total_r": 27.7,
-   "avg_r": 0.554,
-   "wins": 25
+   "n": 48,
+   "total_r": 22.7,
+   "avg_r": 0.473,
+   "wins": 23
   },
   "gap": {
-   "n": 50,
+   "n": 48,
    "total_r": 11.428,
-   "avg_r": 0.229,
+   "avg_r": 0.238,
    "wins": 5
   },
   "early": {
@@ -182,9 +182,9 @@
    "skipped": 1,
    "no_answer": 6,
    "plan_took": {
-    "n": 53,
-    "total_r": 33.368,
-    "avg_r": 0.63,
+    "n": 54,
+    "total_r": 32.368,
+    "avg_r": 0.599,
     "wins": 28
    },
    "plan_skipped": {
@@ -200,9 +200,9 @@
     "wins": 2
    },
    "plan_all": {
-    "n": 60,
-    "total_r": 36.868,
-    "avg_r": 0.614,
+    "n": 61,
+    "total_r": 35.868,
+    "avg_r": 0.588,
     "wins": 31
    },
    "yours": {
@@ -339,8 +339,8 @@
    "alerts": 5,
    "took": 5,
    "skipped": 0,
-   "plan_avg_r": -0.125,
-   "plan_n": 4,
+   "plan_avg_r": -0.3,
+   "plan_n": 5,
    "your_avg_r": -0.125,
    "your_n": 4
   },
