@@ -658,3 +658,12 @@ BACKTESTING = tested, not good enough yet · VALIDATION = passed the backtest ga
 
 ## 2026-12-13 05:51 UTC
 - **P07-SQUEEZE-RETEST-V1-S2@1.0 4h**: FORMALIZED → **BACKTESTING** (avg +0.08R/trade (needs +0.10R); profit factor 1.15; Monte Carlo 95% worst drawdown per 100 trades 21.6R - limit 17R)
+
+## 2026-12-14 01:16 UTC
+- **P01-BREAKOUT-V4-FRETEST@1.0 4h**: FORMALIZED → **BACKTESTING** (Monte Carlo 95% worst drawdown per 100 trades 21.0R - limit 17R)
+- **P02-EMA-PULLBACK-V4-S1@1.0 4h**: FORMALIZED → **BACKTESTING** (avg +0.10R/trade (needs +0.10R); profit factor 1.14; recovery factor 1.64 (net +34.7R / max drawdown 21.1R) - needs 3; Monte Carlo 95% worst drawdown per 100 trades 29.1R - limit 17R)
+- **P02-EMA-PULLBACK-V4-S6-FHTF@1.0 4h**: BACKTESTING → **FAILED** (avg +0.02R/trade (needs +0.10R); profit factor 1.02; recovery factor 0.23 (net +5.3R / max drawdown 23.4R) - needs 3; Monte Carlo 95% worst drawdown per 100 trades 35.4R - limit 17R; not profitable in BOTH train and unseen test)
+- **donchian_breakout-VEXIT-FDISP@1.0 1h**: BACKTESTING → **FAILED** (avg +0.01R/trade (needs +0.10R); profit factor 1.02; recovery factor 0.28 (net +19.0R / max drawdown 66.6R) - needs 3; Monte Carlo 95% worst drawdown per 100 trades 29.4R - limit 17R; not profitable in BOTH train and unseen test)
+- **donchian_breakout-VEXIT-FDISP-S1-S1@1.0 1h**: FORMALIZED → **BACKTESTING** (avg +0.05R/trade (needs +0.10R); profit factor 1.09; recovery factor 2.37 (net +131.9R / max drawdown 55.6R) - needs 3; Monte Carlo 95% worst drawdown per 100 trades 25.9R - limit 17R)
+- **donchian_breakout-VEXIT-FDISP-S1-S1@1.0 30m**: FORMALIZED → **FAILED** (avg -0.01R/trade (needs +0.10R); profit factor 0.99; recovery factor -0.09 (net -10.3R / max drawdown 110.8R) - needs 3; Monte Carlo 95% worst drawdown per 100 trades 28.5R - limit 17R; longest drawdown 1786 days = 99% of the tested period (limit 55%); not profitable in BOTH train and unseen test)
+- **donchian_breakout-VEXIT-FDISP-S1-S1@1.0 4h**: FORMALIZED → **BACKTESTING** (Monte Carlo 95% worst drawdown per 100 trades 17.8R - limit 17R)

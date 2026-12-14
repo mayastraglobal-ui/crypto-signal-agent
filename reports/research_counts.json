@@ -1,34 +1,5 @@
 [
  {
-  "date": "2026-10-14",
-  "run_utc": "2026-10-14 01:13",
-  "backtests": 984,
-  "per_coin": {
-   "BNB": 123,
-   "BTC": 123,
-   "ETH": 123,
-   "SOL": 123,
-   "SUI": 123,
-   "UNI": 123,
-   "XRP": 123,
-   "ZEC": 123
-  },
-  "strategies": 60,
-  "tests": 123,
-  "tests_per_coin": 123,
-  "coins": 8,
-  "best_avg_r": 0.23,
-  "best_cell": "donchian_breakout-VEXIT v1.0 4h",
-  "cells_testing": 61,
-  "cells_failed": 123,
-  "cells_paper": 3,
-  "lab_cards": 15,
-  "sources": 33,
-  "near_duplicates": 14,
-  "ideas": 53,
-  "new_cards": 0
- },
- {
   "date": "2026-10-15",
   "run_utc": "2026-10-15 01:11",
   "backtests": 819,
@@ -1685,5 +1656,33 @@
   "near_duplicates": 57,
   "ideas": 111,
   "new_cards": 3
+ },
+ {
+  "date": "2026-12-14",
+  "run_utc": "2026-12-14 01:16",
+  "backtests": 1960,
+  "per_coin": {
+   "BNB": 280,
+   "BTC": 280,
+   "ETH": 280,
+   "SOL": 280,
+   "SUI": 280,
+   "XRP": 280,
+   "ZEC": 280
+  },
+  "strategies": 134,
+  "tests": 280,
+  "tests_per_coin": 280,
+  "coins": 7,
+  "best_avg_r": 1.999,
+  "best_cell": "P13-TURTLE-V2 v1.0 4h",
+  "cells_testing": 144,
+  "cells_failed": 170,
+  "cells_paper": 14,
+  "lab_cards": 72,
+  "sources": 58,
+  "near_duplicates": 58,
+  "ideas": 114,
+  "new_cards": 1
  }
 ]
