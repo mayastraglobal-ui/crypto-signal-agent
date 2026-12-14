@@ -53013,3 +53013,18 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-14 11:00,XRP,1h,FVG_RETRACE,bear,,0.7784,0.7826,,,4h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
 2026-12-14 10:30,XRP,30m,FVG_RETRACE,bear,,0.7784,0.7797,,,1h,RANGE,first retrace into the gap,smc-1.0,Binance
 2026-12-14 10:15,ZEC,15m,SWEEP,bear,718.14,,,0.161,,1h,WEAK_BEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-14 12:00,BTC,4h,FVG_FILLED,bull,,47003.93,47444.84,,,1d,STRONG_BEAR,,smc-1.0,Binance
+2026-12-14 12:00,BTC,30m,SWEEP,bull,46755.0,,,0.255,,1h,WEAK_BEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-14 11:45,BTC,15m,SWEEP,bull,46755.0,,,0.367,,1h,WEAK_BEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-14 12:00,ETH,4h,SWEEP,bull,1451.89,,,0.163,,1d,STRONG_BEAR,"sell-side liquidity swept (PDL, swing low)",smc-1.0,Binance
+2026-12-14 12:00,ETH,1h,SWEEP,bull,1451.89,,,0.359,,4h,COMPRESSION,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-14 12:00,ETH,30m,SWEEP,bull,1451.89,,,0.505,,1h,RANGE,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-14 11:45,ETH,15m,SWEEP,bull,1451.07,,,0.581,,1h,RANGE,sell-side liquidity swept (equal lows),smc-1.0,Binance
+2026-12-14 11:30,SOL,15m,SWEEP,bull,57.17,,,0.124,,1h,RANGE,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-14 12:15,SOL,15m,BOS,bear,57.17,,,0.481,NY AM,1h,RANGE,no displacement,smc-1.0,Binance
+2026-12-14 12:00,XRP,4h,SWEEP,bull,0.7743,,,0.126,,1d,STRONG_BEAR,"sell-side liquidity swept (PDL, swing low)",smc-1.0,Binance
+2026-12-14 12:00,XRP,4h,WEAK_BREAK,bear,0.7788,,,0.221,,1d,STRONG_BEAR,no displacement,smc-1.0,Binance
+2026-12-14 12:00,XRP,1h,SWEEP,bull,0.7743,,,0.298,,4h,COMPRESSION,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-14 12:00,XRP,30m,SWEEP,bull,0.7743,,,0.43,,1h,RANGE,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-14 11:30,XRP,15m,SWEEP,bull,0.7746,,,0.237,,1h,RANGE,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-14 11:45,XRP,15m,SWEEP,bull,0.7736,,,0.352,,1h,RANGE,sell-side liquidity swept (equal lows),smc-1.0,Binance
