@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-14 01:11",
+ "utc": "2026-12-14 02:11",
  "performance": {
   "by_stage": {
    "APPROVED": {
@@ -131,15 +131,15 @@
   "sd": 1.447
  },
  "silent": {
-  "n": 271,
+  "n": 274,
   "wins": 97,
-  "win_rate": 35.8,
-  "avg_r": 0.061,
-  "total_r": 16.4,
+  "win_rate": 35.4,
+  "avg_r": 0.049,
+  "total_r": 13.31,
   "max_dd_r": 42.06,
   "cur_loss_run": 2,
   "max_loss_run": 17,
-  "sd": 1.503
+  "sd": 1.499
  },
  "alerts_known": true,
  "by_stage": {
@@ -627,7 +627,7 @@
     "3 losses in a row - in its backtest (43% won) a run that long shows up in 19% of 3-trade periods"
    ],
    "last_utc": "2026-11-23 03:59",
-   "sent": true
+   "sent": false
   },
   {
    "key": "donchian_breakout-VEXIT-FDISP-S2@1.0|4h",

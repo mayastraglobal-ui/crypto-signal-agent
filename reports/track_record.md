@@ -1,6 +1,6 @@
 # 📈 Signal performance
 
-Updated 2026-12-14 01:11 UTC by the hourly scan.
+Updated 2026-12-14 02:11 UTC by the hourly scan.
 
 **Scanner models · all history**. LIVE counts approved signals at entry. These results do not establish account profit. See the journal for Telegram records and /fills on your PC.
 
@@ -21,7 +21,7 @@ The drift monitor covers TEST, PAPER and LIVE. VALIDATION is tracked separately.
 | Scope | Closed | Win % | Average | Total | Worst drawdown | Longest losing run |
 |---|---:|---:|---:|---:|---:|---:|
 | **Your alerts** (could reach your Telegram) | 72 | 53 | +0.42R | +30.09R | 8.57R | 9 |
-| Silent research records (never sent to you) | 271 | 36 | +0.06R | +16.40R | 42.06R | 17 |
+| Silent research records (never sent to you) | 274 | 35 | +0.05R | +13.31R | 42.06R | 17 |
 | Monitor universe (excludes VALIDATION) | 503 | 41 | +0.20R | +100.66R | 59.47R | 30 |
 
 ## 🚨 Drift monitor
@@ -59,7 +59,6 @@ Warning signs (no pause yet):
 | P01-BREAKOUT-V1 | 4h | SUI | 🔵 TEST | ✅ yes | 5 | 20 | -0.31R | +0.19R | -1.56R | 1.85R | ⚠️ watch |
 | donchian_breakout-VEXIT-S4 | 4h | SUI | 🟡 PAPER | ✅ yes | 5 | 20 | -0.40R | +0.18R | -2.02R | 2.23R | ⚠️ watch |
 | P01-BREAKOUT-V3 | 4h | BTC | 🔵 TEST | ✅ yes | 3 | 0 | -0.84R | +0.56R | -2.51R | 2.51R | ⚠️ watch |
-| P01-BREAKOUT-V3 | 4h | ETH | 🔵 TEST | ✅ yes | 3 | 0 | -1.03R | +0.19R | -3.08R | 3.08R | ⚠️ watch |
 | donchian_breakout-VEXIT-FDISP-S2 | 4h | ETH | 🟡 PAPER | ✅ yes | 3 | 0 | -1.03R | +0.43R | -3.08R | 3.08R | ⚠️ watch |
 | donchian_breakout-VEXIT-FDISP-S2 | 4h | SUI | 🟡 PAPER | ✅ yes | 3 | 0 | -0.86R | +0.14R | -2.59R | 2.59R | ⚠️ watch |
 | donchian_breakout-VEXIT-FRETEST | 4h | ETH | 🟡 PAPER | ✅ yes | 3 | 0 | -1.02R | +0.45R | -3.07R | 3.07R | ⚠️ watch |
@@ -122,6 +121,7 @@ Warning signs (no pause yet):
 | P12-LEADER-V3 | 1h | ZEC | 🔵 TEST | silent | 5 | 0 | -1.04R | +0.27R | -5.22R | 5.22R | ⚠️ watch |
 | P01-BREAKOUT-V2 | 1h | SOL | 🔵 TEST | silent | 4 | 0 | -0.92R | +0.03R | -3.68R | 3.68R | ⚠️ watch |
 | P01-BREAKOUT-V2 | 30m | SUI | 🔵 TEST | silent | 4 | 0 | -1.06R | +0.11R | -4.23R | 4.23R | ⚠️ watch |
+| P01-BREAKOUT-V3 | 4h | ETH | 🔵 TEST | silent | 3 | 0 | -1.03R | +0.19R | -3.08R | 3.08R | ⚠️ watch |
 | P04-MACD-SUPERTREND-V5 | 30m | XRP | 🔵 TEST | silent | 18 | 39 | +0.20R | +0.02R | +3.69R | 5.69R | ✅ |
 | TRD-H4-BREAKOUT-S3 | 1h | XRP | 🔵 TEST | silent | 18 | 56 | +0.83R | +0.32R | +15.00R | 4.20R | ✅ |
 | P01-BREAKOUT-V2 | 15m | BTC | 🔵 TEST | silent | 15 | 40 | -0.04R | +0.12R | -0.54R | 7.88R | ✅ |

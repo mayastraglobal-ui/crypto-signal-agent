@@ -1,19 +1,19 @@
 # Weekly review · 2026-W51
 
-Made 2026-12-14 01:11 UTC by the hourly scan (engine/weekly_review.py). Forward Test Program only. Weekly totals cover 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
+Made 2026-12-14 02:11 UTC by the hourly scan (engine/weekly_review.py). Forward Test Program only. Weekly totals cover 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
 
 ## System check
 
-- ⚪ nightly research ran on 6 of the last 7 days (last 2026-12-13 05:51 UTC) · today pending
-- ✅ hourly scan: last run 2026-12-14 01:11 UTC
+- ✅ nightly research ran on 7 of the last 7 days (last 2026-12-14 01:16 UTC)
+- ✅ hourly scan: last run 2026-12-14 02:11 UTC
 - ✅ program rotation: 93 of 93 strategy / timeframe tests re-tested in the last 7 days
-- ✅ live watcher: last heartbeat 2026-12-14 00:11 UTC (3 min ago)
+- ✅ live watcher: last heartbeat 2026-12-14 00:11 UTC (61 min ago)
 - ✅ TEST setups closed this week (GitHub record): 11
 
 ## Totals
 
-- **Your alerts** (setups that could reach your Telegram): 74 closed since the start, +0.39R a trade; this week 2 (+0.65R)
-- Silent research records (strategies NOT sent to you, kept to check the research): 271 closed, +0.06R a trade; this week 9 (-0.14R)
+- **Your alerts** (setups that could reach your Telegram): 71 closed since the start, +0.45R a trade; this week 2 (+0.65R)
+- Silent research records (strategies NOT sent to you, kept to check the research): 274 closed, +0.05R a trade; this week 9 (-0.14R)
 - TEST: 333 closed setups since the start, +0.12R a trade; this week 11 (+0.51R) (both groups)
 - PAPER: 12 closed signals, +0.56R a trade; this week 0 (+0.00R)
 
@@ -43,7 +43,7 @@ None this week (each needs 10+ closed live TEST setups, positive after fees, and
 Alert eligibility combines TEST, PAPER and LIVE with overlapping versions counted once.
 
 - **your alerts**: 72 closed, +0.42R a trade, +30.09R, worst drawdown 8.57R (after fees)
-- silent research records: 271 closed, +0.06R a trade
+- silent research records: 274 closed, +0.05R a trade
 - paused by the drift monitor: nothing
 - the full table: reports/track_record.md
 
@@ -53,13 +53,13 @@ Alert eligibility combines TEST, PAPER and LIVE with overlapping versions counte
 
 ## Failure Lab (repairs for the loss causes)
 
-- new repair P01-BREAKOUT-V4-FRETEST: P01-BREAKOUT-V4@1.0 4h lost on false_breakout - testing RETEST
+- new repair P01-BREAKOUT-V1-FRETEST: P01-BREAKOUT-V1@1.0 4h lost on false_breakout - testing RETEST
 - P01-BREAKOUT-V2-FDISP-FNOTEXT@1.0 30m (NOTEXT for overextended_entry): +0.28R vs parent +0.05R, unseen +0.47R vs +0.19R - helped
 - P01-BREAKOUT-V2-FDISP-FRETEST@1.0 30m (RETEST for overextended_entry): +0.14R vs parent +0.05R, unseen +0.29R vs +0.19R - helped
 - P01-BREAKOUT-V2-FDISP@1.0 30m (DISP for false_breakout): +0.05R vs parent +0.01R, unseen +0.19R vs +0.12R - helped
 - P01-BREAKOUT-V2-FRETEST@1.0 30m (RETEST for false_breakout): +0.07R vs parent +0.01R, unseen +0.17R vs +0.12R - helped
-- P01-BREAKOUT-V5-FDISP-FRETEST@1.0 15m (RETEST for false_breakout): +0.01R vs parent -0.13R, unseen +0.03R vs -0.10R - helped
-- repair record: RETEST helped 12 of 12, DISP helped 6 of 9, NOTEXT helped 5 of 5, HTF helped 0 of 1
+- P01-BREAKOUT-V4-FRETEST@1.0 4h (RETEST for false_breakout): +0.23R vs parent +0.20R, unseen +0.14R vs +0.14R - did not help
+- repair record: RETEST helped 12 of 13, DISP helped 6 of 9, NOTEXT helped 5 of 5, HTF helped 0 of 1
 
 ## ⚡ Shock alarm (sudden moves between candle closes, information only)
 
@@ -94,7 +94,6 @@ Alert eligibility combines TEST, PAPER and LIVE with overlapping versions counte
 | P01-BREAKOUT-V1 | 4h | SUI | TEST | ✅ yes | 5 | 20 | -0.31R | -0.29R | 1 (-0.8R) | +0.19R | -0.31R over 5 trades: too early to say anything |
 | P01-BREAKOUT-V3 | 4h | SUI | TEST | ✅ yes | 4 | 25 | -0.20R | -0.17R | 0 (+0.0R) | +0.34R | -0.20R over 4 trades: too early to say anything |
 | P01-BREAKOUT-V3 | 4h | BTC | TEST | ✅ yes | 3 | 0 | -0.84R | -0.81R | 0 (+0.0R) | +0.56R | -0.84R over 3 trades: too early to say anything |
-| P01-BREAKOUT-V3 | 4h | ETH | TEST | ✅ yes | 3 | 0 | -1.03R | -1.01R | 0 (+0.0R) | +0.19R | -1.03R over 3 trades: too early to say anything |
 | P01-BREAKOUT-V4 | 4h | SUI | TEST | ✅ yes | 3 | 33 | -0.18R | -0.15R | 0 (+0.0R) | +0.25R | -0.18R over 3 trades: too early to say anything |
 | P07-SQUEEZE-RETEST-V1 | 4h | BTC | TEST | ✅ yes | 3 | 67 | +1.28R | +1.32R | 0 (+0.0R) | +0.26R | +1.28R over 3 trades: too early to say anything |
 | P01-BREAKOUT-V1 | 4h | SOL | TEST | ✅ yes | 2 | 50 | -0.09R | -0.06R | 0 (+0.0R) | +0.32R | -0.09R over 2 trades: too early to say anything |
@@ -134,6 +133,7 @@ Alert eligibility combines TEST, PAPER and LIVE with overlapping versions counte
 | P01-BREAKOUT-V4 | 4h | ETH | TEST | silent | 4 | 50 | +0.31R | +0.35R | 0 (+0.0R) | +0.21R | +0.31R over 4 trades: too early to say anything |
 | P04-MACD-SUPERTREND-V2 | 30m | XRP | TEST | silent | 4 | 75 | +1.18R | +1.25R | 0 (+0.0R) | +0.17R | +1.18R over 4 trades: too early to say anything |
 | TRD-H4-BREAKOUT-S3 | 1h | SUI | TEST | silent | 4 | 50 | +0.35R | +0.37R | 0 (+0.0R) | +0.07R | +0.35R over 4 trades: too early to say anything |
+| P01-BREAKOUT-V3 | 4h | ETH | TEST | silent | 3 | 0 | -1.03R | -1.01R | 0 (+0.0R) | +0.19R | -1.03R over 3 trades: too early to say anything |
 | P04-MACD-SUPERTREND-V2 | 1h | SOL | TEST | silent | 3 | 33 | +0.10R | +0.15R | 0 (+0.0R) | +0.04R | +0.10R over 3 trades: too early to say anything |
 | P04-MACD-SUPERTREND-V2 | 30m | SUI | TEST | silent | 3 | 67 | +0.82R | +0.87R | 0 (+0.0R) | +0.18R | +0.82R over 3 trades: too early to say anything |
 | P01-BREAKOUT-V1 | 4h | XRP | TEST | silent | 2 | 50 | +0.90R | +0.92R | 1 (-0.7R) | +0.09R | +0.90R over 2 trades: too early to say anything |
