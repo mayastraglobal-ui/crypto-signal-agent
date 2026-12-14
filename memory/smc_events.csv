@@ -53091,3 +53091,32 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-14 15:15,ZEC,15m,OB_RETEST,bear,,706.29,708.97,,Silver Bullet,1h,WEAK_BEAR,first return into the order block,smc-1.0,Binance
 2026-12-14 15:15,ZEC,15m,FVG_RETRACE,bear,,703.48,704.96,,Silver Bullet,1h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
 2026-12-14 15:15,ZEC,15m,FVG_FILLED,bear,,703.48,704.96,,Silver Bullet,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-14 17:00,BTC,30m,SWEEP,bull,46600.0,,,0.321,,1h,WEAK_BEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-14 16:45,BTC,15m,OB_RETEST,bull,,46600.0,46852.27,,,1h,WEAK_BEAR,first return into the order block,smc-1.0,Binance
+2026-12-14 17:00,BTC,15m,SWEEP,bull,46575.8,,,0.289,,1h,WEAK_BEAR,sell-side liquidity swept (equal lows),smc-1.0,Binance
+2026-12-14 17:00,ETH,30m,SWEEP,bull,1445.07,,,0.804,,1h,RANGE,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-14 17:00,ETH,15m,SWEEP,bull,1438.56,,,0.186,,1h,RANGE,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-14 17:00,ETH,15m,FVG,bear,,1449.68,1453.71,0.475,,1h,RANGE,,smc-1.0,Binance
+2026-12-14 17:00,SOL,1h,SWEEP,bull,56.84,,,0.421,,4h,UNCLEAR,"sell-side liquidity swept (equal lows, swing low)",smc-1.0,Binance
+2026-12-14 17:00,SOL,1h,FVG_RETRACE,bull,,56.28,56.82,,,4h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-14 17:00,SOL,30m,SWEEP,bull,56.84,,,0.549,,1h,RANGE,"sell-side liquidity swept (equal lows, swing low)",smc-1.0,Binance
+2026-12-14 17:00,SOL,30m,FVG_RETRACE,bull,,56.63,56.82,,,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-14 17:00,SOL,30m,FVG_FILLED,bull,,56.63,56.82,,,1h,RANGE,,smc-1.0,Binance
+2026-12-14 16:45,SOL,15m,BOS,bear,57.34,,,0.534,,1h,RANGE,with displacement,smc-1.0,Binance
+2026-12-14 16:45,SOL,15m,ORDER_BLOCK,bear,,57.47,57.77,,,1h,RANGE,last bullish candle before the displacement,smc-1.0,Binance
+2026-12-14 16:45,SOL,15m,FVG_FILLED,bull,,57.27,57.45,,,1h,RANGE,,smc-1.0,Binance
+2026-12-14 17:00,SOL,15m,SWEEP,bull,56.84,,,0.624,,1h,RANGE,sell-side liquidity swept (equal lows),smc-1.0,Binance
+2026-12-14 17:00,SOL,15m,FVG_RETRACE,bull,,56.63,56.73,,,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-14 17:00,SOL,15m,FVG_FILLED,bull,,56.63,56.73,,,1h,RANGE,,smc-1.0,Binance
+2026-12-14 17:00,SOL,15m,FVG,bear,,57.2,57.42,0.622,,1h,RANGE,,smc-1.0,Binance
+2026-12-14 17:00,XRP,1h,WEAK_BREAK,bear,0.7727,,,1.075,,4h,COMPRESSION,no displacement,smc-1.0,Binance
+2026-12-14 16:30,XRP,30m,BOS,bear,0.7727,,,0.473,,1h,WEAK_BEAR,no displacement,smc-1.0,Binance
+2026-12-14 17:00,XRP,30m,SWEEP,bull,0.766,,,1.079,,1h,WEAK_BEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-14 17:00,XRP,15m,SWEEP,bull,0.766,,,1.26,,1h,WEAK_BEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-14 17:00,XRP,15m,FVG,bear,,0.7676,0.7704,0.763,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-14 17:00,ZEC,1h,SWEEP,bull,689.04,,,0.665,,4h,TRANSITION,"sell-side liquidity swept (PWL, swing low)",smc-1.0,Binance
+2026-12-14 17:00,ZEC,30m,SWEEP,bull,689.04,,,0.833,,1h,WEAK_BEAR,"sell-side liquidity swept (PWL, equal lows, swing low)",smc-1.0,Binance
+2026-12-14 17:00,ZEC,30m,BOS,bear,693.75,,,0.405,,1h,WEAK_BEAR,no displacement,smc-1.0,Binance
+2026-12-14 17:00,ZEC,15m,SWEEP,bull,689.04,,,0.969,,1h,WEAK_BEAR,"sell-side liquidity swept (PWL, equal lows, swing low)",smc-1.0,Binance
+2026-12-14 17:00,ZEC,15m,BOS,bear,693.75,,,0.471,,1h,WEAK_BEAR,no displacement,smc-1.0,Binance
+2026-12-14 17:00,ZEC,15m,FVG,bear,,695.68,698.82,0.437,,1h,WEAK_BEAR,,smc-1.0,Binance
