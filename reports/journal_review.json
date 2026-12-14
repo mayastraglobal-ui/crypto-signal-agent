@@ -60,10 +60,10 @@
   "missing_result": 3
  },
  "recent": {
-  "alerts": 62,
+  "alerts": 60,
   "took": 56,
   "skipped": 1,
-  "no_answer": 5,
+  "no_answer": 3,
   "plan_took": {
    "n": 46,
    "total_r": 5.772,
@@ -77,15 +77,15 @@
    "wins": 1
   },
   "plan_no_answer": {
-   "n": 5,
-   "total_r": 2.0,
-   "avg_r": 0.4,
+   "n": 3,
+   "total_r": 4.0,
+   "avg_r": 1.333,
    "wins": 2
   },
   "plan_all": {
-   "n": 52,
-   "total_r": 10.272,
-   "avg_r": 0.198,
+   "n": 50,
+   "total_r": 12.272,
+   "avg_r": 0.245,
    "wins": 20
   },
   "yours": {

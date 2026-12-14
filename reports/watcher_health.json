@@ -1,10 +1,10 @@
 {
  "state": "OK",
- "checked_utc": "2026-12-14 19:18",
- "last_utc": "2026-12-14 18:41",
- "age_min": 37,
+ "checked_utc": "2026-12-14 20:12",
+ "last_utc": "2026-12-14 19:45",
+ "age_min": 27,
  "heartbeat": {
-  "utc": "2026-12-14 18:41",
+  "utc": "2026-12-14 19:45",
   "started_utc": "2026-12-14 13:18",
   "feed": "OKX USDT perpetuals",
   "coins": [
@@ -14,7 +14,7 @@
    "XRP",
    "ZEC"
   ],
-  "last_check_utc": "2026-12-14 18:41",
+  "last_check_utc": "2026-12-14 19:45",
   "last_check_ok": true,
   "fails": 0,
   "watching": {
@@ -27,7 +27,7 @@
   "tests_on": true,
   "code_old": false,
   "shock_on": true,
-  "commands": "failing: ConnectTimeout"
+  "commands": "read 1 min ago"
  },
- "text": "live watcher: last heartbeat 2026-12-14 18:41 UTC (37 min ago)"
+ "text": "live watcher: last heartbeat 2026-12-14 19:45 UTC (27 min ago)"
 }
