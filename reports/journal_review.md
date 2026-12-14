@@ -2,16 +2,16 @@
 
 From journal/my_trades.csv on the branch `journal` (the live watcher's Telegram buttons, the plan result of every alert and your /result replies). Plan = the backtest rules followed on 5m candles, before fees. Report only: nothing here changes a strategy, a gate or a cost.
 
-Last journal entry: 2026-12-12 15:40 UTC
+Last journal entry: 2026-12-14 09:00 UTC
 - Telegram journal by alert label, all time. Plans are before fees. /result is self-reported.
   - LIVE · 8 alerts · plan +0.79R avg over 7 · 8 taken · /result +0.50R avg over 7
-  - PAPER · 68 alerts · plan +0.61R avg over 60 · 61 taken · /result +0.89R avg over 52
+  - PAPER · 69 alerts · plan +0.61R avg over 60 · 61 taken · /result +0.89R avg over 52
   - TEST · 21 alerts · plan +0.93R avg over 19 · 21 taken · /result +0.97R avg over 18
 - Combined journal labels below.
-- Last 30 days: 67 alerts · took 61 · skipped 1 · no answer 5
+- Last 30 days: 68 alerts · took 61 · skipped 1 · no answer 6
   - plan result: took +0.37R avg over 51 · skipped +2.50R avg over 1 · no answer +0.40R avg over 5
   - self-reported results: +0.55R avg over 50 · gap to the plan +0.23R per trade (50)
-- All time: 97 alerts · took 90 · skipped 1 · no answer 6
+- All time: 98 alerts · took 90 · skipped 1 · no answer 7
   - plan result: took +0.72R avg over 79 · skipped +2.50R avg over 1 · no answer +0.17R avg over 6
   - self-reported results: +0.87R avg over 77 · gap to the plan +0.19R per trade (77)
 - Per strategy (all time): cell · alerts · took · plan avg · your avg
@@ -19,7 +19,7 @@ Last journal entry: 2026-12-12 15:40 UTC
   - P01-BREAKOUT-V2 30m · 4 · 2 · +1.62R (4) · +2.50R (2)
   - P01-BREAKOUT-V5 1h · 1 · 1 · -1.00R (1) · -1.20R (1)
   - P02-EMA-PULLBACK-V4 4h · 1 · 1 · +3.88R (1) · +3.90R (1)
-  - P03-FIB-PULLBACK-V5 1h · 4 · 4 · -0.12R (4) · -0.12R (4)
+  - P03-FIB-PULLBACK-V5 1h · 5 · 4 · -0.12R (4) · -0.12R (4)
   - P04-MACD-SUPERTREND-V5 30m · 1 · 1 · -1.00R (1) · -1.08R (1)
   - P05-RANGE-REVERSAL-V4 4h · 1 · 1 · -1.00R (1) · -1.20R (1)
   - P07-SQUEEZE-RETEST-V1 4h · 2 · 2 · +2.50R (2) · +2.50R (2)
