@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-15 02:22",
+ "generated_utc": "2026-12-15 03:11",
  "book": {
-  "utc": "2026-12-15 02:22",
-  "beijing": "2026-12-15 10:22",
+  "utc": "2026-12-15 03:11",
+  "beijing": "2026-12-15 11:11",
   "active": [],
   "awaiting": [],
   "paper": [
@@ -55,7 +55,7 @@
   "empty": false
  },
  "text": [
-  "POSITION BOOK \u2014 2026-12-15 02:22 UTC / 2026-12-15 10:22 Beijing",
+  "POSITION BOOK \u2014 2026-12-15 03:11 UTC / 2026-12-15 11:11 Beijing",
   "Active:    none",
   "Awaiting:  none",
   "Paper:     BNB \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST v1.0 \u00b7 entry 440.3084 \u00b7 stop 479.6619 \u00b7 open +0.13R \u00b7 HOLD (PAPER_TRADING) | BNB \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-FRETEST v1.0 \u00b7 entry 440.3084 \u00b7 stop 479.6619 \u00b7 open +0.13R \u00b7 HOLD (PAPER_TRADING)",
@@ -76,7 +76,7 @@
   "risk_pct": 0.5,
   "risk_note": "",
   "groups": [
-   "BTC+ETH+SOL+XRP+ZEC"
+   "BTC+ETH+SOL+XRP"
   ],
   "blackout_now": [],
   "upcoming_events": [],
@@ -142,6 +142,28 @@
    "missing": "btc_ret(3) >= 3"
   },
   {
+   "coin": "XRP",
+   "tf": "1h",
+   "strategy": "P03-FIB-PULLBACK-V5",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "SETUP_FORMING",
+   "rules_true": "4/5",
+   "missing": "high >= fib_500"
+  },
+  {
+   "coin": "ZEC",
+   "tf": "1h",
+   "strategy": "P03-FIB-PULLBACK-V5",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "SETUP_FORMING",
+   "rules_true": "4/5",
+   "missing": "high >= fib_500"
+  },
+  {
    "coin": "BTC",
    "tf": "1h",
    "strategy": "TRD-H4-BREAKOUT-S3",
@@ -160,7 +182,7 @@
    "stage": "VALIDATION",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "1/5",
+   "rules_true": "0/5",
    "missing": null
   },
   {
@@ -171,7 +193,7 @@
    "stage": "VALIDATION",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "1/4",
+   "rules_true": "0/4",
    "missing": null
   },
   {
@@ -638,17 +660,6 @@
   },
   {
    "coin": "XRP",
-   "tf": "1h",
-   "strategy": "P03-FIB-PULLBACK-V5",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "3/5",
-   "missing": null
-  },
-  {
-   "coin": "XRP",
    "tf": "30m",
    "strategy": "TRD-H4-BREAKOUT-FDISP-FNOTEXT",
    "version": "1.0",
@@ -800,17 +811,6 @@
    "state": "WATCH",
    "rules_true": "0/1",
    "missing": "close < 0"
-  },
-  {
-   "coin": "ZEC",
-   "tf": "1h",
-   "strategy": "P03-FIB-PULLBACK-V5",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "3/5",
-   "missing": null
   },
   {
    "coin": "ZEC",
