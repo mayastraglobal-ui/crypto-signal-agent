@@ -1,13 +1,13 @@
 # Weekly review · 2026-W51
 
-Made 2026-12-14 23:11 UTC by the hourly scan (engine/weekly_review.py). Forward Test Program only. Weekly totals cover 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
+Made 2026-12-15 00:16 UTC by the hourly scan (engine/weekly_review.py). Forward Test Program only. Weekly totals cover 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
 
 ## System check
 
-- ✅ nightly research ran on 7 of the last 7 days (last 2026-12-14 01:16 UTC)
-- ✅ hourly scan: last run 2026-12-14 23:11 UTC
+- ⚪ nightly research ran on 6 of the last 7 days (last 2026-12-14 01:16 UTC) · today pending
+- ✅ hourly scan: last run 2026-12-15 00:16 UTC
 - ✅ program rotation: 93 of 93 strategy / timeframe tests re-tested in the last 7 days
-- ✅ live watcher: last heartbeat 2026-12-14 21:55 UTC (17 min ago)
+- ✅ live watcher: last heartbeat 2026-12-14 23:00 UTC (12 min ago)
 - ✅ TEST setups closed this week (GitHub record): 8
 
 ## Totals
@@ -36,13 +36,13 @@ None this week (each needs 10+ closed live TEST setups, positive after fees, and
 ## 📈 Scanner models and drift monitor
 
 - LIVE · all history · 2 closed · +0.97R average · +1.95R net after modeled costs
-- PAPER · all history · 168 closed · +0.36R average · +59.98R net after modeled costs
-- VALIDATION · all history · 29 closed · +0.21R average · +6.22R net after modeled costs
+- PAPER · all history · 170 closed · +0.35R average · +59.65R net after modeled costs
+- VALIDATION · all history · 30 closed · +0.20R average · +6.05R net after modeled costs
 - TEST · all history · 333 closed · +0.12R average · +38.73R net after modeled costs
 
 Alert eligibility combines TEST, PAPER and LIVE with overlapping versions counted once.
 
-- **your alerts**: 72 closed, +0.42R a trade, +30.09R, worst drawdown 8.57R (after fees)
+- **your alerts**: 73 closed, +0.41R a trade, +29.92R, worst drawdown 8.57R (after fees)
 - silent research records: 274 closed, +0.05R a trade
 - paused by the drift monitor: nothing
 - the full table: reports/track_record.md
@@ -79,7 +79,7 @@ Alert eligibility combines TEST, PAPER and LIVE with overlapping versions counte
 - at a zone or edge that fits the direction: 8 setup(s), +0.18R a trade after fees, 3 won
 - middle of the 4H range: 7 setup(s), -0.27R a trade after fees, 2 won
 - at a zone or edge against the direction: 185 setup(s), +0.28R a trade after fees, 85 won
-- outside the 4H range (breakout): 298 setup(s), +0.17R a trade after fees, 116 won
+- outside the 4H range (breakout): 300 setup(s), +0.17R a trade after fees, 116 won
 - a difference counts only with 30+ setups in a group; then it is tested on 5 years before any rule
 
 ## Every live strategy / version / coin

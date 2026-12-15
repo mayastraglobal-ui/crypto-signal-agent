@@ -1987,3 +1987,6 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 
 ## 2026-12-14 23:11 UTC
 - **FLAG** BTC - possible wash volume: 24h volume is 1,199x the 1% order-book depth (flag only, not excluded)
+
+## 2026-12-15 00:16 UTC
+- **EXCLUDED** EDEN - 7-day average volume $41M < $50M; order book too thin: $26k within 1% (need $250k)

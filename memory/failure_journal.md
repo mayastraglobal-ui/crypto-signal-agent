@@ -2514,3 +2514,27 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
   - at entry: session NY AM, conditions: low_relative_volume, no_displacement
   - what happened: -
   - root cause / fix: (review)
+
+### BNB SHORT 4h donchian_breakout-VEXIT-FDISP-S2 v1.0 - time -0.17R
+- timestamp: 2026-12-15 00:16 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: PAPER_TRADING result -0.17R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: donchian_breakout-VEXIT-FDISP-S2 v1.0 · asset: BNB · timeframe: 4h · regime: EXPANSION · review: 2026-12-22
+  - signal 2026-12-04 23:59 UTC, closed 2026-12-14 23:59 UTC, stage PAPER_TRADING
+  - MAE -0.97R / MFE +0.67R
+  - at entry: session -, conditions: overextended_entry, late_entry
+  - what happened: regime_mismatch
+  - root cause / fix: (review)
+
+### BNB SHORT 4h P01-BREAKOUT-V3 v1.0 - time -0.17R
+- timestamp: 2026-12-15 00:16 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: VALIDATION result -0.17R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P01-BREAKOUT-V3 v1.0 · asset: BNB · timeframe: 4h · regime: EXPANSION · review: 2026-12-22
+  - signal 2026-12-04 23:59 UTC, closed 2026-12-14 23:59 UTC, stage VALIDATION
+  - MAE -0.97R / MFE +0.67R
+  - at entry: session -, conditions: overextended_entry, late_entry
+  - what happened: regime_mismatch
+  - root cause / fix: (review)
+
+### BNB SHORT 4h donchian_breakout-VEXIT-S4 v1.0 - time -0.17R
+- timestamp: 2026-12-15 00:16 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: PAPER_TRADING result -0.17R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: donchian_breakout-VEXIT-S4 v1.0 · asset: BNB · timeframe: 4h · regime: EXPANSION · review: 2026-12-22
+  - signal 2026-12-04 23:59 UTC, closed 2026-12-14 23:59 UTC, stage PAPER_TRADING
+  - MAE -0.97R / MFE +0.67R
+  - at entry: session -, conditions: overextended_entry, late_entry
+  - what happened: regime_mismatch
+  - root cause / fix: (review)

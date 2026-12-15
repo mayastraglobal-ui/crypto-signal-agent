@@ -1,5 +1,5 @@
 {
- "last_entry_utc": "2026-12-14 15:17",
+ "last_entry_utc": "2026-12-15 00:00",
  "days": 30,
  "all": {
   "alerts": 98,
@@ -7,10 +7,10 @@
   "skipped": 1,
   "no_answer": 6,
   "plan_took": {
-   "n": 80,
-   "total_r": 55.621,
-   "avg_r": 0.695,
-   "wins": 43
+   "n": 81,
+   "total_r": 55.907,
+   "avg_r": 0.69,
+   "wins": 44
   },
   "plan_skipped": {
    "n": 1,
@@ -25,10 +25,10 @@
    "wins": 2
   },
   "plan_all": {
-   "n": 87,
-   "total_r": 59.121,
-   "avg_r": 0.68,
-   "wins": 46
+   "n": 88,
+   "total_r": 59.407,
+   "avg_r": 0.675,
+   "wins": 47
   },
   "yours": {
    "n": 78,
@@ -60,15 +60,15 @@
   "missing_result": 3
  },
  "recent": {
-  "alerts": 60,
-  "took": 56,
+  "alerts": 56,
+  "took": 52,
   "skipped": 1,
   "no_answer": 3,
   "plan_took": {
-   "n": 46,
-   "total_r": 5.772,
-   "avg_r": 0.125,
-   "wins": 17
+   "n": 43,
+   "total_r": 4.558,
+   "avg_r": 0.106,
+   "wins": 16
   },
   "plan_skipped": {
    "n": 1,
@@ -83,22 +83,22 @@
    "wins": 2
   },
   "plan_all": {
-   "n": 50,
-   "total_r": 12.272,
-   "avg_r": 0.245,
-   "wins": 20
-  },
-  "yours": {
-   "n": 45,
-   "total_r": 14.7,
-   "avg_r": 0.327,
+   "n": 47,
+   "total_r": 11.058,
+   "avg_r": 0.235,
    "wins": 19
   },
+  "yours": {
+   "n": 41,
+   "total_r": 6.2,
+   "avg_r": 0.151,
+   "wins": 15
+  },
   "gap": {
-   "n": 45,
-   "total_r": 11.428,
-   "avg_r": 0.254,
-   "wins": 5
+   "n": 41,
+   "total_r": 4.428,
+   "avg_r": 0.108,
+   "wins": 3
   },
   "early": {
    "n": 0,
@@ -124,10 +124,10 @@
    "skipped": 0,
    "no_answer": 0,
    "plan_took": {
-    "n": 7,
-    "total_r": 5.5,
-    "avg_r": 0.786,
-    "wins": 4
+    "n": 8,
+    "total_r": 5.786,
+    "avg_r": 0.723,
+    "wins": 5
    },
    "plan_skipped": {
     "n": 0,
@@ -142,10 +142,10 @@
     "wins": 0
    },
    "plan_all": {
-    "n": 7,
-    "total_r": 5.5,
-    "avg_r": 0.786,
-    "wins": 4
+    "n": 8,
+    "total_r": 5.786,
+    "avg_r": 0.723,
+    "wins": 5
    },
    "yours": {
     "n": 7,
@@ -419,8 +419,8 @@
    "alerts": 16,
    "took": 14,
    "skipped": 0,
-   "plan_avg_r": 0.6,
-   "plan_n": 15,
+   "plan_avg_r": 0.58,
+   "plan_n": 16,
    "your_avg_r": 0.962,
    "your_n": 13
   },
@@ -538,10 +538,10 @@
     "wins": 0
    },
    "sent": {
-    "n": 60,
-    "total_r": 43.874,
-    "avg_r": 0.731,
-    "wins": 33
+    "n": 61,
+    "total_r": 44.16,
+    "avg_r": 0.724,
+    "wins": 34
    }
   }
  },
@@ -724,10 +724,10 @@
    "risk_blocks": "correlated",
    "scanner_exit": "2026-12-05 00:12",
    "scanner_reason": "NO_TRADE",
-   "watcher_exit": null,
-   "watcher_status": null,
+   "watcher_exit": "2026-12-15 00:00",
+   "watcher_status": "plan",
    "scanner_net_r": "",
-   "watcher_plan_r": null,
+   "watcher_plan_r": "0.286",
    "reported_r": null
   },
   {

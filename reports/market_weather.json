@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-14 23:11",
+ "utc": "2026-12-15 00:16",
  "verdict": {
   "code": "TREND_DOWN",
   "icon": "\ud83c\udf27",
@@ -30,45 +30,45 @@
    "labels": {
     "1w": "EXPANSION",
     "1d": "STRONG_BEAR",
-    "4h": "COMPRESSION",
-    "1h": "WEAK_BEAR"
+    "4h": "RANGE",
+    "1h": "EXPANSION"
    },
    "adx": {
     "1d": 49.0,
-    "4h": 13.0,
-    "1h": 25.0
+    "4h": 15.0,
+    "1h": 28.0
    },
    "vol": {
-    "atr_pct": 8.13,
-    "vol_pctile": 97.0,
+    "atr_pct": 8.49,
+    "vol_pctile": 99.0,
     "vol_label": "extreme",
-    "usual_move_pct": 2.02,
-    "move_8of10_pct": 5.44,
-    "days": 33,
-    "basis": "similar days",
-    "price": 47601.21,
+    "usual_move_pct": 1.21,
+    "move_8of10_pct": 2.64,
+    "days": 985,
+    "basis": "all days",
+    "price": 45740.22,
     "band": [
-     45011.910172,
-     50190.509828
+     44531.624314,
+     46948.815686
     ]
    },
    "price": {
     "dir": "down",
-    "chg_pct": -30.3,
+    "chg_pct": -28.7,
     "days": 30,
-    "sma20": 53029.004,
-    "sma50": 64418.1752,
-    "sma200": 69761.5016,
+    "sma20": 52324.415,
+    "sma50": 63729.8978,
+    "sma200": 69622.11515,
     "swing": "lower highs and lower lows",
     "near200": false,
-    "price": 47601.21
+    "price": 45740.22
    },
    "crowd": {
-    "funding_pct": 0.0013,
-    "oi_24h_pct": -3.6,
+    "funding_pct": 0.0011,
+    "oi_24h_pct": -5.8,
     "label": "neutral"
    },
-   "change_24h": -5.2
+   "change_24h": -4.48
   },
   {
    "coin": "ETH",
@@ -79,94 +79,94 @@
    "labels": {
     "1w": "WEAK_BEAR",
     "1d": "STRONG_BEAR",
-    "4h": "COMPRESSION",
+    "4h": "RANGE",
     "1h": "EXPANSION"
    },
    "adx": {
     "1d": 43.0,
-    "4h": 12.0,
-    "1h": 21.0
+    "4h": 15.0,
+    "1h": 24.0
    },
    "vol": {
-    "atr_pct": 7.54,
-    "vol_pctile": 92.0,
-    "vol_label": "high",
-    "usual_move_pct": 1.77,
-    "move_8of10_pct": 3.96,
-    "days": 208,
+    "atr_pct": 8.27,
+    "vol_pctile": 96.0,
+    "vol_label": "extreme",
+    "usual_move_pct": 1.79,
+    "move_8of10_pct": 4.36,
+    "days": 154,
     "basis": "similar days",
-    "price": 1469.86,
+    "price": 1384.6,
     "band": [
-     1411.704776,
-     1528.015224
+     1324.269918,
+     1444.930082
     ]
    },
    "price": {
     "dir": "down",
-    "chg_pct": -23.8,
+    "chg_pct": -21.7,
     "days": 30,
-    "sma20": 1550.251,
-    "sma50": 1858.3782,
-    "sma200": 2057.53725,
+    "sma20": 1535.4755,
+    "sma50": 1839.4728,
+    "sma200": 2054.41075,
     "swing": "lower highs and lower lows",
     "near200": false,
-    "price": 1469.86
+    "price": 1384.6
    },
    "crowd": {
-    "funding_pct": 0.0026,
-    "oi_24h_pct": -70.6,
+    "funding_pct": -0.0047,
+    "oi_24h_pct": -7.1,
     "label": "neutral"
    },
-   "change_24h": -6.79
+   "change_24h": -6.22
   },
   {
    "coin": "SOL",
    "verdict": "CHOPPY",
    "permission": "NO TRADE",
-   "turning": null,
-   "why": "timeframes disagree (1D STRONG_BEAR, 4H UNCLEAR, 1H HIGH_VOL_RANGE)",
+   "turning": "down",
+   "why": "timeframes disagree (1D STRONG_BEAR, 4H TRANSITION, 1H UNCLEAR)",
    "labels": {
     "1w": "TRANSITION",
     "1d": "STRONG_BEAR",
-    "4h": "UNCLEAR",
-    "1h": "HIGH_VOL_RANGE"
+    "4h": "TRANSITION",
+    "1h": "UNCLEAR"
    },
    "adx": {
     "1d": 40.0,
-    "4h": 24.0,
-    "1h": 19.0
+    "4h": 26.0,
+    "1h": 22.0
    },
    "vol": {
-    "atr_pct": 8.55,
-    "vol_pctile": 94.0,
+    "atr_pct": 8.92,
+    "vol_pctile": 95.0,
     "vol_label": "high",
-    "usual_move_pct": 2.78,
-    "move_8of10_pct": 5.71,
-    "days": 246,
+    "usual_move_pct": 2.79,
+    "move_8of10_pct": 5.86,
+    "days": 202,
     "basis": "similar days",
-    "price": 57.47,
+    "price": 55.88,
     "band": [
-     54.187335,
-     60.752665
+     52.603827,
+     59.156173
     ]
    },
    "price": {
     "dir": "down",
-    "chg_pct": -26.5,
+    "chg_pct": -20.5,
     "days": 30,
-    "sma20": 64.7845,
-    "sma50": 77.0398,
-    "sma200": 85.95285,
-    "swing": "lower highs and lower lows",
+    "sma20": 64.094,
+    "sma50": 76.1294,
+    "sma200": 85.8217,
+    "swing": null,
     "near200": false,
-    "price": 57.47
+    "price": 55.88
    },
    "crowd": {
-    "funding_pct": 0.0067,
-    "oi_24h_pct": -5.0,
+    "funding_pct": -0.0048,
+    "oi_24h_pct": -3.8,
     "label": "neutral"
    },
-   "change_24h": -3.99
+   "change_24h": -3.21
   },
   {
    "coin": "XRP",
@@ -177,45 +177,45 @@
    "labels": {
     "1w": "WEAK_BEAR",
     "1d": "STRONG_BEAR",
-    "4h": "COMPRESSION",
+    "4h": "RANGE",
     "1h": "EXPANSION"
    },
    "adx": {
     "1d": 38.0,
-    "4h": 14.0,
-    "1h": 24.0
+    "4h": 16.0,
+    "1h": 27.0
    },
    "vol": {
-    "atr_pct": 6.94,
-    "vol_pctile": 90.0,
+    "atr_pct": 7.56,
+    "vol_pctile": 92.0,
     "vol_label": "high",
-    "usual_move_pct": 1.99,
-    "move_8of10_pct": 4.84,
-    "days": 276,
+    "usual_move_pct": 2.05,
+    "move_8of10_pct": 5.12,
+    "days": 238,
     "basis": "similar days",
-    "price": 0.7858,
+    "price": 0.746,
     "band": [
-     0.747736,
-     0.823864
+     0.707773,
+     0.784227
     ]
    },
    "price": {
     "dir": "down",
-    "chg_pct": -22.3,
+    "chg_pct": -18.4,
     "days": 30,
-    "sma20": 0.852895,
-    "sma50": 1.010828,
-    "sma200": 1.183231,
-    "swing": "lower highs and lower lows",
+    "sma20": 0.84394,
+    "sma50": 0.999824,
+    "sma200": 1.180383,
+    "swing": null,
     "near200": false,
-    "price": 0.7858
+    "price": 0.746
    },
    "crowd": {
-    "funding_pct": -0.0035,
-    "oi_24h_pct": -8.1,
+    "funding_pct": -0.0079,
+    "oi_24h_pct": -7.9,
     "label": "neutral"
    },
-   "change_24h": -5.58
+   "change_24h": -5.55
   },
   {
    "coin": "ZEC",
@@ -230,60 +230,60 @@
     "1h": "EXPANSION"
    },
    "adx": {
-    "1d": 21.0,
-    "4h": 27.0,
-    "1h": 44.0
+    "1d": 22.0,
+    "4h": 30.0,
+    "1h": 47.0
    },
    "vol": {
-    "atr_pct": 13.39,
-    "vol_pctile": 88.0,
-    "vol_label": "high",
-    "usual_move_pct": 3.35,
-    "move_8of10_pct": 8.24,
-    "days": 193,
+    "atr_pct": 15.43,
+    "vol_pctile": 95.0,
+    "vol_label": "extreme",
+    "usual_move_pct": 3.92,
+    "move_8of10_pct": 9.64,
+    "days": 118,
     "basis": "similar days",
-    "price": 722.08,
+    "price": 633.49,
     "band": [
-     662.59271,
-     781.56729
+     572.434774,
+     694.545226
     ]
    },
    "price": {
     "dir": "down",
-    "chg_pct": -22.7,
+    "chg_pct": -26.7,
     "days": 30,
-    "sma20": 777.7255,
-    "sma50": 959.4512,
-    "sma200": 832.59925,
+    "sma20": 772.4115,
+    "sma50": 947.8458,
+    "sma200": 833.02905,
     "swing": null,
     "near200": false,
-    "price": 722.08
+    "price": 633.49
    },
    "crowd": {
-    "funding_pct": 0.01,
-    "oi_24h_pct": -12.6,
+    "funding_pct": 0.0061,
+    "oi_24h_pct": -13.4,
     "label": "neutral"
    },
-   "change_24h": -14.13
+   "change_24h": -13.63
   }
  ],
- "alts_vs_btc_24h": -0.99,
+ "alts_vs_btc_24h": -1.4,
  "fear_greed": {
-  "value": 6,
+  "value": 5,
   "label": "Extreme Fear",
-  "yesterday": 7
+  "yesterday": 6
  },
  "btc_dominance": {
-  "pct": 53.705,
-  "utc": "2026-12-14 23:11",
-  "ch24": -1.51,
-  "ch7": -0.79,
+  "pct": 53.927,
+  "utc": "2026-12-15 00:16",
+  "ch24": -1.24,
+  "ch7": -0.49,
   "read": "BTC down + BTC.D down: altcoins falling less than BTC"
  },
  "events": [],
  "blackout_now": [],
  "warnings": [
-  "BTC's daily range is extreme (top 3% of the year): stops need room - the alerts' size at your fixed % risk already gets smaller when the stop is wider."
+  "BTC's daily range is extreme (top 1% of the year): stops need room - the alerts' size at your fixed % risk already gets smaller when the stop is wider."
  ],
  "settings": {
   "funding_long_pct": 0.03,
@@ -293,5 +293,5 @@
   "min_similar": 30
  },
  "note": "Explains the market. It never creates a signal and never changes a rule, a size or an approval.",
- "telegram": "\ud83c\udf27 <b>Market weather \u00b7 12-15 07:11 Beijing</b>\nVerdict: <b>Trend day \u2193</b>\nBTC and most coins point down on 1D / 4H / 1H.\n\nBTC price trend (daily chart): <b>DOWN \u00b7 -30.3% in 30 days \u00b7 lower highs and lower lows</b>\nStrategy alerts (need 4H and 1H to agree): 1D STRONG_BEAR \u00b7 4H COMPRESSION \u00b7 1H WEAK_BEAR\nVolatility: extreme (daily range 8.1%, higher than 97% of the last year)\nUsual range: BTC usually moves \u00b12.0% in 24h; on 8 of 10 similar days it closed within \u00b15.4% (45,012 \u2013 50,191) - measured from the past, not a forecast\nCrowding: neutral (funding +0.0013%/8h, open interest -3.6% in 24h)\nAltcoins vs BTC (24h): -1.0%\nBTC dominance: 53.7% \u00b7 24h -1.51 pt \u00b7 7d -0.79 pt\n   BTC down + BTC.D down: altcoins falling less than BTC\nMood (Fear & Greed): Extreme Fear 6\n\n<b>Coins</b>\n\ud83d\udd34 BTC: trend down\n\ud83d\udd34 ETH: trend down\n\u2198\ufe0f SOL: downtrend on the daily chart (not confirmed)\n\ud83d\udd34 XRP: trend down\n\u2198\ufe0f ZEC: downtrend on the daily chart (not confirmed)\n\n\u26a0\ufe0f BTC&#x27;s daily range is extreme (top 3% of the year): stops need room - the alerts&#x27; size at your fixed % risk already gets smaller when the stop is wider.\n\nFits today: shorts with the trend, on bounces; only coins marked trend down\nAvoid: longs / buying the dip; chasing a candle that already fell\n\n<i>Explains the market only - it never creates a signal or changes your risk rules.</i>"
+ "telegram": "\ud83c\udf27 <b>Market weather \u00b7 12-15 08:16 Beijing</b>\nVerdict: <b>Trend day \u2193</b>\nBTC and most coins point down on 1D / 4H / 1H.\n\nBTC price trend (daily chart): <b>DOWN \u00b7 -28.7% in 30 days \u00b7 lower highs and lower lows</b>\nStrategy alerts (need 4H and 1H to agree): 1D STRONG_BEAR \u00b7 4H RANGE \u00b7 1H EXPANSION\nVolatility: extreme (daily range 8.5%, higher than 99% of the last year)\nUsual range: BTC usually moves \u00b11.2% in 24h; on 8 of 10 all days it closed within \u00b12.6% (44,532 \u2013 46,949) - measured from the past, not a forecast\nCrowding: neutral (funding +0.0011%/8h, open interest -5.8% in 24h)\nAltcoins vs BTC (24h): -1.4%\nBTC dominance: 53.9% \u00b7 24h -1.24 pt \u00b7 7d -0.49 pt\n   BTC down + BTC.D down: altcoins falling less than BTC\nMood (Fear & Greed): Extreme Fear 5\n\n<b>Coins</b>\n\ud83d\udd34 BTC: trend down\n\ud83d\udd34 ETH: trend down\n\u2198\ufe0f SOL: downtrend on the daily chart (not confirmed)\n\ud83d\udd34 XRP: trend down\n\u2198\ufe0f ZEC: downtrend on the daily chart (not confirmed)\n\n\u26a0\ufe0f BTC&#x27;s daily range is extreme (top 1% of the year): stops need room - the alerts&#x27; size at your fixed % risk already gets smaller when the stop is wider.\n\nFits today: shorts with the trend, on bounces; only coins marked trend down\nAvoid: longs / buying the dip; chasing a candle that already fell\n\n<i>Explains the market only - it never creates a signal or changes your risk rules.</i>"
 }
