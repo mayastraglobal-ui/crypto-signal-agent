@@ -2546,3 +2546,11 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
   - at entry: session -, conditions: overextended_entry, late_entry
   - what happened: regime_mismatch, fees_slippage, funding
   - root cause / fix: (review)
+
+### XRP SHORT 30m P04-MACD-SUPERTREND-V5 v1.0 - exit-rule -0.97R
+- timestamp: 2026-12-15 16:39 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: TEST result -0.97R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P04-MACD-SUPERTREND-V5 v1.0 · asset: XRP · timeframe: 30m · regime: STRONG_BEAR · review: 2026-12-22
+  - signal 2026-12-15 03:59 UTC, closed 2026-12-15 11:29 UTC, stage TEST
+  - MAE -0.98R / MFE +1.16R
+  - at entry: session Asia, conditions: overextended_entry, no_displacement, wrong_session
+  - what happened: false_breakout
+  - root cause / fix: (review)

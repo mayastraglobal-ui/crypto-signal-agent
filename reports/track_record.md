@@ -1,6 +1,6 @@
 # 📈 Signal performance
 
-Updated 2026-12-15 10:16 UTC by the hourly scan.
+Updated 2026-12-15 16:39 UTC by the hourly scan.
 
 **Scanner models · all history**. LIVE counts approved signals at entry. These results do not establish account profit. See the journal for Telegram records and /fills on your PC.
 
@@ -9,9 +9,9 @@ Updated 2026-12-15 10:16 UTC by the hourly scan.
 | LIVE | 27 | 0 | 0 | 25 | 0 | 0 | 2 | 50.0% | +0.97R | +1.95R | 0.53R |
 | PAPER | 180 | 0 | 0 | 0 | 8 | 0 | 172 | 49.4% | +0.35R | +59.89R | 34.80R |
 | VALIDATION | 30 | 0 | 0 | 0 | 0 | 0 | 30 | 46.7% | +0.20R | +6.05R | 6.43R |
-| TEST | 361 | 3 | 0 | 0 | 24 | 0 | 334 | 36.8% | +0.12R | +38.72R | 47.91R |
+| TEST | 361 | 2 | 0 | 0 | 24 | 0 | 335 | 36.7% | +0.11R | +37.75R | 47.91R |
 
-598 raw rows · 538 closed across stages · 0 duplicate rows · 0 conflicting rows · 0 unknown stage rows. The last three groups are excluded.
+598 raw rows · 539 closed across stages · 0 duplicate rows · 0 conflicting rows · 0 unknown stage rows. The last three groups are excluded.
 Only closed results count. Net R includes modeled costs. Drawdown uses close order within each stage.
 
 ## Drift monitor coverage
@@ -21,8 +21,8 @@ The drift monitor covers TEST, PAPER and LIVE. VALIDATION is tracked separately.
 | Scope | Closed | Win % | Average | Total | Worst drawdown | Longest losing run |
 |---|---:|---:|---:|---:|---:|---:|
 | **Your alerts** (could reach your Telegram) | 73 | 52 | +0.41R | +29.92R | 8.57R | 9 |
-| Silent research records (never sent to you) | 274 | 35 | +0.05R | +13.31R | 42.06R | 17 |
-| Monitor universe (excludes VALIDATION) | 508 | 41 | +0.20R | +100.56R | 59.47R | 30 |
+| Silent research records (never sent to you) | 275 | 35 | +0.04R | +12.34R | 42.06R | 17 |
+| Monitor universe (excludes VALIDATION) | 509 | 41 | +0.20R | +99.59R | 59.47R | 30 |
 
 ## 🚨 Drift monitor
 
@@ -125,7 +125,7 @@ Warning signs (no pause yet):
 | P01-BREAKOUT-V2 | 1h | SOL | 🔵 TEST | silent | 4 | 0 | -0.92R | +0.03R | -3.68R | 3.68R | ⚠️ watch |
 | P01-BREAKOUT-V2 | 30m | SUI | 🔵 TEST | silent | 4 | 0 | -1.06R | +0.11R | -4.23R | 4.23R | ⚠️ watch |
 | P01-BREAKOUT-V3 | 4h | ETH | 🔵 TEST | silent | 3 | 0 | -1.03R | +0.19R | -3.08R | 3.08R | ⚠️ watch |
-| P04-MACD-SUPERTREND-V5 | 30m | XRP | 🔵 TEST | silent | 18 | 39 | +0.20R | +0.03R | +3.69R | 5.69R | ✅ |
+| P04-MACD-SUPERTREND-V5 | 30m | XRP | 🔵 TEST | silent | 19 | 37 | +0.14R | +0.03R | +2.72R | 5.69R | ✅ |
 | TRD-H4-BREAKOUT-S3 | 1h | XRP | 🔵 TEST | silent | 18 | 56 | +0.83R | +0.32R | +15.00R | 4.20R | ✅ |
 | P01-BREAKOUT-V2 | 15m | BTC | 🔵 TEST | silent | 15 | 40 | -0.04R | +0.12R | -0.54R | 7.88R | ✅ |
 | P01-BREAKOUT-V2 | 30m | ETH | 🔵 TEST | silent | 11 | 36 | -0.04R | +0.14R | -0.45R | 4.22R | ✅ |
@@ -193,4 +193,4 @@ Warning signs (no pause yet):
 | 2026-12-07 07:59 | +105.14R |
 | 2026-12-09 15:59 | +103.90R |
 | 2026-12-14 23:59 | +100.32R |
-| 2026-12-15 03:59 | +100.56R |
+| 2026-12-15 11:29 | +99.59R |

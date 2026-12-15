@@ -1,8 +1,8 @@
 {
- "state": "OK",
- "checked_utc": "2026-12-15 10:17",
+ "state": "SILENT",
+ "checked_utc": "2026-12-15 16:41",
  "last_utc": "2026-12-15 09:46",
- "age_min": 31,
+ "age_min": 415,
  "heartbeat": {
   "utc": "2026-12-15 09:46",
   "started_utc": "2026-12-14 13:18",
@@ -29,5 +29,5 @@
   "shock_on": true,
   "commands": "read 1 min ago"
  },
- "text": "live watcher: last heartbeat 2026-12-15 09:46 UTC (31 min ago)"
+ "text": "live watcher SILENT: no heartbeat for 6h55m (last 2026-12-15 09:46 UTC) - the PC may be off, asleep or offline"
 }
