@@ -2,18 +2,18 @@
 
 From journal/my_trades.csv on the branch `journal` (the live watcher's Telegram buttons, the plan result of every alert and your /result replies). Plan = the backtest rules followed on 5m candles, before fees. Report only: nothing here changes a strategy, a gate or a cost.
 
-Last journal entry: 2026-12-15 00:00 UTC
+Last journal entry: 2026-12-15 02:01 UTC
 - Telegram journal by alert label, all time. Plans are before fees. /result is self-reported.
-  - LIVE · 8 alerts · plan +0.72R avg over 8 · 8 taken · /result +0.50R avg over 7
+  - LIVE · 8 alerts · plan +0.72R avg over 8 · 8 taken · /result +0.47R avg over 8
   - PAPER · 69 alerts · plan +0.59R avg over 61 · 62 taken · /result +0.85R avg over 53
   - TEST · 21 alerts · plan +0.93R avg over 19 · 21 taken · /result +0.97R avg over 18
 - Combined journal labels below.
 - Last 30 days: 56 alerts · took 52 · skipped 1 · no answer 3
   - plan result: took +0.11R avg over 43 · skipped +2.50R avg over 1 · no answer +1.33R avg over 3
-  - self-reported results: +0.15R avg over 41 · gap to the plan +0.11R per trade (41)
+  - self-reported results: +0.15R avg over 42 · gap to the plan +0.11R per trade (42)
 - All time: 98 alerts · took 91 · skipped 1 · no answer 6
   - plan result: took +0.69R avg over 81 · skipped +2.50R avg over 1 · no answer +0.17R avg over 6
-  - self-reported results: +0.85R avg over 78 · gap to the plan +0.19R per trade (78)
+  - self-reported results: +0.84R avg over 79 · gap to the plan +0.19R per trade (79)
 - Per strategy (all time): cell · alerts · took · plan avg · your avg
   - P01-BREAKOUT-V1 4h · 1 · 1 · -1.00R (1) · -1.20R (1)
   - P01-BREAKOUT-V2 30m · 4 · 2 · +1.62R (4) · +2.50R (2)
@@ -27,7 +27,7 @@ Last journal entry: 2026-12-15 00:00 UTC
   - P12-LEADER-V1 4h · 1 · 1 · -1.00R (1) · -1.20R (1)
   - P12-LEADER-V2 4h · 4 · 4 · -0.60R (3) · -0.60R (3)
   - TRD-H4-BREAKOUT-S3 1h · 16 · 16 · +0.77R (16) · +0.80R (14)
-  - donchian_breakout-VEXIT 4h · 16 · 14 · +0.58R (16) · +0.96R (13)
+  - donchian_breakout-VEXIT 4h · 16 · 14 · +0.58R (16) · +0.91R (14)
   - donchian_breakout-VEXIT-FDISP 4h · 17 · 17 · +1.69R (17) · +2.02R (17)
   - donchian_breakout-VEXIT-FDISP-FRETEST 4h · 2 · 2 · +2.50R (2) · +2.50R (2)
   - donchian_breakout-VEXIT-FDISP-S2 4h · 6 · 4 · -0.42R (6) · -1.00R (4)
@@ -36,7 +36,7 @@ Last journal entry: 2026-12-15 00:00 UTC
 - With vs without the 5m check (the same setups):
   - 4h: every setup without the 5m check -1.00R over 2 · the ones the 5m check passed none yet · the ones it rejected -1.00R over 2 · alerts sent (5m entry) +0.72R over 61 (plan results, before fees)
 - Findings:
-  - Self-reported results are above the plan (+0.19R per trade across 78 paired results). The gap alone cannot identify the cause. You control cost assumptions and the agent never changes them.
+  - Self-reported results are above the plan (+0.19R per trade across 79 paired results). The gap alone cannot identify the cause. You control cost assumptions and the agent never changes them.
 
 ## LIVE scanner and watcher comparison
 
@@ -53,7 +53,7 @@ Latest 30 of 28 records, UTC. Scanner R includes modeled fees. Watcher plan R is
 | 2026-12-05 15:59 / — | ETH SHORT donchian_breakout-VEXIT-FDISP 1.0 4h | scanner only / correlated | 1288.06 / NO_TRADE / 2026-12-05 17:03 / — | — / — / — / — | — | — |
 | 2026-12-04 23:59 / 2026-12-05 00:01 | BTC SHORT donchian_breakout-VEXIT 1.0 4h | paired / — | 45500.0 / exit-rule / 2026-12-07 07:59 / -0.533 | 45463.2 / plan / 2026-12-09 14:40 / -1.0 | -1.0 | 6b135446086 |
 | 2026-12-04 23:59 / 2026-12-05 00:01 | ETH SHORT donchian_breakout-VEXIT 1.0 4h | blocked by scanner / correlated | 1414.43 / NO_TRADE / 2026-12-05 00:12 / — | 1413.83 / plan / 2026-12-09 15:40 / -1.0 | -1.0 | 6b135447088 |
-| 2026-12-04 23:59 / 2026-12-05 00:01 | SOL SHORT donchian_breakout-VEXIT 1.0 4h | blocked by scanner / correlated | 57.61 / NO_TRADE / 2026-12-05 00:12 / — | 57.55 / plan / 2026-12-15 00:00 / 0.286 | — | 6b135448090 |
+| 2026-12-04 23:59 / 2026-12-05 00:01 | SOL SHORT donchian_breakout-VEXIT 1.0 4h | blocked by scanner / correlated | 57.61 / NO_TRADE / 2026-12-05 00:12 / — | 57.55 / plan / 2026-12-15 00:00 / 0.286 | 0.3 | 6b135448090 |
 | 2026-12-04 23:59 / 2026-12-05 00:01 | XRP SHORT donchian_breakout-VEXIT 1.0 4h | blocked by scanner / correlated | 0.7356 / NO_TRADE / 2026-12-05 00:12 / — | 0.7349 / plan / 2026-12-07 08:40 / -1.0 | -1.0 | 6b135448092 |
 | 2026-12-04 23:59 / — | BTC SHORT donchian_breakout 1.0 4h | scanner only / coin;rr_tp1 | 45500.0 / NO_TRADE / 2026-12-05 00:12 / — | — / — / — / — | — | — |
 | 2026-12-04 23:59 / — | ETH SHORT donchian_breakout 1.0 4h | scanner only / correlated;rr_tp1 | 1414.43 / NO_TRADE / 2026-12-05 00:12 / — | — / — / — / — | — | — |

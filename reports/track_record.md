@@ -1,6 +1,6 @@
 # 📈 Signal performance
 
-Updated 2026-12-15 01:16 UTC by the hourly scan.
+Updated 2026-12-15 02:22 UTC by the hourly scan.
 
 **Scanner models · all history**. LIVE counts approved signals at entry. These results do not establish account profit. See the journal for Telegram records and /fills on your PC.
 
@@ -122,7 +122,7 @@ Warning signs (no pause yet):
 | P01-BREAKOUT-V2 | 1h | SOL | 🔵 TEST | silent | 4 | 0 | -0.92R | +0.03R | -3.68R | 3.68R | ⚠️ watch |
 | P01-BREAKOUT-V2 | 30m | SUI | 🔵 TEST | silent | 4 | 0 | -1.06R | +0.11R | -4.23R | 4.23R | ⚠️ watch |
 | P01-BREAKOUT-V3 | 4h | ETH | 🔵 TEST | silent | 3 | 0 | -1.03R | +0.19R | -3.08R | 3.08R | ⚠️ watch |
-| P04-MACD-SUPERTREND-V5 | 30m | XRP | 🔵 TEST | silent | 18 | 39 | +0.20R | +0.02R | +3.69R | 5.69R | ✅ |
+| P04-MACD-SUPERTREND-V5 | 30m | XRP | 🔵 TEST | silent | 18 | 39 | +0.20R | +0.03R | +3.69R | 5.69R | ✅ |
 | TRD-H4-BREAKOUT-S3 | 1h | XRP | 🔵 TEST | silent | 18 | 56 | +0.83R | +0.32R | +15.00R | 4.20R | ✅ |
 | P01-BREAKOUT-V2 | 15m | BTC | 🔵 TEST | silent | 15 | 40 | -0.04R | +0.12R | -0.54R | 7.88R | ✅ |
 | P01-BREAKOUT-V2 | 30m | ETH | 🔵 TEST | silent | 11 | 36 | -0.04R | +0.14R | -0.45R | 4.22R | ✅ |
@@ -131,7 +131,7 @@ Warning signs (no pause yet):
 | TRD-H4-BREAKOUT-S3 | 1h | SOL | 🔵 TEST | silent | 9 | 33 | -0.04R | +0.19R | -0.32R | 2.15R | ✅ |
 | P01-BREAKOUT-V5 | 1h | SUI | 🔵 TEST | silent | 7 | 14 | -0.57R | +0.06R | -4.01R | 5.05R | ✅ |
 | P03-FIB-PULLBACK-V5 | 1h | SUI | 🔵 TEST | silent | 7 | 43 | +0.23R | +0.03R | +1.57R | 4.31R | ✅ |
-| P04-MACD-SUPERTREND-V5 | 30m | SUI | 🔵 TEST | silent | 5 | 60 | +0.73R | +0.02R | +3.65R | 2.16R | ✅ |
+| P04-MACD-SUPERTREND-V5 | 30m | SUI | 🔵 TEST | silent | 5 | 60 | +0.73R | +0.01R | +3.65R | 2.16R | ✅ |
 | P08-SESSION-BREAKOUT-V1 | 1h | BTC | 🔵 TEST | silent | 5 | 20 | -0.32R | +0.04R | -1.60R | 2.08R | ✅ |
 | P08-SESSION-BREAKOUT-V4 | 1h | BTC | 🔵 TEST | silent | 5 | 40 | +0.10R | +0.03R | +0.49R | 1.12R | ✅ |
 | P01-BREAKOUT-V4 | 4h | ETH | 🔵 TEST | silent | 4 | 50 | +0.31R | +0.21R | +1.25R | 1.05R | ✅ |

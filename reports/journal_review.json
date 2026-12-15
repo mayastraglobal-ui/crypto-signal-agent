@@ -1,5 +1,5 @@
 {
- "last_entry_utc": "2026-12-15 00:00",
+ "last_entry_utc": "2026-12-15 02:01",
  "days": 30,
  "all": {
   "alerts": 98,
@@ -31,16 +31,16 @@
    "wins": 47
   },
   "yours": {
-   "n": 78,
-   "total_r": 66.22,
-   "avg_r": 0.849,
-   "wins": 46
+   "n": 79,
+   "total_r": 66.52,
+   "avg_r": 0.842,
+   "wins": 47
   },
   "gap": {
-   "n": 78,
-   "total_r": 14.774,
-   "avg_r": 0.189,
-   "wins": 9
+   "n": 79,
+   "total_r": 14.788,
+   "avg_r": 0.187,
+   "wins": 10
   },
   "early": {
    "n": 0,
@@ -57,7 +57,7 @@
     "wins": 0
    }
   },
-  "missing_result": 3
+  "missing_result": 2
  },
  "recent": {
   "alerts": 56,
@@ -89,16 +89,16 @@
    "wins": 19
   },
   "yours": {
-   "n": 41,
-   "total_r": 6.2,
-   "avg_r": 0.151,
-   "wins": 15
+   "n": 42,
+   "total_r": 6.5,
+   "avg_r": 0.155,
+   "wins": 16
   },
   "gap": {
-   "n": 41,
-   "total_r": 4.428,
-   "avg_r": 0.108,
-   "wins": 3
+   "n": 42,
+   "total_r": 4.442,
+   "avg_r": 0.106,
+   "wins": 4
   },
   "early": {
    "n": 0,
@@ -115,7 +115,7 @@
     "wins": 0
    }
   },
-  "missing_result": 2
+  "missing_result": 1
  },
  "by_label": {
   "LIVE": {
@@ -148,16 +148,16 @@
     "wins": 5
    },
    "yours": {
-    "n": 7,
-    "total_r": 3.5,
-    "avg_r": 0.5,
-    "wins": 3
+    "n": 8,
+    "total_r": 3.8,
+    "avg_r": 0.475,
+    "wins": 4
    },
    "gap": {
-    "n": 7,
-    "total_r": -2.0,
-    "avg_r": -0.286,
-    "wins": 0
+    "n": 8,
+    "total_r": -1.986,
+    "avg_r": -0.248,
+    "wins": 1
    },
    "early": {
     "n": 0,
@@ -174,7 +174,7 @@
      "wins": 0
     }
    },
-   "missing_result": 1
+   "missing_result": 0
   },
   "PAPER": {
    "alerts": 69,
@@ -421,8 +421,8 @@
    "skipped": 0,
    "plan_avg_r": 0.58,
    "plan_n": 16,
-   "your_avg_r": 0.962,
-   "your_n": 13
+   "your_avg_r": 0.914,
+   "your_n": 14
   },
   {
    "cell": "donchian_breakout-VEXIT-FDISP 4h",
@@ -546,7 +546,7 @@
   }
  },
  "findings": [
-  "Self-reported results are above the plan (+0.19R per trade across 78 paired results). The gap alone cannot identify the cause. You control cost assumptions and the agent never changes them."
+  "Self-reported results are above the plan (+0.19R per trade across 79 paired results). The gap alone cannot identify the cause. You control cost assumptions and the agent never changes them."
  ],
  "decisions": [
   {
@@ -728,7 +728,7 @@
    "watcher_status": "plan",
    "scanner_net_r": "",
    "watcher_plan_r": "0.286",
-   "reported_r": null
+   "reported_r": "0.3"
   },
   {
    "match": "blocked by scanner",
