@@ -1,17 +1,17 @@
 # 📈 Signal performance
 
-Updated 2026-12-15 03:11 UTC by the hourly scan.
+Updated 2026-12-15 04:11 UTC by the hourly scan.
 
 **Scanner models · all history**. LIVE counts approved signals at entry. These results do not establish account profit. See the journal for Telegram records and /fills on your PC.
 
 | Stage | Logged | Open | Pending | Blocked | Unfilled | Unresolved | Closed | Win % | Avg R | Net R | Max DD |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | LIVE | 27 | 0 | 0 | 25 | 0 | 0 | 2 | 50.0% | +0.97R | +1.95R | 0.53R |
-| PAPER | 180 | 2 | 0 | 0 | 8 | 0 | 170 | 48.8% | +0.35R | +59.65R | 34.80R |
+| PAPER | 180 | 0 | 0 | 0 | 8 | 0 | 172 | 49.4% | +0.35R | +59.89R | 34.80R |
 | VALIDATION | 30 | 0 | 0 | 0 | 0 | 0 | 30 | 46.7% | +0.20R | +6.05R | 6.43R |
-| TEST | 360 | 3 | 0 | 0 | 24 | 0 | 333 | 36.9% | +0.12R | +38.73R | 47.91R |
+| TEST | 361 | 3 | 0 | 0 | 24 | 0 | 334 | 36.8% | +0.12R | +38.72R | 47.91R |
 
-597 raw rows · 535 closed across stages · 0 duplicate rows · 0 conflicting rows · 0 unknown stage rows. The last three groups are excluded.
+598 raw rows · 538 closed across stages · 0 duplicate rows · 0 conflicting rows · 0 unknown stage rows. The last three groups are excluded.
 Only closed results count. Net R includes modeled costs. Drawdown uses close order within each stage.
 
 ## Drift monitor coverage
@@ -22,7 +22,7 @@ The drift monitor covers TEST, PAPER and LIVE. VALIDATION is tracked separately.
 |---|---:|---:|---:|---:|---:|---:|
 | **Your alerts** (could reach your Telegram) | 73 | 52 | +0.41R | +29.92R | 8.57R | 9 |
 | Silent research records (never sent to you) | 274 | 35 | +0.05R | +13.31R | 42.06R | 17 |
-| Monitor universe (excludes VALIDATION) | 505 | 41 | +0.20R | +100.32R | 59.47R | 30 |
+| Monitor universe (excludes VALIDATION) | 508 | 41 | +0.20R | +100.56R | 59.47R | 30 |
 
 ## 🚨 Drift monitor
 
@@ -97,6 +97,7 @@ Warning signs (no pause yet):
 | donchian_breakout-VEXIT-FRETEST | 4h | XRP | 🟡 PAPER | ✅ yes | 2 | 50 | +0.96R | +0.18R | +1.93R | 0.56R | ✅ |
 | donchian_breakout-VEXIT-S4 | 4h | BNB | 🟡 PAPER | ✅ yes | 2 | 50 | +0.38R | +0.24R | +0.76R | 0.17R | ✅ |
 | donchian_breakout-VEXIT-S4 | 4h | ETH | 🟡 PAPER | ✅ yes | 2 | 50 | +0.70R | +0.43R | +1.40R | 1.05R | ✅ |
+| P01-BREAKOUT-V1 | 4h | BNB | 🔵 TEST | ✅ yes | 1 | 0 | -0.00R | +0.16R | -0.00R | 0.00R | ✅ |
 | P01-BREAKOUT-V4 | 4h | BNB | 🔵 TEST | ✅ yes | 1 | 100 | +1.80R | +0.19R | +1.80R | 0.00R | ✅ |
 | P02-EMA-PULLBACK-V4 | 4h | BTC | 🔵 TEST | ✅ yes | 1 | 100 | +3.77R | +0.21R | +3.77R | 0.00R | ✅ |
 | P05-RANGE-REVERSAL-V4 | 4h | SOL | 🔵 TEST | ✅ yes | 1 | 0 | -1.06R | +0.24R | -1.06R | 1.06R | ✅ |
@@ -104,10 +105,12 @@ Warning signs (no pause yet):
 | P07-SQUEEZE-RETEST-V3 | 4h | XRP | 🔵 TEST | ✅ yes | 1 | 100 | +2.47R | +0.18R | +2.47R | 0.00R | ✅ |
 | P07-SQUEEZE-RETEST-V4 | 4h | BNB | 🔵 TEST | ✅ yes | 1 | 100 | +2.07R | +0.15R | +2.07R | 0.00R | ✅ |
 | P07-SQUEEZE-RETEST-V4 | 4h | BTC | 🔵 TEST | ✅ yes | 1 | 0 | -1.11R | +0.43R | -1.11R | 1.11R | ✅ |
+| donchian_breakout-VEXIT-FDISP-FRETEST | 4h | BNB | 🟡 PAPER | ✅ yes | 1 | 100 | +0.12R | +0.17R | +0.12R | 0.00R | ✅ |
 | donchian_breakout-VEXIT-FDISP-FRETEST | 4h | BTC | 🟡 PAPER | ✅ yes | 1 | 100 | +2.48R | +0.70R | +2.48R | 0.00R | ✅ |
 | donchian_breakout-VEXIT-FDISP-FRETEST | 4h | ETH | 🟡 PAPER | ✅ yes | 1 | 0 | -1.02R | +0.57R | -1.02R | 1.02R | ✅ |
 | donchian_breakout-VEXIT-FDISP-FRETEST | 4h | XRP | 🟡 PAPER | ✅ yes | 1 | 100 | +2.49R | +0.40R | +2.49R | 0.00R | ✅ |
 | donchian_breakout-VEXIT-FDISP | 4h | BNB | 🟡 PAPER | ✅ yes | 1 | 100 | +0.93R | +0.15R | +0.93R | 0.00R | ✅ |
+| donchian_breakout-VEXIT-FRETEST | 4h | BNB | 🟡 PAPER | ✅ yes | 1 | 100 | +0.12R | +0.21R | +0.12R | 0.00R | ✅ |
 | donchian_breakout-VEXIT-S4 | 4h | XRP | 🟡 PAPER | ✅ yes | 1 | 0 | -0.81R | +0.12R | -0.81R | 0.81R | ✅ |
 | donchian_breakout-VEXIT | 4h | BNB | 🟡 PAPER | ✅ yes | 1 | 100 | +0.93R | +0.29R | +0.93R | 0.00R | ✅ |
 | donchian_breakout-VEXIT | 4h | ZEC | 🟡 PAPER | ✅ yes | 1 | 0 | -1.01R | +0.06R | -1.01R | 1.01R | ✅ |
@@ -171,7 +174,6 @@ Warning signs (no pause yet):
 
 | Closed | Running total |
 |---|---:|
-| 2026-11-22 11:59 | +79.74R |
 | 2026-11-22 11:59 | +72.03R |
 | 2026-11-23 03:59 | +63.79R |
 | 2026-11-23 11:59 | +60.05R |
@@ -191,3 +193,4 @@ Warning signs (no pause yet):
 | 2026-12-07 07:59 | +105.14R |
 | 2026-12-09 15:59 | +103.90R |
 | 2026-12-14 23:59 | +100.32R |
+| 2026-12-15 03:59 | +100.56R |

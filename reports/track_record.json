@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-15 03:11",
+ "utc": "2026-12-15 04:11",
  "performance": {
   "by_stage": {
    "APPROVED": {
@@ -28,19 +28,19 @@
     "blocked": 0,
     "unfilled": 8,
     "pending": 0,
-    "open": 2,
+    "open": 0,
     "unresolved": 0,
-    "n": 170,
-    "wins": 83,
-    "win_rate": 48.8,
-    "avg_r": 0.351,
-    "total_r": 59.65,
+    "n": 172,
+    "wins": 85,
+    "win_rate": 49.4,
+    "avg_r": 0.348,
+    "total_r": 59.89,
     "max_dd_r": 34.8,
-    "cur_loss_run": 9,
+    "cur_loss_run": 0,
     "max_loss_run": 19,
-    "sd": 1.431,
-    "fees_known": 170,
-    "fees_r": 5.741
+    "sd": 1.422,
+    "fees_known": 172,
+    "fees_r": 5.823
    },
    "VALIDATION": {
     "label": "VALIDATION",
@@ -64,23 +64,23 @@
    },
    "TEST": {
     "label": "TEST",
-    "logged": 360,
+    "logged": 361,
     "blocked": 0,
     "unfilled": 24,
     "pending": 0,
     "open": 3,
     "unresolved": 0,
-    "n": 333,
+    "n": 334,
     "wins": 123,
-    "win_rate": 36.9,
+    "win_rate": 36.8,
     "avg_r": 0.116,
-    "total_r": 38.73,
+    "total_r": 38.72,
     "max_dd_r": 47.91,
-    "cur_loss_run": 2,
+    "cur_loss_run": 3,
     "max_loss_run": 20,
-    "sd": 1.515,
-    "fees_known": 333,
-    "fees_r": 15.476
+    "sd": 1.513,
+    "fees_known": 334,
+    "fees_r": 15.517
    }
   },
   "approved_cells": {
@@ -93,11 +93,11 @@
     "avg_r": 2.481
    }
   },
-  "rows": 597,
+  "rows": 598,
   "duplicates": 0,
   "conflicts": 0,
   "unknown": 0,
-  "closed": 535
+  "closed": 538
  },
  "settings": {
   "enabled": true,
@@ -109,15 +109,15 @@
   "curve_points": 60
  },
  "total": {
-  "n": 505,
-  "wins": 207,
-  "win_rate": 41.0,
-  "avg_r": 0.199,
-  "total_r": 100.32,
+  "n": 508,
+  "wins": 209,
+  "win_rate": 41.1,
+  "avg_r": 0.198,
+  "total_r": 100.56,
   "max_dd_r": 59.47,
-  "cur_loss_run": 4,
+  "cur_loss_run": 1,
   "max_loss_run": 30,
-  "sd": 1.491
+  "sd": 1.486
  },
  "yours": {
   "n": 73,
@@ -145,27 +145,27 @@
  "by_stage": {
   "TEST": {
    "label": "\ud83d\udd35 TEST",
-   "n": 333,
+   "n": 334,
    "wins": 123,
-   "win_rate": 36.9,
+   "win_rate": 36.8,
    "avg_r": 0.116,
-   "total_r": 38.73,
+   "total_r": 38.72,
    "max_dd_r": 47.91,
-   "cur_loss_run": 2,
+   "cur_loss_run": 3,
    "max_loss_run": 20,
-   "sd": 1.515
+   "sd": 1.513
   },
   "PAPER_TRADING": {
    "label": "\ud83d\udfe1 PAPER",
-   "n": 170,
-   "wins": 83,
-   "win_rate": 48.8,
-   "avg_r": 0.351,
-   "total_r": 59.65,
+   "n": 172,
+   "wins": 85,
+   "win_rate": 49.4,
+   "avg_r": 0.348,
+   "total_r": 59.89,
    "max_dd_r": 34.8,
-   "cur_loss_run": 9,
+   "cur_loss_run": 0,
    "max_loss_run": 19,
-   "sd": 1.431
+   "sd": 1.422
   },
   "APPROVED": {
    "label": "\ud83d\udfe2 LIVE",
@@ -2328,6 +2328,32 @@
    "sent": true
   },
   {
+   "key": "P01-BREAKOUT-V1@1.0|4h",
+   "coin": "BNB",
+   "stage": "TEST",
+   "label": "\ud83d\udd35 TEST",
+   "live": {
+    "n": 1,
+    "wins": 0,
+    "win_rate": 0.0,
+    "avg_r": -0.004,
+    "total_r": -0.0,
+    "max_dd_r": 0.0,
+    "cur_loss_run": 1,
+    "max_loss_run": 1,
+    "sd": null
+   },
+   "backtest": {
+    "n": 177,
+    "avg_r": 0.163,
+    "win_rate": 39.5
+   },
+   "verdict": "ok",
+   "why": [],
+   "last_utc": "2026-12-15 03:59",
+   "sent": true
+  },
+  {
    "key": "P01-BREAKOUT-V2@1.0|15m",
    "coin": "XRP",
    "stage": "TEST",
@@ -2953,6 +2979,32 @@
   },
   {
    "key": "donchian_breakout-VEXIT-FDISP-FRETEST@1.0|4h",
+   "coin": "BNB",
+   "stage": "PAPER_TRADING",
+   "label": "\ud83d\udfe1 PAPER",
+   "live": {
+    "n": 1,
+    "wins": 1,
+    "win_rate": 100.0,
+    "avg_r": 0.121,
+    "total_r": 0.12,
+    "max_dd_r": 0.0,
+    "cur_loss_run": 0,
+    "max_loss_run": 0,
+    "sd": null
+   },
+   "backtest": {
+    "n": 102,
+    "avg_r": 0.168,
+    "win_rate": 36.3
+   },
+   "verdict": "ok",
+   "why": [],
+   "last_utc": "2026-12-15 03:59",
+   "sent": true
+  },
+  {
+   "key": "donchian_breakout-VEXIT-FDISP-FRETEST@1.0|4h",
    "coin": "BTC",
    "stage": "PAPER_TRADING",
    "label": "\ud83d\udfe1 PAPER",
@@ -3053,6 +3105,32 @@
    "verdict": "ok",
    "why": [],
    "last_utc": "2026-11-23 15:59",
+   "sent": true
+  },
+  {
+   "key": "donchian_breakout-VEXIT-FRETEST@1.0|4h",
+   "coin": "BNB",
+   "stage": "PAPER_TRADING",
+   "label": "\ud83d\udfe1 PAPER",
+   "live": {
+    "n": 1,
+    "wins": 1,
+    "win_rate": 100.0,
+    "avg_r": 0.121,
+    "total_r": 0.12,
+    "max_dd_r": 0.0,
+    "cur_loss_run": 0,
+    "max_loss_run": 0,
+    "sd": null
+   },
+   "backtest": {
+    "n": 128,
+    "avg_r": 0.21,
+    "win_rate": 38.3
+   },
+   "verdict": "ok",
+   "why": [],
+   "last_utc": "2026-12-15 03:59",
    "sent": true
   },
   {
@@ -3418,6 +3496,10 @@
   {
    "t": "2026-12-14 23:59",
    "r": 100.32
+  },
+  {
+   "t": "2026-12-15 03:59",
+   "r": 100.56
   }
  ],
  "note": "The drift monitor covers TEST, PAPER and LIVE. VALIDATION is tracked separately. 'Your alerts' = the setups that could reach your Telegram (versions of one setup counted once); the silent research records are the other positive program pairs GitHub keeps for the research. The alerts actually sent and your \u2705 / \u274c are in the journal review."
