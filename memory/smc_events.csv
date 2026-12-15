@@ -53383,3 +53383,22 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-15 07:30,SOL,15m,FVG,bull,,54.97,55.14,0.519,London,1h,STRONG_BEAR,,smc-1.0,Binance
 2026-12-15 08:00,SOL,15m,FVG_RETRACE,bull,,54.97,55.14,,London,1h,STRONG_BEAR,first retrace into the gap,smc-1.0,Binance
 2026-12-15 08:00,ZEC,4h,FVG_RETRACE,bear,,636.36,682.15,,,1d,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-15 08:30,BTC,15m,FVG_FILLED,bull,,43896.46,44096.38,,London,1h,EXPANSION,,smc-1.0,Binance
+2026-12-15 08:45,BTC,15m,SWEEP,bear,44416.29,,,0.236,London,1h,EXPANSION,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-15 09:00,BTC,15m,WEAK_BREAK,bull,44416.29,,,0.538,London,1h,EXPANSION,no displacement,smc-1.0,Binance
+2026-12-15 09:00,BTC,15m,FVG_RETRACE,bear,,44587.97,44665.33,,London,1h,EXPANSION,first retrace into the gap,smc-1.0,Binance
+2026-12-15 09:00,BTC,15m,FVG_FILLED,bear,,44587.97,44665.33,,London,1h,EXPANSION,,smc-1.0,Binance
+2026-12-15 09:00,BTC,15m,FVG,bull,,44149.86,44323.35,0.553,London,1h,EXPANSION,,smc-1.0,Binance
+2026-12-15 08:30,ETH,15m,SWEEP,bull,1353.38,,,0.294,London,1h,STRONG_BEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-15 08:30,ETH,15m,FVG_FILLED,bull,,1361.7,1365.33,,London,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-15 09:00,ETH,15m,SWEEP,bear,1372.24,,,0.458,London,1h,EXPANSION,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-15 08:30,SOL,15m,FVG_FILLED,bull,,54.97,55.14,,London,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-15 09:00,SOL,15m,WEAK_BREAK,bull,55.46,,,0.063,London,1h,STRONG_BEAR,no displacement,smc-1.0,Binance
+2026-12-15 08:30,XRP,15m,SWEEP,bull,0.7328,,,0.247,London,1h,STRONG_BEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-15 08:30,XRP,15m,FVG_FILLED,bull,,0.7325,0.7357,,London,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-15 09:00,XRP,15m,SWEEP,bear,0.7386,,,0.152,London,1h,STRONG_BEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-15 09:00,XRP,15m,FVG_FILLED,bear,,0.7379,0.739,,London,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-15 09:00,ZEC,1h,SWEEP,bull,622.05,,,0.695,London,4h,WEAK_BEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-15 08:30,ZEC,30m,SWEEP,bull,622.05,,,1.044,London,1h,WEAK_BEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-15 08:30,ZEC,15m,SWEEP,bull,622.05,,,1.661,London,1h,WEAK_BEAR,"sell-side liquidity swept (equal lows, swing low)",smc-1.0,Binance
+2026-12-15 08:30,ZEC,15m,BOS,bear,622.86,,,0.107,London,1h,WEAK_BEAR,no displacement,smc-1.0,Binance
