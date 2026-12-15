@@ -53402,3 +53402,21 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-15 08:30,ZEC,30m,SWEEP,bull,622.05,,,1.044,London,1h,WEAK_BEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
 2026-12-15 08:30,ZEC,15m,SWEEP,bull,622.05,,,1.661,London,1h,WEAK_BEAR,"sell-side liquidity swept (equal lows, swing low)",smc-1.0,Binance
 2026-12-15 08:30,ZEC,15m,BOS,bear,622.86,,,0.107,London,1h,WEAK_BEAR,no displacement,smc-1.0,Binance
+2026-12-15 10:00,BTC,1h,FVG_RETRACE,bear,,44854.1,45124.53,,London,4h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-15 10:00,BTC,1h,FVG,bull,,44416.29,44570.31,0.285,London,4h,UNCLEAR,,smc-1.0,Binance
+2026-12-15 09:30,BTC,30m,FVG,bull,,44200.0,44570.31,0.926,London,1h,EXPANSION,,smc-1.0,Binance
+2026-12-15 10:00,BTC,30m,FVG_RETRACE,bear,,44900.0,45124.53,,London,1h,STRONG_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-15 09:15,BTC,15m,FVG,bull,,44482.66,44570.31,0.289,London,1h,EXPANSION,,smc-1.0,Binance
+2026-12-15 10:15,BTC,15m,FVG_RETRACE,bear,,45056.8,45124.53,,,1h,STRONG_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-15 10:15,BTC,15m,FVG_FILLED,bear,,45056.8,45124.53,,,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-15 09:15,ETH,15m,WEAK_BREAK,bull,1372.24,,,0.346,London,1h,EXPANSION,no displacement,smc-1.0,Binance
+2026-12-15 09:30,SOL,30m,WEAK_BREAK,bull,55.6,,,0.196,London,1h,STRONG_BEAR,no displacement,smc-1.0,Binance
+2026-12-15 09:30,SOL,30m,FVG,bull,,55.18,55.46,0.618,London,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-15 09:15,SOL,15m,FVG,bull,,55.31,55.46,0.457,London,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-15 10:15,SOL,15m,FVG_RETRACE,bull,,55.31,55.46,,,1h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-15 09:30,XRP,30m,FVG_FILLED,bear,,0.7379,0.7392,,London,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-15 09:30,XRP,30m,FVG,bull,,0.7368,0.7383,0.332,London,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-15 09:15,XRP,15m,CHOCH,bull,0.7386,,,0.929,London,1h,STRONG_BEAR,with displacement,smc-1.0,Binance
+2026-12-15 09:15,XRP,15m,ORDER_BLOCK,bull,,0.7341,0.7379,,London,1h,STRONG_BEAR,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-15 10:15,XRP,15m,FVG_FILLED,bear,,0.7433,0.7446,,,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-15 10:00,ZEC,1h,WEAK_BREAK,bear,622.05,,,0.127,London,4h,WEAK_BEAR,no displacement,smc-1.0,Binance
