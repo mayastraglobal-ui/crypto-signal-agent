@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-16 13:11",
+ "generated_utc": "2026-12-16 14:11",
  "book": {
-  "utc": "2026-12-16 13:11",
-  "beijing": "2026-12-16 21:11",
+  "utc": "2026-12-16 14:11",
+  "beijing": "2026-12-16 22:11",
   "active": [],
   "awaiting": [],
   "paper": [],
@@ -20,10 +20,10 @@
   "empty": true
  },
  "text": [
-  "POSITION BOOK \u2014 2026-12-16 13:11 UTC / 2026-12-16 21:11 Beijing",
+  "POSITION BOOK \u2014 2026-12-16 14:11 UTC / 2026-12-16 22:11 Beijing",
   "No open or pending positions.",
   "Day: +0.00R (limit -3R) \u00b7 Week: +0.00R (limit -6R) \u00b7 Heat: 0/3",
-  "Risk:      no halt \u00b7 risk per trade 0.5%"
+  "Risk:      no halt \u00b7 risk per trade 0.5% \u00b7 NEXT EVENT US GDP (Third Estimate), 3rd Quarter 2026 2026-12-23 13:30 UTC"
  ],
  "risk": {
   "day_r": 0.0,
@@ -41,8 +41,21 @@
    "BTC+ETH+SOL+XRP"
   ],
   "blackout_now": [],
-  "upcoming_events": [],
-  "next_event": null,
+  "upcoming_events": [
+   {
+    "start_utc": "2026-12-23 13:30",
+    "end_utc": "2026-12-23 13:30",
+    "type": "GDP",
+    "name": "US GDP (Third Estimate), 3rd Quarter 2026"
+   },
+   {
+    "start_utc": "2026-12-23 13:30",
+    "end_utc": "2026-12-23 13:30",
+    "type": "PCE",
+    "name": "US PCE / Personal Income and Outlays (Nov data)"
+   }
+  ],
+  "next_event": "US GDP (Third Estimate), 3rd Quarter 2026 2026-12-23 13:30 UTC",
   "calendar_warning": null,
   "transitions": [],
   "no_trade": [],
@@ -68,10 +81,21 @@
    "direction": "SHORT",
    "state": "SETUP_FORMING",
    "rules_true": "4/5",
-   "missing": "close < open"
+   "missing": "high >= fib_500"
   },
   {
-   "coin": "XRP",
+   "coin": "ETH",
+   "tf": "1h",
+   "strategy": "P03-FIB-PULLBACK-V5",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "SETUP_FORMING",
+   "rules_true": "4/5",
+   "missing": "high >= fib_500"
+  },
+  {
+   "coin": "SOL",
    "tf": "1h",
    "strategy": "P03-FIB-PULLBACK-V5",
    "version": "1.0",
@@ -83,17 +107,6 @@
   },
   {
    "coin": "XRP",
-   "tf": "30m",
-   "strategy": "P01-BREAKOUT-V2",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "SHORT",
-   "state": "SETUP_FORMING",
-   "rules_true": "2/3",
-   "missing": "close < prev(lowest(low,20))"
-  },
-  {
-   "coin": "ZEC",
    "tf": "1h",
    "strategy": "P03-FIB-PULLBACK-V5",
    "version": "1.0",
@@ -101,7 +114,7 @@
    "direction": "SHORT",
    "state": "SETUP_FORMING",
    "rules_true": "4/5",
-   "missing": "close < open"
+   "missing": "high >= fib_500"
   },
   {
    "coin": "BTC",
@@ -420,17 +433,6 @@
    "direction": "SHORT",
    "state": "WATCH",
    "rules_true": "0/2",
-   "missing": null
-  },
-  {
-   "coin": "ETH",
-   "tf": "1h",
-   "strategy": "P03-FIB-PULLBACK-V5",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "3/5",
    "missing": null
   },
   {
@@ -1101,7 +1103,7 @@
    "stage": "VALIDATION",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "2/5",
+   "rules_true": "1/5",
    "missing": null
   },
   {
@@ -1113,6 +1115,17 @@
    "direction": "SHORT",
    "state": "WATCH",
    "rules_true": "1/4",
+   "missing": null
+  },
+  {
+   "coin": "XRP",
+   "tf": "30m",
+   "strategy": "P01-BREAKOUT-V2",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "1/3",
    "missing": null
   },
   {
@@ -1558,30 +1571,30 @@
  ],
  "events_this_run": [
   {
-   "time_utc": "2026-12-16 13:11",
-   "id": "BTC-15m-P01-BREAKOUT-V2-2026-12-16 09:29",
+   "time_utc": "2026-12-16 14:11",
+   "id": "BTC-30m-P04-MACD-SUPERTREND-V2-2026-12-16 13:59",
    "coin": "BTC",
-   "tf": "15m",
-   "strategy": "P01-BREAKOUT-V2",
-   "version": "1.0",
-   "stage": "TEST",
-   "from_state": "POSITION_ACTIVE",
-   "to_state": "CLOSED",
-   "price": null,
-   "note": "EXIT_RULE -0.89R"
-  },
-  {
-   "time_utc": "2026-12-16 13:11",
-   "id": "SOL-1h-P04-MACD-SUPERTREND-V2-2026-12-16 12:59",
-   "coin": "SOL",
-   "tf": "1h",
+   "tf": "30m",
    "strategy": "P04-MACD-SUPERTREND-V2",
    "version": "1.0",
    "stage": "TEST",
    "from_state": "",
-   "to_state": "AWAITING_FILL",
-   "price": 55.40757007912155,
-   "note": "1h signal closed - limit order placed"
+   "to_state": "ENTRY_TRIGGERED",
+   "price": 43798.37,
+   "note": "30m signal candle closed"
+  },
+  {
+   "time_utc": "2026-12-16 14:11",
+   "id": "BTC-30m-P04-MACD-SUPERTREND-V2-2026-12-16 13:59",
+   "coin": "BTC",
+   "tf": "30m",
+   "strategy": "P04-MACD-SUPERTREND-V2",
+   "version": "1.0",
+   "stage": "TEST",
+   "from_state": "ENTRY_TRIGGERED",
+   "to_state": "POSITION_ACTIVE",
+   "price": 43798.37,
+   "note": ""
   }
  ]
 }
