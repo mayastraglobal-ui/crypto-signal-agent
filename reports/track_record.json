@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-16 18:16",
+ "utc": "2026-12-16 19:13",
  "performance": {
   "by_stage": {
    "APPROVED": {
@@ -27,8 +27,8 @@
     "logged": 199,
     "blocked": 0,
     "unfilled": 8,
-    "pending": 14,
-    "open": 5,
+    "pending": 13,
+    "open": 6,
     "unresolved": 0,
     "n": 172,
     "wins": 85,
@@ -66,21 +66,21 @@
     "label": "TEST",
     "logged": 377,
     "blocked": 0,
-    "unfilled": 24,
-    "pending": 6,
-    "open": 11,
+    "unfilled": 25,
+    "pending": 5,
+    "open": 8,
     "unresolved": 0,
-    "n": 336,
-    "wins": 123,
+    "n": 339,
+    "wins": 124,
     "win_rate": 36.6,
-    "avg_r": 0.11,
-    "total_r": 36.87,
+    "avg_r": 0.105,
+    "total_r": 35.57,
     "max_dd_r": 47.91,
-    "cur_loss_run": 5,
+    "cur_loss_run": 2,
     "max_loss_run": 20,
-    "sd": 1.511,
-    "fees_known": 336,
-    "fees_r": 15.685
+    "sd": 1.507,
+    "fees_known": 339,
+    "fees_r": 15.893
    }
   },
   "approved_cells": {
@@ -97,7 +97,7 @@
   "duplicates": 0,
   "conflicts": 0,
   "unknown": 0,
-  "closed": 540
+  "closed": 543
  },
  "settings": {
   "enabled": true,
@@ -109,15 +109,15 @@
   "curve_points": 60
  },
  "total": {
-  "n": 510,
-  "wins": 209,
-  "win_rate": 41.0,
-  "avg_r": 0.194,
-  "total_r": 98.7,
+  "n": 513,
+  "wins": 210,
+  "win_rate": 40.9,
+  "avg_r": 0.19,
+  "total_r": 97.41,
   "max_dd_r": 59.47,
-  "cur_loss_run": 3,
+  "cur_loss_run": 2,
   "max_loss_run": 30,
-  "sd": 1.485
+  "sd": 1.483
  },
  "yours": {
   "n": 73,
@@ -131,29 +131,29 @@
   "sd": 1.438
  },
  "silent": {
-  "n": 276,
-  "wins": 97,
+  "n": 279,
+  "wins": 98,
   "win_rate": 35.1,
-  "avg_r": 0.042,
-  "total_r": 11.46,
+  "avg_r": 0.036,
+  "total_r": 10.16,
   "max_dd_r": 42.06,
-  "cur_loss_run": 4,
+  "cur_loss_run": 2,
   "max_loss_run": 17,
-  "sd": 1.496
+  "sd": 1.492
  },
  "alerts_known": true,
  "by_stage": {
   "TEST": {
    "label": "\ud83d\udd35 TEST",
-   "n": 336,
-   "wins": 123,
+   "n": 339,
+   "wins": 124,
    "win_rate": 36.6,
-   "avg_r": 0.11,
-   "total_r": 36.87,
+   "avg_r": 0.105,
+   "total_r": 35.57,
    "max_dd_r": 47.91,
-   "cur_loss_run": 5,
+   "cur_loss_run": 2,
    "max_loss_run": 20,
-   "sd": 1.511
+   "sd": 1.507
   },
   "PAPER_TRADING": {
    "label": "\ud83d\udfe1 PAPER",
@@ -207,6 +207,34 @@
     "8 losses in a row - in its backtest (35% won) a run that long shows up in 3% of 8-trade periods"
    ],
    "last_utc": "2026-11-24 18:29",
+   "sent": false
+  },
+  {
+   "key": "P01-BREAKOUT-V2@1.0|15m",
+   "coin": "BTC",
+   "stage": "TEST",
+   "label": "\ud83d\udd35 TEST",
+   "live": {
+    "n": 17,
+    "wins": 6,
+    "win_rate": 35.3,
+    "avg_r": -0.149,
+    "total_r": -2.54,
+    "max_dd_r": 7.88,
+    "cur_loss_run": 3,
+    "max_loss_run": 6,
+    "sd": 1.407
+   },
+   "backtest": {
+    "n": 271,
+    "avg_r": 0.116,
+    "win_rate": 40.6
+   },
+   "verdict": "watch",
+   "why": [
+    "3 losses in a row - in its backtest (41% won) a run that long shows up in 97% of 17-trade periods"
+   ],
+   "last_utc": "2026-12-16 18:59",
    "sent": false
   },
   {
@@ -383,15 +411,15 @@
    "stage": "TEST",
    "label": "\ud83d\udd35 TEST",
    "live": {
-    "n": 6,
+    "n": 7,
     "wins": 1,
-    "win_rate": 16.7,
-    "avg_r": -0.812,
-    "total_r": -4.87,
-    "max_dd_r": 5.42,
-    "cur_loss_run": 5,
-    "max_loss_run": 5,
-    "sd": 0.675
+    "win_rate": 14.3,
+    "avg_r": -0.853,
+    "total_r": -5.97,
+    "max_dd_r": 6.52,
+    "cur_loss_run": 6,
+    "max_loss_run": 6,
+    "sd": 0.625
    },
    "backtest": {
     "n": 123,
@@ -400,9 +428,9 @@
    },
    "verdict": "watch",
    "why": [
-    "5 losses in a row - in its backtest (34% won) a run that long shows up in 23% of 6-trade periods"
+    "6 losses in a row - in its backtest (34% won) a run that long shows up in 16% of 7-trade periods"
    ],
-   "last_utc": "2026-12-05 17:29",
+   "last_utc": "2026-12-16 18:59",
    "sent": false
   },
   {
@@ -820,32 +848,6 @@
    "sent": false
   },
   {
-   "key": "P01-BREAKOUT-V2@1.0|15m",
-   "coin": "BTC",
-   "stage": "TEST",
-   "label": "\ud83d\udd35 TEST",
-   "live": {
-    "n": 16,
-    "wins": 6,
-    "win_rate": 37.5,
-    "avg_r": -0.089,
-    "total_r": -1.43,
-    "max_dd_r": 7.88,
-    "cur_loss_run": 2,
-    "max_loss_run": 6,
-    "sd": 1.431
-   },
-   "backtest": {
-    "n": 271,
-    "avg_r": 0.116,
-    "win_rate": 40.6
-   },
-   "verdict": "ok",
-   "why": [],
-   "last_utc": "2026-12-16 12:29",
-   "sent": false
-  },
-  {
    "key": "P01-BREAKOUT-V2@1.0|30m",
    "coin": "BTC",
    "stage": "PAPER_TRADING",
@@ -950,6 +952,32 @@
    "sent": false
   },
   {
+   "key": "P04-MACD-SUPERTREND-V2@1.0|15m",
+   "coin": "ETH",
+   "stage": "TEST",
+   "label": "\ud83d\udd35 TEST",
+   "live": {
+    "n": 10,
+    "wins": 4,
+    "win_rate": 40.0,
+    "avg_r": 0.178,
+    "total_r": 1.78,
+    "max_dd_r": 4.43,
+    "cur_loss_run": 0,
+    "max_loss_run": 4,
+    "sd": 1.683
+   },
+   "backtest": {
+    "n": 368,
+    "avg_r": 0.039,
+    "win_rate": 38.6
+   },
+   "verdict": "ok",
+   "why": [],
+   "last_utc": "2026-12-16 18:59",
+   "sent": false
+  },
+  {
    "key": "donchian_breakout-VEXIT@1.0|4h",
    "coin": "XRP",
    "stage": "PAPER_TRADING",
@@ -974,32 +1002,6 @@
    "why": [],
    "last_utc": "2026-11-17 23:59",
    "sent": true
-  },
-  {
-   "key": "P04-MACD-SUPERTREND-V2@1.0|15m",
-   "coin": "ETH",
-   "stage": "TEST",
-   "label": "\ud83d\udd35 TEST",
-   "live": {
-    "n": 9,
-    "wins": 3,
-    "win_rate": 33.3,
-    "avg_r": 0.097,
-    "total_r": 0.87,
-    "max_dd_r": 4.43,
-    "cur_loss_run": 0,
-    "max_loss_run": 4,
-    "sd": 1.764
-   },
-   "backtest": {
-    "n": 368,
-    "avg_r": 0.039,
-    "win_rate": 38.6
-   },
-   "verdict": "ok",
-   "why": [],
-   "last_utc": "2026-12-05 13:14",
-   "sent": false
   },
   {
    "key": "TRD-H4-BREAKOUT-S3@1.0|1h",
@@ -3498,8 +3500,8 @@
    "r": 100.32
   },
   {
-   "t": "2026-12-16 12:29",
-   "r": 98.7
+   "t": "2026-12-16 18:59",
+   "r": 97.41
   }
  ],
  "note": "The drift monitor covers TEST, PAPER and LIVE. VALIDATION is tracked separately. 'Your alerts' = the setups that could reach your Telegram (versions of one setup counted once); the silent research records are the other positive program pairs GitHub keeps for the research. The alerts actually sent and your \u2705 / \u274c are in the journal review."

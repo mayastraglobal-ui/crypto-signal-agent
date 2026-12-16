@@ -2562,3 +2562,19 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
   - at entry: session London, conditions: overextended_entry, no_displacement
   - what happened: false_breakout
   - root cause / fix: (review)
+
+### BTC SHORT 15m P01-BREAKOUT-V2 v1.0 - SL -1.11R
+- timestamp: 2026-12-16 19:13 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: TEST result -1.11R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P01-BREAKOUT-V2 v1.0 · asset: BTC · timeframe: 15m · regime: STRONG_BEAR · review: 2026-12-23
+  - signal 2026-12-16 15:44 UTC, closed 2026-12-16 18:59 UTC, stage TEST
+  - MAE -1.22R / MFE +0.59R
+  - at entry: session Silver Bullet, conditions: overextended_entry, late_entry, no_displacement
+  - what happened: -
+  - root cause / fix: (review)
+
+### ETH SHORT 30m P07-SQUEEZE-RETEST-V2 v1.0 - SL -1.10R
+- timestamp: 2026-12-16 19:13 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: TEST result -1.10R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P07-SQUEEZE-RETEST-V2 v1.0 · asset: ETH · timeframe: 30m · regime: WEAK_BEAR · review: 2026-12-23
+  - signal 2026-12-16 16:29 UTC, closed 2026-12-16 18:59 UTC, stage TEST
+  - MAE -1.93R / MFE +0.23R
+  - at entry: session outside killzones, conditions: overextended_entry, late_entry, wrong_session
+  - what happened: false_breakout
+  - root cause / fix: (review)

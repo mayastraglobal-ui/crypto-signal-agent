@@ -1,17 +1,17 @@
 # 📈 Signal performance
 
-Updated 2026-12-16 18:16 UTC by the hourly scan.
+Updated 2026-12-16 19:13 UTC by the hourly scan.
 
 **Scanner models · all history**. LIVE counts approved signals at entry. These results do not establish account profit. See the journal for Telegram records and /fills on your PC.
 
 | Stage | Logged | Open | Pending | Blocked | Unfilled | Unresolved | Closed | Win % | Avg R | Net R | Max DD |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | LIVE | 34 | 0 | 0 | 32 | 0 | 0 | 2 | 50.0% | +0.97R | +1.95R | 0.53R |
-| PAPER | 199 | 5 | 14 | 0 | 8 | 0 | 172 | 49.4% | +0.35R | +59.89R | 34.80R |
+| PAPER | 199 | 6 | 13 | 0 | 8 | 0 | 172 | 49.4% | +0.35R | +59.89R | 34.80R |
 | VALIDATION | 33 | 3 | 0 | 0 | 0 | 0 | 30 | 46.7% | +0.20R | +6.05R | 6.43R |
-| TEST | 377 | 11 | 6 | 0 | 24 | 0 | 336 | 36.6% | +0.11R | +36.87R | 47.91R |
+| TEST | 377 | 8 | 5 | 0 | 25 | 0 | 339 | 36.6% | +0.10R | +35.57R | 47.91R |
 
-643 raw rows · 540 closed across stages · 0 duplicate rows · 0 conflicting rows · 0 unknown stage rows. The last three groups are excluded.
+643 raw rows · 543 closed across stages · 0 duplicate rows · 0 conflicting rows · 0 unknown stage rows. The last three groups are excluded.
 Only closed results count. Net R includes modeled costs. Drawdown uses close order within each stage.
 
 ## Drift monitor coverage
@@ -21,21 +21,22 @@ The drift monitor covers TEST, PAPER and LIVE. VALIDATION is tracked separately.
 | Scope | Closed | Win % | Average | Total | Worst drawdown | Longest losing run |
 |---|---:|---:|---:|---:|---:|---:|
 | **Your alerts** (could reach your Telegram) | 73 | 52 | +0.41R | +29.92R | 8.57R | 9 |
-| Silent research records (never sent to you) | 276 | 35 | +0.04R | +11.46R | 42.06R | 17 |
-| Monitor universe (excludes VALIDATION) | 510 | 41 | +0.19R | +98.70R | 59.47R | 30 |
+| Silent research records (never sent to you) | 279 | 35 | +0.04R | +10.16R | 42.06R | 17 |
+| Monitor universe (excludes VALIDATION) | 513 | 41 | +0.19R | +97.41R | 59.47R | 30 |
 
 ## 🚨 Drift monitor
 
 - nothing paused: every strategy's live results are inside what its backtest calls normal.
 
 Warning signs (no pause yet):
+- P01-BREAKOUT-V2@1.0 15m on BTC: 3 losses in a row - in its backtest (41% won) a run that long shows up in 97% of 17-trade periods
 - TRD-H4-BREAKOUT-S3@1.0 1h on ETH: 4 losses in a row - in its backtest (36% won) a run that long shows up in 89% of 15-trade periods
 - P01-BREAKOUT-V2@1.0 1h on BTC: 4 losses in a row - in its backtest (36% won) a run that long shows up in 81% of 12-trade periods
 - P01-BREAKOUT-V2@1.0 30m on SOL: 4 losses in a row - in its backtest (38% won) a run that long shows up in 73% of 11-trade periods
 - donchian_breakout-VEXIT@1.0 4h on BTC: 4 losses in a row - in its backtest (47% won) a run that long shows up in 44% of 10-trade periods
 - donchian_breakout-VEXIT-FDISP@1.0 4h on BTC: 3 losses in a row - in its backtest (48% won) a run that long shows up in 67% of 9-trade periods
 - donchian_breakout-VEXIT-S4@1.0 4h on BTC: 5 losses in a row - in its backtest (46% won) a run that long shows up in 21% of 9-trade periods
-- P07-SQUEEZE-RETEST-V2@1.0 30m on ETH: 5 losses in a row - in its backtest (34% won) a run that long shows up in 23% of 6-trade periods
+- P07-SQUEEZE-RETEST-V2@1.0 30m on ETH: 6 losses in a row - in its backtest (34% won) a run that long shows up in 16% of 7-trade periods
 - P01-BREAKOUT-V1@1.0 4h on SUI: 3 losses in a row - in its backtest (36% won) a run that long shows up in 59% of 5-trade periods
 - P01-BREAKOUT-V5@1.0 1h on ETH: 5 losses in a row - in its backtest (33% won) a run that long shows up in 13% of 5-trade periods
 - P12-LEADER-V3@1.0 1h on ZEC: 5 losses in a row - in its backtest (45% won) a run that long shows up in 5% of 5-trade periods
@@ -116,10 +117,11 @@ Warning signs (no pause yet):
 | donchian_breakout-VEXIT | 4h | ZEC | 🟡 PAPER | ✅ yes | 1 | 0 | -1.01R | +0.06R | -1.01R | 1.01R | ✅ |
 | donchian_breakout | 4h | BNB | 🟡 PAPER | ✅ yes | 1 | 100 | +1.24R | +0.21R | +1.24R | 0.00R | ✅ |
 | P01-BREAKOUT-V5 | 30m | SUI | 🔵 TEST | silent | 8 | 0 | -0.98R | +0.01R | -7.86R | 7.86R | 🚨 paused |
+| P01-BREAKOUT-V2 | 15m | BTC | 🔵 TEST | silent | 17 | 35 | -0.15R | +0.12R | -2.54R | 7.88R | ⚠️ watch |
 | TRD-H4-BREAKOUT-S3 | 1h | ETH | 🔵 TEST | silent | 15 | 33 | +0.11R | +0.06R | +1.61R | 3.17R | ⚠️ watch |
 | P01-BREAKOUT-V2 | 1h | BTC | 🔵 TEST | silent | 12 | 33 | -0.18R | +0.12R | -2.21R | 4.24R | ⚠️ watch |
 | P01-BREAKOUT-V2 | 30m | SOL | 🔵 TEST | silent | 11 | 18 | -0.47R | +0.08R | -5.14R | 5.14R | ⚠️ watch |
-| P07-SQUEEZE-RETEST-V2 | 30m | ETH | 🔵 TEST | silent | 6 | 17 | -0.81R | +0.04R | -4.87R | 5.42R | ⚠️ watch |
+| P07-SQUEEZE-RETEST-V2 | 30m | ETH | 🔵 TEST | silent | 7 | 14 | -0.85R | +0.04R | -5.97R | 6.52R | ⚠️ watch |
 | P01-BREAKOUT-V5 | 1h | ETH | 🔵 TEST | silent | 5 | 0 | -0.92R | +0.01R | -4.59R | 4.59R | ⚠️ watch |
 | P12-LEADER-V3 | 1h | ZEC | 🔵 TEST | silent | 5 | 0 | -1.04R | +0.27R | -5.22R | 5.22R | ⚠️ watch |
 | P01-BREAKOUT-V2 | 1h | SOL | 🔵 TEST | silent | 4 | 0 | -0.92R | +0.03R | -3.68R | 3.68R | ⚠️ watch |
@@ -127,10 +129,9 @@ Warning signs (no pause yet):
 | P01-BREAKOUT-V3 | 4h | ETH | 🔵 TEST | silent | 3 | 0 | -1.03R | +0.19R | -3.08R | 3.08R | ⚠️ watch |
 | P04-MACD-SUPERTREND-V5 | 30m | XRP | 🔵 TEST | silent | 19 | 37 | +0.14R | +0.03R | +2.72R | 5.69R | ✅ |
 | TRD-H4-BREAKOUT-S3 | 1h | XRP | 🔵 TEST | silent | 18 | 56 | +0.83R | +0.32R | +15.00R | 4.20R | ✅ |
-| P01-BREAKOUT-V2 | 15m | BTC | 🔵 TEST | silent | 16 | 38 | -0.09R | +0.12R | -1.43R | 7.88R | ✅ |
 | P01-BREAKOUT-V2 | 30m | ETH | 🔵 TEST | silent | 11 | 36 | -0.04R | +0.14R | -0.45R | 4.22R | ✅ |
 | P03-FIB-PULLBACK-V5 | 1h | SOL | 🔵 TEST | silent | 10 | 40 | +0.13R | +0.03R | +1.30R | 3.63R | ✅ |
-| P04-MACD-SUPERTREND-V2 | 15m | ETH | 🔵 TEST | silent | 9 | 33 | +0.10R | +0.04R | +0.87R | 4.43R | ✅ |
+| P04-MACD-SUPERTREND-V2 | 15m | ETH | 🔵 TEST | silent | 10 | 40 | +0.18R | +0.04R | +1.78R | 4.43R | ✅ |
 | TRD-H4-BREAKOUT-S3 | 1h | SOL | 🔵 TEST | silent | 9 | 33 | -0.04R | +0.19R | -0.32R | 2.15R | ✅ |
 | P01-BREAKOUT-V5 | 1h | SUI | 🔵 TEST | silent | 7 | 14 | -0.57R | +0.06R | -4.01R | 5.05R | ✅ |
 | P03-FIB-PULLBACK-V5 | 1h | SUI | 🔵 TEST | silent | 7 | 43 | +0.23R | +0.03R | +1.57R | 4.31R | ✅ |
@@ -193,4 +194,4 @@ Warning signs (no pause yet):
 | 2026-12-07 07:59 | +105.14R |
 | 2026-12-09 15:59 | +103.90R |
 | 2026-12-14 23:59 | +100.32R |
-| 2026-12-16 12:29 | +98.70R |
+| 2026-12-16 18:59 | +97.41R |
