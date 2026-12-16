@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-16 10:11",
+ "generated_utc": "2026-12-16 11:11",
  "book": {
-  "utc": "2026-12-16 10:11",
-  "beijing": "2026-12-16 18:11",
+  "utc": "2026-12-16 11:11",
+  "beijing": "2026-12-16 19:11",
   "active": [],
   "awaiting": [],
   "paper": [],
@@ -20,7 +20,7 @@
   "empty": true
  },
  "text": [
-  "POSITION BOOK \u2014 2026-12-16 10:11 UTC / 2026-12-16 18:11 Beijing",
+  "POSITION BOOK \u2014 2026-12-16 11:11 UTC / 2026-12-16 19:11 Beijing",
   "No open or pending positions.",
   "Day: +0.00R (limit -3R) \u00b7 Week: +0.00R (limit -6R) \u00b7 Heat: 0/3",
   "Risk:      no halt \u00b7 risk per trade 0.5%"
@@ -60,28 +60,6 @@
  },
  "watching": [
   {
-   "coin": "BTC",
-   "tf": "1h",
-   "strategy": "TRD-H4-BREAKOUT-S3",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "SHORT",
-   "state": "SETUP_FORMING",
-   "rules_true": "1/2",
-   "missing": "trend4h_short == 1"
-  },
-  {
-   "coin": "SOL",
-   "tf": "1h",
-   "strategy": "P03-FIB-PULLBACK-V5",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "SHORT",
-   "state": "SETUP_FORMING",
-   "rules_true": "4/5",
-   "missing": "fib_dir < 0"
-  },
-  {
    "coin": "SOL",
    "tf": "4h",
    "strategy": "P12-LEADER-V2",
@@ -95,6 +73,17 @@
   {
    "coin": "BTC",
    "tf": "1h",
+   "strategy": "TRD-H4-BREAKOUT-S3",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "0/2",
+   "missing": null
+  },
+  {
+   "coin": "BTC",
+   "tf": "1h",
    "strategy": "P03-FIB-PULLBACK-V5",
    "version": "1.0",
    "stage": "PAPER_TRADING",
@@ -133,7 +122,7 @@
    "stage": "PAPER_TRADING",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "0/3",
+   "rules_true": "1/3",
    "missing": null
   },
   {
@@ -721,6 +710,17 @@
   },
   {
    "coin": "SOL",
+   "tf": "1h",
+   "strategy": "P03-FIB-PULLBACK-V5",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "3/5",
+   "missing": null
+  },
+  {
+   "coin": "SOL",
    "tf": "30m",
    "strategy": "TRD-H4-BREAKOUT-FDISP-FNOTEXT",
    "version": "1.0",
@@ -1090,7 +1090,7 @@
    "stage": "PAPER_TRADING",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "3/5",
+   "rules_true": "2/5",
    "missing": null
   },
   {
@@ -1523,32 +1523,5 @@
    "missing": "close < 0"
   }
  ],
- "events_this_run": [
-  {
-   "time_utc": "2026-12-16 10:11",
-   "id": "BTC-15m-P01-BREAKOUT-V2-2026-12-16 09:29",
-   "coin": "BTC",
-   "tf": "15m",
-   "strategy": "P01-BREAKOUT-V2",
-   "version": "1.0",
-   "stage": "TEST",
-   "from_state": "",
-   "to_state": "ENTRY_TRIGGERED",
-   "price": 43774.16,
-   "note": "15m signal candle closed"
-  },
-  {
-   "time_utc": "2026-12-16 10:11",
-   "id": "BTC-15m-P01-BREAKOUT-V2-2026-12-16 09:29",
-   "coin": "BTC",
-   "tf": "15m",
-   "strategy": "P01-BREAKOUT-V2",
-   "version": "1.0",
-   "stage": "TEST",
-   "from_state": "ENTRY_TRIGGERED",
-   "to_state": "POSITION_ACTIVE",
-   "price": 43774.16,
-   "note": ""
-  }
- ]
+ "events_this_run": []
 }
