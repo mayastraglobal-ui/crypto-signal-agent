@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-16 14:11",
+ "generated_utc": "2026-12-16 15:11",
  "book": {
-  "utc": "2026-12-16 14:11",
-  "beijing": "2026-12-16 22:11",
+  "utc": "2026-12-16 15:11",
+  "beijing": "2026-12-16 23:11",
   "active": [],
   "awaiting": [],
   "paper": [],
@@ -20,7 +20,7 @@
   "empty": true
  },
  "text": [
-  "POSITION BOOK \u2014 2026-12-16 14:11 UTC / 2026-12-16 22:11 Beijing",
+  "POSITION BOOK \u2014 2026-12-16 15:11 UTC / 2026-12-16 23:11 Beijing",
   "No open or pending positions.",
   "Day: +0.00R (limit -3R) \u00b7 Week: +0.00R (limit -6R) \u00b7 Heat: 0/3",
   "Risk:      no halt \u00b7 risk per trade 0.5% \u00b7 NEXT EVENT US GDP (Third Estimate), 3rd Quarter 2026 2026-12-23 13:30 UTC"
@@ -84,6 +84,28 @@
    "missing": "high >= fib_500"
   },
   {
+   "coin": "BTC",
+   "tf": "30m",
+   "strategy": "P01-BREAKOUT-V2",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "SETUP_FORMING",
+   "rules_true": "2/3",
+   "missing": "close < prev(lowest(low,20))"
+  },
+  {
+   "coin": "ETH",
+   "tf": "1h",
+   "strategy": "TRD-H4-BREAKOUT-S3",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "SETUP_FORMING",
+   "rules_true": "1/2",
+   "missing": "trend4h_short == 1"
+  },
+  {
    "coin": "ETH",
    "tf": "1h",
    "strategy": "P03-FIB-PULLBACK-V5",
@@ -93,6 +115,28 @@
    "state": "SETUP_FORMING",
    "rules_true": "4/5",
    "missing": "high >= fib_500"
+  },
+  {
+   "coin": "ETH",
+   "tf": "30m",
+   "strategy": "P01-BREAKOUT-V2",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "SETUP_FORMING",
+   "rules_true": "2/3",
+   "missing": "close < prev(lowest(low,20))"
+  },
+  {
+   "coin": "SOL",
+   "tf": "1h",
+   "strategy": "TRD-H4-BREAKOUT-S3",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "SETUP_FORMING",
+   "rules_true": "1/2",
+   "missing": "trend4h_short == 1"
   },
   {
    "coin": "SOL",
@@ -106,7 +150,51 @@
    "missing": "high >= fib_500"
   },
   {
+   "coin": "SOL",
+   "tf": "30m",
+   "strategy": "P01-BREAKOUT-V2",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "SETUP_FORMING",
+   "rules_true": "2/3",
+   "missing": "close < prev(lowest(low,20))"
+  },
+  {
    "coin": "XRP",
+   "tf": "1h",
+   "strategy": "TRD-H4-BREAKOUT-S3",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "SETUP_FORMING",
+   "rules_true": "1/2",
+   "missing": "trend4h_short == 1"
+  },
+  {
+   "coin": "XRP",
+   "tf": "1h",
+   "strategy": "P03-FIB-PULLBACK-V5",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "SETUP_FORMING",
+   "rules_true": "4/5",
+   "missing": "high >= fib_500"
+  },
+  {
+   "coin": "XRP",
+   "tf": "30m",
+   "strategy": "P01-BREAKOUT-V2",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "SETUP_FORMING",
+   "rules_true": "2/3",
+   "missing": "close < prev(lowest(low,20))"
+  },
+  {
+   "coin": "ZEC",
    "tf": "1h",
    "strategy": "P03-FIB-PULLBACK-V5",
    "version": "1.0",
@@ -135,7 +223,7 @@
    "stage": "VALIDATION",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "1/5",
+   "rules_true": "2/5",
    "missing": null
   },
   {
@@ -147,17 +235,6 @@
    "direction": "SHORT",
    "state": "WATCH",
    "rules_true": "1/4",
-   "missing": null
-  },
-  {
-   "coin": "BTC",
-   "tf": "30m",
-   "strategy": "P01-BREAKOUT-V2",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "1/3",
    "missing": null
   },
   {
@@ -426,24 +503,13 @@
   },
   {
    "coin": "ETH",
-   "tf": "1h",
-   "strategy": "TRD-H4-BREAKOUT-S3",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "0/2",
-   "missing": null
-  },
-  {
-   "coin": "ETH",
    "tf": "30m",
    "strategy": "TRD-H4-BREAKOUT-FDISP-FNOTEXT",
    "version": "1.0",
    "stage": "VALIDATION",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "1/5",
+   "rules_true": "2/5",
    "missing": null
   },
   {
@@ -455,17 +521,6 @@
    "direction": "SHORT",
    "state": "WATCH",
    "rules_true": "1/4",
-   "missing": null
-  },
-  {
-   "coin": "ETH",
-   "tf": "30m",
-   "strategy": "P01-BREAKOUT-V2",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "1/3",
    "missing": null
   },
   {
@@ -778,24 +833,13 @@
   },
   {
    "coin": "SOL",
-   "tf": "1h",
-   "strategy": "TRD-H4-BREAKOUT-S3",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "0/2",
-   "missing": null
-  },
-  {
-   "coin": "SOL",
    "tf": "30m",
    "strategy": "TRD-H4-BREAKOUT-FDISP-FNOTEXT",
    "version": "1.0",
    "stage": "VALIDATION",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "1/5",
+   "rules_true": "2/5",
    "missing": null
   },
   {
@@ -807,17 +851,6 @@
    "direction": "SHORT",
    "state": "WATCH",
    "rules_true": "1/4",
-   "missing": null
-  },
-  {
-   "coin": "SOL",
-   "tf": "30m",
-   "strategy": "P01-BREAKOUT-V2",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "0/3",
    "missing": null
   },
   {
@@ -1086,24 +1119,13 @@
   },
   {
    "coin": "XRP",
-   "tf": "1h",
-   "strategy": "TRD-H4-BREAKOUT-S3",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "0/2",
-   "missing": null
-  },
-  {
-   "coin": "XRP",
    "tf": "30m",
    "strategy": "TRD-H4-BREAKOUT-FDISP-FNOTEXT",
    "version": "1.0",
    "stage": "VALIDATION",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "1/5",
+   "rules_true": "3/5",
    "missing": null
   },
   {
@@ -1114,18 +1136,7 @@
    "stage": "VALIDATION",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "1/4",
-   "missing": null
-  },
-  {
-   "coin": "XRP",
-   "tf": "30m",
-   "strategy": "P01-BREAKOUT-V2",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "1/3",
+   "rules_true": "2/4",
    "missing": null
   },
   {
@@ -1477,7 +1488,7 @@
    "stage": "VALIDATION",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "1/5",
+   "rules_true": "2/5",
    "missing": null
   },
   {
@@ -1499,7 +1510,7 @@
    "stage": "PAPER_TRADING",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "0/3",
+   "rules_true": "1/3",
    "missing": null
   },
   {
@@ -1571,29 +1582,94 @@
  ],
  "events_this_run": [
   {
-   "time_utc": "2026-12-16 14:11",
-   "id": "BTC-30m-P04-MACD-SUPERTREND-V2-2026-12-16 13:59",
-   "coin": "BTC",
+   "time_utc": "2026-12-16 15:11",
+   "id": "ETH-30m-P07-SQUEEZE-RETEST-V2-2026-12-16 14:59",
+   "coin": "ETH",
    "tf": "30m",
+   "strategy": "P07-SQUEEZE-RETEST-V2",
+   "version": "1.0",
+   "stage": "TEST",
+   "from_state": "",
+   "to_state": "ENTRY_TRIGGERED",
+   "price": 1338.48,
+   "note": "30m signal candle closed"
+  },
+  {
+   "time_utc": "2026-12-16 15:11",
+   "id": "ETH-30m-P07-SQUEEZE-RETEST-V2-2026-12-16 14:59",
+   "coin": "ETH",
+   "tf": "30m",
+   "strategy": "P07-SQUEEZE-RETEST-V2",
+   "version": "1.0",
+   "stage": "TEST",
+   "from_state": "ENTRY_TRIGGERED",
+   "to_state": "POSITION_ACTIVE",
+   "price": 1338.48,
+   "note": ""
+  },
+  {
+   "time_utc": "2026-12-16 15:11",
+   "id": "ETH-15m-P04-MACD-SUPERTREND-V2-2026-12-16 14:29",
+   "coin": "ETH",
+   "tf": "15m",
    "strategy": "P04-MACD-SUPERTREND-V2",
    "version": "1.0",
    "stage": "TEST",
    "from_state": "",
    "to_state": "ENTRY_TRIGGERED",
-   "price": 43798.37,
-   "note": "30m signal candle closed"
+   "price": 1342.58,
+   "note": "15m signal candle closed"
   },
   {
-   "time_utc": "2026-12-16 14:11",
-   "id": "BTC-30m-P04-MACD-SUPERTREND-V2-2026-12-16 13:59",
-   "coin": "BTC",
-   "tf": "30m",
+   "time_utc": "2026-12-16 15:11",
+   "id": "ETH-15m-P04-MACD-SUPERTREND-V2-2026-12-16 14:29",
+   "coin": "ETH",
+   "tf": "15m",
    "strategy": "P04-MACD-SUPERTREND-V2",
    "version": "1.0",
    "stage": "TEST",
    "from_state": "ENTRY_TRIGGERED",
    "to_state": "POSITION_ACTIVE",
-   "price": 43798.37,
+   "price": 1342.58,
+   "note": ""
+  },
+  {
+   "time_utc": "2026-12-16 15:11",
+   "id": "SOL-1h-P08-SESSION-BREAKOUT-V3-2026-12-16 14:59",
+   "coin": "SOL",
+   "tf": "1h",
+   "strategy": "P08-SESSION-BREAKOUT-V3",
+   "version": "1.0",
+   "stage": "TEST",
+   "from_state": "",
+   "to_state": "AWAITING_FILL",
+   "price": 54.622700731487456,
+   "note": "1h signal closed - limit order placed"
+  },
+  {
+   "time_utc": "2026-12-16 15:11",
+   "id": "SOL-30m-P08-SESSION-BREAKOUT-V2-2026-12-16 14:29",
+   "coin": "SOL",
+   "tf": "30m",
+   "strategy": "P08-SESSION-BREAKOUT-V2",
+   "version": "1.0",
+   "stage": "TEST",
+   "from_state": "",
+   "to_state": "ENTRY_TRIGGERED",
+   "price": 54.48,
+   "note": "30m signal candle closed"
+  },
+  {
+   "time_utc": "2026-12-16 15:11",
+   "id": "SOL-30m-P08-SESSION-BREAKOUT-V2-2026-12-16 14:29",
+   "coin": "SOL",
+   "tf": "30m",
+   "strategy": "P08-SESSION-BREAKOUT-V2",
+   "version": "1.0",
+   "stage": "TEST",
+   "from_state": "ENTRY_TRIGGERED",
+   "to_state": "POSITION_ACTIVE",
+   "price": 54.48,
    "note": ""
   }
  ]
