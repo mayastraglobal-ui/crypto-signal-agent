@@ -2578,3 +2578,35 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
   - at entry: session outside killzones, conditions: overextended_entry, late_entry, wrong_session
   - what happened: false_breakout
   - root cause / fix: (review)
+
+### BTC SHORT 30m P04-MACD-SUPERTREND-V2 v1.0 - exit-rule -0.09R
+- timestamp: 2026-12-16 21:11 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: TEST result -0.09R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P04-MACD-SUPERTREND-V2 v1.0 · asset: BTC · timeframe: 30m · regime: WEAK_BEAR · review: 2026-12-23
+  - signal 2026-12-16 13:59 UTC, closed 2026-12-16 19:59 UTC, stage TEST
+  - MAE -0.12R / MFE +1.85R
+  - at entry: session NY AM, conditions: no_displacement
+  - what happened: fees_slippage, bad_target
+  - root cause / fix: (review)
+
+### ETH SHORT 30m P07-SQUEEZE-RETEST-V2 v1.0 - exit-rule -0.83R
+- timestamp: 2026-12-16 21:11 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: TEST result -0.83R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P07-SQUEEZE-RETEST-V2 v1.0 · asset: ETH · timeframe: 30m · regime: WEAK_BEAR · review: 2026-12-23
+  - signal 2026-12-16 14:59 UTC, closed 2026-12-16 19:59 UTC, stage TEST
+  - MAE -0.83R / MFE +1.78R
+  - at entry: session NY AM, conditions: overextended_entry
+  - what happened: false_breakout, bad_target
+  - root cause / fix: (review)
+
+### BTC SHORT 1h TRD-H4-BREAKOUT-S3 v1.0 - SL -1.05R
+- timestamp: 2026-12-16 21:11 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: PAPER_TRADING result -1.05R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: TRD-H4-BREAKOUT-S3 v1.0 · asset: BTC · timeframe: 1h · regime: STRONG_BEAR · review: 2026-12-23
+  - signal 2026-12-16 15:59 UTC, closed 2026-12-16 20:59 UTC, stage PAPER_TRADING
+  - MAE -1.10R / MFE +0.31R
+  - at entry: session Silver Bullet, conditions: overextended_entry, late_entry, no_displacement
+  - what happened: false_breakout
+  - root cause / fix: (review)
+
+### XRP SHORT 1h TRD-H4-BREAKOUT-S3 v1.0 - SL -1.06R
+- timestamp: 2026-12-16 21:11 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: PAPER_TRADING result -1.06R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: TRD-H4-BREAKOUT-S3 v1.0 · asset: XRP · timeframe: 1h · regime: STRONG_BEAR · review: 2026-12-23
+  - signal 2026-12-16 17:59 UTC, closed 2026-12-16 19:59 UTC, stage PAPER_TRADING
+  - MAE -1.11R / MFE +0.05R
+  - at entry: session outside killzones, conditions: overextended_entry, late_entry, no_displacement, wrong_session
+  - what happened: false_breakout
+  - root cause / fix: (review)

@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-16 19:13",
+ "utc": "2026-12-16 21:11",
  "performance": {
   "by_stage": {
    "APPROVED": {
@@ -27,20 +27,20 @@
     "logged": 199,
     "blocked": 0,
     "unfilled": 8,
-    "pending": 13,
-    "open": 6,
+    "pending": 0,
+    "open": 17,
     "unresolved": 0,
-    "n": 172,
+    "n": 174,
     "wins": 85,
-    "win_rate": 49.4,
-    "avg_r": 0.348,
-    "total_r": 59.89,
+    "win_rate": 48.9,
+    "avg_r": 0.332,
+    "total_r": 57.78,
     "max_dd_r": 34.8,
-    "cur_loss_run": 0,
+    "cur_loss_run": 2,
     "max_loss_run": 19,
     "sd": 1.422,
-    "fees_known": 172,
-    "fees_r": 5.823
+    "fees_known": 174,
+    "fees_r": 5.889
    },
    "VALIDATION": {
     "label": "VALIDATION",
@@ -66,21 +66,21 @@
     "label": "TEST",
     "logged": 377,
     "blocked": 0,
-    "unfilled": 25,
-    "pending": 5,
-    "open": 8,
+    "unfilled": 26,
+    "pending": 0,
+    "open": 9,
     "unresolved": 0,
-    "n": 339,
-    "wins": 124,
-    "win_rate": 36.6,
+    "n": 342,
+    "wins": 125,
+    "win_rate": 36.5,
     "avg_r": 0.105,
-    "total_r": 35.57,
+    "total_r": 36.03,
     "max_dd_r": 47.91,
     "cur_loss_run": 2,
     "max_loss_run": 20,
-    "sd": 1.507,
-    "fees_known": 339,
-    "fees_r": 15.893
+    "sd": 1.503,
+    "fees_known": 342,
+    "fees_r": 16.1
    }
   },
   "approved_cells": {
@@ -97,7 +97,7 @@
   "duplicates": 0,
   "conflicts": 0,
   "unknown": 0,
-  "closed": 543
+  "closed": 548
  },
  "settings": {
   "enabled": true,
@@ -109,61 +109,61 @@
   "curve_points": 60
  },
  "total": {
-  "n": 513,
-  "wins": 210,
-  "win_rate": 40.9,
-  "avg_r": 0.19,
-  "total_r": 97.41,
+  "n": 518,
+  "wins": 211,
+  "win_rate": 40.7,
+  "avg_r": 0.185,
+  "total_r": 95.75,
   "max_dd_r": 59.47,
-  "cur_loss_run": 2,
+  "cur_loss_run": 4,
   "max_loss_run": 30,
-  "sd": 1.483
+  "sd": 1.48
  },
  "yours": {
-  "n": 73,
+  "n": 75,
   "wins": 38,
-  "win_rate": 52.1,
-  "avg_r": 0.41,
-  "total_r": 29.92,
+  "win_rate": 50.7,
+  "avg_r": 0.371,
+  "total_r": 27.81,
   "max_dd_r": 8.57,
-  "cur_loss_run": 7,
+  "cur_loss_run": 9,
   "max_loss_run": 9,
   "sd": 1.438
  },
  "silent": {
-  "n": 279,
-  "wins": 98,
+  "n": 282,
+  "wins": 99,
   "win_rate": 35.1,
-  "avg_r": 0.036,
-  "total_r": 10.16,
+  "avg_r": 0.038,
+  "total_r": 10.62,
   "max_dd_r": 42.06,
   "cur_loss_run": 2,
   "max_loss_run": 17,
-  "sd": 1.492
+  "sd": 1.487
  },
  "alerts_known": true,
  "by_stage": {
   "TEST": {
    "label": "\ud83d\udd35 TEST",
-   "n": 339,
-   "wins": 124,
-   "win_rate": 36.6,
+   "n": 342,
+   "wins": 125,
+   "win_rate": 36.5,
    "avg_r": 0.105,
-   "total_r": 35.57,
+   "total_r": 36.03,
    "max_dd_r": 47.91,
    "cur_loss_run": 2,
    "max_loss_run": 20,
-   "sd": 1.507
+   "sd": 1.503
   },
   "PAPER_TRADING": {
    "label": "\ud83d\udfe1 PAPER",
-   "n": 172,
+   "n": 174,
    "wins": 85,
-   "win_rate": 49.4,
-   "avg_r": 0.348,
-   "total_r": 59.89,
+   "win_rate": 48.9,
+   "avg_r": 0.332,
+   "total_r": 57.78,
    "max_dd_r": 34.8,
-   "cur_loss_run": 0,
+   "cur_loss_run": 2,
    "max_loss_run": 19,
    "sd": 1.422
   },
@@ -411,15 +411,15 @@
    "stage": "TEST",
    "label": "\ud83d\udd35 TEST",
    "live": {
-    "n": 7,
+    "n": 8,
     "wins": 1,
-    "win_rate": 14.3,
-    "avg_r": -0.853,
-    "total_r": -5.97,
-    "max_dd_r": 6.52,
-    "cur_loss_run": 6,
-    "max_loss_run": 6,
-    "sd": 0.625
+    "win_rate": 12.5,
+    "avg_r": -0.851,
+    "total_r": -6.8,
+    "max_dd_r": 7.35,
+    "cur_loss_run": 7,
+    "max_loss_run": 7,
+    "sd": 0.579
    },
    "backtest": {
     "n": 123,
@@ -428,9 +428,9 @@
    },
    "verdict": "watch",
    "why": [
-    "6 losses in a row - in its backtest (34% won) a run that long shows up in 16% of 7-trade periods"
+    "7 losses in a row - in its backtest (34% won) a run that long shows up in 11% of 8-trade periods"
    ],
-   "last_utc": "2026-12-16 18:59",
+   "last_utc": "2026-12-16 19:59",
    "sent": false
   },
   {
@@ -775,15 +775,15 @@
    "stage": "PAPER_TRADING",
    "label": "\ud83d\udfe1 PAPER",
    "live": {
-    "n": 26,
+    "n": 27,
     "wins": 14,
-    "win_rate": 53.8,
-    "avg_r": 0.576,
-    "total_r": 14.97,
+    "win_rate": 51.9,
+    "avg_r": 0.515,
+    "total_r": 13.92,
     "max_dd_r": 5.32,
-    "cur_loss_run": 0,
+    "cur_loss_run": 1,
     "max_loss_run": 5,
-    "sd": 1.658
+    "sd": 1.656
    },
    "backtest": {
     "n": 185,
@@ -792,7 +792,7 @@
    },
    "verdict": "ok",
    "why": [],
-   "last_utc": "2026-12-06 22:59",
+   "last_utc": "2026-12-16 20:59",
    "sent": true
   },
   {
@@ -824,18 +824,18 @@
   {
    "key": "TRD-H4-BREAKOUT-S3@1.0|1h",
    "coin": "XRP",
-   "stage": "TEST",
-   "label": "\ud83d\udd35 TEST",
+   "stage": "PAPER_TRADING",
+   "label": "\ud83d\udfe1 PAPER",
    "live": {
-    "n": 18,
+    "n": 19,
     "wins": 10,
-    "win_rate": 55.6,
-    "avg_r": 0.833,
-    "total_r": 15.0,
+    "win_rate": 52.6,
+    "avg_r": 0.733,
+    "total_r": 13.94,
     "max_dd_r": 4.2,
-    "cur_loss_run": 1,
+    "cur_loss_run": 2,
     "max_loss_run": 4,
-    "sd": 1.761
+    "sd": 1.766
    },
    "backtest": {
     "n": 121,
@@ -844,8 +844,8 @@
    },
    "verdict": "ok",
    "why": [],
-   "last_utc": "2026-12-06 12:59",
-   "sent": false
+   "last_utc": "2026-12-16 19:59",
+   "sent": true
   },
   {
    "key": "P01-BREAKOUT-V2@1.0|30m",
@@ -1651,6 +1651,32 @@
    "verdict": "ok",
    "why": [],
    "last_utc": "2026-11-13 13:59",
+   "sent": false
+  },
+  {
+   "key": "P04-MACD-SUPERTREND-V2@1.0|30m",
+   "coin": "BTC",
+   "stage": "TEST",
+   "label": "\ud83d\udd35 TEST",
+   "live": {
+    "n": 3,
+    "wins": 2,
+    "win_rate": 66.7,
+    "avg_r": 1.254,
+    "total_r": 3.76,
+    "max_dd_r": 0.08,
+    "cur_loss_run": 1,
+    "max_loss_run": 1,
+    "sd": 1.285
+   },
+   "backtest": {
+    "n": 226,
+    "avg_r": 0.02,
+    "win_rate": 36.7
+   },
+   "verdict": "ok",
+   "why": [],
+   "last_utc": "2026-12-16 19:59",
    "sent": false
   },
   {
@@ -2561,32 +2587,6 @@
    "verdict": "ok",
    "why": [],
    "last_utc": "2026-11-13 07:59",
-   "sent": false
-  },
-  {
-   "key": "P04-MACD-SUPERTREND-V2@1.0|30m",
-   "coin": "BTC",
-   "stage": "TEST",
-   "label": "\ud83d\udd35 TEST",
-   "live": {
-    "n": 1,
-    "wins": 1,
-    "win_rate": 100.0,
-    "avg_r": 2.476,
-    "total_r": 2.48,
-    "max_dd_r": 0.0,
-    "cur_loss_run": 0,
-    "max_loss_run": 0,
-    "sd": null
-   },
-   "backtest": {
-    "n": 226,
-    "avg_r": 0.02,
-    "win_rate": 36.7
-   },
-   "verdict": "ok",
-   "why": [],
-   "last_utc": "2026-12-04 22:59",
    "sent": false
   },
   {
@@ -3502,6 +3502,10 @@
   {
    "t": "2026-12-16 18:59",
    "r": 97.41
+  },
+  {
+   "t": "2026-12-16 20:59",
+   "r": 95.75
   }
  ],
  "note": "The drift monitor covers TEST, PAPER and LIVE. VALIDATION is tracked separately. 'Your alerts' = the setups that could reach your Telegram (versions of one setup counted once); the silent research records are the other positive program pairs GitHub keeps for the research. The alerts actually sent and your \u2705 / \u274c are in the journal review."

@@ -54033,3 +54033,40 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-16 19:00,ZEC,15m,OB_INVALID,bear,,615.3,620.8,,,1h,WEAK_BEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
 2026-12-16 19:00,ZEC,15m,FVG_FILLED,bear,,623.32,625.07,,,1h,WEAK_BEAR,,smc-1.0,Binance
 2026-12-16 19:00,ZEC,15m,FVG,bull,,614.03,616.93,0.365,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-16 20:00,BTC,1h,FVG_FILLED,bear,,43461.19,43700.0,,,4h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-16 20:00,BTC,1h,FVG,bull,,43147.73,43343.18,0.34,,4h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-16 19:30,BTC,30m,FVG,bull,,42776.05,43343.18,1.389,,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-16 20:30,BTC,30m,FVG_RETRACE,bear,,43943.15,44078.38,,,1h,STRONG_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-16 19:15,BTC,15m,FVG,bull,,43033.02,43343.18,0.997,,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-16 20:45,BTC,15m,FVG_RETRACE,bear,,43985.66,44078.38,,,1h,STRONG_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-16 20:00,ETH,1h,FVG,bull,,1325.44,1340.85,0.827,,4h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-16 19:30,ETH,30m,FVG,bull,,1323.58,1340.85,1.276,,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-16 20:00,ETH,30m,FVG_RETRACE,bear,,1351.72,1366.01,,,1h,STRONG_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-16 19:15,ETH,15m,FVG,bull,,1328.04,1340.85,1.278,,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-16 20:00,ETH,15m,BOS,bull,1348.84,,,0.357,,1h,STRONG_BEAR,no displacement,smc-1.0,Binance
+2026-12-16 20:00,ETH,15m,FVG_RETRACE,bear,,1351.72,1365.57,,,1h,STRONG_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-16 20:00,SOL,4h,FVG,bear,,54.2,54.66,0.35,,1d,STRONG_BEAR,,smc-1.0,Binance
+2026-12-16 19:30,SOL,30m,FVG,bull,,53.31,53.69,0.761,,1h,EXPANSION,,smc-1.0,Binance
+2026-12-16 20:00,SOL,30m,FVG_RETRACE,bull,,53.31,53.69,,,1h,EXPANSION,first retrace into the gap,smc-1.0,Binance
+2026-12-16 19:15,SOL,15m,FVG,bull,,53.55,53.88,0.901,,1h,EXPANSION,,smc-1.0,Binance
+2026-12-16 19:30,SOL,15m,FVG_RETRACE,bull,,53.55,53.88,,,1h,EXPANSION,first retrace into the gap,smc-1.0,Binance
+2026-12-16 19:45,SOL,15m,FVG_FILLED,bull,,53.55,53.88,,,1h,EXPANSION,,smc-1.0,Binance
+2026-12-16 19:30,XRP,30m,FVG,bull,,0.7197,0.7284,1.524,,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-16 20:00,XRP,30m,FVG_RETRACE,bull,,0.7197,0.7284,,,1h,STRONG_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-16 20:30,XRP,30m,OB_RETEST,bear,,0.7333,0.7389,,,1h,STRONG_BEAR,first return into the order block,smc-1.0,Binance
+2026-12-16 19:15,XRP,15m,FVG,bull,,0.7228,0.7286,1.314,,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-16 19:30,XRP,15m,FVG_RETRACE,bull,,0.7228,0.7286,,,1h,STRONG_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-16 20:15,XRP,15m,SWEEP,bear,0.7332,,,0.311,,1h,STRONG_BEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-16 20:15,XRP,15m,FVG,bull,,0.7302,0.7314,0.293,,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-16 20:30,XRP,15m,FVG_RETRACE,bull,,0.7302,0.7314,,,1h,STRONG_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-16 20:30,XRP,15m,FVG_FILLED,bull,,0.7302,0.7314,,,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-16 20:00,ZEC,1h,SWEEP,bear,634.0,,,0.131,,4h,STRONG_BEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-16 20:00,ZEC,1h,FVG,bull,,611.91,622.57,0.819,,4h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-16 21:00,ZEC,1h,SWEEP,bear,638.65,,,0.257,,4h,STRONG_BEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-16 19:30,ZEC,30m,SWEEP,bear,634.0,,,0.161,,1h,WEAK_BEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-16 19:30,ZEC,30m,FVG,bull,,614.03,622.57,0.793,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-16 20:30,ZEC,30m,SWEEP,bear,638.65,,,0.324,,1h,WEAK_BEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-16 19:15,ZEC,15m,FVG,bull,,617.55,622.57,0.644,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-16 19:30,ZEC,15m,SWEEP,bear,634.0,,,0.219,,1h,WEAK_BEAR,"buy-side liquidity swept (equal highs, swing high)",smc-1.0,Binance
+2026-12-16 19:30,ZEC,15m,FVG_FILLED,bear,,628.69,631.06,,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-16 20:15,ZEC,15m,SWEEP,bear,638.65,,,0.443,,1h,WEAK_BEAR,buy-side liquidity swept (swing high),smc-1.0,Binance

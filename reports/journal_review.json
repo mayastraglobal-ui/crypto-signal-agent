@@ -1,15 +1,15 @@
 {
- "last_entry_utc": "2026-12-16 18:55",
+ "last_entry_utc": "2026-12-16 20:05",
  "days": 30,
  "all": {
-  "alerts": 104,
-  "took": 97,
+  "alerts": 106,
+  "took": 99,
   "skipped": 1,
   "no_answer": 6,
   "plan_took": {
-   "n": 81,
-   "total_r": 55.907,
-   "avg_r": 0.69,
+   "n": 82,
+   "total_r": 54.907,
+   "avg_r": 0.67,
    "wins": 44
   },
   "plan_skipped": {
@@ -25,21 +25,21 @@
    "wins": 2
   },
   "plan_all": {
-   "n": 88,
-   "total_r": 59.407,
-   "avg_r": 0.675,
+   "n": 89,
+   "total_r": 58.407,
+   "avg_r": 0.656,
    "wins": 47
   },
   "yours": {
-   "n": 79,
-   "total_r": 66.52,
-   "avg_r": 0.842,
+   "n": 80,
+   "total_r": 65.52,
+   "avg_r": 0.819,
    "wins": 47
   },
   "gap": {
-   "n": 79,
+   "n": 80,
    "total_r": 14.788,
-   "avg_r": 0.187,
+   "avg_r": 0.185,
    "wins": 10
   },
   "early": {
@@ -57,17 +57,17 @@
     "wins": 0
    }
   },
-  "missing_result": 8
+  "missing_result": 9
  },
  "recent": {
-  "alerts": 62,
-  "took": 58,
+  "alerts": 64,
+  "took": 60,
   "skipped": 1,
   "no_answer": 3,
   "plan_took": {
-   "n": 43,
-   "total_r": 4.558,
-   "avg_r": 0.106,
+   "n": 44,
+   "total_r": 3.558,
+   "avg_r": 0.081,
    "wins": 16
   },
   "plan_skipped": {
@@ -83,21 +83,21 @@
    "wins": 2
   },
   "plan_all": {
-   "n": 47,
-   "total_r": 11.058,
-   "avg_r": 0.235,
+   "n": 48,
+   "total_r": 10.058,
+   "avg_r": 0.21,
    "wins": 19
   },
   "yours": {
-   "n": 42,
-   "total_r": 6.5,
-   "avg_r": 0.155,
+   "n": 43,
+   "total_r": 5.5,
+   "avg_r": 0.128,
    "wins": 16
   },
   "gap": {
-   "n": 42,
+   "n": 43,
    "total_r": 4.442,
-   "avg_r": 0.106,
+   "avg_r": 0.103,
    "wins": 4
   },
   "early": {
@@ -115,7 +115,7 @@
     "wins": 0
    }
   },
-  "missing_result": 7
+  "missing_result": 8
  },
  "by_label": {
   "LIVE": {
@@ -177,14 +177,14 @@
    "missing_result": 1
   },
   "PAPER": {
-   "alerts": 74,
-   "took": 67,
+   "alerts": 76,
+   "took": 69,
    "skipped": 1,
    "no_answer": 6,
    "plan_took": {
-    "n": 54,
-    "total_r": 32.368,
-    "avg_r": 0.599,
+    "n": 55,
+    "total_r": 31.368,
+    "avg_r": 0.57,
     "wins": 28
    },
    "plan_skipped": {
@@ -200,21 +200,21 @@
     "wins": 2
    },
    "plan_all": {
-    "n": 61,
-    "total_r": 35.868,
-    "avg_r": 0.588,
+    "n": 62,
+    "total_r": 34.868,
+    "avg_r": 0.562,
     "wins": 31
    },
    "yours": {
-    "n": 53,
-    "total_r": 45.3,
-    "avg_r": 0.855,
+    "n": 54,
+    "total_r": 44.3,
+    "avg_r": 0.82,
     "wins": 32
    },
    "gap": {
-    "n": 53,
+    "n": 54,
     "total_r": 15.432,
-    "avg_r": 0.291,
+    "avg_r": 0.286,
     "wins": 7
    },
    "early": {
@@ -232,7 +232,7 @@
      "wins": 0
     }
    },
-   "missing_result": 6
+   "missing_result": 7
   },
   "TEST": {
    "alerts": 21,
@@ -309,10 +309,10 @@
    "alerts": 5,
    "took": 3,
    "skipped": 1,
-   "plan_avg_r": 1.625,
-   "plan_n": 4,
-   "your_avg_r": 2.5,
-   "your_n": 2
+   "plan_avg_r": 1.1,
+   "plan_n": 5,
+   "your_avg_r": 1.333,
+   "your_n": 3
   },
   {
    "cell": "P01-BREAKOUT-V5 1h",
@@ -446,8 +446,8 @@
   },
   {
    "cell": "donchian_breakout-VEXIT-FDISP-S2 4h",
-   "alerts": 6,
-   "took": 4,
+   "alerts": 8,
+   "took": 6,
    "skipped": 0,
    "plan_avg_r": -0.417,
    "plan_n": 6,
@@ -546,7 +546,7 @@
   }
  },
  "findings": [
-  "Self-reported results are above the plan (+0.19R per trade across 79 paired results). The gap alone cannot identify the cause. You control cost assumptions and the agent never changes them."
+  "Self-reported results are above the plan (+0.18R per trade across 80 paired results). The gap alone cannot identify the cause. You control cost assumptions and the agent never changes them."
  ],
  "decisions": [
   {
