@@ -1,8 +1,8 @@
 {
  "version": 1,
- "day_ms": 1797206400000,
- "day": "2026-12-14",
- "updated_utc": "2026-12-15 00:17",
+ "day_ms": 1797292800000,
+ "day": "2026-12-15",
+ "updated_utc": "2026-12-16 01:32",
  "started": "2026-10-28",
  "start_capital": 1000.0,
  "equity": 955.52,
@@ -22,7 +22,7 @@
    "n": 9,
    "weight": 0.0,
    "yesterday": 0.0,
-   "price": 435.18,
+   "price": 430.75,
    "usd": 0.0,
    "change_usd": 0.0,
    "longest_on": 0
@@ -32,7 +32,7 @@
    "n": 9,
    "weight": 0.0,
    "yesterday": 0.0,
-   "price": 45740.22,
+   "price": 44306.35,
    "usd": 0.0,
    "change_usd": 0.0,
    "longest_on": 0
@@ -42,7 +42,7 @@
    "n": 9,
    "weight": 0.0,
    "yesterday": 0.0,
-   "price": 1384.6,
+   "price": 1381.24,
    "usd": 0.0,
    "change_usd": 0.0,
    "longest_on": 0
@@ -52,7 +52,7 @@
    "n": 9,
    "weight": 0.0,
    "yesterday": 0.0,
-   "price": 55.88,
+   "price": 54.89,
    "usd": 0.0,
    "change_usd": 0.0,
    "longest_on": 0
@@ -62,7 +62,7 @@
    "n": 9,
    "weight": 0.0,
    "yesterday": 0.0,
-   "price": 0.5533,
+   "price": 0.5307,
    "usd": 0.0,
    "change_usd": 0.0,
    "longest_on": 0
@@ -72,7 +72,7 @@
    "n": 9,
    "weight": 0.0,
    "yesterday": 0.0,
-   "price": 0.746,
+   "price": 0.7415,
    "usd": 0.0,
    "change_usd": 0.0,
    "longest_on": 0
@@ -82,7 +82,7 @@
    "n": 9,
    "weight": 0.0,
    "yesterday": 0.0,
-   "price": 633.49,
+   "price": 618.12,
    "usd": 0.0,
    "change_usd": 0.0,
    "longest_on": 0
@@ -760,6 +760,20 @@
     "XRP": 0.0,
     "ZEC": 0.0
    }
+  },
+  {
+   "day": "2026-12-15",
+   "equity": 955.52,
+   "ret_pct": 0.0,
+   "weights": {
+    "BNB": 0.0,
+    "BTC": 0.0,
+    "ETH": 0.0,
+    "SOL": 0.0,
+    "SUI": 0.0,
+    "XRP": 0.0,
+    "ZEC": 0.0
+   }
   }
  ],
  "lookbacks": [
@@ -774,17 +788,17 @@
   360
  ],
  "backtest": {
-  "since": "2024-03-21",
+  "since": "2024-03-22",
   "days": 999,
   "portfolio": {
-   "cagr_pct": 24.0,
-   "sharpe": 1.19,
+   "cagr_pct": 24.1,
+   "sharpe": 1.2,
    "max_dd_pct": 17.2
   },
   "hold": {
-   "cagr_pct": 10.9,
+   "cagr_pct": 11.4,
    "sharpe": 0.48,
-   "max_dd_pct": 54.7
+   "max_dd_pct": 55.6
   }
  },
  "problems": []
