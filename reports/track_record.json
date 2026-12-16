@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-16 12:11",
+ "utc": "2026-12-16 13:11",
  "performance": {
   "by_stage": {
    "APPROVED": {
@@ -64,23 +64,23 @@
    },
    "TEST": {
     "label": "TEST",
-    "logged": 365,
+    "logged": 366,
     "blocked": 0,
     "unfilled": 24,
-    "pending": 0,
-    "open": 6,
+    "pending": 1,
+    "open": 5,
     "unresolved": 0,
-    "n": 335,
+    "n": 336,
     "wins": 123,
-    "win_rate": 36.7,
-    "avg_r": 0.113,
-    "total_r": 37.75,
+    "win_rate": 36.6,
+    "avg_r": 0.11,
+    "total_r": 36.87,
     "max_dd_r": 47.91,
-    "cur_loss_run": 4,
+    "cur_loss_run": 5,
     "max_loss_run": 20,
-    "sd": 1.512,
-    "fees_known": 335,
-    "fees_r": 15.607
+    "sd": 1.511,
+    "fees_known": 336,
+    "fees_r": 15.685
    }
   },
   "approved_cells": {
@@ -93,11 +93,11 @@
     "avg_r": 2.481
    }
   },
-  "rows": 602,
+  "rows": 603,
   "duplicates": 0,
   "conflicts": 0,
   "unknown": 0,
-  "closed": 539
+  "closed": 540
  },
  "settings": {
   "enabled": true,
@@ -109,15 +109,15 @@
   "curve_points": 60
  },
  "total": {
-  "n": 509,
+  "n": 510,
   "wins": 209,
-  "win_rate": 41.1,
-  "avg_r": 0.196,
-  "total_r": 99.59,
+  "win_rate": 41.0,
+  "avg_r": 0.194,
+  "total_r": 98.7,
   "max_dd_r": 59.47,
-  "cur_loss_run": 2,
+  "cur_loss_run": 3,
   "max_loss_run": 30,
-  "sd": 1.486
+  "sd": 1.485
  },
  "yours": {
   "n": 73,
@@ -131,29 +131,29 @@
   "sd": 1.438
  },
  "silent": {
-  "n": 275,
+  "n": 276,
   "wins": 97,
-  "win_rate": 35.3,
-  "avg_r": 0.045,
-  "total_r": 12.34,
+  "win_rate": 35.1,
+  "avg_r": 0.042,
+  "total_r": 11.46,
   "max_dd_r": 42.06,
-  "cur_loss_run": 3,
+  "cur_loss_run": 4,
   "max_loss_run": 17,
-  "sd": 1.497
+  "sd": 1.496
  },
  "alerts_known": true,
  "by_stage": {
   "TEST": {
    "label": "\ud83d\udd35 TEST",
-   "n": 335,
+   "n": 336,
    "wins": 123,
-   "win_rate": 36.7,
-   "avg_r": 0.113,
-   "total_r": 37.75,
+   "win_rate": 36.6,
+   "avg_r": 0.11,
+   "total_r": 36.87,
    "max_dd_r": 47.91,
-   "cur_loss_run": 4,
+   "cur_loss_run": 5,
    "max_loss_run": 20,
-   "sd": 1.512
+   "sd": 1.511
   },
   "PAPER_TRADING": {
    "label": "\ud83d\udfe1 PAPER",
@@ -825,15 +825,15 @@
    "stage": "TEST",
    "label": "\ud83d\udd35 TEST",
    "live": {
-    "n": 15,
+    "n": 16,
     "wins": 6,
-    "win_rate": 40.0,
-    "avg_r": -0.036,
-    "total_r": -0.54,
+    "win_rate": 37.5,
+    "avg_r": -0.089,
+    "total_r": -1.43,
     "max_dd_r": 7.88,
-    "cur_loss_run": 1,
+    "cur_loss_run": 2,
     "max_loss_run": 6,
-    "sd": 1.464
+    "sd": 1.431
    },
    "backtest": {
     "n": 271,
@@ -842,7 +842,7 @@
    },
    "verdict": "ok",
    "why": [],
-   "last_utc": "2026-12-05 14:14",
+   "last_utc": "2026-12-16 12:29",
    "sent": false
   },
   {
@@ -3498,8 +3498,8 @@
    "r": 100.32
   },
   {
-   "t": "2026-12-15 11:29",
-   "r": 99.59
+   "t": "2026-12-16 12:29",
+   "r": 98.7
   }
  ],
  "note": "The drift monitor covers TEST, PAPER and LIVE. VALIDATION is tracked separately. 'Your alerts' = the setups that could reach your Telegram (versions of one setup counted once); the silent research records are the other positive program pairs GitHub keeps for the research. The alerts actually sent and your \u2705 / \u274c are in the journal review."

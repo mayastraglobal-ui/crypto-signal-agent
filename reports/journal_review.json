@@ -1,9 +1,9 @@
 {
- "last_entry_utc": "2026-12-15 02:01",
+ "last_entry_utc": "2026-12-16 13:00",
  "days": 30,
  "all": {
-  "alerts": 98,
-  "took": 91,
+  "alerts": 99,
+  "took": 92,
   "skipped": 1,
   "no_answer": 6,
   "plan_took": {
@@ -57,11 +57,11 @@
     "wins": 0
    }
   },
-  "missing_result": 2
+  "missing_result": 3
  },
  "recent": {
-  "alerts": 56,
-  "took": 52,
+  "alerts": 57,
+  "took": 53,
   "skipped": 1,
   "no_answer": 3,
   "plan_took": {
@@ -115,7 +115,7 @@
     "wins": 0
    }
   },
-  "missing_result": 1
+  "missing_result": 2
  },
  "by_label": {
   "LIVE": {
@@ -177,8 +177,8 @@
    "missing_result": 0
   },
   "PAPER": {
-   "alerts": 69,
-   "took": 62,
+   "alerts": 70,
+   "took": 63,
    "skipped": 1,
    "no_answer": 6,
    "plan_took": {
@@ -232,7 +232,7 @@
      "wins": 0
     }
    },
-   "missing_result": 1
+   "missing_result": 2
   },
   "TEST": {
    "alerts": 21,
@@ -336,8 +336,8 @@
   },
   {
    "cell": "P03-FIB-PULLBACK-V5 1h",
-   "alerts": 5,
-   "took": 5,
+   "alerts": 6,
+   "took": 6,
    "skipped": 0,
    "plan_avg_r": -0.3,
    "plan_n": 5,
