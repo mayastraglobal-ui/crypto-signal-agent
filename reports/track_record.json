@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-16 16:16",
+ "utc": "2026-12-16 17:11",
  "performance": {
   "by_stage": {
    "APPROVED": {
@@ -27,8 +27,8 @@
     "logged": 198,
     "blocked": 0,
     "unfilled": 8,
-    "pending": 15,
-    "open": 3,
+    "pending": 13,
+    "open": 5,
     "unresolved": 0,
     "n": 172,
     "wins": 85,
@@ -64,11 +64,11 @@
    },
    "TEST": {
     "label": "TEST",
-    "logged": 376,
+    "logged": 377,
     "blocked": 0,
     "unfilled": 24,
     "pending": 6,
-    "open": 10,
+    "open": 11,
     "unresolved": 0,
     "n": 336,
     "wins": 123,
@@ -93,7 +93,7 @@
     "avg_r": 2.481
    }
   },
-  "rows": 641,
+  "rows": 642,
   "duplicates": 0,
   "conflicts": 0,
   "unknown": 0,
