@@ -63,11 +63,11 @@
    },
    "TEST": {
     "label": "TEST",
-    "logged": 364,
+    "logged": 365,
     "blocked": 0,
     "unfilled": 24,
     "pending": 0,
-    "open": 5,
+    "open": 6,
     "unresolved": 0,
     "n": 335,
     "wins": 123,
@@ -119,7 +119,7 @@
   "paused": []
  },
  "week": "2026-W51",
- "utc": "2026-12-16 09:23",
+ "utc": "2026-12-16 10:11",
  "final": false,
  "rows": [
   {
@@ -511,9 +511,9 @@
     }
    },
    "backtest": {
-    "n": 265,
-    "avg_r": 0.004,
-    "win_rate": 34.7
+    "n": 268,
+    "avg_r": -0.004,
+    "win_rate": 34.3
    },
    "confidence": "-1.12R over 2 trades: too early to say anything",
    "sent": false
@@ -557,9 +557,9 @@
     }
    },
    "backtest": {
-    "n": 247,
-    "avg_r": -0.015,
-    "win_rate": 35.6
+    "n": 248,
+    "avg_r": -0.02,
+    "win_rate": 35.5
    },
    "confidence": "-1.19R over 1 trade: too early to say anything",
    "sent": false
@@ -702,9 +702,9 @@
     }
    },
    "backtest": {
-    "n": 126,
-    "avg_r": 0.139,
-    "win_rate": 34.9
+    "n": 127,
+    "avg_r": 0.129,
+    "win_rate": 34.6
    },
    "confidence": "+0.01R over 2 trades: too early to say anything",
    "sent": false
@@ -939,9 +939,9 @@
     }
    },
    "backtest": {
-    "n": 155,
-    "avg_r": 0.114,
-    "win_rate": 38.1
+    "n": 156,
+    "avg_r": 0.106,
+    "win_rate": 37.8
    },
    "confidence": "-1.06R over 4 trades: too early to say anything",
    "sent": false
@@ -1399,8 +1399,8 @@
     }
    },
    "backtest": {
-    "n": 707,
-    "avg_r": 0.021,
+    "n": 709,
+    "avg_r": 0.022,
     "win_rate": 34.8
    },
    "confidence": "-1.15R over 1 trade: too early to say anything",
@@ -1452,9 +1452,9 @@
     }
    },
    "backtest": {
-    "n": 732,
-    "avg_r": 0.013,
-    "win_rate": 33.5
+    "n": 733,
+    "avg_r": 0.011,
+    "win_rate": 33.4
    },
    "confidence": "-0.92R over 5 trades: too early to say anything",
    "sent": false
@@ -1498,9 +1498,9 @@
     }
    },
    "backtest": {
-    "n": 272,
-    "avg_r": 0.064,
-    "win_rate": 33.5
+    "n": 273,
+    "avg_r": 0.06,
+    "win_rate": 33.3
    },
    "confidence": "-0.57R over 7 trades: too early to say anything",
    "sent": false
@@ -1551,9 +1551,9 @@
     }
    },
    "backtest": {
-    "n": 357,
-    "avg_r": 0.011,
-    "win_rate": 35.3
+    "n": 358,
+    "avg_r": 0.008,
+    "win_rate": 35.2
    },
    "confidence": "-0.98R over 8 trades: too early to say anything",
    "sent": false
@@ -3951,15 +3951,15 @@
   },
   {
    "ok": true,
-   "text": "hourly scan: last run 2026-12-16 09:23 UTC"
+   "text": "hourly scan: last run 2026-12-16 10:11 UTC"
   },
   {
    "ok": true,
    "text": "program rotation: 93 of 93 strategy / timeframe tests re-tested in the last 7 days"
   },
   {
-   "ok": false,
-   "text": "live watcher SILENT: no heartbeat for 22h13m (last 2026-12-15 09:46 UTC) - the PC may be off, asleep or offline"
+   "ok": true,
+   "text": "live watcher: last heartbeat 2026-12-16 08:25 UTC (59 min ago)"
   },
   {
    "ok": true,
@@ -3999,19 +3999,19 @@
  },
  "failure_lab": {
   "judged": 29,
-  "helped": 25,
+  "helped": 24,
   "passed": 5,
-  "pending": 0,
-  "new": 1,
+  "pending": 1,
+  "new": 0,
   "retired": [],
   "lines": [
-   "new repair P04-MACD-SUPERTREND-V1-FRETEST: P04-MACD-SUPERTREND-V1@1.0 4h lost on overextended_entry - testing RETEST",
-   "P01-BREAKOUT-V1-FRETEST@1.0 4h (RETEST for false_breakout): +0.23R vs parent +0.18R, unseen +0.16R vs +0.12R - passed",
-   "P01-BREAKOUT-V2-FDISP-FNOTEXT@1.0 30m (NOTEXT for overextended_entry): +0.26R vs parent +0.03R, unseen +0.47R vs +0.18R - helped",
-   "P01-BREAKOUT-V2-FDISP-FRETEST@1.0 30m (RETEST for overextended_entry): +0.12R vs parent +0.03R, unseen +0.28R vs +0.18R - helped",
-   "P01-BREAKOUT-V2-FDISP@1.0 30m (DISP for false_breakout): +0.03R vs parent -0.01R, unseen +0.18R vs +0.12R - helped",
-   "P01-BREAKOUT-V2-FRETEST@1.0 30m (RETEST for false_breakout): +0.05R vs parent -0.01R, unseen +0.17R vs +0.12R - helped",
-   "repair record: RETEST helped 14 of 14, DISP helped 6 of 9, NOTEXT helped 5 of 5, HTF helped 0 of 1"
+   "P01-BREAKOUT-V1-FRETEST@1.0 4h (RETEST for false_breakout): +0.23R vs parent +0.19R, unseen +0.15R vs +0.14R - passed",
+   "P01-BREAKOUT-V2-FDISP-FNOTEXT@1.0 30m (NOTEXT for overextended_entry): +0.28R vs parent +0.05R, unseen +0.47R vs +0.19R - helped",
+   "P01-BREAKOUT-V2-FDISP-FRETEST@1.0 30m (RETEST for overextended_entry): +0.14R vs parent +0.05R, unseen +0.29R vs +0.19R - helped",
+   "P01-BREAKOUT-V2-FDISP@1.0 30m (DISP for false_breakout): +0.05R vs parent +0.01R, unseen +0.19R vs +0.12R - helped",
+   "P01-BREAKOUT-V2-FRETEST@1.0 30m (RETEST for false_breakout): +0.07R vs parent +0.01R, unseen +0.17R vs +0.12R - helped",
+   "repair record: RETEST helped 13 of 14, DISP helped 6 of 9, NOTEXT helped 5 of 5, HTF helped 0 of 1",
+   "1 repair(s) waiting for their first test"
   ]
  },
  "shocks": {
@@ -4077,7 +4077,7 @@
     "caught": false
    }
   ],
-  "checked_utc": "2026-12-16 07:59",
+  "checked_utc": "2026-12-16 09:24",
   "lines": [
    "33 shock(s) this week, 21 sent to Telegram (the rest: over the daily cap, paused or /shock off)",
    "by kind: fast move 10, broke yesterday's high 8, broke yesterday's low 4, volume spike 18",
@@ -4132,5 +4132,5 @@
   "idea_fee_gap_r": 0.15,
   "idea_5m_gap_r": 0.2
  },
- "telegram": "\ud83d\udcca <b>Weekly review \u00b7 2026-W51</b>\nForward Test Program only\n\ud83d\udd35 <b>Your TEST alerts</b>: 2 closed this week (-0.8R) \u00b7 72 since the start (+0.45R a trade, after fees)\nSilent research records (not sent to you): 8 this week (+0.6R)\n\ud83d\udfe1 PAPER: 0 this week (+0.0R)\n\nNothing ready for PAPER yet: each needs 10+ live TEST setups, positive after fees.\n\nSystem check: \u26a0\ufe0f live watcher SILENT: no heartbeat for 22h13m (last 2026-12-15 09:46 UTC) - the PC may be off, asleep or offline\n\n\ud83d\udca1 1 idea(s) for new versions - in the weekly email and reports/weekly_review.md\n\n\ud83d\udd27 Failure Lab: 29 repair(s) judged - 25 beat their parent, 5 reached VALIDATION; 0 waiting for a test\n\n\u26a1 Shocks: 33 this week (21 sent) \u00b7 4h later 6 kept going, 27 reversed \u00b7 a strategy alert followed 2\n\nScanner models \u00b7 all history \u00b7 closed after costs\nLIVE 2 (+1.95R) \u00b7 PAPER 172 (+59.89R) \u00b7 VALIDATION 30 (+6.05R) \u00b7 TEST 335 (+37.75R)\n\n\ud83d\udcc8 Track record (your alerts, after fees): 73 closed \u00b7 +0.41R a trade \u00b7 +29.9R \u00b7 worst drawdown 8.6R (/track)\n\n\ud83d\udd2c 4h with vs without the 5m check: passed - (0) \u00b7 rejected -1.00R (2) - same setups, before fees\n\n\ud83e\udded By 4H location: good 8 (+0.18R) \u00b7 middle 7 (-0.27R) \u00b7 against 185 (+0.28R) \u00b7 outside 304 (+0.17R)\n\n<i>PAPER is practice. Real-money (LIVE) signals still need 20 good paper signals and your approval.</i>"
+ "telegram": "\ud83d\udcca <b>Weekly review \u00b7 2026-W51</b>\nForward Test Program only\n\ud83d\udd35 <b>Your TEST alerts</b>: 2 closed this week (-0.8R) \u00b7 72 since the start (+0.45R a trade, after fees)\nSilent research records (not sent to you): 8 this week (+0.6R)\n\ud83d\udfe1 PAPER: 0 this week (+0.0R)\n\nNothing ready for PAPER yet: each needs 10+ live TEST setups, positive after fees.\n\nSystem check: \u2705 all parts ran\n\n\ud83d\udca1 1 idea(s) for new versions - in the weekly email and reports/weekly_review.md\n\n\ud83d\udd27 Failure Lab: 29 repair(s) judged - 24 beat their parent, 5 reached VALIDATION; 1 waiting for a test\n\n\u26a1 Shocks: 33 this week (21 sent) \u00b7 4h later 6 kept going, 27 reversed \u00b7 a strategy alert followed 2\n\nScanner models \u00b7 all history \u00b7 closed after costs\nLIVE 2 (+1.95R) \u00b7 PAPER 172 (+59.89R) \u00b7 VALIDATION 30 (+6.05R) \u00b7 TEST 335 (+37.75R)\n\n\ud83d\udcc8 Track record (your alerts, after fees): 73 closed \u00b7 +0.41R a trade \u00b7 +29.9R \u00b7 worst drawdown 8.6R (/track)\n\n\ud83d\udd2c 4h with vs without the 5m check: passed - (0) \u00b7 rejected -1.00R (2) - same setups, before fees\n\n\ud83e\udded By 4H location: good 8 (+0.18R) \u00b7 middle 7 (-0.27R) \u00b7 against 185 (+0.28R) \u00b7 outside 304 (+0.17R)\n\n<i>PAPER is practice. Real-money (LIVE) signals still need 20 good paper signals and your approval.</i>"
 }

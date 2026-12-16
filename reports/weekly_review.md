@@ -1,13 +1,13 @@
 # Weekly review · 2026-W51
 
-Made 2026-12-16 09:23 UTC by the hourly scan (engine/weekly_review.py). Forward Test Program only. Weekly totals cover 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
+Made 2026-12-16 10:11 UTC by the hourly scan (engine/weekly_review.py). Forward Test Program only. Weekly totals cover 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
 
 ## System check
 
 - ✅ nightly research ran on 7 of the last 7 days (last 2026-12-16 08:26 UTC) · today's run started late
-- ✅ hourly scan: last run 2026-12-16 09:23 UTC
+- ✅ hourly scan: last run 2026-12-16 10:11 UTC
 - ✅ program rotation: 93 of 93 strategy / timeframe tests re-tested in the last 7 days
-- ⚠️ live watcher SILENT: no heartbeat for 22h13m (last 2026-12-15 09:46 UTC) - the PC may be off, asleep or offline
+- ✅ live watcher: last heartbeat 2026-12-16 08:25 UTC (59 min ago)
 - ✅ TEST setups closed this week (GitHub record): 10
 
 ## Totals
@@ -53,13 +53,13 @@ Alert eligibility combines TEST, PAPER and LIVE with overlapping versions counte
 
 ## Failure Lab (repairs for the loss causes)
 
-- new repair P04-MACD-SUPERTREND-V1-FRETEST: P04-MACD-SUPERTREND-V1@1.0 4h lost on overextended_entry - testing RETEST
-- P01-BREAKOUT-V1-FRETEST@1.0 4h (RETEST for false_breakout): +0.23R vs parent +0.18R, unseen +0.16R vs +0.12R - passed
-- P01-BREAKOUT-V2-FDISP-FNOTEXT@1.0 30m (NOTEXT for overextended_entry): +0.26R vs parent +0.03R, unseen +0.47R vs +0.18R - helped
-- P01-BREAKOUT-V2-FDISP-FRETEST@1.0 30m (RETEST for overextended_entry): +0.12R vs parent +0.03R, unseen +0.28R vs +0.18R - helped
-- P01-BREAKOUT-V2-FDISP@1.0 30m (DISP for false_breakout): +0.03R vs parent -0.01R, unseen +0.18R vs +0.12R - helped
-- P01-BREAKOUT-V2-FRETEST@1.0 30m (RETEST for false_breakout): +0.05R vs parent -0.01R, unseen +0.17R vs +0.12R - helped
-- repair record: RETEST helped 14 of 14, DISP helped 6 of 9, NOTEXT helped 5 of 5, HTF helped 0 of 1
+- P01-BREAKOUT-V1-FRETEST@1.0 4h (RETEST for false_breakout): +0.23R vs parent +0.19R, unseen +0.15R vs +0.14R - passed
+- P01-BREAKOUT-V2-FDISP-FNOTEXT@1.0 30m (NOTEXT for overextended_entry): +0.28R vs parent +0.05R, unseen +0.47R vs +0.19R - helped
+- P01-BREAKOUT-V2-FDISP-FRETEST@1.0 30m (RETEST for overextended_entry): +0.14R vs parent +0.05R, unseen +0.29R vs +0.19R - helped
+- P01-BREAKOUT-V2-FDISP@1.0 30m (DISP for false_breakout): +0.05R vs parent +0.01R, unseen +0.19R vs +0.12R - helped
+- P01-BREAKOUT-V2-FRETEST@1.0 30m (RETEST for false_breakout): +0.07R vs parent +0.01R, unseen +0.17R vs +0.12R - helped
+- repair record: RETEST helped 13 of 14, DISP helped 6 of 9, NOTEXT helped 5 of 5, HTF helped 0 of 1
+- 1 repair(s) waiting for their first test
 
 ## ⚡ Shock alarm (sudden moves between candle closes, information only)
 
@@ -138,8 +138,8 @@ Alert eligibility combines TEST, PAPER and LIVE with overlapping versions counte
 | P04-MACD-SUPERTREND-V2 | 1h | SOL | TEST | silent | 3 | 33 | +0.10R | +0.15R | 0 (+0.0R) | +0.04R | +0.10R over 3 trades: too early to say anything |
 | P04-MACD-SUPERTREND-V2 | 30m | SUI | TEST | silent | 3 | 67 | +0.82R | +0.87R | 0 (+0.0R) | +0.18R | +0.82R over 3 trades: too early to say anything |
 | P01-BREAKOUT-V1 | 4h | XRP | TEST | silent | 2 | 50 | +0.90R | +0.92R | 0 (+0.0R) | +0.09R | +0.90R over 2 trades: too early to say anything |
-| P01-BREAKOUT-V2 | 15m | SUI | TEST | silent | 2 | 0 | -1.12R | -1.04R | 0 (+0.0R) | +0.00R | -1.12R over 2 trades: too early to say anything |
-| P01-BREAKOUT-V2 | 1h | SUI | TEST | silent | 2 | 50 | +0.01R | +0.03R | 0 (+0.0R) | +0.14R | +0.01R over 2 trades: too early to say anything |
+| P01-BREAKOUT-V2 | 15m | SUI | TEST | silent | 2 | 0 | -1.12R | -1.04R | 0 (+0.0R) | -0.00R | -1.12R over 2 trades: too early to say anything |
+| P01-BREAKOUT-V2 | 1h | SUI | TEST | silent | 2 | 50 | +0.01R | +0.03R | 0 (+0.0R) | +0.13R | +0.01R over 2 trades: too early to say anything |
 | P01-BREAKOUT-V4 | 4h | XRP | TEST | silent | 2 | 50 | +0.61R | +0.62R | 0 (+0.0R) | +0.07R | +0.61R over 2 trades: too early to say anything |
 | P04-MACD-SUPERTREND-V1 | 4h | ETH | TEST | silent | 2 | 50 | +0.72R | +0.74R | 0 (+0.0R) | +0.17R | +0.72R over 2 trades: too early to say anything |
 | P04-MACD-SUPERTREND-V1 | 4h | ZEC | TEST | silent | 2 | 0 | -1.02R | -1.01R | 0 (+0.0R) | +0.12R | -1.02R over 2 trades: too early to say anything |
@@ -147,7 +147,7 @@ Alert eligibility combines TEST, PAPER and LIVE with overlapping versions counte
 | P08-SESSION-BREAKOUT-V2 | 30m | SUI | TEST | silent | 2 | 50 | +0.71R | +0.74R | 0 (+0.0R) | +0.11R | +0.71R over 2 trades: too early to say anything |
 | P12-LEADER-V1 | 4h | SUI | TEST | silent | 2 | 50 | -0.45R | -0.43R | 0 (+0.0R) | +0.01R | -0.45R over 2 trades: too early to say anything |
 | P12-LEADER-V3 | 1h | XRP | TEST | silent | 2 | 100 | +1.96R | +2.00R | 2 (+3.9R) | +0.07R | +1.96R over 2 trades: too early to say anything |
-| P01-BREAKOUT-V2 | 15m | XRP | TEST | silent | 1 | 0 | -1.19R | -1.06R | 0 (+0.0R) | -0.01R | -1.19R over 1 trade: too early to say anything |
+| P01-BREAKOUT-V2 | 15m | XRP | TEST | silent | 1 | 0 | -1.19R | -1.06R | 0 (+0.0R) | -0.02R | -1.19R over 1 trade: too early to say anything |
 | P01-BREAKOUT-V5 | 1h | BTC | TEST | silent | 1 | 0 | -1.15R | -1.05R | 0 (+0.0R) | +0.02R | -1.15R over 1 trade: too early to say anything |
 | P02-EMA-PULLBACK-V1 | 4h | ZEC | TEST | silent | 1 | 0 | -0.46R | -0.44R | 0 (+0.0R) | +0.04R | -0.46R over 1 trade: too early to say anything |
 | P03-FIB-PULLBACK-V2 | 1h | SUI | TEST | silent | 1 | 100 | +2.48R | +2.50R | 0 (+0.0R) | +0.04R | +2.48R over 1 trade: too early to say anything |
