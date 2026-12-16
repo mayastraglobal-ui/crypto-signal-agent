@@ -346,3 +346,7 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
 ### START EDEN 1d data: DEGRADED: volume 58x normal on candle 12-13 00:00 UTC (possible bad data)
 - timestamp: 2026-12-14 23:11 UTC · source: engine: hourly scan (data check) · evidence: FACT: measured by engine/data_quality.py · confidence: measured · strategy: - · asset: EDEN · timeframe: - · regime: - · review: 2027-01-13
   - signals from this data are blocked while it lasts
+
+### END EDEN 1d data: DEGRADED: volume 58x normal on candle 12-13 00:00 UTC (possible bad data); DEGRADED: volume 55x normal on candle 12-14 00:00 UTC (possible bad data); DEGRADED: volume 82x normal on candle 12-15 00:00 UTC (possible bad data)
+- timestamp: 2026-12-16 07:58 UTC · source: engine: hourly scan (data check) · evidence: FACT: the data passes the checks again · confidence: measured · strategy: - · asset: EDEN · timeframe: - · regime: - · review: 2027-01-15
+  - problem first seen 2026-12-14 23:11 UTC UTC
