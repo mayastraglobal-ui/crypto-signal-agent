@@ -2,7 +2,7 @@
 
 From journal/my_trades.csv on the branch `journal` (the live watcher's Telegram buttons, the plan result of every alert and your /result replies). Plan = the backtest rules followed on 5m candles, before fees. Report only: nothing here changes a strategy, a gate or a cost.
 
-Last journal entry: 2026-12-16 20:05 UTC
+Last journal entry: 2026-12-16 22:25 UTC
 - Telegram journal by alert label, all time. Plans are before fees. /result is self-reported.
   - LIVE · 9 alerts · plan +0.72R avg over 8 · 9 taken · /result +0.47R avg over 8
   - PAPER · 76 alerts · plan +0.56R avg over 62 · 69 taken · /result +0.82R avg over 54
