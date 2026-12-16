@@ -53951,3 +53951,32 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-16 14:15,ZEC,15m,FVG_FILLED,bull,,610.53,612.9,,NY AM,1h,WEAK_BEAR,,smc-1.0,Binance
 2026-12-16 15:00,ZEC,15m,SWEEP,bull,600.42,,,0.173,NY AM,1h,WEAK_BEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
 2026-12-16 15:00,ZEC,15m,OB_INVALID,bull,,606.12,612.95,,NY AM,1h,WEAK_BEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-16 16:00,BTC,4h,BOS,bear,43675.0,,,0.764,,1d,STRONG_BEAR,with displacement,smc-1.0,Binance
+2026-12-16 16:00,BTC,4h,ORDER_BLOCK,bear,,44127.26,44962.41,,,1d,STRONG_BEAR,last bullish candle before the displacement,smc-1.0,Binance
+2026-12-16 16:00,BTC,1h,BOS,bear,43411.0,,,1.057,Silver Bullet,4h,STRONG_BEAR,no displacement,smc-1.0,Binance
+2026-12-16 16:00,BTC,1h,FVG,bear,,43461.19,43700.0,0.432,Silver Bullet,4h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-16 15:30,BTC,30m,BOS,bear,43411.0,,,0.897,Silver Bullet,1h,STRONG_BEAR,no displacement,smc-1.0,Binance
+2026-12-16 16:00,BTC,30m,FVG,bear,,43134.7,43291.73,0.407,Silver Bullet,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-16 16:00,ETH,4h,BOS,bear,1351.2,,,1.079,,1d,STRONG_BEAR,with displacement,smc-1.0,Binance
+2026-12-16 16:00,ETH,4h,ORDER_BLOCK,bear,,1376.17,1404.39,,,1d,STRONG_BEAR,last bullish candle before the displacement,smc-1.0,Binance
+2026-12-16 16:00,ETH,4h,FVG_FILLED,bull,,1350.53,1379.35,,,1d,STRONG_BEAR,,smc-1.0,Binance
+2026-12-16 16:00,ETH,1h,FVG,bear,,1338.95,1366.01,1.492,Silver Bullet,4h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-16 16:00,ETH,30m,SWEEP,bull,1312.65,,,0.221,Silver Bullet,1h,WEAK_BEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-16 16:00,ETH,30m,FVG,bear,,1324.17,1334.66,0.783,Silver Bullet,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-16 15:15,ETH,15m,SWEEP,bull,1331.1,,,0.409,Silver Bullet,1h,WEAK_BEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-16 15:45,ETH,15m,SWEEP,bull,1312.65,,,0.289,Silver Bullet,1h,WEAK_BEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-16 15:45,ETH,15m,FVG,bear,,1322.46,1327.22,0.46,Silver Bullet,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-16 16:00,ETH,15m,FVG_RETRACE,bear,,1322.46,1327.22,,Silver Bullet,1h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-16 16:00,SOL,4h,BOS,bear,54.62,,,0.755,,1d,STRONG_BEAR,with displacement,smc-1.0,Binance
+2026-12-16 16:00,SOL,4h,ORDER_BLOCK,bear,,54.75,55.96,,,1d,STRONG_BEAR,last bullish candle before the displacement,smc-1.0,Binance
+2026-12-16 16:00,SOL,1h,FVG,bear,,54.59,54.86,0.422,Silver Bullet,4h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-16 15:30,SOL,15m,WEAK_BREAK,bear,54.16,,,0.032,Silver Bullet,1h,WEAK_BEAR,no displacement,smc-1.0,Binance
+2026-12-16 15:45,SOL,15m,SWEEP,bull,53.77,,,0.488,Silver Bullet,1h,WEAK_BEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-16 16:00,XRP,4h,WEAK_BREAK,bear,0.732,,,0.757,,1d,STRONG_BEAR,no displacement,smc-1.0,Binance
+2026-12-16 16:00,XRP,1h,FVG,bear,,0.7281,0.7311,0.416,Silver Bullet,4h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-16 15:30,XRP,15m,SWEEP,bull,0.7244,,,0.109,Silver Bullet,1h,WEAK_BEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-16 15:45,XRP,15m,BOS,bear,0.7244,,,0.297,Silver Bullet,1h,WEAK_BEAR,no displacement,smc-1.0,Binance
+2026-12-16 16:00,XRP,15m,OB_INVALID,bull,,0.7223,0.7311,,Silver Bullet,1h,WEAK_BEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-16 15:15,ZEC,15m,BREAKER_RETEST,bear,,606.12,612.95,,Silver Bullet,1h,WEAK_BEAR,failed order block retested from the other side,smc-1.0,Binance
+2026-12-16 16:15,ZEC,15m,SWEEP,bull,595.01,,,0.204,,1h,STRONG_BEAR,"sell-side liquidity swept (PDL, swing low)",smc-1.0,Binance
+2026-12-16 16:15,ZEC,15m,FVG,bear,,603.26,607.62,0.613,,1h,STRONG_BEAR,,smc-1.0,Binance

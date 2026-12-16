@@ -1,11 +1,11 @@
 {
- "utc": "2026-12-16 15:11",
+ "utc": "2026-12-16 16:16",
  "performance": {
   "by_stage": {
    "APPROVED": {
     "label": "LIVE",
-    "logged": 27,
-    "blocked": 25,
+    "logged": 34,
+    "blocked": 32,
     "unfilled": 0,
     "pending": 0,
     "open": 0,
@@ -24,11 +24,11 @@
    },
    "PAPER_TRADING": {
     "label": "PAPER",
-    "logged": 180,
+    "logged": 198,
     "blocked": 0,
     "unfilled": 8,
-    "pending": 0,
-    "open": 0,
+    "pending": 15,
+    "open": 3,
     "unresolved": 0,
     "n": 172,
     "wins": 85,
@@ -44,11 +44,11 @@
    },
    "VALIDATION": {
     "label": "VALIDATION",
-    "logged": 30,
+    "logged": 33,
     "blocked": 0,
     "unfilled": 0,
     "pending": 0,
-    "open": 0,
+    "open": 3,
     "unresolved": 0,
     "n": 30,
     "wins": 14,
@@ -64,11 +64,11 @@
    },
    "TEST": {
     "label": "TEST",
-    "logged": 371,
+    "logged": 376,
     "blocked": 0,
     "unfilled": 24,
-    "pending": 2,
-    "open": 9,
+    "pending": 6,
+    "open": 10,
     "unresolved": 0,
     "n": 336,
     "wins": 123,
@@ -93,7 +93,7 @@
     "avg_r": 2.481
    }
   },
-  "rows": 608,
+  "rows": 641,
   "duplicates": 0,
   "conflicts": 0,
   "unknown": 0,

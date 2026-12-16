@@ -1,9 +1,9 @@
 {
- "last_entry_utc": "2026-12-16 13:00",
+ "last_entry_utc": "2026-12-16 16:01",
  "days": 30,
  "all": {
-  "alerts": 99,
-  "took": 92,
+  "alerts": 104,
+  "took": 97,
   "skipped": 1,
   "no_answer": 6,
   "plan_took": {
@@ -57,11 +57,11 @@
     "wins": 0
    }
   },
-  "missing_result": 3
+  "missing_result": 8
  },
  "recent": {
-  "alerts": 57,
-  "took": 53,
+  "alerts": 62,
+  "took": 58,
   "skipped": 1,
   "no_answer": 3,
   "plan_took": {
@@ -115,12 +115,12 @@
     "wins": 0
    }
   },
-  "missing_result": 2
+  "missing_result": 7
  },
  "by_label": {
   "LIVE": {
-   "alerts": 8,
-   "took": 8,
+   "alerts": 9,
+   "took": 9,
    "skipped": 0,
    "no_answer": 0,
    "plan_took": {
@@ -174,11 +174,11 @@
      "wins": 0
     }
    },
-   "missing_result": 0
+   "missing_result": 1
   },
   "PAPER": {
-   "alerts": 70,
-   "took": 63,
+   "alerts": 74,
+   "took": 67,
    "skipped": 1,
    "no_answer": 6,
    "plan_took": {
@@ -232,7 +232,7 @@
      "wins": 0
     }
    },
-   "missing_result": 2
+   "missing_result": 6
   },
   "TEST": {
    "alerts": 21,
@@ -306,8 +306,8 @@
   },
   {
    "cell": "P01-BREAKOUT-V2 30m",
-   "alerts": 4,
-   "took": 2,
+   "alerts": 5,
+   "took": 3,
    "skipped": 1,
    "plan_avg_r": 1.625,
    "plan_n": 4,
@@ -416,8 +416,8 @@
   },
   {
    "cell": "donchian_breakout-VEXIT 4h",
-   "alerts": 16,
-   "took": 14,
+   "alerts": 17,
+   "took": 15,
    "skipped": 0,
    "plan_avg_r": 0.58,
    "plan_n": 16,
@@ -436,8 +436,8 @@
   },
   {
    "cell": "donchian_breakout-VEXIT-FDISP-FRETEST 4h",
-   "alerts": 2,
-   "took": 2,
+   "alerts": 5,
+   "took": 5,
    "skipped": 0,
    "plan_avg_r": 2.5,
    "plan_n": 2,
@@ -586,6 +586,174 @@
   }
  ],
  "live_comparison": [
+  {
+   "match": "blocked by scanner",
+   "trade_id": "scan:BTC-4h-donchian_breakout-VEXIT-2026-12-16 15:59",
+   "signal_id": "BTC-4h-donchian_breakout-VEXIT-2026-12-16 15:59",
+   "coin": "BTC",
+   "strategy": "donchian_breakout-VEXIT",
+   "version": "1.0",
+   "tf": "4h",
+   "side": "SHORT",
+   "signal_utc": "2026-12-16 15:59",
+   "sent_utc": "2026-12-16 16:00",
+   "alert_id": "6b22b59e103",
+   "scanner_entry": "42846.71",
+   "watcher_entry": "42824.5",
+   "scanner_status": "NO_TRADE",
+   "risk_blocks": "path",
+   "scanner_exit": "2026-12-16 16:16",
+   "scanner_reason": "NO_TRADE",
+   "watcher_exit": null,
+   "watcher_status": null,
+   "scanner_net_r": "",
+   "watcher_plan_r": null,
+   "reported_r": null
+  },
+  {
+   "match": "scanner only",
+   "trade_id": "scan:BTC-4h-donchian_breakout-2026-12-16 15:59",
+   "signal_id": "BTC-4h-donchian_breakout-2026-12-16 15:59",
+   "coin": "BTC",
+   "strategy": "donchian_breakout",
+   "version": "1.0",
+   "tf": "4h",
+   "side": "SHORT",
+   "signal_utc": "2026-12-16 15:59",
+   "sent_utc": null,
+   "alert_id": null,
+   "scanner_entry": "42846.71",
+   "watcher_entry": null,
+   "scanner_status": "NO_TRADE",
+   "risk_blocks": "rr_tp1;path",
+   "scanner_exit": "2026-12-16 16:16",
+   "scanner_reason": "NO_TRADE",
+   "watcher_exit": null,
+   "watcher_status": null,
+   "scanner_net_r": "",
+   "watcher_plan_r": null,
+   "reported_r": null
+  },
+  {
+   "match": "scanner only",
+   "trade_id": "scan:ETH-4h-donchian_breakout-2026-12-16 15:59",
+   "signal_id": "ETH-4h-donchian_breakout-2026-12-16 15:59",
+   "coin": "ETH",
+   "strategy": "donchian_breakout",
+   "version": "1.0",
+   "tf": "4h",
+   "side": "SHORT",
+   "signal_utc": "2026-12-16 15:59",
+   "sent_utc": null,
+   "alert_id": null,
+   "scanner_entry": "1315.1",
+   "watcher_entry": null,
+   "scanner_status": "NO_TRADE",
+   "risk_blocks": "rr_tp1;path",
+   "scanner_exit": "2026-12-16 16:16",
+   "scanner_reason": "NO_TRADE",
+   "watcher_exit": null,
+   "watcher_status": null,
+   "scanner_net_r": "",
+   "watcher_plan_r": null,
+   "reported_r": null
+  },
+  {
+   "match": "scanner only",
+   "trade_id": "scan:ETH-4h-donchian_breakout-VEXIT-2026-12-16 15:59",
+   "signal_id": "ETH-4h-donchian_breakout-VEXIT-2026-12-16 15:59",
+   "coin": "ETH",
+   "strategy": "donchian_breakout-VEXIT",
+   "version": "1.0",
+   "tf": "4h",
+   "side": "SHORT",
+   "signal_utc": "2026-12-16 15:59",
+   "sent_utc": null,
+   "alert_id": null,
+   "scanner_entry": "1315.1",
+   "watcher_entry": null,
+   "scanner_status": "NO_TRADE",
+   "risk_blocks": "path",
+   "scanner_exit": "2026-12-16 16:16",
+   "scanner_reason": "NO_TRADE",
+   "watcher_exit": null,
+   "watcher_status": null,
+   "scanner_net_r": "",
+   "watcher_plan_r": null,
+   "reported_r": null
+  },
+  {
+   "match": "scanner only",
+   "trade_id": "scan:ETH-4h-donchian_breakout-VEXIT-FDISP-2026-12-16 15:59",
+   "signal_id": "ETH-4h-donchian_breakout-VEXIT-FDISP-2026-12-16 15:59",
+   "coin": "ETH",
+   "strategy": "donchian_breakout-VEXIT-FDISP",
+   "version": "1.0",
+   "tf": "4h",
+   "side": "SHORT",
+   "signal_utc": "2026-12-16 15:59",
+   "sent_utc": null,
+   "alert_id": null,
+   "scanner_entry": "1315.1",
+   "watcher_entry": null,
+   "scanner_status": "NO_TRADE",
+   "risk_blocks": "path",
+   "scanner_exit": "2026-12-16 16:16",
+   "scanner_reason": "NO_TRADE",
+   "watcher_exit": null,
+   "watcher_status": null,
+   "scanner_net_r": "",
+   "watcher_plan_r": null,
+   "reported_r": null
+  },
+  {
+   "match": "scanner only",
+   "trade_id": "scan:XRP-4h-donchian_breakout-2026-12-16 15:59",
+   "signal_id": "XRP-4h-donchian_breakout-2026-12-16 15:59",
+   "coin": "XRP",
+   "strategy": "donchian_breakout",
+   "version": "1.0",
+   "tf": "4h",
+   "side": "SHORT",
+   "signal_utc": "2026-12-16 15:59",
+   "sent_utc": null,
+   "alert_id": null,
+   "scanner_entry": "0.7208",
+   "watcher_entry": null,
+   "scanner_status": "NO_TRADE",
+   "risk_blocks": "rr_tp1;path",
+   "scanner_exit": "2026-12-16 16:16",
+   "scanner_reason": "NO_TRADE",
+   "watcher_exit": null,
+   "watcher_status": null,
+   "scanner_net_r": "",
+   "watcher_plan_r": null,
+   "reported_r": null
+  },
+  {
+   "match": "scanner only",
+   "trade_id": "scan:XRP-4h-donchian_breakout-VEXIT-2026-12-16 15:59",
+   "signal_id": "XRP-4h-donchian_breakout-VEXIT-2026-12-16 15:59",
+   "coin": "XRP",
+   "strategy": "donchian_breakout-VEXIT",
+   "version": "1.0",
+   "tf": "4h",
+   "side": "SHORT",
+   "signal_utc": "2026-12-16 15:59",
+   "sent_utc": null,
+   "alert_id": null,
+   "scanner_entry": "0.7208",
+   "watcher_entry": null,
+   "scanner_status": "NO_TRADE",
+   "risk_blocks": "path",
+   "scanner_exit": "2026-12-16 16:16",
+   "scanner_reason": "NO_TRADE",
+   "watcher_exit": null,
+   "watcher_status": null,
+   "scanner_net_r": "",
+   "watcher_plan_r": null,
+   "reported_r": null
+  },
   {
    "match": "scanner only",
    "trade_id": "scan:ETH-4h-donchian_breakout-2026-12-05 15:59",
@@ -1260,9 +1428,9 @@
   }
  ],
  "live_match_counts": {
-  "scanner only": 20,
+  "blocked by scanner": 6,
+  "scanner only": 26,
   "paired": 2,
-  "blocked by scanner": 5,
   "watcher only": 1
  }
 }
