@@ -1,11 +1,11 @@
 {
- "state": "SILENT",
- "checked_utc": "2026-12-16 07:59",
- "last_utc": "2026-12-15 09:46",
- "age_min": 1333,
+ "state": "OK",
+ "checked_utc": "2026-12-16 09:24",
+ "last_utc": "2026-12-16 08:25",
+ "age_min": 59,
  "heartbeat": {
-  "utc": "2026-12-15 09:46",
-  "started_utc": "2026-12-14 13:18",
+  "utc": "2026-12-16 08:25",
+  "started_utc": "2026-12-16 08:14",
   "feed": "OKX USDT perpetuals",
   "coins": [
    "BTC",
@@ -14,7 +14,7 @@
    "XRP",
    "ZEC"
   ],
-  "last_check_utc": "2026-12-15 09:46",
+  "last_check_utc": "2026-12-16 08:25",
   "last_check_ok": true,
   "fails": 0,
   "watching": {
@@ -27,7 +27,7 @@
   "tests_on": true,
   "code_old": false,
   "shock_on": true,
-  "commands": "read 1 min ago"
+  "commands": "read 0 min ago"
  },
- "text": "live watcher SILENT: no heartbeat for 22h13m (last 2026-12-15 09:46 UTC) - the PC may be off, asleep or offline"
+ "text": "live watcher: last heartbeat 2026-12-16 08:25 UTC (59 min ago)"
 }
