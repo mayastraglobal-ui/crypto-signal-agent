@@ -1,11 +1,11 @@
 {
- "last_entry_utc": "2026-12-16 22:25",
+ "last_entry_utc": "2026-12-17 00:00",
  "days": 30,
  "all": {
-  "alerts": 106,
+  "alerts": 107,
   "took": 99,
   "skipped": 1,
-  "no_answer": 6,
+  "no_answer": 7,
   "plan_took": {
    "n": 82,
    "total_r": 54.907,
@@ -60,10 +60,10 @@
   "missing_result": 9
  },
  "recent": {
-  "alerts": 64,
+  "alerts": 65,
   "took": 60,
   "skipped": 1,
-  "no_answer": 3,
+  "no_answer": 4,
   "plan_took": {
    "n": 44,
    "total_r": 3.558,
@@ -177,10 +177,10 @@
    "missing_result": 1
   },
   "PAPER": {
-   "alerts": 76,
+   "alerts": 77,
    "took": 69,
    "skipped": 1,
-   "no_answer": 6,
+   "no_answer": 7,
    "plan_took": {
     "n": 55,
     "total_r": 31.368,
@@ -336,7 +336,7 @@
   },
   {
    "cell": "P03-FIB-PULLBACK-V5 1h",
-   "alerts": 6,
+   "alerts": 7,
    "took": 6,
    "skipped": 0,
    "plan_avg_r": -0.3,
