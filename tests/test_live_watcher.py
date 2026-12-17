@@ -125,6 +125,37 @@ class EndToEnd(unittest.TestCase):
         trades["older"] = dict(label="LIVE", id="old")
         self.assertIn("0.00% known + 1 unknown", self.w.status_text(self.hour))
 
+    def test_live_signal_keeps_trigger_levels_through_confirmation(self):
+        self.w.watch = [(dict(self.plain, confirm_5m=True, gate="standard", one_trade=False), "1h", "LIVE")]
+        self.w.RK["events"] = []
+        prepare = sc.prepare_coin
+
+        def with_support(*args):
+            pc = prepare(*args)
+            fr = pc["frames"]["1h"]
+            price = float(fr["df"]["close"].iloc[-1])
+            fr["feats"]["support"] = price - 1
+            fr["feats"]["smc_liq_below"] = np.nan
+            return pc
+
+        def plan(s, t, d, entry, *args, **kwargs):
+            return 2.0, [entry - 4, entry - 6], [0.5, 0.5]
+
+        with self.fire(-1), mock.patch.object(sc, "prepare_coin", side_effect=with_support), \
+                mock.patch.object(sc, "plan_trade", side_effect=plan):
+            self.assertEqual(self.w.tick(self.hour + 8000), [])
+        pending, = self.w.pending
+        entry = pending["entry"]
+        self.assertEqual(pending["levels"], [entry - 1])
+        self.assertTrue(self.w._path_blocked(pending))
+        # The confirmed short starts below the original support, so it no longer blocks.
+        m5 = dict(close=[entry - 2], close_time=[self.hour + 300000 - 1])
+        with mock.patch.object(sc, "m5_arrays", return_value=m5), \
+                mock.patch.object(c5m, "check", return_value=dict(state=c5m.CONFIRMED, idx=0, smc=[])):
+            confirmed, = self.w.confirmations("BTC", dict(frames={}), self.hour + 308000)
+        self.assertEqual(confirmed["levels"], [entry - 1])
+        self.assertFalse(self.w._path_blocked(confirmed))
+
     def test_tp1_warning_and_group_ranking_use_the_configured_minimum(self):
         # Both targets exceed 2R. Only the second meets the configured 3R minimum.
         self.w.RK["min_tp1_r"] = 3.0

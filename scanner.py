@@ -2788,9 +2788,7 @@ def main():
                                      regime=regime_at(reg, tf, t_i),
                                      conditions=att.conditions(ctx, t_i, d, s, att_cfg),
                                      facts=briefs.facts_at(feats, t_i, d),
-                                     levels=[float(feats[c].iloc[t_i]) for c in
-                                             (("smc_liq_above", "resistance") if d == 1 else
-                                              ("smc_liq_below", "support")) if c in feats],   # section 14 step 10
+                                     levels=rk.path_levels(feats, t_i, d),
                                      session=ctx["kz"][t_i] or ("outside killzones" if ctx["intraday"] else "n/a"),
                                      rsi=float(ns["rsi"](ns["close"], 14).iloc[t_i]),
                                      vol_ratio=float(df["volume"].iloc[t_i] / ns["vol_sma"](20).iloc[t_i])))

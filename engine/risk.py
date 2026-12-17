@@ -321,6 +321,18 @@ def meets_min_tp1_r(direction, entry, tp1, risk_distance, minimum_r):
     return np.isfinite(reward_r) and reward_r >= minimum_r - 1e-9
 
 
+def path_levels(feats, t, d):
+    """Freeze finite opposing levels from the signal candle for both LIVE checks."""
+    names = ("smc_liq_above", "resistance") if d == 1 else ("smc_liq_below", "support")
+    levels = []
+    for name in names:
+        if feats is not None and name in feats:
+            value = feats[name].iloc[t]
+            if pd.notna(value) and np.isfinite(value):
+                levels.append(float(value))
+    return levels
+
+
 def path_blocked(d, entry, tp1, R, levels, margin_r):
     """True when an OPPOSING level (long: pools / resistance above, short: below) lies between entry and TP1."""
     lim = tp1 - d * margin_r * R
