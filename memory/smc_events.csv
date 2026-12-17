@@ -54103,3 +54103,19 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-16 23:45,ZEC,15m,SWEEP,bear,652.04,,,0.201,,1h,TRANSITION,buy-side liquidity swept (swing high),smc-1.0,Binance
 2026-12-16 23:45,ZEC,15m,FVG_FILLED,bear,,636.83,653.24,,,1h,TRANSITION,,smc-1.0,Binance
 2026-12-17 00:00,ZEC,15m,WEAK_BREAK,bull,652.04,,,0.021,,1h,TRANSITION,no displacement,smc-1.0,Binance
+2026-12-17 01:00,BTC,1h,SWEEP,bear,44435.99,,,0.309,,4h,STRONG_BEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-17 01:00,BTC,30m,SWEEP,bear,44435.99,,,0.46,,1h,WEAK_BEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-17 01:00,BTC,30m,WEAK_BREAK,bull,44295.42,,,0.218,,1h,WEAK_BEAR,no displacement,smc-1.0,Binance
+2026-12-17 01:00,BTC,30m,FVG,bull,,44076.79,44203.5,0.352,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-17 00:45,BTC,15m,CHOCH,bull,44295.42,,,0.668,,1h,STRONG_BEAR,with displacement,smc-1.0,Binance
+2026-12-17 00:45,BTC,15m,ORDER_BLOCK,bull,,43954.9,44133.59,,,1h,STRONG_BEAR,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-17 00:45,BTC,15m,FVG,bull,,44133.59,44203.5,0.282,,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-17 01:00,BTC,15m,FVG,bull,,44235.85,44321.99,0.351,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-17 01:00,ETH,1h,OB_RETEST,bear,,1366.86,1381.25,,,4h,WEAK_BEAR,first return into the order block,smc-1.0,Binance
+2026-12-17 01:00,ETH,1h,FVG_FILLED,bear,,1338.95,1366.01,,,4h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-17 00:30,ETH,30m,FVG_FILLED,bear,,1351.72,1366.01,,,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-17 01:00,ETH,30m,OB_RETEST,bear,,1372.62,1381.25,,,1h,STRONG_BEAR,first return into the order block,smc-1.0,Binance
+2026-12-17 00:30,ETH,15m,BOS,bull,1362.29,,,0.166,,1h,STRONG_BEAR,no displacement,smc-1.0,Binance
+2026-12-17 00:30,ETH,15m,FVG_FILLED,bear,,1351.72,1365.57,,,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-17 01:00,ETH,15m,FVG,bull,,1366.41,1368.32,0.262,,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-17 00:30,XRP,15m,FVG_FILLED,bull,,0.7301,0.7317,,,1h,STRONG_BEAR,,smc-1.0,Binance
