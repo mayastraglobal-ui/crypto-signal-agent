@@ -54515,3 +54515,17 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-17 17:15,ZEC,15m,FVG_RETRACE,bear,,669.2,673.3,,,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
 2026-12-17 17:15,ZEC,15m,FVG_FILLED,bear,,669.2,673.3,,,1h,TRANSITION,,smc-1.0,Binance
 2026-12-17 18:00,ZEC,15m,FVG,bull,,669.3,672.1,0.439,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-17 19:00,BTC,1h,FVG,bull,,45890.0,46067.0,0.324,,4h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-17 18:30,BTC,30m,FVG_RETRACE,bull,,45890.0,46170.31,,,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-17 18:15,BTC,15m,BOS,bull,46408.57,,,0.158,,1h,TRANSITION,no displacement,smc-1.0,Binance
+2026-12-17 18:15,BTC,15m,OB_INVALID,bear,,46250.0,46421.54,,,1h,TRANSITION,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-17 18:30,BTC,15m,BREAKER_RETEST,bull,,46250.0,46421.54,,,1h,TRANSITION,failed order block retested from the other side,smc-1.0,Binance
+2026-12-17 19:00,ETH,1h,BREAKER_RETEST,bull,,1477.83,1488.91,,,4h,TRANSITION,failed order block retested from the other side,smc-1.0,Binance
+2026-12-17 18:30,ETH,30m,FVG_RETRACE,bull,,1484.6,1491.02,,,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-17 18:30,ETH,30m,FVG_FILLED,bull,,1484.6,1491.02,,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-17 18:30,ETH,15m,FVG_FILLED,bull,,1484.6,1493.23,,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-17 19:00,SOL,1h,BREAKER_RETEST,bull,,57.37,58.0,,,4h,WEAK_BEAR,failed order block retested from the other side,smc-1.0,Binance
+2026-12-17 18:30,SOL,30m,FVG_RETRACE,bull,,57.81,58.16,,,1h,EXPANSION,first retrace into the gap,smc-1.0,Binance
+2026-12-17 18:30,SOL,15m,FVG_RETRACE,bull,,57.81,58.13,,,1h,EXPANSION,first retrace into the gap,smc-1.0,Binance
+2026-12-17 19:00,XRP,30m,FVG_RETRACE,bull,,0.7739,0.7759,,,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-17 19:00,ZEC,1h,FVG,bull,,665.7,673.9,0.67,,4h,WEAK_BEAR,,smc-1.0,Binance
