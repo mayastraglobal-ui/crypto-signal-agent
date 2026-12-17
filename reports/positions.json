@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-17 12:11",
+ "generated_utc": "2026-12-17 13:11",
  "book": {
-  "utc": "2026-12-17 12:11",
-  "beijing": "2026-12-17 20:11",
+  "utc": "2026-12-17 13:11",
+  "beijing": "2026-12-17 21:11",
   "active": [],
   "awaiting": [],
   "paper": [],
@@ -268,7 +268,7 @@
   "empty": false
  },
  "text": [
-  "POSITION BOOK \u2014 2026-12-17 12:11 UTC / 2026-12-17 20:11 Beijing",
+  "POSITION BOOK \u2014 2026-12-17 13:11 UTC / 2026-12-17 21:11 Beijing",
   "Active:    none",
   "Awaiting:  none",
   "Paper:     none",
@@ -342,7 +342,7 @@
    "stage": "VALIDATION",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "1/5",
+   "rules_true": "2/5",
    "missing": null
   },
   {
@@ -1545,123 +1545,5 @@
    "missing": "close < 0"
   }
  ],
- "events_this_run": [
-  {
-   "time_utc": "2026-12-17 12:11",
-   "id": "BTC-4h-donchian_breakout-VEXIT-FRETEST-2026-12-16 15:59",
-   "coin": "BTC",
-   "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT-FRETEST",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "from_state": "POSITION_ACTIVE",
-   "to_state": "CLOSED",
-   "price": null,
-   "note": "SL -1.03R"
-  },
-  {
-   "time_utc": "2026-12-17 12:11",
-   "id": "BTC-4h-donchian_breakout-VEXIT-FDISP-FRETEST-2026-12-16 15:59",
-   "coin": "BTC",
-   "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT-FDISP-FRETEST",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "from_state": "POSITION_ACTIVE",
-   "to_state": "CLOSED",
-   "price": null,
-   "note": "SL -1.03R"
-  },
-  {
-   "time_utc": "2026-12-17 12:11",
-   "id": "BTC-4h-donchian_breakout-VEXIT-S4-FRETEST-S4-2026-12-16 15:59",
-   "coin": "BTC",
-   "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT-S4-FRETEST-S4",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "from_state": "POSITION_ACTIVE",
-   "to_state": "CLOSED",
-   "price": null,
-   "note": "SL -1.03R"
-  },
-  {
-   "time_utc": "2026-12-17 12:11",
-   "id": "BTC-4h-donchian_breakout-VEXIT-FDISP-S1-FRETEST-2026-12-16 15:59",
-   "coin": "BTC",
-   "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT-FDISP-S1-FRETEST",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "from_state": "POSITION_ACTIVE",
-   "to_state": "CLOSED",
-   "price": null,
-   "note": "SL -1.03R"
-  },
-  {
-   "time_utc": "2026-12-17 12:11",
-   "id": "BTC-4h-P01-BREAKOUT-V1-FRETEST-2026-12-16 15:59",
-   "coin": "BTC",
-   "tf": "4h",
-   "strategy": "P01-BREAKOUT-V1-FRETEST",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "from_state": "POSITION_ACTIVE",
-   "to_state": "CLOSED",
-   "price": null,
-   "note": "SL -1.03R"
-  },
-  {
-   "time_utc": "2026-12-17 12:11",
-   "id": "BTC-4h-P01-BREAKOUT-V1-2026-12-16 15:59",
-   "coin": "BTC",
-   "tf": "4h",
-   "strategy": "P01-BREAKOUT-V1",
-   "version": "1.0",
-   "stage": "TEST",
-   "from_state": "POSITION_ACTIVE",
-   "to_state": "CLOSED",
-   "price": null,
-   "note": "SL -1.03R"
-  },
-  {
-   "time_utc": "2026-12-17 12:11",
-   "id": "XRP-4h-donchian_breakout-VEXIT-FRETEST-2026-12-16 15:59",
-   "coin": "XRP",
-   "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT-FRETEST",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "from_state": "POSITION_ACTIVE",
-   "to_state": "CLOSED",
-   "price": null,
-   "note": "SL -1.04R"
-  },
-  {
-   "time_utc": "2026-12-17 12:11",
-   "id": "XRP-4h-donchian_breakout-VEXIT-S4-FRETEST-S4-2026-12-16 15:59",
-   "coin": "XRP",
-   "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT-S4-FRETEST-S4",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "from_state": "POSITION_ACTIVE",
-   "to_state": "CLOSED",
-   "price": null,
-   "note": "SL -1.04R"
-  },
-  {
-   "time_utc": "2026-12-17 12:11",
-   "id": "XRP-4h-P01-BREAKOUT-V1-FRETEST-2026-12-16 15:59",
-   "coin": "XRP",
-   "tf": "4h",
-   "strategy": "P01-BREAKOUT-V1-FRETEST",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "from_state": "POSITION_ACTIVE",
-   "to_state": "CLOSED",
-   "price": null,
-   "note": "SL -1.04R"
-  }
- ]
+ "events_this_run": []
 }
