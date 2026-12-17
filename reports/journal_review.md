@@ -2,24 +2,24 @@
 
 From journal/my_trades.csv on the branch `journal` (the live watcher's Telegram buttons, the plan result of every alert and your /result replies). Plan = the backtest rules followed on 5m candles, before fees. Report only: nothing here changes a strategy, a gate or a cost.
 
-Last journal entry: 2026-12-17 01:45 UTC
+Last journal entry: 2026-12-17 05:46 UTC
 - Telegram journal by alert label, all time. Plans are before fees. /result is self-reported.
-  - LIVE · 9 alerts · plan +0.53R avg over 9 · 9 taken · /result +0.47R avg over 8
-  - PAPER · 77 alerts · plan +0.55R avg over 64 · 69 taken · /result +0.82R avg over 54
+  - LIVE · 9 alerts · plan +0.53R avg over 9 · 9 taken · /result +0.53R avg over 9
+  - PAPER · 77 alerts · plan +0.52R avg over 65 · 69 taken · /result +0.76R avg over 56
   - TEST · 21 alerts · plan +0.93R avg over 19 · 21 taken · /result +0.97R avg over 18
 - Combined journal labels below.
 - Last 30 days: 65 alerts · took 60 · skipped 1 · no answer 4
-  - plan result: took +0.08R avg over 46 · skipped +2.50R avg over 1 · no answer +0.75R avg over 4
-  - self-reported results: +0.13R avg over 43 · gap to the plan +0.10R per trade (43)
+  - plan result: took +0.05R avg over 47 · skipped +2.50R avg over 1 · no answer +0.75R avg over 4
+  - self-reported results: +0.10R avg over 46 · gap to the plan +0.10R per trade (46)
 - All time: 107 alerts · took 99 · skipped 1 · no answer 7
-  - plan result: took +0.65R avg over 84 · skipped +2.50R avg over 1 · no answer +0.00R avg over 7
-  - self-reported results: +0.82R avg over 80 · gap to the plan +0.18R per trade (80)
+  - plan result: took +0.63R avg over 85 · skipped +2.50R avg over 1 · no answer +0.00R avg over 7
+  - self-reported results: +0.78R avg over 83 · gap to the plan +0.18R per trade (83)
 - Per strategy (all time): cell · alerts · took · plan avg · your avg
   - P01-BREAKOUT-V1 4h · 1 · 1 · -1.00R (1) · -1.20R (1)
   - P01-BREAKOUT-V2 30m · 5 · 3 · +1.10R (5) · +1.33R (3)
   - P01-BREAKOUT-V5 1h · 1 · 1 · -1.00R (1) · -1.20R (1)
   - P02-EMA-PULLBACK-V4 4h · 1 · 1 · +3.88R (1) · +3.90R (1)
-  - P03-FIB-PULLBACK-V5 1h · 7 · 6 · -0.21R (7) · -0.30R (5)
+  - P03-FIB-PULLBACK-V5 1h · 7 · 6 · -0.21R (7) · -0.42R (6)
   - P04-MACD-SUPERTREND-V5 30m · 1 · 1 · -1.00R (1) · -1.08R (1)
   - P05-RANGE-REVERSAL-V4 4h · 1 · 1 · -1.00R (1) · -1.20R (1)
   - P07-SQUEEZE-RETEST-V1 4h · 2 · 2 · +2.50R (2) · +2.50R (2)
@@ -27,16 +27,16 @@ Last journal entry: 2026-12-17 01:45 UTC
   - P12-LEADER-V1 4h · 1 · 1 · -1.00R (1) · -1.20R (1)
   - P12-LEADER-V2 4h · 4 · 4 · -0.60R (3) · -0.60R (3)
   - TRD-H4-BREAKOUT-S3 1h · 16 · 16 · +0.77R (16) · +0.80R (14)
-  - donchian_breakout-VEXIT 4h · 17 · 15 · +0.49R (17) · +0.91R (14)
+  - donchian_breakout-VEXIT 4h · 17 · 15 · +0.49R (17) · +0.92R (15)
   - donchian_breakout-VEXIT-FDISP 4h · 17 · 17 · +1.69R (17) · +2.02R (17)
-  - donchian_breakout-VEXIT-FDISP-FRETEST 4h · 5 · 5 · +2.50R (2) · +2.50R (2)
+  - donchian_breakout-VEXIT-FDISP-FRETEST 4h · 5 · 5 · +1.33R (3) · +1.33R (3)
   - donchian_breakout-VEXIT-FDISP-S2 4h · 8 · 6 · -0.42R (6) · -1.00R (4)
   - donchian_breakout-VEXIT-FRETEST 4h · 16 · 16 · -0.12R (8) · +0.12R (8)
   - donchian_breakout-VEXIT-S4 4h · 2 · 1 · -1.00R (2) · -1.00R (1)
 - With vs without the 5m check (the same setups):
-  - 4h: every setup without the 5m check -1.00R over 2 · the ones the 5m check passed none yet · the ones it rejected -1.00R over 2 · alerts sent (5m entry) +0.70R over 62 (plan results, before fees)
+  - 4h: every setup without the 5m check -1.00R over 2 · the ones the 5m check passed none yet · the ones it rejected -1.00R over 2 · alerts sent (5m entry) +0.67R over 63 (plan results, before fees)
 - Findings:
-  - Self-reported results are above the plan (+0.18R per trade across 80 paired results). The gap alone cannot identify the cause. You control cost assumptions and the agent never changes them.
+  - Self-reported results are above the plan (+0.18R per trade across 83 paired results). The gap alone cannot identify the cause. You control cost assumptions and the agent never changes them.
 
 ## LIVE scanner and watcher comparison
 
@@ -48,7 +48,7 @@ Latest 30 of 35 records, UTC. Scanner R includes modeled fees. Watcher plan R is
 
 | Signal / alert | Setup | Match | Scanner entry / exit / net R | Watcher entry / exit / plan R | Reported R | Alert ID |
 |---|---|---|---|---|---|---|
-| 2026-12-16 15:59 / 2026-12-16 16:00 | BTC SHORT donchian_breakout-VEXIT 1.0 4h | blocked by scanner / path | 42846.71 / NO_TRADE / 2026-12-16 16:16 / — | 42824.5 / plan / 2026-12-17 01:40 / -1.0 | — | 6b22b59e103 |
+| 2026-12-16 15:59 / 2026-12-16 16:00 | BTC SHORT donchian_breakout-VEXIT 1.0 4h | blocked by scanner / path | 42846.71 / NO_TRADE / 2026-12-16 16:16 / — | 42824.5 / plan / 2026-12-17 01:40 / -1.0 | 1.0 | 6b22b59e103 |
 | 2026-12-16 15:59 / — | BTC SHORT donchian_breakout 1.0 4h | scanner only / rr_tp1;path | 42846.71 / NO_TRADE / 2026-12-16 16:16 / — | — / — / — / — | — | — |
 | 2026-12-16 15:59 / — | ETH SHORT donchian_breakout 1.0 4h | scanner only / rr_tp1;path | 1315.1 / NO_TRADE / 2026-12-16 16:16 / — | — / — / — / — | — | — |
 | 2026-12-16 15:59 / — | ETH SHORT donchian_breakout-VEXIT 1.0 4h | scanner only / path | 1315.1 / NO_TRADE / 2026-12-16 16:16 / — | — / — / — / — | — | — |

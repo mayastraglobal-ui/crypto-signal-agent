@@ -1,5 +1,5 @@
 {
- "last_entry_utc": "2026-12-17 01:45",
+ "last_entry_utc": "2026-12-17 05:46",
  "days": 30,
  "all": {
   "alerts": 107,
@@ -7,9 +7,9 @@
   "skipped": 1,
   "no_answer": 7,
   "plan_took": {
-   "n": 84,
-   "total_r": 54.907,
-   "avg_r": 0.654,
+   "n": 85,
+   "total_r": 53.907,
+   "avg_r": 0.634,
    "wins": 45
   },
   "plan_skipped": {
@@ -25,22 +25,22 @@
    "wins": 2
   },
   "plan_all": {
-   "n": 92,
-   "total_r": 57.407,
-   "avg_r": 0.624,
+   "n": 93,
+   "total_r": 56.407,
+   "avg_r": 0.607,
    "wins": 48
   },
   "yours": {
-   "n": 80,
-   "total_r": 65.52,
-   "avg_r": 0.819,
-   "wins": 47
+   "n": 83,
+   "total_r": 64.52,
+   "avg_r": 0.777,
+   "wins": 48
   },
   "gap": {
-   "n": 80,
+   "n": 83,
    "total_r": 14.788,
-   "avg_r": 0.185,
-   "wins": 10
+   "avg_r": 0.178,
+   "wins": 11
   },
   "early": {
    "n": 0,
@@ -57,7 +57,7 @@
     "wins": 0
    }
   },
-  "missing_result": 9
+  "missing_result": 6
  },
  "recent": {
   "alerts": 65,
@@ -65,9 +65,9 @@
   "skipped": 1,
   "no_answer": 4,
   "plan_took": {
-   "n": 46,
-   "total_r": 3.558,
-   "avg_r": 0.077,
+   "n": 47,
+   "total_r": 2.558,
+   "avg_r": 0.054,
    "wins": 17
   },
   "plan_skipped": {
@@ -83,22 +83,22 @@
    "wins": 2
   },
   "plan_all": {
-   "n": 51,
-   "total_r": 9.058,
-   "avg_r": 0.178,
+   "n": 52,
+   "total_r": 8.058,
+   "avg_r": 0.155,
    "wins": 20
   },
   "yours": {
-   "n": 43,
-   "total_r": 5.5,
-   "avg_r": 0.128,
-   "wins": 16
+   "n": 46,
+   "total_r": 4.5,
+   "avg_r": 0.098,
+   "wins": 17
   },
   "gap": {
-   "n": 43,
+   "n": 46,
    "total_r": 4.442,
-   "avg_r": 0.103,
-   "wins": 4
+   "avg_r": 0.097,
+   "wins": 5
   },
   "early": {
    "n": 0,
@@ -115,7 +115,7 @@
     "wins": 0
    }
   },
-  "missing_result": 8
+  "missing_result": 5
  },
  "by_label": {
   "LIVE": {
@@ -148,16 +148,16 @@
     "wins": 5
    },
    "yours": {
-    "n": 8,
-    "total_r": 3.8,
-    "avg_r": 0.475,
-    "wins": 4
+    "n": 9,
+    "total_r": 4.8,
+    "avg_r": 0.533,
+    "wins": 5
    },
    "gap": {
-    "n": 8,
-    "total_r": -1.986,
-    "avg_r": -0.248,
-    "wins": 1
+    "n": 9,
+    "total_r": 0.014,
+    "avg_r": 0.002,
+    "wins": 2
    },
    "early": {
     "n": 0,
@@ -174,7 +174,7 @@
      "wins": 0
     }
    },
-   "missing_result": 1
+   "missing_result": 0
   },
   "PAPER": {
    "alerts": 77,
@@ -182,9 +182,9 @@
    "skipped": 1,
    "no_answer": 7,
    "plan_took": {
-    "n": 56,
-    "total_r": 32.368,
-    "avg_r": 0.578,
+    "n": 57,
+    "total_r": 31.368,
+    "avg_r": 0.55,
     "wins": 29
    },
    "plan_skipped": {
@@ -200,21 +200,21 @@
     "wins": 2
    },
    "plan_all": {
-    "n": 64,
-    "total_r": 34.868,
-    "avg_r": 0.545,
+    "n": 65,
+    "total_r": 33.868,
+    "avg_r": 0.521,
     "wins": 32
    },
    "yours": {
-    "n": 54,
-    "total_r": 44.3,
-    "avg_r": 0.82,
+    "n": 56,
+    "total_r": 42.3,
+    "avg_r": 0.755,
     "wins": 32
    },
    "gap": {
-    "n": 54,
-    "total_r": 15.432,
-    "avg_r": 0.286,
+    "n": 56,
+    "total_r": 13.432,
+    "avg_r": 0.24,
     "wins": 7
    },
    "early": {
@@ -232,7 +232,7 @@
      "wins": 0
     }
    },
-   "missing_result": 7
+   "missing_result": 5
   },
   "TEST": {
    "alerts": 21,
@@ -341,8 +341,8 @@
    "skipped": 0,
    "plan_avg_r": -0.214,
    "plan_n": 7,
-   "your_avg_r": -0.3,
-   "your_n": 5
+   "your_avg_r": -0.417,
+   "your_n": 6
   },
   {
    "cell": "P04-MACD-SUPERTREND-V5 30m",
@@ -421,8 +421,8 @@
    "skipped": 0,
    "plan_avg_r": 0.487,
    "plan_n": 17,
-   "your_avg_r": 0.914,
-   "your_n": 14
+   "your_avg_r": 0.92,
+   "your_n": 15
   },
   {
    "cell": "donchian_breakout-VEXIT-FDISP 4h",
@@ -439,10 +439,10 @@
    "alerts": 5,
    "took": 5,
    "skipped": 0,
-   "plan_avg_r": 2.5,
-   "plan_n": 2,
-   "your_avg_r": 2.5,
-   "your_n": 2
+   "plan_avg_r": 1.333,
+   "plan_n": 3,
+   "your_avg_r": 1.333,
+   "your_n": 3
   },
   {
    "cell": "donchian_breakout-VEXIT-FDISP-S2 4h",
@@ -538,15 +538,15 @@
     "wins": 0
    },
    "sent": {
-    "n": 62,
-    "total_r": 43.16,
-    "avg_r": 0.696,
+    "n": 63,
+    "total_r": 42.16,
+    "avg_r": 0.669,
     "wins": 34
    }
   }
  },
  "findings": [
-  "Self-reported results are above the plan (+0.18R per trade across 80 paired results). The gap alone cannot identify the cause. You control cost assumptions and the agent never changes them."
+  "Self-reported results are above the plan (+0.18R per trade across 83 paired results). The gap alone cannot identify the cause. You control cost assumptions and the agent never changes them."
  ],
  "decisions": [
   {
@@ -608,7 +608,7 @@
    "watcher_status": "plan",
    "scanner_net_r": "",
    "watcher_plan_r": "-1.0",
-   "reported_r": null
+   "reported_r": "1.0"
   },
   {
    "match": "scanner only",
