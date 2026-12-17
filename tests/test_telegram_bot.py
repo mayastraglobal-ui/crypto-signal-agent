@@ -232,6 +232,55 @@ class Bot(unittest.TestCase):
                 self.assertTrue(send.call_args.args[1])
                 self.assertEqual(len(self.w.state["alerts"]), 3)
 
+    def test_live_path_uses_signal_candle_and_scanner_margin(self):
+        feats = pd.DataFrame(dict(support=[99, 80], smc_liq_below=[np.nan, 70],
+                                  resistance=[np.nan, 120], smc_liq_above=[101, 130]))
+        with mock.patch.object(self.w, "_json", return_value={}):
+            for d in (-1, 1):
+                a = alert(d=d, label="LIVE", tps=[100 + 2*d])
+                a["levels"] = LW.rk.path_levels(feats, 0, d)
+                self.assertEqual(a["levels"], [100 + d])
+                self.assertEqual(self.w.live_blocks(a, self.now), [LW.rk.STEPS["path"]])
+                for label in ("PAPER", "TEST"):
+                    self.assertFalse(self.w.live_blocks(dict(a, label=label), self.now))
+                self.assertFalse(self.w.live_blocks(dict(a, gate="playbook"), self.now))
+                clear = dict(a, levels=[100 - d, 100, 100 + 1.96*d, 100 + 2*d, 100 + 3*d])
+                self.assertFalse(self.w.live_blocks(clear, self.now))
+                with mock.patch.dict(self.w.RK, path_margin_r=0.01):
+                    self.assertIn(LW.rk.STEPS["path"], self.w.live_blocks(clear, self.now))
+        self.assertEqual(LW.rk.path_levels(pd.DataFrame({"support": [np.nan]}), 0, -1), [])
+
+    def test_blocked_live_notice_has_no_buttons_journal_or_reservation(self):
+        a = dict(alert(label="LIVE", d=-1, tps=[98, 97]), levels=[99], size={}, risk_pct=0.5,
+                 zone_r=0.2, regimes={}, warnings=[])
+        with mock.patch.object(self.w, "_json", return_value={}), mock.patch.object(self.w, "journal") as journal:
+            self.w.deliver([a, dict(a, levels=[95])], self.now)
+            self.assertEqual(len(self.sent), 2)
+            self.assertIn(LW.rk.STEPS["path"], self.sent[0][0])
+            self.assertFalse(self.sent[0][1])
+            self.assertTrue(self.sent[1][1])
+            self.assertEqual(len(self.w.state["alerts"]), 1)
+            self.assertEqual(len(self.w.state["shadow"]), 1)
+            journal.assert_called_once()
+            saved = next(iter(self.w.state["alerts"].values()))
+            self.assertEqual(saved["levels"], [95])
+            self.assertFalse(self.w.live_blocks(saved, self.now))
+            self.assertFalse(self.w.live_blocks(alert(label="LIVE"), self.now))  # pre-upgrade alert
+
+    def test_merge_prefers_an_unblocked_variant_and_keeps_all_blocked_notice(self):
+        a = dict(alert(label="LIVE"), levels=[101])
+        b = dict(a, strategy="other", levels=[104])
+        self.w.cell_avg = {"S@1.0|5m": 1.0}
+        best, = self.w.merge_same([a, b])
+        self.assertEqual((best["strategy"], best["same"]), ("other", []))
+        blocked = self.w.merge_same([a, dict(b, levels=[101])])
+        self.w.deliver(blocked, self.now)
+        self.assertEqual(len(self.sent), 1)
+        self.assertIn(LW.rk.STEPS["path"], self.sent[0][0])
+        self.assertFalse(self.sent[0][1])
+        paper, = self.w.merge_same([dict(x, label="PAPER") for x in (a, b)])
+        self.assertEqual(paper["strategy"], "S")
+
     def test_live_portfolio_limits_and_stale_groups(self):
         live = alert(label="LIVE")
         self.w.state["trades"] = {"1": dict(live, coin="BTC"), "2": alert(label="TEST")}

@@ -21,7 +21,9 @@ def cards():
     global _cards
     if _cards is None:
         s, _, _, _ = sc.load_cards()
-        _cards = {sspec.key(x): x for x in s}
+        # Start before any repairs. Nightly research can create the very child a
+        # test is about to propose. Tests supply existing repairs explicitly.
+        _cards = {sspec.key(x): x for x in s if not x.get("repair")}
     return _cards
 
 
@@ -100,6 +102,8 @@ class Learning(unittest.TestCase):
         self.assertIsNone(flab.prior(board, "DISP", S))
         c = flab.cards_for(cs, cards(), TODAY, 1, rg.LABELS, sc.TF_ORDER, board, S)[0][0]
         self.assertEqual(c["repair"]["kind"], "RETEST")              # RVOL does not apply: the card has a volume rule
+        known = dict(cards(), **{sspec.key(c): c})
+        self.assertEqual(flab.cards_for(cs, known, TODAY, 1, rg.LABELS, sc.TF_ORDER, board, S)[0], [])
         board = {"DISP": dict(tried=3, helped=0, passed=0), "RETEST": dict(tried=3, helped=3, passed=1)}
         c = flab.cards_for(cs, cards(), TODAY, 1, rg.LABELS, sc.TF_ORDER, board, S)[0][0]
         self.assertEqual(c["repair"]["kind"], "RETEST")              # the repair that worked is tried first
@@ -110,8 +114,7 @@ class Learning(unittest.TestCase):
         card = dict(cards()["P01-BREAKOUT-V1@1.0"], id="P01-BREAKOUT-V1-FDISP", factory="failure",
                     repair=dict(tag="false_breakout", kind="DISP", tf="4h", parent_cell="P01-BREAKOUT-V1@1.0|4h"))
         waiting = dict(card, id="P01-BREAKOUT-V1-FRETEST", repair=dict(card["repair"], kind="RETEST"))
-        real = {k: v for k, v in cards().items() if not v.get("repair")}      # the lab's own repairs (since 11 Oct) aside
-        cs = dict(real, **{"P01-BREAKOUT-V1-FDISP@1.0": card, "P01-BREAKOUT-V1-FRETEST@1.0": waiting})
+        cs = dict(cards(), **{"P01-BREAKOUT-V1-FDISP@1.0": card, "P01-BREAKOUT-V1-FRETEST@1.0": waiting})
         old = [dict(child="X-FADX@1.0|1h", parent="X@1.0|1h", tag="range_market", kind="ADX", helped=False,
                     passed=False, avg_r=0, parent_avg_r=0.1, test_r=0, parent_test_r=0.1, status="FAILED")]
         rows, pending = flab.results(cells_of(parent, child), cs, old, "2026-10-11 01:00")

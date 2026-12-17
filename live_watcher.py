@@ -1010,6 +1010,13 @@ class Watcher:
     def exposure(a):
         return dict(coin=a["coin"], direction="LONG" if a["d"] == 1 else "SHORT")
 
+    def _path_blocked(self, a):
+        """Use the signal candle's levels with the final entry and TP1, including after 5m confirmation."""
+        if a["label"] != "LIVE" or a.get("gate") == "playbook" or not a.get("tps"):
+            return False
+        return rk.path_blocked(a["d"], a["entry"], a["tps"][0], a["R"],
+                               a.get("levels") or [], self.RK["path_margin_r"])
+
     def live_blocks(self, a, now_ms, reserved=()):
         """Check actual watcher choices plus earlier successful sends in this pass."""
         if a["label"] != "LIVE":
@@ -1043,6 +1050,8 @@ class Watcher:
             if not a["tps"] or not rk.meets_min_tp1_r(a["d"], a["entry"], a["tps"][0], a["R"],
                                                       self.RK["min_tp1_r"]):
                 reasons.append(f"TP1 below {self.RK['min_tp1_r']:g}R")
+            if self._path_blocked(a):
+                reasons.append(rk.STEPS["path"])
             if rk.blackout(now_ms, self.RK["events"], self.RK["blackout_minutes"]):
                 reasons.append("high-impact event blackout")
         return reasons
@@ -1150,6 +1159,7 @@ class Watcher:
                                           "against", "chan_n")},
                                          choice=None, msg_id=None)
         if a["label"] == "LIVE":
+            self.state["alerts"][aid]["levels"] = a.get("levels") or []
             # Freeze the actual modeled allocation after the leverage cap.
             amount = (a.get("size") or {}).get("risk_usdt")
             equity = float(self.cfg["account"]["size_usdt"])
@@ -1787,6 +1797,8 @@ class Watcher:
                         regimes={k: v["label"] for k, v in pc["recs"].items()}, close_ms=b - 1,
                         valid_bars=int(self.cfg["signals"]["lookback_bars"]), key=key)
             base["structure"] = self.structure_card(coin, d, entry, float(R), [float(x) for x in tps])
+            if label == "LIVE" and s.get("gate") != "playbook":
+                base["levels"] = rk.path_levels(fr.get("feats"), t, d)
             if label == "TEST":
                 prog = s.get("program") or {}
                 base.update(test=stats, program=dict(name=prog.get("name"), version=prog.get("version")),
@@ -1891,6 +1903,11 @@ class Watcher:
                 rest.append(a)
         out = []
         for g in groups.values():
+            # A blocked variant cannot lead or endorse a clear one. Keep an all-blocked
+            # group together so deliver() can still explain the block without buttons.
+            if len(g) > 1 and g[0]["label"] == "LIVE":
+                g = [a for a in g if not self._path_blocked(a)] or g
+
             def rank(a):
                 tp1_ok = bool(a["tps"]) and rk.meets_min_tp1_r(
                     a["d"], a["entry"], a["tps"][0], a["R"], self.RK["min_tp1_r"])
