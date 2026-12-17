@@ -2,18 +2,18 @@
 
 From journal/my_trades.csv on the branch `journal` (the live watcher's Telegram buttons, the plan result of every alert and your /result replies). Plan = the backtest rules followed on 5m candles, before fees. Report only: nothing here changes a strategy, a gate or a cost.
 
-Last journal entry: 2026-12-17 08:50 UTC
+Last journal entry: 2026-12-17 10:08 UTC
 - Telegram journal by alert label, all time. Plans are before fees. /result is self-reported.
   - LIVE · 9 alerts · plan +0.53R avg over 9 · 9 taken · /result +0.53R avg over 9
-  - PAPER · 77 alerts · plan +0.50R avg over 66 · 69 taken · /result +0.76R avg over 56
+  - PAPER · 77 alerts · plan +0.50R avg over 66 · 69 taken · /result +0.72R avg over 57
   - TEST · 21 alerts · plan +0.93R avg over 19 · 21 taken · /result +0.97R avg over 18
 - Combined journal labels below.
 - Last 30 days: 65 alerts · took 60 · skipped 1 · no answer 4
   - plan result: took +0.03R avg over 48 · skipped +2.50R avg over 1 · no answer +0.75R avg over 4
-  - self-reported results: +0.10R avg over 46 · gap to the plan +0.10R per trade (46)
+  - self-reported results: +0.07R avg over 47 · gap to the plan +0.10R per trade (47)
 - All time: 107 alerts · took 99 · skipped 1 · no answer 7
   - plan result: took +0.61R avg over 86 · skipped +2.50R avg over 1 · no answer +0.00R avg over 7
-  - self-reported results: +0.78R avg over 83 · gap to the plan +0.18R per trade (83)
+  - self-reported results: +0.76R avg over 84 · gap to the plan +0.18R per trade (84)
 - Per strategy (all time): cell · alerts · took · plan avg · your avg
   - P01-BREAKOUT-V1 4h · 1 · 1 · -1.00R (1) · -1.20R (1)
   - P01-BREAKOUT-V2 30m · 5 · 3 · +1.10R (5) · +1.33R (3)
@@ -30,13 +30,13 @@ Last journal entry: 2026-12-17 08:50 UTC
   - donchian_breakout-VEXIT 4h · 17 · 15 · +0.49R (17) · +0.92R (15)
   - donchian_breakout-VEXIT-FDISP 4h · 17 · 17 · +1.69R (17) · +2.02R (17)
   - donchian_breakout-VEXIT-FDISP-FRETEST 4h · 5 · 5 · +1.33R (3) · +1.33R (3)
-  - donchian_breakout-VEXIT-FDISP-S2 4h · 8 · 6 · -0.50R (7) · -1.00R (4)
+  - donchian_breakout-VEXIT-FDISP-S2 4h · 8 · 6 · -0.50R (7) · -1.00R (5)
   - donchian_breakout-VEXIT-FRETEST 4h · 16 · 16 · -0.12R (8) · +0.12R (8)
   - donchian_breakout-VEXIT-S4 4h · 2 · 1 · -1.00R (2) · -1.00R (1)
 - With vs without the 5m check (the same setups):
   - 4h: every setup without the 5m check -1.00R over 2 · the ones the 5m check passed none yet · the ones it rejected -1.00R over 2 · alerts sent (5m entry) +0.64R over 64 (plan results, before fees)
 - Findings:
-  - Self-reported results are above the plan (+0.18R per trade across 83 paired results). The gap alone cannot identify the cause. You control cost assumptions and the agent never changes them.
+  - Self-reported results are above the plan (+0.18R per trade across 84 paired results). The gap alone cannot identify the cause. You control cost assumptions and the agent never changes them.
 
 ## LIVE scanner and watcher comparison
 
