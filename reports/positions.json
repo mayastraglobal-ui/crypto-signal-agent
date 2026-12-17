@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-17 10:11",
+ "generated_utc": "2026-12-17 11:11",
  "book": {
-  "utc": "2026-12-17 10:11",
-  "beijing": "2026-12-17 18:11",
+  "utc": "2026-12-17 11:11",
+  "beijing": "2026-12-17 19:11",
   "active": [],
   "awaiting": [],
   "paper": [
@@ -301,7 +301,7 @@
   "empty": false
  },
  "text": [
-  "POSITION BOOK \u2014 2026-12-17 10:11 UTC / 2026-12-17 18:11 Beijing",
+  "POSITION BOOK \u2014 2026-12-17 11:11 UTC / 2026-12-17 19:11 Beijing",
   "Active:    none",
   "Awaiting:  none",
   "Paper:     BTC \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST v1.0 \u00b7 entry 43,413.42 \u00b7 stop 45,680.27 \u00b7 open -0.80R \u00b7 HOLD (PAPER_TRADING) | BTC \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-FRETEST v1.0 \u00b7 entry 43,413.42 \u00b7 stop 45,680.27 \u00b7 open -0.80R \u00b7 HOLD (PAPER_TRADING) | BTC \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-S4-FRETEST-S4 v1.0 \u00b7 entry 43,413.42 \u00b7 stop 45,680.27 \u00b7 open -0.80R \u00b7 HOLD (PAPER_TRADING) | BTC \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FDISP-S1-FRETEST v1.0 \u00b7 entry 43,413.42 \u00b7 stop 45,680.27 \u00b7 open -0.80R \u00b7 HOLD (PAPER_TRADING) | BTC \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V1-FRETEST v1.0 \u00b7 entry 43,413.42 \u00b7 stop 45,680.27 \u00b7 open -0.80R \u00b7 HOLD (PAPER_TRADING) | XRP \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-FRETEST v1.0 \u00b7 entry 0.728391 \u00b7 stop 0.758756 \u00b7 open -0.91R \u00b7 HOLD (PAPER_TRADING) | XRP \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-S4-FRETEST-S4 v1.0 \u00b7 entry 0.728391 \u00b7 stop 0.758756 \u00b7 open -0.91R \u00b7 HOLD (PAPER_TRADING) | XRP \u00b7 SHORT \u00b7 4h \u00b7 P01-BREAKOUT-V1-FRETEST v1.0 \u00b7 entry 0.728391 \u00b7 stop 0.758756 \u00b7 open -0.91R \u00b7 HOLD (PAPER_TRADING)",
@@ -375,7 +375,7 @@
    "stage": "VALIDATION",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "1/5",
+   "rules_true": "2/5",
    "missing": null
   },
   {
@@ -650,7 +650,7 @@
    "stage": "VALIDATION",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "1/5",
+   "rules_true": "2/5",
    "missing": null
   },
   {
@@ -991,7 +991,7 @@
    "stage": "VALIDATION",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "1/5",
+   "rules_true": "2/5",
    "missing": null
   },
   {
@@ -1312,6 +1312,39 @@
    "state": "WATCH",
    "rules_true": "0/1",
    "missing": "close < 0"
+  },
+  {
+   "coin": "XRP",
+   "tf": "1h",
+   "strategy": "TRD-H4-BREAKOUT-S3",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "0/2",
+   "missing": null
+  },
+  {
+   "coin": "XRP",
+   "tf": "30m",
+   "strategy": "TRD-H4-BREAKOUT-FDISP-FNOTEXT",
+   "version": "1.0",
+   "stage": "VALIDATION",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "2/5",
+   "missing": null
+  },
+  {
+   "coin": "XRP",
+   "tf": "30m",
+   "strategy": "TRD-H4-BREAKOUT-S3-FDISP-FNOTEXT",
+   "version": "1.0",
+   "stage": "VALIDATION",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "1/4",
+   "missing": null
   },
   {
    "coin": "XRP",
