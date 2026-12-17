@@ -2618,3 +2618,51 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
   - at entry: session Silver Bullet, conditions: overextended_entry, no_displacement
   - what happened: false_breakout
   - root cause / fix: (review)
+
+### BTC SHORT 4h donchian_breakout-VEXIT-FDISP-S1 v1.0 - SL -1.03R
+- timestamp: 2026-12-17 04:11 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: PAPER_TRADING result -1.03R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: donchian_breakout-VEXIT-FDISP-S1 v1.0 · asset: BTC · timeframe: 4h · regime: STRONG_BEAR · review: 2026-12-24
+  - signal 2026-12-16 15:59 UTC, closed 2026-12-17 03:59 UTC, stage PAPER_TRADING
+  - MAE -1.11R / MFE +0.15R
+  - at entry: session -, conditions: overextended_entry
+  - what happened: false_breakout
+  - root cause / fix: (review)
+
+### BTC SHORT 4h P01-BREAKOUT-V3 v1.0 - SL -1.03R
+- timestamp: 2026-12-17 04:11 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: VALIDATION result -1.03R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P01-BREAKOUT-V3 v1.0 · asset: BTC · timeframe: 4h · regime: STRONG_BEAR · review: 2026-12-24
+  - signal 2026-12-16 15:59 UTC, closed 2026-12-17 03:59 UTC, stage VALIDATION
+  - MAE -1.11R / MFE +0.15R
+  - at entry: session -, conditions: overextended_entry
+  - what happened: false_breakout
+  - root cause / fix: (review)
+
+### ETH SHORT 4h donchian_breakout-VEXIT-FDISP-S2 v1.0 - SL -1.03R
+- timestamp: 2026-12-17 04:11 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: PAPER_TRADING result -1.03R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: donchian_breakout-VEXIT-FDISP-S2 v1.0 · asset: ETH · timeframe: 4h · regime: WEAK_BEAR · review: 2026-12-24
+  - signal 2026-12-16 15:59 UTC, closed 2026-12-17 03:59 UTC, stage PAPER_TRADING
+  - MAE -1.20R / MFE +0.15R
+  - at entry: session -, conditions: overextended_entry
+  - what happened: false_breakout
+  - root cause / fix: (review)
+
+### ETH SHORT 4h donchian_breakout-VEXIT-FDISP-S1 v1.0 - SL -1.03R
+- timestamp: 2026-12-17 04:11 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: PAPER_TRADING result -1.03R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: donchian_breakout-VEXIT-FDISP-S1 v1.0 · asset: ETH · timeframe: 4h · regime: WEAK_BEAR · review: 2026-12-24
+  - signal 2026-12-16 15:59 UTC, closed 2026-12-17 03:59 UTC, stage PAPER_TRADING
+  - MAE -1.20R / MFE +0.15R
+  - at entry: session -, conditions: overextended_entry
+  - what happened: false_breakout
+  - root cause / fix: (review)
+
+### ETH SHORT 4h P01-BREAKOUT-V1 v1.0 - SL -1.03R
+- timestamp: 2026-12-17 04:11 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: TEST result -1.03R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P01-BREAKOUT-V1 v1.0 · asset: ETH · timeframe: 4h · regime: WEAK_BEAR · review: 2026-12-24
+  - signal 2026-12-16 15:59 UTC, closed 2026-12-17 03:59 UTC, stage TEST
+  - MAE -1.07R / MFE +0.27R
+  - at entry: session -, conditions: overextended_entry
+  - what happened: false_breakout
+  - root cause / fix: (review)
+
+### ETH SHORT 4h P01-BREAKOUT-V3 v1.0 - SL -1.03R
+- timestamp: 2026-12-17 04:11 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: VALIDATION result -1.03R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P01-BREAKOUT-V3 v1.0 · asset: ETH · timeframe: 4h · regime: WEAK_BEAR · review: 2026-12-24
+  - signal 2026-12-16 15:59 UTC, closed 2026-12-17 03:59 UTC, stage VALIDATION
+  - MAE -1.20R / MFE +0.15R
+  - at entry: session -, conditions: overextended_entry
+  - what happened: false_breakout
+  - root cause / fix: (review)
