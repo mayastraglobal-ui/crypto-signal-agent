@@ -54227,3 +54227,19 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-17 06:45,ZEC,15m,FVG,bull,,661.25,662.9,0.336,,1h,TRANSITION,,smc-1.0,Binance
 2026-12-17 07:00,ZEC,15m,FVG_RETRACE,bull,,661.25,662.9,,,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
 2026-12-17 07:00,ZEC,15m,FVG_FILLED,bull,,661.25,662.9,,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-17 08:00,BTC,4h,BREAKER_RETEST,bull,,44127.26,44962.41,,,1d,STRONG_BEAR,failed order block retested from the other side,smc-1.0,Binance
+2026-12-17 08:00,BTC,4h,FVG,bull,,44295.42,44922.97,0.578,,1d,STRONG_BEAR,,smc-1.0,Binance
+2026-12-17 07:30,BTC,30m,WEAK_BREAK,bull,45199.99,,,0.078,London,1h,TRANSITION,no displacement,smc-1.0,Binance
+2026-12-17 07:30,BTC,15m,BOS,bull,45174.33,,,0.256,London,1h,TRANSITION,no displacement,smc-1.0,Binance
+2026-12-17 08:00,ETH,4h,OB_INVALID,bear,,1376.17,1404.39,,,1d,STRONG_BEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-17 08:00,ETH,4h,FVG,bull,,1362.29,1393.28,0.888,,1d,STRONG_BEAR,,smc-1.0,Binance
+2026-12-17 07:30,ETH,15m,BOS,bull,1407.66,,,0.042,London,1h,TRANSITION,no displacement,smc-1.0,Binance
+2026-12-17 08:00,SOL,4h,OB_INVALID,bear,,54.75,55.96,,,1d,STRONG_BEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-17 08:00,SOL,4h,FVG,bull,,54.63,55.38,0.585,,1d,STRONG_BEAR,,smc-1.0,Binance
+2026-12-17 08:00,SOL,1h,SWEEP,bear,56.22,,,0.193,London,4h,WEAK_BEAR,"buy-side liquidity swept (PDH, swing high)",smc-1.0,Binance
+2026-12-17 08:00,SOL,30m,SWEEP,bear,56.22,,,0.32,London,1h,TRANSITION,"buy-side liquidity swept (PDH, swing high)",smc-1.0,Binance
+2026-12-17 07:45,SOL,15m,SWEEP,bear,56.22,,,0.494,London,1h,TRANSITION,"buy-side liquidity swept (PDH, swing high)",smc-1.0,Binance
+2026-12-17 08:00,XRP,4h,FVG,bull,,0.7369,0.7435,0.437,,1d,STRONG_BEAR,,smc-1.0,Binance
+2026-12-17 08:00,XRP,1h,FVG,bull,,0.7495,0.7538,0.663,London,4h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-17 07:30,XRP,30m,FVG,bull,,0.7514,0.7538,0.553,London,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-17 07:15,XRP,15m,FVG,bull,,0.7514,0.7538,0.889,London,1h,UNCLEAR,,smc-1.0,Binance
