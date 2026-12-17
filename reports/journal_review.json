@@ -1,5 +1,5 @@
 {
- "last_entry_utc": "2026-12-17 00:00",
+ "last_entry_utc": "2026-12-17 01:45",
  "days": 30,
  "all": {
   "alerts": 107,
@@ -7,10 +7,10 @@
   "skipped": 1,
   "no_answer": 7,
   "plan_took": {
-   "n": 82,
+   "n": 84,
    "total_r": 54.907,
-   "avg_r": 0.67,
-   "wins": 44
+   "avg_r": 0.654,
+   "wins": 45
   },
   "plan_skipped": {
    "n": 1,
@@ -19,16 +19,16 @@
    "wins": 1
   },
   "plan_no_answer": {
-   "n": 6,
-   "total_r": 1.0,
-   "avg_r": 0.167,
+   "n": 7,
+   "total_r": 0.0,
+   "avg_r": 0.0,
    "wins": 2
   },
   "plan_all": {
-   "n": 89,
-   "total_r": 58.407,
-   "avg_r": 0.656,
-   "wins": 47
+   "n": 92,
+   "total_r": 57.407,
+   "avg_r": 0.624,
+   "wins": 48
   },
   "yours": {
    "n": 80,
@@ -65,10 +65,10 @@
   "skipped": 1,
   "no_answer": 4,
   "plan_took": {
-   "n": 44,
+   "n": 46,
    "total_r": 3.558,
-   "avg_r": 0.081,
-   "wins": 16
+   "avg_r": 0.077,
+   "wins": 17
   },
   "plan_skipped": {
    "n": 1,
@@ -77,16 +77,16 @@
    "wins": 1
   },
   "plan_no_answer": {
-   "n": 3,
-   "total_r": 4.0,
-   "avg_r": 1.333,
+   "n": 4,
+   "total_r": 3.0,
+   "avg_r": 0.75,
    "wins": 2
   },
   "plan_all": {
-   "n": 48,
-   "total_r": 10.058,
-   "avg_r": 0.21,
-   "wins": 19
+   "n": 51,
+   "total_r": 9.058,
+   "avg_r": 0.178,
+   "wins": 20
   },
   "yours": {
    "n": 43,
@@ -124,9 +124,9 @@
    "skipped": 0,
    "no_answer": 0,
    "plan_took": {
-    "n": 8,
-    "total_r": 5.786,
-    "avg_r": 0.723,
+    "n": 9,
+    "total_r": 4.786,
+    "avg_r": 0.532,
     "wins": 5
    },
    "plan_skipped": {
@@ -142,9 +142,9 @@
     "wins": 0
    },
    "plan_all": {
-    "n": 8,
-    "total_r": 5.786,
-    "avg_r": 0.723,
+    "n": 9,
+    "total_r": 4.786,
+    "avg_r": 0.532,
     "wins": 5
    },
    "yours": {
@@ -182,10 +182,10 @@
    "skipped": 1,
    "no_answer": 7,
    "plan_took": {
-    "n": 55,
-    "total_r": 31.368,
-    "avg_r": 0.57,
-    "wins": 28
+    "n": 56,
+    "total_r": 32.368,
+    "avg_r": 0.578,
+    "wins": 29
    },
    "plan_skipped": {
     "n": 1,
@@ -194,16 +194,16 @@
     "wins": 1
    },
    "plan_no_answer": {
-    "n": 6,
-    "total_r": 1.0,
-    "avg_r": 0.167,
+    "n": 7,
+    "total_r": 0.0,
+    "avg_r": 0.0,
     "wins": 2
    },
    "plan_all": {
-    "n": 62,
+    "n": 64,
     "total_r": 34.868,
-    "avg_r": 0.562,
-    "wins": 31
+    "avg_r": 0.545,
+    "wins": 32
    },
    "yours": {
     "n": 54,
@@ -339,8 +339,8 @@
    "alerts": 7,
    "took": 6,
    "skipped": 0,
-   "plan_avg_r": -0.3,
-   "plan_n": 5,
+   "plan_avg_r": -0.214,
+   "plan_n": 7,
    "your_avg_r": -0.3,
    "your_n": 5
   },
@@ -419,8 +419,8 @@
    "alerts": 17,
    "took": 15,
    "skipped": 0,
-   "plan_avg_r": 0.58,
-   "plan_n": 16,
+   "plan_avg_r": 0.487,
+   "plan_n": 17,
    "your_avg_r": 0.914,
    "your_n": 14
   },
@@ -538,9 +538,9 @@
     "wins": 0
    },
    "sent": {
-    "n": 61,
-    "total_r": 44.16,
-    "avg_r": 0.724,
+    "n": 62,
+    "total_r": 43.16,
+    "avg_r": 0.696,
     "wins": 34
    }
   }
@@ -604,10 +604,10 @@
    "risk_blocks": "path",
    "scanner_exit": "2026-12-16 16:16",
    "scanner_reason": "NO_TRADE",
-   "watcher_exit": null,
-   "watcher_status": null,
+   "watcher_exit": "2026-12-17 01:40",
+   "watcher_status": "plan",
    "scanner_net_r": "",
-   "watcher_plan_r": null,
+   "watcher_plan_r": "-1.0",
    "reported_r": null
   },
   {
