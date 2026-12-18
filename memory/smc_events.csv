@@ -55086,3 +55086,22 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-18 15:00,ZEC,15m,FVG_FILLED,bear,,655.8,658.8,,NY AM,1h,UNCLEAR,,smc-1.0,Binance
 2026-12-18 15:00,ZEC,15m,FVG,bull,,643.5,648.1,0.799,NY AM,1h,UNCLEAR,,smc-1.0,Binance
 2026-12-18 15:15,ZEC,15m,FVG_RETRACE,bull,,643.5,648.1,,Silver Bullet,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-18 16:00,BTC,1h,WEAK_BREAK,bull,45100.0,,,0.501,Silver Bullet,4h,UNCLEAR,no displacement,smc-1.0,Binance
+2026-12-18 16:00,BTC,1h,FVG,bull,,44355.68,44682.55,0.592,Silver Bullet,4h,UNCLEAR,,smc-1.0,Binance
+2026-12-18 15:30,BTC,30m,WEAK_BREAK,bull,45100.0,,,0.074,Silver Bullet,1h,WEAK_BEAR,no displacement,smc-1.0,Binance
+2026-12-18 15:30,BTC,30m,FVG,bull,,44284.61,44682.55,1.003,Silver Bullet,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-18 16:00,ETH,4h,OB_INVALID,bear,,1467.92,1489.0,,,1d,STRONG_BEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-18 16:00,ETH,1h,FVG,bull,,1434.83,1457.35,1.083,Silver Bullet,4h,UNCLEAR,,smc-1.0,Binance
+2026-12-18 15:30,ETH,30m,BREAKER_RETEST,bull,,1447.57,1459.06,,Silver Bullet,1h,UNCLEAR,failed order block retested from the other side,smc-1.0,Binance
+2026-12-18 15:30,ETH,30m,FVG,bull,,1440.83,1457.35,1.156,Silver Bullet,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-18 16:00,ETH,15m,BOS,bull,1488.0,,,0.829,Silver Bullet,1h,UNCLEAR,with displacement,smc-1.0,Binance
+2026-12-18 16:00,ETH,15m,ORDER_BLOCK,bull,,1468.2,1476.42,,Silver Bullet,1h,UNCLEAR,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-18 16:00,ETH,15m,OB_INVALID,bear,,1489.29,1493.1,,Silver Bullet,1h,UNCLEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-18 16:00,SOL,1h,WEAK_BREAK,bull,55.94,,,0.583,Silver Bullet,4h,RANGE,no displacement,smc-1.0,Binance
+2026-12-18 15:30,SOL,30m,FVG,bull,,55.16,55.39,0.531,Silver Bullet,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-18 15:30,XRP,30m,FVG,bull,,0.7536,0.7592,0.968,Silver Bullet,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-18 16:00,XRP,30m,BOS,bull,0.7641,,,0.449,Silver Bullet,1h,UNCLEAR,no displacement,smc-1.0,Binance
+2026-12-18 16:00,XRP,30m,FVG_RETRACE,bull,,0.7536,0.7592,,Silver Bullet,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-18 15:45,XRP,15m,FVG_RETRACE,bull,,0.7536,0.7587,,Silver Bullet,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-18 16:00,ZEC,4h,FVG_FILLED,bull,,635.71,645.0,,,1d,UNCLEAR,,smc-1.0,Binance
+2026-12-18 15:30,ZEC,30m,FVG,bull,,643.5,646.6,0.421,Silver Bullet,1h,UNCLEAR,,smc-1.0,Binance
