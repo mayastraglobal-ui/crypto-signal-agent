@@ -54767,3 +54767,25 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-18 02:30,ZEC,15m,SWEEP,bull,649.85,,,0.308,Asia,1h,TRANSITION,sell-side liquidity swept (swing low),smc-1.0,Binance
 2026-12-18 02:30,ZEC,15m,FVG,bear,,655.8,658.8,0.515,Asia,1h,TRANSITION,,smc-1.0,Binance
 2026-12-18 02:45,ZEC,15m,FVG,bear,,650.4,654.5,0.679,Asia,1h,TRANSITION,,smc-1.0,Binance
+2026-12-18 04:00,BTC,1h,BREAKER_RETEST,bear,,44819.27,45295.59,,Asia,4h,WEAK_BEAR,failed order block retested from the other side,smc-1.0,Binance
+2026-12-18 04:00,BTC,1h,FVG,bear,,44830.14,45159.33,0.581,Asia,4h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-18 03:30,BTC,30m,CHOCH,bear,44526.84,,,0.064,Asia,1h,TRANSITION,with displacement,smc-1.0,Binance
+2026-12-18 03:30,BTC,30m,ORDER_BLOCK,bear,,45159.33,45468.96,,Asia,1h,TRANSITION,last bullish candle before the displacement,smc-1.0,Binance
+2026-12-18 03:30,BTC,30m,FVG_RETRACE,bear,,44699.08,45212.94,,Asia,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-18 03:15,BTC,15m,FVG_RETRACE,bear,,44699.08,44970.99,,Asia,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-18 04:00,ETH,1h,FVG,bear,,1430.38,1447.57,0.863,Asia,4h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-18 04:00,SOL,4h,FVG_RETRACE,bull,,54.63,55.38,,,1d,STRONG_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-18 04:00,SOL,4h,FVG_FILLED,bull,,55.65,56.0,,,1d,STRONG_BEAR,,smc-1.0,Binance
+2026-12-18 04:00,SOL,1h,FVG,bear,,55.69,56.17,0.675,Asia,4h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-18 03:30,SOL,30m,FVG_RETRACE,bear,,55.51,56.17,,Asia,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-18 03:15,SOL,15m,FVG_RETRACE,bear,,55.51,55.88,,Asia,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-18 04:00,XRP,1h,FVG,bear,,0.7689,0.7713,0.254,Asia,4h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-18 03:30,XRP,30m,FVG_RETRACE,bear,,0.7637,0.7715,,Asia,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-18 03:15,XRP,15m,FVG_RETRACE,bear,,0.7637,0.768,,Asia,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-18 04:00,XRP,15m,FVG_RETRACE,bear,,0.7687,0.7715,,Asia,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-18 04:00,XRP,15m,FVG_FILLED,bear,,0.7637,0.768,,Asia,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-18 04:00,XRP,15m,FVG,bull,,0.7655,0.7666,0.267,Asia,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-18 04:00,ZEC,4h,FVG_RETRACE,bull,,635.71,645.0,,,1d,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-18 04:00,ZEC,1h,FVG,bear,,650.8,658.4,0.614,Asia,4h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-18 03:30,ZEC,30m,FVG_RETRACE,bear,,650.4,658.7,,Asia,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-18 03:15,ZEC,15m,FVG_RETRACE,bear,,650.4,654.5,,Asia,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
