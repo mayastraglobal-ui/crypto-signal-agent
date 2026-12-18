@@ -1,6 +1,6 @@
 # Forward Test Program - backtest results
 
-Updated 2026-12-17 01:16 UTC. Tested tonight: strategies 1, 2, 3, 7, 12, 13; next night: 1, 3, 6, 8, 12, 13.
+Updated 2026-12-18 01:15 UTC. Tested tonight: strategies 1, 3, 6, 8, 12, 13; next night: 1, 3, 4, 9, 12, 13.
 
 10 strategies x 4 versions (strategies_program.yaml). Every number includes OKX fees and funding ('after fees'); 'before fees' shows what the rules alone made. 'Test' = the unseen last 30% of each coin's history. A coin counts as positive with >= 5 trades and an average above 0R after fees.
 
@@ -10,15 +10,15 @@ Versions: V1 base (4H) · V2 faster (1H / 30m / 15m) · V3 + daily agrees · V4 
 
 | Version | TF | Status | Trades | Win % | After fees | Before fees | Test | Positive coins | Tested |
 |---|---|---|---:|---:|---:|---:|---:|---|---|
-| V1 | 4h | BACKTESTING | 1161 | 40 | +0.19R | +0.23R | +0.14R | BNB, BTC, ETH, SOL, SUI, XRP | 2026-12-17 01:16 |
-| V2 | 1h | FAILED | 2031 | 32 | -0.01R | +0.04R | +0.06R | BTC, SOL, SUI | 2026-12-17 01:16 |
-| V2 | 30m | PAPER_TRADING | 1324 | 36 | +0.01R | +0.07R | +0.12R | BTC, ETH, SOL, SUI | 2026-12-17 01:16 |
-| V2 | 15m | FAILED | 2076 | 34 | -0.05R | +0.04R | +0.02R | BTC, SUI | 2026-12-17 01:16 |
-| V3 | 4h | VALIDATION | 370 | 41 | +0.23R | +0.26R | +0.27R | BNB, BTC, ETH, SOL, SUI, XRP | 2026-12-17 01:16 |
-| V4 | 4h | BACKTESTING | 982 | 40 | +0.20R | +0.24R | +0.14R | BNB, BTC, ETH, SOL, SUI, XRP | 2026-12-17 01:16 |
-| V5 | 1h | FAILED | 4139 | 33 | -0.02R | +0.03R | +0.00R | BTC, ETH, SUI | 2026-12-17 01:16 |
-| V5 | 30m | FAILED | 2906 | 33 | -0.07R | +0.01R | -0.03R | SUI | 2026-12-17 01:16 |
-| V5 | 15m | FAILED | 4506 | 32 | -0.12R | -0.02R | -0.11R | - | 2026-12-17 01:16 |
+| V1 | 4h | BACKTESTING | 1165 | 40 | +0.19R | +0.22R | +0.13R | BNB, BTC, ETH, SOL, SUI, XRP | 2026-12-18 01:15 |
+| V2 | 1h | FAILED | 2033 | 32 | -0.01R | +0.04R | +0.06R | BTC, SOL, SUI | 2026-12-18 01:15 |
+| V2 | 30m | PAPER_TRADING | 1325 | 36 | +0.01R | +0.07R | +0.12R | BTC, ETH, SOL, SUI | 2026-12-18 01:15 |
+| V2 | 15m | FAILED | 2076 | 34 | -0.05R | +0.04R | +0.02R | BTC, SUI | 2026-12-18 01:15 |
+| V3 | 4h | BACKTESTING | 374 | 41 | +0.22R | +0.25R | +0.23R | BNB, BTC, ETH, SOL, SUI, XRP | 2026-12-18 01:15 |
+| V4 | 4h | BACKTESTING | 984 | 40 | +0.19R | +0.23R | +0.13R | BNB, BTC, ETH, SOL, SUI, XRP | 2026-12-18 01:15 |
+| V5 | 1h | FAILED | 4141 | 33 | -0.02R | +0.03R | +0.00R | BTC, ETH, SUI | 2026-12-18 01:15 |
+| V5 | 30m | FAILED | 2907 | 33 | -0.07R | +0.01R | -0.03R | SUI | 2026-12-18 01:15 |
+| V5 | 15m | FAILED | 4506 | 32 | -0.12R | -0.02R | -0.11R | - | 2026-12-18 01:15 |
 
 ## 2. EMA trend pullback (EMA20/50 + RSI + VWAP)
 
@@ -38,15 +38,15 @@ Versions: V1 base (4H) · V2 faster (1H / 30m / 15m) · V3 + daily agrees · V4 
 
 | Version | TF | Status | Trades | Win % | After fees | Before fees | Test | Positive coins | Tested |
 |---|---|---|---:|---:|---:|---:|---:|---|---|
-| V1 | 4h | FAILED | 263 | 36 | -0.03R | +0.02R | +0.02R | SOL, XRP, ZEC | 2026-12-17 01:16 |
-| V2 | 1h | FAILED | 2455 | 35 | -0.08R | -0.01R | -0.09R | SUI | 2026-12-17 01:16 |
-| V2 | 30m | FAILED | 2838 | 35 | -0.12R | -0.01R | -0.04R | - | 2026-12-17 01:16 |
-| V2 | 15m | FAILED | 4819 | 34 | -0.22R | -0.07R | -0.14R | - | 2026-12-17 01:16 |
-| V3 | 4h | FAILED | 90 | 33 | -0.08R | -0.04R | -0.03R | XRP, ZEC | 2026-12-17 01:16 |
-| V4 | 4h | BACKTESTING | 260 | 33 | +0.04R | +0.09R | +0.02R | SOL, XRP, ZEC | 2026-12-17 01:16 |
-| V5 | 1h | PAPER_TRADING | 5238 | 34 | -0.12R | -0.04R | -0.11R | SOL, SUI | 2026-12-17 01:16 |
-| V5 | 30m | FAILED | 6255 | 34 | -0.17R | -0.05R | -0.10R | - | 2026-12-17 01:16 |
-| V5 | 15m | FAILED | 10555 | 33 | -0.27R | -0.10R | -0.21R | - | 2026-12-17 01:16 |
+| V1 | 4h | FAILED | 263 | 36 | -0.03R | +0.02R | +0.02R | SOL, XRP, ZEC | 2026-12-18 01:15 |
+| V2 | 1h | FAILED | 2459 | 35 | -0.08R | -0.01R | -0.10R | SUI | 2026-12-18 01:15 |
+| V2 | 30m | FAILED | 2840 | 35 | -0.12R | -0.01R | -0.04R | - | 2026-12-18 01:15 |
+| V2 | 15m | FAILED | 4818 | 34 | -0.22R | -0.07R | -0.14R | - | 2026-12-18 01:15 |
+| V3 | 4h | FAILED | 90 | 33 | -0.08R | -0.04R | -0.03R | XRP, ZEC | 2026-12-18 01:15 |
+| V4 | 4h | BACKTESTING | 260 | 33 | +0.04R | +0.09R | +0.02R | SOL, XRP, ZEC | 2026-12-18 01:15 |
+| V5 | 1h | PAPER_TRADING | 5241 | 34 | -0.12R | -0.04R | -0.11R | SOL, SUI | 2026-12-18 01:15 |
+| V5 | 30m | FAILED | 6257 | 34 | -0.17R | -0.05R | -0.10R | - | 2026-12-18 01:15 |
+| V5 | 15m | FAILED | 10554 | 33 | -0.27R | -0.10R | -0.21R | - | 2026-12-18 01:15 |
 
 ## 4. Trend momentum (MACD + Supertrend)
 
@@ -77,12 +77,12 @@ Versions: V1 base (4H) · V2 faster (1H / 30m / 15m) · V3 + daily agrees · V4 
 
 | Version | TF | Status | Trades | Win % | After fees | Before fees | Test | Positive coins | Tested |
 |---|---|---|---:|---:|---:|---:|---:|---|---|
-| V1 | 4h | BACKTESTING | 1 | 0 | -1.09R | -1.03R | -1.09R | - | 2026-12-14 01:16 |
-| V2 | 1h | FAILED | 84 | 43 | -0.20R | -0.13R | -0.14R | SOL | 2026-12-14 01:16 |
-| V2 | 30m | FAILED | 962 | 41 | -0.22R | -0.10R | -0.24R | SUI, ZEC | 2026-12-14 01:16 |
-| V2 | 15m | FAILED | 4027 | 35 | -0.33R | -0.16R | -0.37R | - | 2026-12-14 01:16 |
-| V3 | 4h | BACKTESTING | 0 | 0 | +0.00R | +0.00R | +0.00R | - | 2026-12-14 01:16 |
-| V4 | 4h | BACKTESTING | 1 | 0 | -1.09R | -1.03R | -1.09R | - | 2026-12-14 01:16 |
+| V1 | 4h | BACKTESTING | 1 | 0 | -1.09R | -1.03R | +0.00R | - | 2026-12-18 01:15 |
+| V2 | 1h | FAILED | 84 | 43 | -0.20R | -0.13R | -0.14R | SOL | 2026-12-18 01:15 |
+| V2 | 30m | FAILED | 964 | 41 | -0.22R | -0.10R | -0.23R | SUI, ZEC | 2026-12-18 01:15 |
+| V2 | 15m | FAILED | 4031 | 35 | -0.33R | -0.16R | -0.37R | - | 2026-12-18 01:15 |
+| V3 | 4h | BACKTESTING | 0 | 0 | +0.00R | +0.00R | +0.00R | - | 2026-12-18 01:15 |
+| V4 | 4h | BACKTESTING | 1 | 0 | -1.09R | -1.03R | +0.00R | - | 2026-12-18 01:15 |
 
 ## 7. Squeeze breakout & retest
 
@@ -102,13 +102,13 @@ Versions: V1 base (4H) · V2 faster (1H / 30m / 15m) · V3 + daily agrees · V4 
 
 | Version | TF | Status | Trades | Win % | After fees | Before fees | Test | Positive coins | Tested |
 |---|---|---|---:|---:|---:|---:|---:|---|---|
-| V1 | 1h | FAILED | 1237 | 36 | -0.06R | -0.00R | -0.01R | BNB, BTC, XRP | 2026-12-13 05:51 |
-| V2 | 30m | FAILED | 729 | 36 | -0.09R | -0.00R | +0.02R | ETH, SOL, SUI, XRP | 2026-12-13 05:51 |
-| V2 | 15m | FAILED | 865 | 33 | -0.20R | -0.07R | -0.09R | SUI | 2026-12-13 05:51 |
-| V3 | 1h | FAILED | 437 | 36 | -0.03R | +0.03R | +0.06R | BNB, SOL, SUI, XRP | 2026-12-13 05:51 |
-| V4 | 1h | FAILED | 1191 | 33 | -0.07R | -0.01R | +0.00R | BNB, BTC, XRP | 2026-12-13 05:51 |
-| V5 | 30m | FAILED | 1682 | 34 | -0.17R | -0.07R | -0.14R | SUI | 2026-12-13 05:51 |
-| V5 | 15m | FAILED | 1950 | 32 | -0.25R | -0.11R | -0.20R | - | 2026-12-13 05:51 |
+| V1 | 1h | FAILED | 1241 | 35 | -0.07R | -0.01R | -0.02R | BNB, BTC, XRP | 2026-12-18 01:15 |
+| V2 | 30m | FAILED | 735 | 36 | -0.10R | -0.01R | +0.01R | ETH, SOL, SUI, XRP | 2026-12-18 01:15 |
+| V2 | 15m | FAILED | 871 | 34 | -0.19R | -0.07R | -0.08R | SUI | 2026-12-18 01:15 |
+| V3 | 1h | FAILED | 439 | 36 | -0.04R | +0.02R | +0.07R | BNB, SOL, SUI, XRP | 2026-12-18 01:15 |
+| V4 | 1h | FAILED | 1194 | 33 | -0.07R | -0.01R | -0.00R | BNB, BTC, XRP | 2026-12-18 01:15 |
+| V5 | 30m | FAILED | 1688 | 34 | -0.17R | -0.07R | -0.14R | SUI | 2026-12-18 01:15 |
+| V5 | 15m | FAILED | 1958 | 32 | -0.24R | -0.10R | -0.20R | - | 2026-12-18 01:15 |
 
 ## 9. Liquidity sweep + structure shift
 
@@ -149,17 +149,17 @@ Versions: V1 base (4H) · V2 faster (1H / 30m / 15m) · V3 + daily agrees · V4 
 
 | Version | TF | Status | Trades | Win % | After fees | Before fees | Test | Positive coins | Tested |
 |---|---|---|---:|---:|---:|---:|---:|---|---|
-| C | 4h | FAILED | 2850 | 41 | -0.01R | +0.03R | -0.12R | BTC, SOL, ZEC | 2026-12-17 01:16 |
-| V1 | 4h | BACKTESTING | 580 | 43 | +0.10R | +0.13R | +0.18R | ETH, SOL, SUI, XRP, ZEC | 2026-12-17 01:16 |
-| V2 | 4h | VALIDATION | 503 | 47 | +0.18R | +0.21R | +0.28R | ETH, SOL, SUI, XRP, ZEC | 2026-12-17 01:16 |
-| V3 | 1h | FAILED | 846 | 35 | -0.04R | +0.01R | -0.07R | XRP, ZEC | 2026-12-17 01:16 |
+| C | 4h | FAILED | 2850 | 41 | -0.01R | +0.03R | -0.12R | BTC, SOL, ZEC | 2026-12-18 01:15 |
+| V1 | 4h | BACKTESTING | 580 | 43 | +0.10R | +0.13R | +0.18R | ETH, SOL, SUI, XRP, ZEC | 2026-12-18 01:15 |
+| V2 | 4h | VALIDATION | 503 | 47 | +0.18R | +0.21R | +0.28R | ETH, SOL, SUI, XRP, ZEC | 2026-12-18 01:15 |
+| V3 | 1h | FAILED | 846 | 35 | -0.04R | +0.01R | -0.07R | XRP, ZEC | 2026-12-18 01:15 |
 
 ## 13. Daily Turtle (55-day breakout, ride the trend)
 
 | Version | TF | Status | Trades | Win % | After fees | Before fees | Test | Positive coins | Tested |
 |---|---|---|---:|---:|---:|---:|---:|---|---|
-| C | 4h | PAPER_TRADING | 467 | 51 | +0.21R | +0.23R | +0.17R | BNB, BTC, ETH, SOL, SUI, XRP, ZEC | 2026-12-17 01:16 |
-| V1 | 4h | VALIDATION | 157 | 41 | +1.83R | +1.95R | +1.40R | BNB, BTC, ETH, SOL, SUI, XRP, ZEC | 2026-12-17 01:16 |
-| V2 | 4h | VALIDATION | 124 | 46 | +2.00R | +2.12R | +2.00R | BNB, BTC, ETH, SOL, SUI, XRP, ZEC | 2026-12-17 01:16 |
-| V3 | 4h | VALIDATION | 128 | 41 | +1.92R | +2.04R | +1.70R | BNB, BTC, ETH, SOL, SUI, XRP, ZEC | 2026-12-17 01:16 |
+| C | 4h | PAPER_TRADING | 467 | 51 | +0.21R | +0.23R | +0.17R | BNB, BTC, ETH, SOL, SUI, XRP, ZEC | 2026-12-18 01:15 |
+| V1 | 4h | VALIDATION | 157 | 41 | +1.83R | +1.95R | +1.40R | BNB, BTC, ETH, SOL, SUI, XRP, ZEC | 2026-12-18 01:15 |
+| V2 | 4h | VALIDATION | 124 | 46 | +2.00R | +2.12R | +2.00R | BNB, BTC, ETH, SOL, SUI, XRP, ZEC | 2026-12-18 01:15 |
+| V3 | 4h | VALIDATION | 128 | 41 | +1.92R | +2.04R | +1.70R | BNB, BTC, ETH, SOL, SUI, XRP, ZEC | 2026-12-18 01:15 |
 

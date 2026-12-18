@@ -684,3 +684,7 @@ BACKTESTING = tested, not good enough yet · VALIDATION = passed the backtest ga
 - **donchian_breakout-VEXIT-FDISP@1.0 30m**: FAILED → **BACKTESTING** (avg +0.00R/trade (needs +0.10R); profit factor 1.01; recovery factor 0.07 (net +5.0R / max drawdown 75.1R) - needs 3; Monte Carlo 95% worst drawdown per 100 trades 30.4R - limit 17R; longest drawdown 1621 days = 90% of the tested period (limit 55%); not profitable in BOTH train and unseen test)
 - **donchian_breakout-VEXIT-FDISP-S1@1.0 30m**: FAILED → **BACKTESTING** (avg +0.00R/trade (needs +0.10R); profit factor 1.01; recovery factor 0.07 (net +5.8R / max drawdown 81.1R) - needs 3; Monte Carlo 95% worst drawdown per 100 trades 29.7R - limit 17R; longest drawdown 1656 days = 92% of the tested period (limit 55%); not profitable in BOTH train and unseen test)
 - **donchian_breakout-VEXIT-S4-FDISP@1.0 4h**: BACKTESTING → **VALIDATION** (multiple-testing bar: t-statistic 3.66 of the average trade, needs 3.80 after 690 trials; HIGH OVERFITTING RISK: 53% of the profit from window 5)
+
+## 2026-12-18 01:15 UTC
+- **P01-BREAKOUT-V3@1.0 4h**: VALIDATION → **BACKTESTING** (Monte Carlo 95% worst drawdown per 100 trades 17.7R - limit 17R)
+- **R4-HLHB@1.0 1h**: BACKTESTING → **FAILED** (avg +0.09R/trade (needs +0.10R); profit factor 1.17; recovery factor 2.00 (net +24.7R / max drawdown 12.4R) - needs 3; Monte Carlo 95% worst drawdown per 100 trades 22.9R - limit 17R; not profitable in BOTH train and unseen test)
