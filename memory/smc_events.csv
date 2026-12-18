@@ -55156,3 +55156,19 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-18 17:15,XRP,15m,OB_RETEST,bull,,0.7579,0.7635,,,1h,RANGE,first return into the order block,smc-1.0,Binance
 2026-12-18 17:30,ZEC,30m,FVG_RETRACE,bull,,658.8,666.4,,,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
 2026-12-18 17:15,ZEC,15m,FVG_RETRACE,bull,,660.0,666.4,,,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-18 19:00,SOL,1h,OB_RETEST,bear,,57.66,58.16,,,4h,RANGE,first return into the order block,smc-1.0,Binance
+2026-12-18 19:00,SOL,1h,FVG_FILLED,bear,,57.44,57.76,,,4h,RANGE,,smc-1.0,Binance
+2026-12-18 18:30,SOL,30m,FVG,bull,,57.07,57.37,0.602,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-18 19:00,SOL,30m,FVG_FILLED,bear,,57.5,57.76,,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-18 19:00,SOL,30m,FVG,bull,,57.5,57.64,0.287,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-18 18:30,SOL,15m,FVG_FILLED,bear,,57.43,57.7,,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-18 18:45,SOL,15m,OB_RETEST,bear,,57.8,57.98,,,1h,TRANSITION,first return into the order block,smc-1.0,Binance
+2026-12-18 19:00,XRP,30m,SWEEP,bear,0.7725,,,0.237,,1h,RANGE,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-18 19:00,XRP,30m,FVG,bull,,0.7679,0.7699,0.325,,1h,RANGE,,smc-1.0,Binance
+2026-12-18 18:45,XRP,15m,BOS,bull,0.7725,,,0.084,,1h,RANGE,no displacement,smc-1.0,Binance
+2026-12-18 18:45,XRP,15m,FVG,bull,,0.7673,0.7699,0.558,,1h,RANGE,,smc-1.0,Binance
+2026-12-18 19:00,ZEC,30m,FVG_FILLED,bull,,658.8,666.4,,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-18 18:45,ZEC,15m,WEAK_BREAK,bear,661.1,,,0.176,,1h,UNCLEAR,no displacement,smc-1.0,Binance
+2026-12-18 18:45,ZEC,15m,OB_RETEST,bull,,653.6,660.0,,,1h,UNCLEAR,first return into the order block,smc-1.0,Binance
+2026-12-18 18:45,ZEC,15m,FVG_FILLED,bull,,660.0,666.4,,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-18 19:00,ZEC,15m,FVG,bear,,659.9,663.6,0.542,,1h,UNCLEAR,,smc-1.0,Binance
