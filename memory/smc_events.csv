@@ -54666,3 +54666,43 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-17 23:45,ZEC,15m,SWEEP,bull,655.4,,,0.504,,1h,TRANSITION,sell-side liquidity swept (swing low),smc-1.0,Binance
 2026-12-17 23:45,ZEC,15m,FVG,bear,,662.3,665.0,0.433,,1h,TRANSITION,,smc-1.0,Binance
 2026-12-18 00:00,ZEC,15m,FVG,bear,,657.9,661.1,0.522,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-18 00:30,BTC,30m,BREAKER_RETEST,bear,,45217.72,45564.28,,,1h,TRANSITION,failed order block retested from the other side,smc-1.0,Binance
+2026-12-18 00:30,BTC,30m,FVG_RETRACE,bear,,45244.37,45560.0,,,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-18 00:15,BTC,15m,BREAKER_RETEST,bear,,45217.72,45420.1,,,1h,TRANSITION,failed order block retested from the other side,smc-1.0,Binance
+2026-12-18 00:15,BTC,15m,FVG_RETRACE,bear,,45244.37,45450.41,,,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-18 00:15,BTC,15m,FVG_RETRACE,bear,,44924.46,45228.23,,,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-18 00:15,BTC,15m,FVG_FILLED,bear,,44924.46,45228.23,,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-18 00:30,BTC,15m,FVG_FILLED,bear,,45244.37,45450.41,,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-18 00:30,BTC,15m,FVG,bull,,44924.46,45143.71,0.777,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-18 01:00,BTC,15m,FVG_RETRACE,bull,,44924.46,45143.71,,,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-18 01:00,ETH,1h,FVG,bear,,1459.44,1471.47,0.608,,4h,UNCLEAR,,smc-1.0,Binance
+2026-12-18 00:30,ETH,30m,FVG_RETRACE,bear,,1453.74,1471.49,,,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-18 00:15,ETH,15m,FVG_RETRACE,bear,,1453.74,1463.7,,,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-18 00:15,ETH,15m,FVG_RETRACE,bear,,1439.65,1452.98,,,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-18 00:15,ETH,15m,FVG_FILLED,bear,,1439.65,1452.98,,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-18 00:30,ETH,15m,FVG,bull,,1439.65,1446.89,0.727,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-18 01:00,SOL,1h,FVG,bear,,56.84,57.13,0.401,,4h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-18 00:30,SOL,30m,BREAKER_RETEST,bear,,56.67,57.04,,,1h,TRANSITION,failed order block retested from the other side,smc-1.0,Binance
+2026-12-18 00:30,SOL,30m,FVG_RETRACE,bear,,56.6,57.13,,,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-18 00:15,SOL,15m,BREAKER_RETEST,bear,,56.67,56.95,,,1h,TRANSITION,failed order block retested from the other side,smc-1.0,Binance
+2026-12-18 00:15,SOL,15m,FVG_RETRACE,bear,,56.6,56.93,,,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-18 00:15,SOL,15m,FVG_RETRACE,bear,,56.13,56.58,,,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-18 00:15,SOL,15m,FVG_FILLED,bear,,56.13,56.58,,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-18 00:30,SOL,15m,FVG,bull,,56.13,56.37,0.665,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-18 00:45,SOL,15m,FVG_RETRACE,bull,,56.13,56.37,,,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-18 01:00,XRP,30m,FVG,bull,,0.7692,0.7711,0.264,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-18 00:15,XRP,15m,FVG_RETRACE,bear,,0.7692,0.7725,,,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-18 00:15,XRP,15m,FVG_RETRACE,bear,,0.7632,0.7683,,,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-18 00:15,XRP,15m,FVG_FILLED,bear,,0.7632,0.7683,,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-18 00:30,XRP,15m,FVG_FILLED,bear,,0.7692,0.7725,,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-18 00:30,XRP,15m,FVG,bull,,0.7632,0.7702,1.395,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-18 01:00,ZEC,1h,FVG_RETRACE,bear,,669.7,674.8,,,4h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-18 00:30,ZEC,30m,FVG_RETRACE,bear,,662.3,666.9,,,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-18 00:30,ZEC,30m,FVG_FILLED,bear,,662.3,666.9,,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-18 00:15,ZEC,15m,FVG_RETRACE,bear,,662.3,665.0,,,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-18 00:15,ZEC,15m,FVG_FILLED,bear,,662.3,665.0,,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-18 00:15,ZEC,15m,FVG_RETRACE,bear,,657.9,661.1,,,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-18 00:15,ZEC,15m,FVG_FILLED,bear,,657.9,661.1,,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-18 00:30,ZEC,15m,FVG_RETRACE,bear,,669.7,672.0,,,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-18 00:30,ZEC,15m,FVG,bull,,657.9,661.9,0.618,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-18 00:45,ZEC,15m,FVG_RETRACE,bull,,657.9,661.9,,,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
