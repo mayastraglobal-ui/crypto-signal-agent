@@ -1,279 +1,28 @@
 {
- "generated_utc": "2026-12-17 23:11",
+ "generated_utc": "2026-12-18 00:11",
  "book": {
-  "utc": "2026-12-17 23:11",
-  "beijing": "2026-12-18 07:11",
+  "utc": "2026-12-18 00:11",
+  "beijing": "2026-12-18 08:11",
   "active": [],
   "awaiting": [],
   "paper": [],
-  "closed_today": [
-   {
-    "id": "BTC-4h-donchian_breakout-VEXIT-FRETEST-2026-12-16 15:59",
-    "coin": "BTC",
-    "direction": "SHORT",
-    "tf": "4h",
-    "strategy": "donchian_breakout-VEXIT-FRETEST",
-    "version": "1.0",
-    "stage": "PAPER_TRADING",
-    "state": "CLOSED",
-    "reason": "SL",
-    "result_r": -1.029,
-    "live": false
-   },
-   {
-    "id": "BTC-4h-donchian_breakout-VEXIT-FDISP-FRETEST-2026-12-16 15:59",
-    "coin": "BTC",
-    "direction": "SHORT",
-    "tf": "4h",
-    "strategy": "donchian_breakout-VEXIT-FDISP-FRETEST",
-    "version": "1.0",
-    "stage": "PAPER_TRADING",
-    "state": "CLOSED",
-    "reason": "SL",
-    "result_r": -1.029,
-    "live": false
-   },
-   {
-    "id": "BTC-4h-donchian_breakout-VEXIT-S4-FRETEST-S4-2026-12-16 15:59",
-    "coin": "BTC",
-    "direction": "SHORT",
-    "tf": "4h",
-    "strategy": "donchian_breakout-VEXIT-S4-FRETEST-S4",
-    "version": "1.0",
-    "stage": "PAPER_TRADING",
-    "state": "CLOSED",
-    "reason": "SL",
-    "result_r": -1.029,
-    "live": false
-   },
-   {
-    "id": "BTC-4h-donchian_breakout-VEXIT-FDISP-S1-2026-12-16 15:59",
-    "coin": "BTC",
-    "direction": "SHORT",
-    "tf": "4h",
-    "strategy": "donchian_breakout-VEXIT-FDISP-S1",
-    "version": "1.0",
-    "stage": "PAPER_TRADING",
-    "state": "CLOSED",
-    "reason": "SL",
-    "result_r": -1.032,
-    "live": false
-   },
-   {
-    "id": "BTC-4h-donchian_breakout-VEXIT-FDISP-S1-FRETEST-2026-12-16 15:59",
-    "coin": "BTC",
-    "direction": "SHORT",
-    "tf": "4h",
-    "strategy": "donchian_breakout-VEXIT-FDISP-S1-FRETEST",
-    "version": "1.0",
-    "stage": "PAPER_TRADING",
-    "state": "CLOSED",
-    "reason": "SL",
-    "result_r": -1.029,
-    "live": false
-   },
-   {
-    "id": "BTC-4h-P01-BREAKOUT-V1-FRETEST-2026-12-16 15:59",
-    "coin": "BTC",
-    "direction": "SHORT",
-    "tf": "4h",
-    "strategy": "P01-BREAKOUT-V1-FRETEST",
-    "version": "1.0",
-    "stage": "PAPER_TRADING",
-    "state": "CLOSED",
-    "reason": "SL",
-    "result_r": -1.029,
-    "live": false
-   },
-   {
-    "id": "BTC-4h-P01-BREAKOUT-V3-2026-12-16 15:59",
-    "coin": "BTC",
-    "direction": "SHORT",
-    "tf": "4h",
-    "strategy": "P01-BREAKOUT-V3",
-    "version": "1.0",
-    "stage": "VALIDATION",
-    "state": "CLOSED",
-    "reason": "SL",
-    "result_r": -1.032,
-    "live": false
-   },
-   {
-    "id": "ETH-4h-donchian_breakout-VEXIT-FDISP-S2-2026-12-16 15:59",
-    "coin": "ETH",
-    "direction": "SHORT",
-    "tf": "4h",
-    "strategy": "donchian_breakout-VEXIT-FDISP-S2",
-    "version": "1.0",
-    "stage": "PAPER_TRADING",
-    "state": "CLOSED",
-    "reason": "SL",
-    "result_r": -1.031,
-    "live": false
-   },
-   {
-    "id": "ETH-4h-donchian_breakout-VEXIT-FRETEST-2026-12-16 15:59",
-    "coin": "ETH",
-    "direction": "SHORT",
-    "tf": "4h",
-    "strategy": "donchian_breakout-VEXIT-FRETEST",
-    "version": "1.0",
-    "stage": "PAPER_TRADING",
-    "state": "CLOSED",
-    "reason": "SL",
-    "result_r": -1.027,
-    "live": false
-   },
-   {
-    "id": "ETH-4h-donchian_breakout-VEXIT-FDISP-FRETEST-2026-12-16 15:59",
-    "coin": "ETH",
-    "direction": "SHORT",
-    "tf": "4h",
-    "strategy": "donchian_breakout-VEXIT-FDISP-FRETEST",
-    "version": "1.0",
-    "stage": "PAPER_TRADING",
-    "state": "CLOSED",
-    "reason": "SL",
-    "result_r": -1.027,
-    "live": false
-   },
-   {
-    "id": "ETH-4h-donchian_breakout-VEXIT-S4-FRETEST-S4-2026-12-16 15:59",
-    "coin": "ETH",
-    "direction": "SHORT",
-    "tf": "4h",
-    "strategy": "donchian_breakout-VEXIT-S4-FRETEST-S4",
-    "version": "1.0",
-    "stage": "PAPER_TRADING",
-    "state": "CLOSED",
-    "reason": "SL",
-    "result_r": -1.027,
-    "live": false
-   },
-   {
-    "id": "ETH-4h-donchian_breakout-VEXIT-FDISP-S1-2026-12-16 15:59",
-    "coin": "ETH",
-    "direction": "SHORT",
-    "tf": "4h",
-    "strategy": "donchian_breakout-VEXIT-FDISP-S1",
-    "version": "1.0",
-    "stage": "PAPER_TRADING",
-    "state": "CLOSED",
-    "reason": "SL",
-    "result_r": -1.031,
-    "live": false
-   },
-   {
-    "id": "ETH-4h-donchian_breakout-VEXIT-FDISP-S1-FRETEST-2026-12-16 15:59",
-    "coin": "ETH",
-    "direction": "SHORT",
-    "tf": "4h",
-    "strategy": "donchian_breakout-VEXIT-FDISP-S1-FRETEST",
-    "version": "1.0",
-    "stage": "PAPER_TRADING",
-    "state": "CLOSED",
-    "reason": "SL",
-    "result_r": -1.027,
-    "live": false
-   },
-   {
-    "id": "ETH-4h-P01-BREAKOUT-V1-FRETEST-2026-12-16 15:59",
-    "coin": "ETH",
-    "direction": "SHORT",
-    "tf": "4h",
-    "strategy": "P01-BREAKOUT-V1-FRETEST",
-    "version": "1.0",
-    "stage": "PAPER_TRADING",
-    "state": "CLOSED",
-    "reason": "SL",
-    "result_r": -1.027,
-    "live": false
-   },
-   {
-    "id": "ETH-4h-P01-BREAKOUT-V3-2026-12-16 15:59",
-    "coin": "ETH",
-    "direction": "SHORT",
-    "tf": "4h",
-    "strategy": "P01-BREAKOUT-V3",
-    "version": "1.0",
-    "stage": "VALIDATION",
-    "state": "CLOSED",
-    "reason": "SL",
-    "result_r": -1.031,
-    "live": false
-   },
-   {
-    "id": "XRP-4h-donchian_breakout-VEXIT-FRETEST-2026-12-16 15:59",
-    "coin": "XRP",
-    "direction": "SHORT",
-    "tf": "4h",
-    "strategy": "donchian_breakout-VEXIT-FRETEST",
-    "version": "1.0",
-    "stage": "PAPER_TRADING",
-    "state": "CLOSED",
-    "reason": "SL",
-    "result_r": -1.036,
-    "live": false
-   },
-   {
-    "id": "XRP-4h-donchian_breakout-VEXIT-S4-FRETEST-S4-2026-12-16 15:59",
-    "coin": "XRP",
-    "direction": "SHORT",
-    "tf": "4h",
-    "strategy": "donchian_breakout-VEXIT-S4-FRETEST-S4",
-    "version": "1.0",
-    "stage": "PAPER_TRADING",
-    "state": "CLOSED",
-    "reason": "SL",
-    "result_r": -1.036,
-    "live": false
-   },
-   {
-    "id": "XRP-4h-P01-BREAKOUT-V1-FRETEST-2026-12-16 15:59",
-    "coin": "XRP",
-    "direction": "SHORT",
-    "tf": "4h",
-    "strategy": "P01-BREAKOUT-V1-FRETEST",
-    "version": "1.0",
-    "stage": "PAPER_TRADING",
-    "state": "CLOSED",
-    "reason": "SL",
-    "result_r": -1.036,
-    "live": false
-   },
-   {
-    "id": "XRP-4h-P01-BREAKOUT-V3-2026-12-16 15:59",
-    "coin": "XRP",
-    "direction": "SHORT",
-    "tf": "4h",
-    "strategy": "P01-BREAKOUT-V3",
-    "version": "1.0",
-    "stage": "VALIDATION",
-    "state": "CLOSED",
-    "reason": "SL",
-    "result_r": -1.041,
-    "live": false
-   }
-  ],
+  "closed_today": [],
   "limit_orders": [],
   "day_r": 0.0,
   "week_r": 0.0,
-  "paper_day_r": -19.59,
+  "paper_day_r": 0.0,
   "heat": 0,
   "limits": {
    "day_r": -3,
    "week_r": -6,
    "heat": 3
   },
-  "empty": false
+  "empty": true
  },
  "text": [
-  "POSITION BOOK \u2014 2026-12-17 23:11 UTC / 2026-12-18 07:11 Beijing",
-  "Active:    none",
-  "Awaiting:  none",
-  "Paper:     none",
-  "Closed:    BTC SHORT 4h donchian_breakout-VEXIT-FRETEST SL -1.03R (paper) | BTC SHORT 4h donchian_breakout-VEXIT-FDISP-FRETEST SL -1.03R (paper) | BTC SHORT 4h donchian_breakout-VEXIT-S4-FRETEST-S4 SL -1.03R (paper) | BTC SHORT 4h donchian_breakout-VEXIT-FDISP-S1 SL -1.03R (paper) | BTC SHORT 4h donchian_breakout-VEXIT-FDISP-S1-FRETEST SL -1.03R (paper) | BTC SHORT 4h P01-BREAKOUT-V1-FRETEST SL -1.03R (paper) | BTC SHORT 4h P01-BREAKOUT-V3 SL -1.03R (paper) | ETH SHORT 4h donchian_breakout-VEXIT-FDISP-S2 SL -1.03R (paper) | ETH SHORT 4h donchian_breakout-VEXIT-FRETEST SL -1.03R (paper) | ETH SHORT 4h donchian_breakout-VEXIT-FDISP-FRETEST SL -1.03R (paper) | ETH SHORT 4h donchian_breakout-VEXIT-S4-FRETEST-S4 SL -1.03R (paper) | ETH SHORT 4h donchian_breakout-VEXIT-FDISP-S1 SL -1.03R (paper) | ETH SHORT 4h donchian_breakout-VEXIT-FDISP-S1-FRETEST SL -1.03R (paper) | ETH SHORT 4h P01-BREAKOUT-V1-FRETEST SL -1.03R (paper) | ETH SHORT 4h P01-BREAKOUT-V3 SL -1.03R (paper) | XRP SHORT 4h donchian_breakout-VEXIT-FRETEST SL -1.04R (paper) | XRP SHORT 4h donchian_breakout-VEXIT-S4-FRETEST-S4 SL -1.04R (paper) | XRP SHORT 4h P01-BREAKOUT-V1-FRETEST SL -1.04R (paper) | XRP SHORT 4h P01-BREAKOUT-V3 SL -1.04R (paper)",
-  "Day: +0.00R (limit -3R) \u00b7 Week: +0.00R (limit -6R) \u00b7 Heat: 0/3 \u00b7 paper today -19.59R",
+  "POSITION BOOK \u2014 2026-12-18 00:11 UTC / 2026-12-18 08:11 Beijing",
+  "No open or pending positions.",
+  "Day: +0.00R (limit -3R) \u00b7 Week: +0.00R (limit -6R) \u00b7 Heat: 0/3",
   "Risk:      no halt \u00b7 risk per trade 0.5% \u00b7 NEXT EVENT US GDP (Third Estimate), 3rd Quarter 2026 2026-12-23 13:30 UTC"
  ],
  "risk": {
@@ -335,6 +84,61 @@
    "missing": "btc_ret(3) >= 3"
   },
   {
+   "coin": "XRP",
+   "tf": "4h",
+   "strategy": "donchian_breakout",
+   "version": "1.0",
+   "stage": "APPROVED",
+   "direction": "SHORT",
+   "state": "SETUP_FORMING",
+   "rules_true": "3/4",
+   "missing": "close < prev(lowest(low,20))"
+  },
+  {
+   "coin": "XRP",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT",
+   "version": "1.0",
+   "stage": "APPROVED",
+   "direction": "SHORT",
+   "state": "SETUP_FORMING",
+   "rules_true": "3/4",
+   "missing": "close < prev(lowest(low,20))"
+  },
+  {
+   "coin": "XRP",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT-FDISP-S2",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "SETUP_FORMING",
+   "rules_true": "3/4",
+   "missing": "within(displacement_down, 3)"
+  },
+  {
+   "coin": "XRP",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT-FRETEST",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "SETUP_FORMING",
+   "rules_true": "3/4",
+   "missing": "close < prev(lowest(low,20))"
+  },
+  {
+   "coin": "XRP",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT-S4-FRETEST-S4",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "SETUP_FORMING",
+   "rules_true": "2/3",
+   "missing": "close < prev(lowest(low,20))"
+  },
+  {
    "coin": "BTC",
    "tf": "1h",
    "strategy": "TRD-H4-BREAKOUT-S3",
@@ -353,7 +157,7 @@
    "stage": "VALIDATION",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "1/5",
+   "rules_true": "2/5",
    "missing": null
   },
   {
@@ -639,11 +443,132 @@
    "stage": "VALIDATION",
    "direction": "LONG",
    "state": "WATCH",
+   "rules_true": "0/4",
+   "missing": null
+  },
+  {
+   "coin": "BTC",
+   "tf": "4h",
+   "strategy": "P13-TURTLE-V3",
+   "version": "1.0",
+   "stage": "VALIDATION",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "0/1",
+   "missing": "close < 0"
+  },
+  {
+   "coin": "BTC",
+   "tf": "4h",
+   "strategy": "P13-TURTLE-C",
+   "version": "1.0",
+   "stage": "VALIDATION",
+   "direction": "LONG",
+   "state": "WATCH",
+   "rules_true": "0/1",
+   "missing": "close > prev(highest(high,330))"
+  },
+  {
+   "coin": "BTC",
+   "tf": "4h",
+   "strategy": "P13-TURTLE-C",
+   "version": "1.0",
+   "stage": "VALIDATION",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "0/1",
+   "missing": "close < 0"
+  },
+  {
+   "coin": "ETH",
+   "tf": "4h",
+   "strategy": "P13-TURTLE-V3-S2",
+   "version": "1.0",
+   "stage": "VALIDATION",
+   "direction": "LONG",
+   "state": "WATCH",
+   "rules_true": "1/3",
+   "missing": null
+  },
+  {
+   "coin": "ETH",
+   "tf": "4h",
+   "strategy": "P13-TURTLE-V3-S2",
+   "version": "1.0",
+   "stage": "VALIDATION",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "0/1",
+   "missing": "close < 0"
+  },
+  {
+   "coin": "ETH",
+   "tf": "4h",
+   "strategy": "P12-LEADER-V2",
+   "version": "1.0",
+   "stage": "VALIDATION",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "0/1",
+   "missing": "close < 0"
+  },
+  {
+   "coin": "ETH",
+   "tf": "4h",
+   "strategy": "P13-TURTLE-V1",
+   "version": "1.0",
+   "stage": "VALIDATION",
+   "direction": "LONG",
+   "state": "WATCH",
+   "rules_true": "0/1",
+   "missing": "close > prev(highest(high,330))"
+  },
+  {
+   "coin": "ETH",
+   "tf": "4h",
+   "strategy": "P13-TURTLE-V1",
+   "version": "1.0",
+   "stage": "VALIDATION",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "0/1",
+   "missing": "close < 0"
+  },
+  {
+   "coin": "ETH",
+   "tf": "4h",
+   "strategy": "P13-TURTLE-V2",
+   "version": "1.0",
+   "stage": "VALIDATION",
+   "direction": "LONG",
+   "state": "WATCH",
+   "rules_true": "0/2",
+   "missing": null
+  },
+  {
+   "coin": "ETH",
+   "tf": "4h",
+   "strategy": "P13-TURTLE-V2",
+   "version": "1.0",
+   "stage": "VALIDATION",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "0/1",
+   "missing": "close < 0"
+  },
+  {
+   "coin": "ETH",
+   "tf": "4h",
+   "strategy": "P13-TURTLE-V3",
+   "version": "1.0",
+   "stage": "VALIDATION",
+   "direction": "LONG",
+   "state": "WATCH",
    "rules_true": "1/4",
    "missing": null
   },
   {
-   "coin": "BTC",
+   "coin": "ETH",
    "tf": "4h",
    "strategy": "P13-TURTLE-V3",
    "version": "1.0",
@@ -654,7 +579,7 @@
    "missing": "close < 0"
   },
   {
-   "coin": "BTC",
+   "coin": "ETH",
    "tf": "4h",
    "strategy": "P13-TURTLE-C",
    "version": "1.0",
@@ -665,7 +590,7 @@
    "missing": "close > prev(highest(high,330))"
   },
   {
-   "coin": "BTC",
+   "coin": "ETH",
    "tf": "4h",
    "strategy": "P13-TURTLE-C",
    "version": "1.0",
@@ -676,7 +601,106 @@
    "missing": "close < 0"
   },
   {
-   "coin": "ETH",
+   "coin": "SOL",
+   "tf": "1h",
+   "strategy": "TRD-H4-BREAKOUT-S3",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "0/2",
+   "missing": null
+  },
+  {
+   "coin": "SOL",
+   "tf": "30m",
+   "strategy": "TRD-H4-BREAKOUT-FDISP-FNOTEXT",
+   "version": "1.0",
+   "stage": "VALIDATION",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "2/5",
+   "missing": null
+  },
+  {
+   "coin": "SOL",
+   "tf": "30m",
+   "strategy": "TRD-H4-BREAKOUT-S3-FDISP-FNOTEXT",
+   "version": "1.0",
+   "stage": "VALIDATION",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "1/4",
+   "missing": null
+  },
+  {
+   "coin": "SOL",
+   "tf": "4h",
+   "strategy": "donchian_breakout",
+   "version": "1.0",
+   "stage": "APPROVED",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "2/4",
+   "missing": null
+  },
+  {
+   "coin": "SOL",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT",
+   "version": "1.0",
+   "stage": "APPROVED",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "2/4",
+   "missing": null
+  },
+  {
+   "coin": "SOL",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT-FDISP",
+   "version": "1.0",
+   "stage": "APPROVED",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "2/5",
+   "missing": null
+  },
+  {
+   "coin": "SOL",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT-S4",
+   "version": "1.1",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "1/4",
+   "missing": null
+  },
+  {
+   "coin": "SOL",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT-S4-FDISP",
+   "version": "1.0",
+   "stage": "VALIDATION",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "1/5",
+   "missing": null
+  },
+  {
+   "coin": "SOL",
+   "tf": "4h",
+   "strategy": "R4-HLHB",
+   "version": "1.0",
+   "stage": "VALIDATION",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "0/3",
+   "missing": null
+  },
+  {
+   "coin": "SOL",
    "tf": "4h",
    "strategy": "P13-TURTLE-V3-S2",
    "version": "1.0",
@@ -687,7 +711,7 @@
    "missing": null
   },
   {
-   "coin": "ETH",
+   "coin": "SOL",
    "tf": "4h",
    "strategy": "P13-TURTLE-V3-S2",
    "version": "1.0",
@@ -698,7 +722,128 @@
    "missing": "close < 0"
   },
   {
-   "coin": "ETH",
+   "coin": "SOL",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT-FDISP-S2",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "2/4",
+   "missing": null
+  },
+  {
+   "coin": "SOL",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT-FRETEST",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "2/4",
+   "missing": null
+  },
+  {
+   "coin": "SOL",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT-S4-FRETEST",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "1/4",
+   "missing": null
+  },
+  {
+   "coin": "SOL",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT-S4-FRETEST-S3",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "1/3",
+   "missing": null
+  },
+  {
+   "coin": "SOL",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT-S4-FDISP-FRETEST",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "1/5",
+   "missing": null
+  },
+  {
+   "coin": "SOL",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT-FDISP-FRETEST",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "2/5",
+   "missing": null
+  },
+  {
+   "coin": "SOL",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT-S4-FRETEST-S4",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "1/3",
+   "missing": null
+  },
+  {
+   "coin": "SOL",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT-FDISP-S1",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "1/4",
+   "missing": null
+  },
+  {
+   "coin": "SOL",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT-FDISP-S1-FRETEST",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "1/4",
+   "missing": null
+  },
+  {
+   "coin": "SOL",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT-FDISP-S1-FNOTEXT",
+   "version": "1.0",
+   "stage": "VALIDATION",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "2/5",
+   "missing": null
+  },
+  {
+   "coin": "SOL",
+   "tf": "4h",
+   "strategy": "P12-LEADER-V2",
+   "version": "1.0",
+   "stage": "VALIDATION",
+   "direction": "LONG",
+   "state": "WATCH",
+   "rules_true": "1/3",
+   "missing": null
+  },
+  {
+   "coin": "SOL",
    "tf": "4h",
    "strategy": "P12-LEADER-V2",
    "version": "1.0",
@@ -709,7 +854,7 @@
    "missing": "close < 0"
   },
   {
-   "coin": "ETH",
+   "coin": "SOL",
    "tf": "4h",
    "strategy": "P13-TURTLE-V1",
    "version": "1.0",
@@ -720,7 +865,7 @@
    "missing": "close > prev(highest(high,330))"
   },
   {
-   "coin": "ETH",
+   "coin": "SOL",
    "tf": "4h",
    "strategy": "P13-TURTLE-V1",
    "version": "1.0",
@@ -731,7 +876,7 @@
    "missing": "close < 0"
   },
   {
-   "coin": "ETH",
+   "coin": "SOL",
    "tf": "4h",
    "strategy": "P13-TURTLE-V2",
    "version": "1.0",
@@ -742,7 +887,7 @@
    "missing": null
   },
   {
-   "coin": "ETH",
+   "coin": "SOL",
    "tf": "4h",
    "strategy": "P13-TURTLE-V2",
    "version": "1.0",
@@ -753,51 +898,128 @@
    "missing": "close < 0"
   },
   {
-   "coin": "ETH",
+   "coin": "SOL",
    "tf": "4h",
    "strategy": "P13-TURTLE-V3",
    "version": "1.0",
    "stage": "VALIDATION",
    "direction": "LONG",
+   "state": "WATCH",
+   "rules_true": "1/4",
+   "missing": null
+  },
+  {
+   "coin": "SOL",
+   "tf": "4h",
+   "strategy": "P13-TURTLE-V3",
+   "version": "1.0",
+   "stage": "VALIDATION",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "0/1",
+   "missing": "close < 0"
+  },
+  {
+   "coin": "SOL",
+   "tf": "4h",
+   "strategy": "P13-TURTLE-C",
+   "version": "1.0",
+   "stage": "VALIDATION",
+   "direction": "LONG",
+   "state": "WATCH",
+   "rules_true": "0/1",
+   "missing": "close > prev(highest(high,330))"
+  },
+  {
+   "coin": "SOL",
+   "tf": "4h",
+   "strategy": "P13-TURTLE-C",
+   "version": "1.0",
+   "stage": "VALIDATION",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "0/1",
+   "missing": "close < 0"
+  },
+  {
+   "coin": "XRP",
+   "tf": "1h",
+   "strategy": "TRD-H4-BREAKOUT-S3",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "0/2",
+   "missing": null
+  },
+  {
+   "coin": "XRP",
+   "tf": "30m",
+   "strategy": "TRD-H4-BREAKOUT-FDISP-FNOTEXT",
+   "version": "1.0",
+   "stage": "VALIDATION",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "1/5",
+   "missing": null
+  },
+  {
+   "coin": "XRP",
+   "tf": "30m",
+   "strategy": "TRD-H4-BREAKOUT-S3-FDISP-FNOTEXT",
+   "version": "1.0",
+   "stage": "VALIDATION",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "1/4",
+   "missing": null
+  },
+  {
+   "coin": "XRP",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT-FDISP",
+   "version": "1.0",
+   "stage": "APPROVED",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "3/5",
+   "missing": null
+  },
+  {
+   "coin": "XRP",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT-S4",
+   "version": "1.1",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
    "state": "WATCH",
    "rules_true": "2/4",
    "missing": null
   },
   {
-   "coin": "ETH",
+   "coin": "XRP",
    "tf": "4h",
-   "strategy": "P13-TURTLE-V3",
+   "strategy": "donchian_breakout-VEXIT-S4-FDISP",
    "version": "1.0",
    "stage": "VALIDATION",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "0/1",
-   "missing": "close < 0"
+   "rules_true": "2/5",
+   "missing": null
   },
   {
-   "coin": "ETH",
+   "coin": "XRP",
    "tf": "4h",
-   "strategy": "P13-TURTLE-C",
-   "version": "1.0",
-   "stage": "VALIDATION",
-   "direction": "LONG",
-   "state": "WATCH",
-   "rules_true": "0/1",
-   "missing": "close > prev(highest(high,330))"
-  },
-  {
-   "coin": "ETH",
-   "tf": "4h",
-   "strategy": "P13-TURTLE-C",
+   "strategy": "R4-HLHB",
    "version": "1.0",
    "stage": "VALIDATION",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "0/1",
-   "missing": "close < 0"
+   "rules_true": "0/3",
+   "missing": null
   },
   {
-   "coin": "SOL",
+   "coin": "XRP",
    "tf": "4h",
    "strategy": "P13-TURTLE-V3-S2",
    "version": "1.0",
@@ -808,7 +1030,7 @@
    "missing": null
   },
   {
-   "coin": "SOL",
+   "coin": "XRP",
    "tf": "4h",
    "strategy": "P13-TURTLE-V3-S2",
    "version": "1.0",
@@ -819,7 +1041,84 @@
    "missing": "close < 0"
   },
   {
-   "coin": "SOL",
+   "coin": "XRP",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT-S4-FRETEST",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "2/4",
+   "missing": null
+  },
+  {
+   "coin": "XRP",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT-S4-FRETEST-S3",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "1/3",
+   "missing": null
+  },
+  {
+   "coin": "XRP",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT-S4-FDISP-FRETEST",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "2/5",
+   "missing": null
+  },
+  {
+   "coin": "XRP",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT-FDISP-FRETEST",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "3/5",
+   "missing": null
+  },
+  {
+   "coin": "XRP",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT-FDISP-S1",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "2/4",
+   "missing": null
+  },
+  {
+   "coin": "XRP",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT-FDISP-S1-FRETEST",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "2/4",
+   "missing": null
+  },
+  {
+   "coin": "XRP",
+   "tf": "4h",
+   "strategy": "donchian_breakout-VEXIT-FDISP-S1-FNOTEXT",
+   "version": "1.0",
+   "stage": "VALIDATION",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "3/5",
+   "missing": null
+  },
+  {
+   "coin": "XRP",
    "tf": "4h",
    "strategy": "P12-LEADER-V2",
    "version": "1.0",
@@ -830,7 +1129,7 @@
    "missing": null
   },
   {
-   "coin": "SOL",
+   "coin": "XRP",
    "tf": "4h",
    "strategy": "P12-LEADER-V2",
    "version": "1.0",
@@ -841,7 +1140,7 @@
    "missing": "close < 0"
   },
   {
-   "coin": "SOL",
+   "coin": "XRP",
    "tf": "4h",
    "strategy": "P13-TURTLE-V1",
    "version": "1.0",
@@ -852,7 +1151,7 @@
    "missing": "close > prev(highest(high,330))"
   },
   {
-   "coin": "SOL",
+   "coin": "XRP",
    "tf": "4h",
    "strategy": "P13-TURTLE-V1",
    "version": "1.0",
@@ -863,7 +1162,7 @@
    "missing": "close < 0"
   },
   {
-   "coin": "SOL",
+   "coin": "XRP",
    "tf": "4h",
    "strategy": "P13-TURTLE-V2",
    "version": "1.0",
@@ -874,138 +1173,6 @@
    "missing": null
   },
   {
-   "coin": "SOL",
-   "tf": "4h",
-   "strategy": "P13-TURTLE-V2",
-   "version": "1.0",
-   "stage": "VALIDATION",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "0/1",
-   "missing": "close < 0"
-  },
-  {
-   "coin": "SOL",
-   "tf": "4h",
-   "strategy": "P13-TURTLE-V3",
-   "version": "1.0",
-   "stage": "VALIDATION",
-   "direction": "LONG",
-   "state": "WATCH",
-   "rules_true": "2/4",
-   "missing": null
-  },
-  {
-   "coin": "SOL",
-   "tf": "4h",
-   "strategy": "P13-TURTLE-V3",
-   "version": "1.0",
-   "stage": "VALIDATION",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "0/1",
-   "missing": "close < 0"
-  },
-  {
-   "coin": "SOL",
-   "tf": "4h",
-   "strategy": "P13-TURTLE-C",
-   "version": "1.0",
-   "stage": "VALIDATION",
-   "direction": "LONG",
-   "state": "WATCH",
-   "rules_true": "0/1",
-   "missing": "close > prev(highest(high,330))"
-  },
-  {
-   "coin": "SOL",
-   "tf": "4h",
-   "strategy": "P13-TURTLE-C",
-   "version": "1.0",
-   "stage": "VALIDATION",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "0/1",
-   "missing": "close < 0"
-  },
-  {
-   "coin": "XRP",
-   "tf": "4h",
-   "strategy": "P13-TURTLE-V3-S2",
-   "version": "1.0",
-   "stage": "VALIDATION",
-   "direction": "LONG",
-   "state": "WATCH",
-   "rules_true": "1/3",
-   "missing": null
-  },
-  {
-   "coin": "XRP",
-   "tf": "4h",
-   "strategy": "P13-TURTLE-V3-S2",
-   "version": "1.0",
-   "stage": "VALIDATION",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "0/1",
-   "missing": "close < 0"
-  },
-  {
-   "coin": "XRP",
-   "tf": "4h",
-   "strategy": "P12-LEADER-V2",
-   "version": "1.0",
-   "stage": "VALIDATION",
-   "direction": "LONG",
-   "state": "WATCH",
-   "rules_true": "1/3",
-   "missing": null
-  },
-  {
-   "coin": "XRP",
-   "tf": "4h",
-   "strategy": "P12-LEADER-V2",
-   "version": "1.0",
-   "stage": "VALIDATION",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "0/1",
-   "missing": "close < 0"
-  },
-  {
-   "coin": "XRP",
-   "tf": "4h",
-   "strategy": "P13-TURTLE-V1",
-   "version": "1.0",
-   "stage": "VALIDATION",
-   "direction": "LONG",
-   "state": "WATCH",
-   "rules_true": "0/1",
-   "missing": "close > prev(highest(high,330))"
-  },
-  {
-   "coin": "XRP",
-   "tf": "4h",
-   "strategy": "P13-TURTLE-V1",
-   "version": "1.0",
-   "stage": "VALIDATION",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "0/1",
-   "missing": "close < 0"
-  },
-  {
-   "coin": "XRP",
-   "tf": "4h",
-   "strategy": "P13-TURTLE-V2",
-   "version": "1.0",
-   "stage": "VALIDATION",
-   "direction": "LONG",
-   "state": "WATCH",
-   "rules_true": "0/2",
-   "missing": null
-  },
-  {
    "coin": "XRP",
    "tf": "4h",
    "strategy": "P13-TURTLE-V2",
@@ -1024,7 +1191,7 @@
    "stage": "VALIDATION",
    "direction": "LONG",
    "state": "WATCH",
-   "rules_true": "2/4",
+   "rules_true": "1/4",
    "missing": null
   },
   {
@@ -1156,7 +1323,7 @@
    "stage": "VALIDATION",
    "direction": "LONG",
    "state": "WATCH",
-   "rules_true": "1/4",
+   "rules_true": "0/4",
    "missing": null
   },
   {

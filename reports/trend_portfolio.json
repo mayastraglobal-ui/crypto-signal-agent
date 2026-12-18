@@ -1,8 +1,8 @@
 {
  "version": 1,
- "day_ms": 1797379200000,
- "day": "2026-12-16",
- "updated_utc": "2026-12-17 00:17",
+ "day_ms": 1797465600000,
+ "day": "2026-12-17",
+ "updated_utc": "2026-12-18 00:12",
  "started": "2026-10-28",
  "start_capital": 1000.0,
  "equity": 955.52,
@@ -22,7 +22,7 @@
    "n": 9,
    "weight": 0.0,
    "yesterday": 0.0,
-   "price": 430.38,
+   "price": 435.6,
    "usd": 0.0,
    "change_usd": 0.0,
    "longest_on": 0
@@ -32,7 +32,7 @@
    "n": 9,
    "weight": 0.0,
    "yesterday": 0.0,
-   "price": 44038.03,
+   "price": 44843.37,
    "usd": 0.0,
    "change_usd": 0.0,
    "longest_on": 0
@@ -42,7 +42,7 @@
    "n": 9,
    "weight": 0.0,
    "yesterday": 0.0,
-   "price": 1360.46,
+   "price": 1437.69,
    "usd": 0.0,
    "change_usd": 0.0,
    "longest_on": 0
@@ -52,7 +52,7 @@
    "n": 9,
    "weight": 0.0,
    "yesterday": 0.0,
-   "price": 54.21,
+   "price": 56.11,
    "usd": 0.0,
    "change_usd": 0.0,
    "longest_on": 0
@@ -62,7 +62,7 @@
    "n": 9,
    "weight": 0.0,
    "yesterday": 0.0,
-   "price": 0.5275,
+   "price": 0.559,
    "usd": 0.0,
    "change_usd": 0.0,
    "longest_on": 0
@@ -72,7 +72,7 @@
    "n": 9,
    "weight": 0.0,
    "yesterday": 0.0,
-   "price": 0.7336,
+   "price": 0.7624,
    "usd": 0.0,
    "change_usd": 0.0,
    "longest_on": 0
@@ -82,7 +82,7 @@
    "n": 9,
    "weight": 0.0,
    "yesterday": 0.0,
-   "price": 652.18,
+   "price": 657.2,
    "usd": 0.0,
    "change_usd": 0.0,
    "longest_on": 0
@@ -788,6 +788,20 @@
     "XRP": 0.0,
     "ZEC": 0.0
    }
+  },
+  {
+   "day": "2026-12-17",
+   "equity": 955.52,
+   "ret_pct": 0.0,
+   "weights": {
+    "BNB": 0.0,
+    "BTC": 0.0,
+    "ETH": 0.0,
+    "SOL": 0.0,
+    "SUI": 0.0,
+    "XRP": 0.0,
+    "ZEC": 0.0
+   }
   }
  ],
  "lookbacks": [
@@ -802,7 +816,7 @@
   360
  ],
  "backtest": {
-  "since": "2024-03-23",
+  "since": "2024-03-24",
   "days": 999,
   "portfolio": {
    "cagr_pct": 24.3,
@@ -810,7 +824,7 @@
    "max_dd_pct": 17.2
   },
   "hold": {
-   "cagr_pct": 11.7,
+   "cagr_pct": 11.5,
    "sharpe": 0.49,
    "max_dd_pct": 55.6
   }
