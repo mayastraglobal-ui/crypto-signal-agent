@@ -68,6 +68,7 @@ Send these to your bot in Telegram (or type `/` and pick one). The bot only answ
 |---|---|
 | `/status` | Is it running, the last market check, separate PAPER, LIVE and TEST counts (strategy × timeframe), PAPER and LIVE strategy names, pause status, a newer version waiting |
 | `/trades` | The trades you took that it is following, and your results of the last 30 days |
+| `/execution` | Review manually recorded LIVE fills in your configured private chat. Add `7d`, `30d` or `90d` for a rolling window. |
 | `/fill` · `/fills` | Record fills for a closed LIVE trade and compare them with the alert. Use `/fills` for IDs and `/fills ID` for details. |
 | `/result 1.2` | Your real result of the last finished trade, in R after fees (-1 = the full stop lost, 2 = twice what you risked). `/result <id> 1.2` for an older one (ids in `/trades`) |
 | `/weather` | **The candles right now**, read live from OKX when you ask (since 2026-11-03). BTC in full: a **one-line summary** on top (🔴 BEARISH / 🟢 BULLISH / ⚪ MIXED - how many of Daily / 4H / 1H agree), 📅 **DAILY** trend = the last 2 closed daily candles + today's live candle + **yesterday's high / low** (⬇️ below yesterday's low = weak, ⬆️ above yesterday's high = strong), ⏱ **4 HOUR** trend = the last 3 closed 4H candles + the live one, ⏰ **1 HOUR** the same with 1H candles - 🟢 BULL / 🔴 BEAR (the colour most of them have; a tie: the bigger move). Then one line per other coin: Day · 4H · 1H trend (live), ⬇️ / ⬆️ outside yesterday's range. A day starts 08:00 Beijing. At the bottom 2 short lines: what the strategy alerts do now (from GitHub's hourly scan) and the next big event. If OKX does not answer, GitHub's full market weather is shown instead. It never creates a signal or changes a rule |
@@ -119,6 +120,30 @@ Once the watcher records the plan outcome, `/fills ID` also shows the gap to the
 Use the same ID to correct a record. These manual figures travel through your Telegram chat and are stored in
 `journal/actual_fills.sqlite3` on the PC, outside the GitHub journal sync. Back up that file with
 `journal/my_trades.csv`. The existing `/result` command still feeds the synced journal and weekly review.
+
+### Review your execution
+
+Send `/execution` in the watcher's configured **private Telegram chat** for all recorded trades.
+Use `/execution 30d` for the last 30 days by first entry time in UTC. The 7d and 90d windows work the same way.
+You can use existing fills immediately. If the report is empty, check `/fills` and record only fully closed
+LIVE trades you marked **Took it**. A missing record may also mean the position is still open.
+The watcher reads the local database and replies through Telegram. It never requests exchange credentials,
+retrieves your balance, sends fills to GitHub, or places orders.
+
+- **Net** includes entry and exit prices, fees and funding. A win has positive net USDT.
+  Total R adds each trade's R. It does not represent an account return percentage.
+- **Entry** compares your average entry with the alert price. Positive basis points mean a worse price
+  for either direction. A 1% difference is 100 basis points. Delay runs from alert to first entry.
+  These measurements include any waiting time for a limit order.
+- **Matched averages** use only fills with a finished pre-fee plan for the same alert.
+  The gap is average net R minus average plan R. A positive contribution helps your result.
+  Entry, fees and funding are already included in net. The remaining difference can include partial
+  exits, timing and rounding. The report cannot prove what caused it.
+- **Strategy and coin** show up to five groups each by fill count. The overall figures include every
+  valid fill in the window. Small samples can be misleading. Corrections replace the original entry.
+
+The report excludes PAPER, TEST, skipped alerts and standalone `/result` estimates.
+Review it alongside your exchange records. The numbers depend on what you entered.
 
 ## Journal sync (optional, 5 minutes): let the agent learn from your own trades
 

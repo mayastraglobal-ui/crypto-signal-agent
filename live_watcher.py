@@ -1351,6 +1351,8 @@ class Watcher:
         if int(m.get("date") or 0) * 1000 < now_ms - 10 * 60_000:  # sent while the watcher was off: too old
             return
         cmd, arg = lv.parse_command(m.get("text"))
+        if cmd == "execution" and m["chat"].get("type") != "private":
+            return self.say("Execution reports are available only in a configured private chat.")
         self.say(self.command(cmd, arg, now_ms))
 
     def command(self, cmd, arg, now_ms):
@@ -1373,7 +1375,7 @@ class Watcher:
             self.state["paused_until"] = 0
             self._save_state()
             return "▶️ New trade alerts are on again."
-        if cmd in ("fill", "fills"):
+        if cmd in ("fill", "fills", "execution"):
             return fill_journal.command(cmd, arg, now_ms, JOURNAL)
         if cmd == "result":
             return self.result(arg, now_ms)
