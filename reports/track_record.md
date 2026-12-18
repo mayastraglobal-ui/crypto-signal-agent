@@ -1,6 +1,6 @@
 # 📈 Signal performance
 
-Updated 2026-12-18 14:06 UTC by the hourly scan.
+Updated 2026-12-18 15:16 UTC by the hourly scan.
 
 **Scanner models · all history**. LIVE counts approved signals at entry. These results do not establish account profit. See the journal for Telegram records and /fills on your PC.
 
