@@ -55482,3 +55482,7 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-19 14:30,ZEC,30m,FVG_FILLED,bull,,665.5,671.9,,NY AM,1h,TRANSITION,,smc-1.0,Binance
 2026-12-19 14:45,ZEC,15m,FVG,bear,,666.3,668.2,0.555,NY AM,1h,TRANSITION,,smc-1.0,Binance
 2026-12-19 15:00,ZEC,15m,FVG_RETRACE,bear,,666.3,668.2,,NY AM,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-19 15:45,BTC,15m,SWEEP,bear,47407.92,,,0.325,Silver Bullet,1h,TRANSITION,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-19 15:30,SOL,15m,OB_INVALID,bear,,60.22,60.53,,Silver Bullet,1h,STRONG_BULL,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-19 15:45,SOL,15m,BREAKER_RETEST,bull,,60.22,60.53,,Silver Bullet,1h,STRONG_BULL,failed order block retested from the other side,smc-1.0,Binance
+2026-12-19 15:15,ZEC,15m,FVG_FILLED,bear,,666.3,668.2,,Silver Bullet,1h,TRANSITION,,smc-1.0,Binance
