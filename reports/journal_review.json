@@ -1,11 +1,11 @@
 {
- "last_entry_utc": "2026-12-19 04:00",
+ "last_entry_utc": "2026-12-19 10:56",
  "days": 30,
  "all": {
   "alerts": 108,
-  "took": 99,
+  "took": 100,
   "skipped": 1,
-  "no_answer": 8,
+  "no_answer": 7,
   "plan_took": {
    "n": 89,
    "total_r": 49.907,
@@ -57,13 +57,13 @@
     "wins": 0
    }
   },
-  "missing_result": 5
+  "missing_result": 6
  },
  "recent": {
   "alerts": 64,
-  "took": 58,
+  "took": 59,
   "skipped": 1,
-  "no_answer": 5,
+  "no_answer": 4,
   "plan_took": {
    "n": 49,
    "total_r": -6.442,
@@ -115,7 +115,7 @@
     "wins": 0
    }
   },
-  "missing_result": 4
+  "missing_result": 5
  },
  "by_label": {
   "LIVE": {
@@ -236,9 +236,9 @@
   },
   "TEST": {
    "alerts": 22,
-   "took": 21,
+   "took": 22,
    "skipped": 0,
-   "no_answer": 1,
+   "no_answer": 0,
    "plan_took": {
     "n": 19,
     "total_r": 17.753,
@@ -290,7 +290,7 @@
      "wins": 0
     }
    },
-   "missing_result": 1
+   "missing_result": 2
   }
  },
  "per_strategy": [
@@ -397,7 +397,7 @@
   {
    "cell": "P12-LEADER-V2 4h",
    "alerts": 5,
-   "took": 4,
+   "took": 5,
    "skipped": 0,
    "plan_avg_r": -0.6,
    "plan_n": 3,

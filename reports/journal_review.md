@@ -2,16 +2,16 @@
 
 From journal/my_trades.csv on the branch `journal` (the live watcher's Telegram buttons, the plan result of every alert and your /result replies). Plan = the backtest rules followed on 5m candles, before fees. Report only: nothing here changes a strategy, a gate or a cost.
 
-Last journal entry: 2026-12-19 04:00 UTC
+Last journal entry: 2026-12-19 10:56 UTC
 - Telegram journal by alert label, all time. Plans are before fees. /result is self-reported.
   - LIVE · 9 alerts · plan +0.53R avg over 9 · 9 taken · /result +0.53R avg over 9
   - PAPER · 77 alerts · plan +0.43R avg over 69 · 69 taken · /result +0.72R avg over 57
-  - TEST · 22 alerts · plan +0.93R avg over 19 · 21 taken · /result +0.97R avg over 18
+  - TEST · 22 alerts · plan +0.93R avg over 19 · 22 taken · /result +0.97R avg over 18
 - Combined journal labels below.
-- Last 30 days: 64 alerts · took 58 · skipped 1 · no answer 5
+- Last 30 days: 64 alerts · took 59 · skipped 1 · no answer 4
   - plan result: took -0.13R avg over 49 · skipped +2.50R avg over 1 · no answer +0.75R avg over 4
   - self-reported results: -0.03R avg over 45 · gap to the plan +0.10R per trade (45)
-- All time: 108 alerts · took 99 · skipped 1 · no answer 8
+- All time: 108 alerts · took 100 · skipped 1 · no answer 7
   - plan result: took +0.56R avg over 89 · skipped +2.50R avg over 1 · no answer +0.00R avg over 7
   - self-reported results: +0.76R avg over 84 · gap to the plan +0.18R per trade (84)
 - Per strategy (all time): cell · alerts · took · plan avg · your avg
@@ -25,7 +25,7 @@ Last journal entry: 2026-12-19 04:00 UTC
   - P07-SQUEEZE-RETEST-V1 4h · 2 · 2 · +2.50R (2) · +2.50R (2)
   - P07-SQUEEZE-RETEST-V3 4h · 2 · 2 · +2.50R (1) · +2.50R (1)
   - P12-LEADER-V1 4h · 1 · 1 · -1.00R (1) · -1.20R (1)
-  - P12-LEADER-V2 4h · 5 · 4 · -0.60R (3) · -0.60R (3)
+  - P12-LEADER-V2 4h · 5 · 5 · -0.60R (3) · -0.60R (3)
   - TRD-H4-BREAKOUT-S3 1h · 16 · 16 · +0.77R (16) · +0.80R (14)
   - donchian_breakout-VEXIT 4h · 17 · 15 · +0.49R (17) · +0.92R (15)
   - donchian_breakout-VEXIT-FDISP 4h · 17 · 17 · +1.69R (17) · +2.02R (17)
