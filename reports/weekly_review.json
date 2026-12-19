@@ -119,7 +119,7 @@
   "paused": []
  },
  "week": "2026-W51",
- "utc": "2026-12-19 00:11",
+ "utc": "2026-12-19 01:11",
  "final": false,
  "rows": [
   {
@@ -2384,11 +2384,11 @@
     "sd": 1.592970459302534
    },
    "week": {
-    "n": 3,
-    "win_rate": 33.3,
-    "avg_r": -0.295,
-    "total_r": -0.89,
-    "sd": 1.3113570579111293
+    "n": 2,
+    "win_rate": 50.0,
+    "avg_r": 0.123,
+    "total_r": 0.25,
+    "sd": 1.5457354236737928
    },
    "gross": {
     "n": 20,
@@ -3997,7 +3997,7 @@
   },
   {
    "ok": true,
-   "text": "hourly scan: last run 2026-12-19 00:11 UTC"
+   "text": "hourly scan: last run 2026-12-19 01:11 UTC"
   },
   {
    "ok": true,
@@ -4005,11 +4005,11 @@
   },
   {
    "ok": true,
-   "text": "live watcher: last heartbeat 2026-12-18 22:40 UTC (23 min ago)"
+   "text": "live watcher: last heartbeat 2026-12-18 23:46 UTC (26 min ago)"
   },
   {
    "ok": true,
-   "text": "TEST setups closed this week (GitHub record): 18"
+   "text": "TEST setups closed this week (GitHub record): 17"
   }
  ],
  "totals": {
@@ -4017,8 +4017,8 @@
    "n": 349,
    "total_r": 35.38,
    "avg_r": 0.101,
-   "week_n": 18,
-   "week_total_r": -5.54
+   "week_n": 17,
+   "week_total_r": -4.4
   },
   "PAPER": {
    "n": 15,
@@ -4038,8 +4038,8 @@
    "n": 287,
    "total_r": 12.03,
    "avg_r": 0.042,
-   "week_n": 15,
-   "week_total_r": -3.48
+   "week_n": 14,
+   "week_total_r": -2.34
   },
   "known": true
  },
@@ -4123,7 +4123,7 @@
     "caught": false
    }
   ],
-  "checked_utc": "2026-12-18 23:03",
+  "checked_utc": "2026-12-19 00:12",
   "lines": [
    "39 shock(s) this week, 26 sent to Telegram (the rest: over the daily cap, paused or /shock off)",
    "by kind: fast move 16, broke yesterday's high 5, broke yesterday's low 9, volume spike 17",
@@ -4178,5 +4178,5 @@
   "idea_fee_gap_r": 0.15,
   "idea_5m_gap_r": 0.2
  },
- "telegram": "\ud83d\udcca <b>Weekly review \u00b7 2026-W51</b>\nForward Test Program only\n\ud83d\udd35 <b>Your TEST alerts</b>: 6 closed this week (-5.2R) \u00b7 77 since the start (+0.35R a trade, after fees)\nSilent research records (not sent to you): 15 this week (-3.5R)\n\ud83d\udfe1 PAPER: 3 this week (-3.2R)\n\nNothing ready for PAPER yet: each needs 10+ live TEST setups, positive after fees.\n\nSystem check: \u2705 all parts ran\n\n\ud83d\udca1 1 idea(s) for new versions - in the weekly email and reports/weekly_review.md\n\n\ud83d\udd27 Failure Lab: 29 repair(s) judged - 23 beat their parent, 5 reached VALIDATION; 1 waiting for a test\n\n\u26a1 Shocks: 39 this week (26 sent) \u00b7 4h later 16 kept going, 23 reversed \u00b7 a strategy alert followed 2\n\nScanner models \u00b7 all history \u00b7 closed after costs\nLIVE 2 (+1.95R) \u00b7 PAPER 191 (+40.23R) \u00b7 VALIDATION 33 (+2.95R) \u00b7 TEST 349 (+35.37R)\n\n\ud83d\udcc8 Track record (your alerts, after fees): 77 closed \u00b7 +0.33R a trade \u00b7 +25.7R \u00b7 worst drawdown 10.5R (/track)\n\n\ud83d\udd2c 4h with vs without the 5m check: passed - (0) \u00b7 rejected -1.00R (2) - same setups, before fees\n\n\ud83e\udded By 4H location: good 8 (+0.18R) \u00b7 middle 7 (-0.27R) \u00b7 against 191 (+0.29R) \u00b7 outside 331 (+0.07R)\n\n<i>PAPER is practice. Real-money (LIVE) signals still need 20 good paper signals and your approval.</i>"
+ "telegram": "\ud83d\udcca <b>Weekly review \u00b7 2026-W51</b>\nForward Test Program only\n\ud83d\udd35 <b>Your TEST alerts</b>: 6 closed this week (-5.2R) \u00b7 77 since the start (+0.35R a trade, after fees)\nSilent research records (not sent to you): 14 this week (-2.3R)\n\ud83d\udfe1 PAPER: 3 this week (-3.2R)\n\nNothing ready for PAPER yet: each needs 10+ live TEST setups, positive after fees.\n\nSystem check: \u2705 all parts ran\n\n\ud83d\udca1 1 idea(s) for new versions - in the weekly email and reports/weekly_review.md\n\n\ud83d\udd27 Failure Lab: 29 repair(s) judged - 23 beat their parent, 5 reached VALIDATION; 1 waiting for a test\n\n\u26a1 Shocks: 39 this week (26 sent) \u00b7 4h later 16 kept going, 23 reversed \u00b7 a strategy alert followed 2\n\nScanner models \u00b7 all history \u00b7 closed after costs\nLIVE 2 (+1.95R) \u00b7 PAPER 191 (+40.23R) \u00b7 VALIDATION 33 (+2.95R) \u00b7 TEST 349 (+35.37R)\n\n\ud83d\udcc8 Track record (your alerts, after fees): 77 closed \u00b7 +0.33R a trade \u00b7 +25.7R \u00b7 worst drawdown 10.5R (/track)\n\n\ud83d\udd2c 4h with vs without the 5m check: passed - (0) \u00b7 rejected -1.00R (2) - same setups, before fees\n\n\ud83e\udded By 4H location: good 8 (+0.18R) \u00b7 middle 7 (-0.27R) \u00b7 against 191 (+0.29R) \u00b7 outside 331 (+0.07R)\n\n<i>PAPER is practice. Real-money (LIVE) signals still need 20 good paper signals and your approval.</i>"
 }
