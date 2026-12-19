@@ -68,6 +68,7 @@ Send these to your bot in Telegram (or type `/` and pick one). The bot only answ
 |---|---|
 | `/status` | Is it running, the last market check, separate PAPER, LIVE and TEST counts (strategy × timeframe), PAPER and LIVE strategy names, pause status, a newer version waiting |
 | `/trades` | The trades you took that it is following, and your results of the last 30 days |
+| `/lessons` · `/lessons PAPER` | Review overlapping losses and check whether patterns recur. Choose LIVE, PAPER, VALIDATION or TEST. |
 | `/regime` · `/regime BTC` | Review 4H market changes across coins or inspect one coin's closed candles and historical LIVE strategy results. |
 | `/rank` · `/rank check` | Review recent alerts by experimental score, then check past errors and ordering. |
 | `/execution` | Review manually recorded LIVE fills in your configured private chat. Add `7d`, `30d` or `90d` for a rolling window. |
@@ -104,6 +105,45 @@ Send these to your bot in Telegram (or type `/` and pick one). The bot only answ
 
 The follow-up messages come about 10–30 seconds after each 5-minute candle closes. They remind you what to do; they
 don't replace the stop-loss and TP orders on OKX, so always put those on OKX as soon as you enter.
+
+## Learning from losses
+
+Use `/lessons` to see all four stages and `/lessons PAPER` to examine one stage in more detail.
+Replace PAPER with LIVE, VALIDATION or TEST. The hourly GitHub scan writes the review to
+`reports/track_record.json` and `reports/track_record.md`. After installing the update, allow one
+scan and a PC refresh. The Telegram reply shows the scan time in UTC.
+
+The review uses closed scanner outcomes after modeled costs. TEST includes silent research.
+Use `/execution` for your actual fills. No exchange data, manual results or private fill records
+enter this review. No lesson can change a signal, pause, sizing rule or approval.
+
+### How to read the results
+
+- **Current run** counts consecutive negative results in close order. A flat result ends this run.
+  It shows how many distinct signal minutes produced the losses and highlights the largest overlap.
+  Many strategies can react to one move. Different timestamps can also be related.
+- **Known at entry** lists common conditions present when the losing signals fired.
+  **Observed afterward** includes events such as a false breakout. These tags can overlap.
+  Their counts do not prove causation. A tag observed afterward cannot become an entry filter here.
+- **Checks** compare an entry condition against other tagged observations without that condition.
+  Comparisons use the same stage, strategy, version, timeframe and direction. Each signal minute
+  contributes one average across coins. Minutes with mixed flags are omitted for that comparison.
+  Missing tags do not count as evidence that a condition was absent.
+
+### How a pattern is checked
+
+The scanner replays the closed log at each refresh. Records with invalid, missing or future times
+are excluded. The initial period ends at the first close time with at least five distinct signal
+minutes in each group. A condition goes on the review list if its average is negative and at least
+0.20R below the comparison average. Only signals starting strictly after this cutoff count in
+the later period. A trade spanning the cutoff cannot serve as a later example.
+
+**Collecting** means fewer than five later times in either group. **Repeated** means both groups
+have enough later observations and the same loss criteria hold. **Not repeated** means the
+criteria no longer hold. A repeat suggests a paper experiment only. These are exploratory
+thresholds, and checking many conditions can produce chance findings. Earlier results can change
+if the underlying log is corrected or another trade from an earlier minute finishes.
+Telegram shows up to four comparisons per stage. The JSON file retains all qualifying comparisons.
 
 ## Market regime changes
 

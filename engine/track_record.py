@@ -23,6 +23,8 @@ import math
 import numpy as np
 import pandas as pd
 
+from engine import loss_review
+
 DEFAULTS = dict(enabled=True, streak_p=0.05, min_streak=3, avg_min_n=15, avg_z=2.0, sd_floor=1.0, curve_points=60)
 STAGES = {"TEST": "🔵 TEST", "PAPER_TRADING": "🟡 PAPER", "APPROVED": "🟢 LIVE"}
 
@@ -74,8 +76,8 @@ REPORT_STAGES = {"APPROVED": "LIVE", "PAPER_TRADING": "PAPER", "VALIDATION": "VA
 LEGACY_EXITS = {"SL", "TP1", "TP2", "TP3", "TP1+stop", "TP2+stop", "exit-rule", "time", "CLOSED"}
 
 
-def accounting(logdf):
-    """Classify each model at signal time, separately from the monitor and all trading decisions."""
+def accounting(logdf, *, with_closed=False):
+    """Classify each model at signal time. Optionally return the same closed rows for loss review."""
     d = pd.DataFrame() if logdf is None else logdf.copy().reset_index(drop=True)
     for col in ("id", "stage", "status", "state", "signal_time_utc", "closed_time_utc", "fees_r", "result_r"):
         if col not in d:
@@ -115,9 +117,10 @@ def accounting(logdf):
         approved["version"] = approved["version"].fillna("1.0").astype(str) if "version" in approved else "1.0"
         for (sid, v, tf), g in approved.groupby(["strategy", "version", "tf"]):
             cells[f"{sid}@{v}|{tf}"] = dict(n=len(g), avg_r=round(float(g["result_r"].mean()), 3))
-    return dict(by_stage=stages, approved_cells=cells, rows=len(logdf) if logdf is not None else 0,
+    perf = dict(by_stage=stages, approved_cells=cells, rows=len(logdf) if logdf is not None else 0,
                 duplicates=int(duplicate.sum()), conflicts=int(conflict.sum()), unknown=int(unknown.sum()),
                 closed=len(closed))
+    return (perf, closed) if with_closed else perf
 
 
 def approved_board(board, perf):
@@ -243,10 +246,15 @@ def build(logdf, now_utc, research=None, program=None, prev=None, S=None, alerts
     resumed = [dict(key=k, coin=c) for (k, c) in prev_paused if (k, c) not in {(p["key"], p["coin"]) for p in paused}]
     # Reporting errors must not suppress drift pauses.
     try:
-        performance = accounting(logdf)
+        performance, closed = accounting(logdf, with_closed=True)
     except (ValueError, TypeError, KeyError, OverflowError):
         performance = None
-    return dict(utc=now_utc, performance=performance, settings=S, total=total, yours=yours, silent=silent,
+    try:
+        review = loss_review.build(closed, now_utc, REPORT_STAGES) if performance is not None else None
+    except Exception:  # Optional analysis must not suppress the existing drift report.
+        review = None
+    return dict(utc=now_utc, performance=performance, loss_review=review, settings=S, total=total,
+                yours=yours, silent=silent,
                 alerts_known=alerts is not None,
                 by_stage=by_stage, pairs=pairs, paused=paused, resumed=resumed, curve=curve_rows,
                 note="The drift monitor covers TEST, PAPER and LIVE. VALIDATION is tracked separately. "
@@ -267,6 +275,13 @@ def md_lines(tr):
         L += performance_lines(tr["performance"]) + [""]
     else:
         L += ["Stage accounting unavailable. Drift results are shown separately.", ""]
+    if tr.get("loss_review"):
+        try:
+            L += loss_review.markdown(tr["loss_review"])
+        except Exception:
+            L += ["Loss review unavailable.", ""]
+    else:
+        L += ["Loss review unavailable.", ""]
     L += ["## Drift monitor coverage", "", tr["note"], "",
           "| Scope | Closed | Win % | Average | Total | Worst drawdown | Longest losing run |",
           "|---|---:|---:|---:|---:|---:|---:|"]
