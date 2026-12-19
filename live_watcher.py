@@ -71,6 +71,7 @@ from engine import scalp_playbook as spb
 from engine import shock as shk
 from engine import structure as stc
 from engine import signal_center as scx
+from engine import signal_rank
 from engine import manage as mg
 from engine import risk as rk
 from engine import strategy_spec as sspec
@@ -109,7 +110,7 @@ SYNC_FILES = [("main", "config.yaml"), ("main", "events.yaml"), ("main", "strate
 CODE_FILES = ["live_watcher.py", "engine/risk.py", "scanner.py", "engine/live.py", "engine/follow.py", "engine/scalp_playbook.py",
               "engine/manage.py", "engine/flow_history.py", "engine/trend4h.py", "engine/regime_fit.py",
               "engine/journal.py", "engine/fill_journal.py", "engine/sessions.py", "engine/strategy_spec.py",
-              "engine/lifecycle.py", "engine/signal_center.py", "engine/weather.py",
+              "engine/lifecycle.py", "engine/signal_center.py", "engine/signal_rank.py", "engine/weather.py",
               "engine/weekly_review.py", "engine/shock.py", "engine/smc.py",
               "engine/structure.py", "engine/momentum_notes.py", "engine/track_record.py",
               "engine/trend_portfolio.py"]                                                    # changed -> "run update.bat"
@@ -1071,6 +1072,7 @@ class Watcher:
                     + ("TEST alerts off" if not self.state.get("tests_on", True) else
                        f"daily maximum of {self.SC['max_per_day']} reached") + ") - GitHub still records it")
             alerts = [a for a in alerts if a["label"] != "TEST"] + keep
+        history = None
         reserved = []
         for a in alerts:
             what = f"ALERT {a['label']} {a['coin']} {a['tf']} {a['strategy']}: "
@@ -1086,7 +1088,18 @@ class Watcher:
                 self.say(f"🛡 LIVE blocked · {a['coin']} {a['tf']} · {detail}")
                 continue
             aid = self._remember(a)
-            ok, err, mid = self.say(lv.message(a), lv.choice_buttons(aid))
+            message = lv.message(a)
+            if self.send and a["label"] in signal_rank.STAGES:
+                try:
+                    if history is None:
+                        history = signal_rank.read_history(JOURNAL)
+                    note = signal_rank.alert_note(history, a)
+                    if len(message) + len(note) + 1 <= 4000:
+                        message = message.replace("\n", "\n" + note + "\n", 1)
+                except Exception as exc:
+                    # An optional annotation must never prevent the original alert.
+                    log(f"Rank unavailable ({type(exc).__name__})")
+            ok, err, mid = self.say(message, lv.choice_buttons(aid))
             if ok and a["label"] == "LIVE":
                 reserved.append(self.exposure(a))
             self.state["alerts"][aid]["msg_id"] = mid
@@ -1360,6 +1373,12 @@ class Watcher:
             return lv.HELP
         if cmd == "status":
             return self.status_text(now_ms)
+        if cmd == "rank":
+            try:
+                return signal_rank.report(signal_rank.read_history(JOURNAL), arg, now_ms)
+            except Exception as exc:
+                log(f"Rank unavailable ({type(exc).__name__})")
+                return "Rank unavailable. Check the watcher journal. Signal rules are unchanged."
         if cmd == "trades":
             return self.trades_text(now_ms)
         if cmd == "pause":

@@ -195,6 +195,38 @@ class Bot(unittest.TestCase):
         self.w.on_update(self.msg("/nonsense"), self.now)
         self.assertIn("/help", self.sent[-1][0])
 
+    def test_rank_annotations_are_optional_and_keep_buttons_and_delivery_order(self):
+        a = dict(alert(), size={}, risk_pct=0.5, zone_r=0.2, regimes={}, warnings=[])
+        b = dict(a, coin="ETH")
+        with mock.patch.object(LW.signal_rank, "alert_note", side_effect=["Rank sample", OSError()]):
+            self.w.deliver([a, b], self.now)
+        self.assertIn("Rank sample", self.sent[0][0])
+        self.assertIn("LONG SOL", self.sent[0][0])
+        self.assertEqual(self.sent[1][0], lv.message(b))
+        for (_, buttons), aid in zip(self.sent, self.w.state["alerts"]):
+            self.assertEqual(buttons, lv.choice_buttons(aid))
+        self.assertEqual(len(self.w.state["shadow"]), 2)
+        self.assertNotIn("rank", a)
+
+    def test_rank_respects_chat_and_cannot_truncate_original_or_score_blocked_live(self):
+        a = dict(alert(label="LIVE"), levels=[101], size={}, risk_pct=0.5, zone_r=0.2, regimes={}, warnings=[])
+        with mock.patch.object(self.w, "_json", return_value={}), mock.patch.object(
+                LW.signal_rank, "alert_note", return_value="x" * 4000) as score:
+            self.w.deliver([a, dict(a, levels=[])], self.now)
+        score.assert_called_once()
+        self.assertFalse(self.sent[0][1])
+        self.assertEqual(self.sent[1][0], lv.message(dict(a, levels=[])))
+        self.assertTrue(self.sent[1][1])
+        before = copy.deepcopy(self.w.state)
+        self.w.on_update(self.msg("/rank", chat=99), self.now)
+        self.assertEqual(len(self.sent), 2)
+        self.w.on_update(self.msg("/rank"), self.now)
+        self.assertIn("Learning", self.sent[-1][0])
+        self.w.on_update(self.msg("/rank check"), self.now)
+        self.assertIn("historical replay", self.sent[-1][0])
+        self.assertIn("/rank", lv.HELP)
+        self.assertEqual(self.w.state, before)
+
     def test_execution_private_chat_only_and_no_state_changes(self):
         before = copy.deepcopy(self.w.state)
         self.w.on_update(self.msg("/execution", chat=99), self.now)

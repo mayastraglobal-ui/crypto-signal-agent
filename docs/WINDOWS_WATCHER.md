@@ -68,6 +68,7 @@ Send these to your bot in Telegram (or type `/` and pick one). The bot only answ
 |---|---|
 | `/status` | Is it running, the last market check, separate PAPER, LIVE and TEST counts (strategy × timeframe), PAPER and LIVE strategy names, pause status, a newer version waiting |
 | `/trades` | The trades you took that it is following, and your results of the last 30 days |
+| `/rank` · `/rank check` | Review recent alerts by experimental score, then check past errors and ordering. |
 | `/execution` | Review manually recorded LIVE fills in your configured private chat. Add `7d`, `30d` or `90d` for a rolling window. |
 | `/fill` · `/fills` | Record fills for a closed LIVE trade and compare them with the alert. Use `/fills` for IDs and `/fills ID` for details. |
 | `/result 1.2` | Your real result of the last finished trade, in R after fees (-1 = the full stop lost, 2 = twice what you risked). `/result <id> 1.2` for an older one (ids in `/trades`) |
@@ -102,6 +103,39 @@ Send these to your bot in Telegram (or type `/` and pick one). The bot only answ
 
 The follow-up messages come about 10–30 seconds after each 5-minute candle closes. They remind you what to do; they
 don't replace the stop-loss and TP orders on OKX, so always put those on OKX as soon as you enter.
+
+## Experimental signal ranking
+
+After an alert passes the usual checks, the watcher adds a short ranking note when space allows.
+**Learning · 3/5 distinct alert times** means only three eligible alert minutes have finished plans.
+A score such as **+0.18R** estimates the plan result before fees in units of the original risk.
+It gives no win probability or profit guarantee. The score never changes the send order, risk checks,
+buttons, sizing or approvals. A low score cannot suppress a signal. The original alert still goes
+through if scoring fails.
+
+- `/rank` replays the five most recent journal alerts per stage from the last seven days, ordered by
+  score within LIVE, PAPER and TEST. Times are UTC. These entries may already have expired or closed.
+- `/rank check` replays the last 180 days. For each stage, it shows how many finished plans had
+  enough history, the average absolute error in R against the same plans for a simple historical
+  average, and how often the higher score identified the better outcome for two signals in the same
+  minute. Tied displayed scores and tied outcomes are excluded from the ordering check. Small samples
+  and pairs sharing an alert can be misleading. Check both the errors and the number of comparisons.
+- `/execution` remains separate. It reviews your manual fills and costs.
+
+### How the model learns
+
+The watcher fits a small ridge regression locally on demand using `journal/my_trades.csv`.
+Each model uses the same stage, strategy, version and timeframe over the preceding 180 days.
+Only a completed plan known before the alert minute counts. Replay also checks journal order to
+exclude results added later. Plans for skipped alerts count because the watcher follows them too.
+Unfilled plans, silent twins, manual results and the SQLite fill database are excluded.
+
+The model learns from the coin and LONG or SHORT direction. Five distinct alert minutes are required.
+This is a minimum for displaying a score, not evidence of accuracy. Plans starting in one minute
+share one unit of weight. Training outcomes are capped at ±3R and the ridge penalty is 10, including
+the intercept, to limit extreme estimates. These are fixed experimental settings. The comparison
+average uses the same weights and caps. Errors use the original uncapped outcomes.
+No exchange access, AI subscription, additional packages or uploaded model files are required.
 
 ## Compare exchange fills with a LIVE alert
 
