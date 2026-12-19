@@ -195,6 +195,20 @@ class Bot(unittest.TestCase):
         self.w.on_update(self.msg("/nonsense"), self.now)
         self.assertIn("/help", self.sent[-1][0])
 
+    def test_execution_private_chat_only_and_no_state_changes(self):
+        before = copy.deepcopy(self.w.state)
+        self.w.on_update(self.msg("/execution", chat=99), self.now)
+        self.assertEqual(self.sent, [])
+        msg = self.msg("/execution@my_bot 30d")
+        msg["message"]["chat"]["type"] = "group"
+        self.w.on_update(msg, self.now)
+        self.assertIn("private chat", self.sent[-1][0])
+        msg["message"]["chat"]["type"] = "private"
+        self.w.on_update(msg, self.now)
+        self.assertIn("last 30d", self.sent[-1][0])
+        self.assertIn("/execution", lv.HELP)
+        self.assertEqual(self.w.state, before)
+
     def test_only_the_operators_chat_and_no_old_messages(self):
         self.w.on_update(self.msg("/status", chat=99), self.now)
         self.w.on_update(self.msg("/status", age_s=3600), self.now)
