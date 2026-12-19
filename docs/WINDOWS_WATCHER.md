@@ -68,6 +68,7 @@ Send these to your bot in Telegram (or type `/` and pick one). The bot only answ
 |---|---|
 | `/status` | Is it running, the last market check, separate PAPER, LIVE and TEST counts (strategy × timeframe), PAPER and LIVE strategy names, pause status, a newer version waiting |
 | `/trades` | The trades you took that it is following, and your results of the last 30 days |
+| `/regime` · `/regime BTC` | Review 4H market changes across coins or inspect one coin's closed candles and historical LIVE strategy results. |
 | `/rank` · `/rank check` | Review recent alerts by experimental score, then check past errors and ordering. |
 | `/execution` | Review manually recorded LIVE fills in your configured private chat. Add `7d`, `30d` or `90d` for a rolling window. |
 | `/fill` · `/fills` | Record fills for a closed LIVE trade and compare them with the alert. Use `/fills` for IDs and `/fills ID` for details. |
@@ -103,6 +104,38 @@ Send these to your bot in Telegram (or type `/` and pick one). The bot only answ
 
 The follow-up messages come about 10–30 seconds after each 5-minute candle closes. They remind you what to do; they
 don't replace the stop-loss and TP orders on OKX, so always put those on OKX as soon as you enter.
+
+## Market regime changes
+
+Send `/regime` for the coins the PC watcher monitors. Send `/regime BTC` or use another watched
+symbol to see the daily, four-hour and hourly readings, their UTC close times and confidence,
+four-hour volatility, and how the LIVE strategies performed historically in that condition.
+
+For example, **4H range → uptrend (first close) · 1H opposes 4H** means the first four-hour
+uptrend reading after a range coincides with a bearish hourly reading. One change can reverse.
+**With 4H** and **against 4H** compare the direction of an alert to the latest four-hour
+reading at delivery. The alert's original trend line describes the setup when it triggered,
+which may be earlier if it waited for confirmation. The short note is omitted if there is
+no fresh 4H reading or the message is already full.
+
+- The watcher reuses the existing scanner labels. Strong and weak readings in one direction
+  count as one continuous trend. Volatile ranges, compression, expansion and transition are
+  separate conditions. An expansion's direction describes only its latest candle.
+- **3 closes** means three consecutive 4H candles in that condition. **3+** means the beginning
+  is unknown because the available history ends, has a gap or includes an unclear reading.
+  **Unstable** means at least three changes across six consecutive known 4H closes.
+  This is a display rule. It has no effect on strategy eligibility.
+- Alignment requires all three directions to agree. High volatility uses the scanner's configured
+  ATR threshold. The watcher accepts only good-quality data at the most recent expected close,
+  and expires each timeframe separately. After a restart, wait for the next market scan.
+- Historical strategy rows use the existing after-fee backtest table across coins, matched by
+  strategy version and timeframe. A 4H strategy uses the current 4H label, a daily strategy
+  uses the daily label, and hourly or faster strategies use the hourly label. Small samples
+  and missing data are marked. A filter warning describes the existing rule for that regime.
+  These figures do not establish the performance of a single coin or your actual account.
+
+This view runs on the PC without extra API calls or scheduled messages. It leaves signal
+selection, risk limits, ranking, the approval buttons and manual trade control unchanged.
 
 ## Experimental signal ranking
 

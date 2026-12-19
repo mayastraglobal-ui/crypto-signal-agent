@@ -67,6 +67,7 @@ from engine import momentum_notes as mnt
 from engine import track_record as trk
 from engine import trend_portfolio as tpf
 from engine import regime_fit as rfit
+from engine import regime_monitor
 from engine import scalp_playbook as spb
 from engine import shock as shk
 from engine import structure as stc
@@ -109,6 +110,7 @@ SYNC_FILES = [("main", "config.yaml"), ("main", "events.yaml"), ("main", "strate
               ("live-reports", "reports/derivs_hourly.csv.gz"), ("live-reports", "reports/funding.csv.gz")]
 CODE_FILES = ["live_watcher.py", "engine/risk.py", "scanner.py", "engine/live.py", "engine/follow.py", "engine/scalp_playbook.py",
               "engine/manage.py", "engine/flow_history.py", "engine/trend4h.py", "engine/regime_fit.py",
+              "engine/regime_monitor.py",
               "engine/journal.py", "engine/fill_journal.py", "engine/sessions.py", "engine/strategy_spec.py",
               "engine/lifecycle.py", "engine/signal_center.py", "engine/signal_rank.py", "engine/weather.py",
               "engine/weekly_review.py", "engine/shock.py", "engine/smc.py",
@@ -691,6 +693,7 @@ class Watcher:
         self.next_shock_ms = 0
         self._shock_err = None
         self._h1_ctx = {}         # (coin, hour) -> the shock context of that hour
+        self.regime_snapshots = {}  # closed-candle context only, refreshed on each scan
         self.struct = {}          # coin -> 🧭 the newest 4H structure snapshot + price (for /structure)
         self.reload()
 
@@ -915,6 +918,7 @@ class Watcher:
 
     def scan(self, now_ms, b, closed, need_tfs):
         alerts = []
+        self.regime_snapshots = {}  # do not reuse an earlier snapshot if this scan fails
         hourly = b % sc.TF_MS["1h"] == 0
         for coin in self.coins + self.extra:
             for tf in DATA_TFS:
@@ -952,6 +956,10 @@ class Watcher:
             except Exception as e:
                 log(f"{coin}: prepare failed: {e}")
                 continue
+            try:
+                self.regime_snapshots[coin] = regime_monitor.snapshot(coin, pc, quality, now_ms)
+            except Exception as exc:
+                log(f"{coin}: regime context unavailable ({type(exc).__name__})")
             self.keep_structure(coin, pc, now_ms)
             if mom:
                 try:
@@ -1099,6 +1107,12 @@ class Watcher:
                 except Exception as exc:
                     # An optional annotation must never prevent the original alert.
                     log(f"Rank unavailable ({type(exc).__name__})")
+                try:
+                    context = regime_monitor.alert_note(self.regime_snapshots.get(a["coin"], {}), a["d"], now_ms)
+                    if context and len(message) + len(context) + 1 <= 4000:
+                        message = message.replace("\n", "\n" + context + "\n", 1)
+                except Exception as exc:
+                    log(f"Regime note unavailable ({type(exc).__name__})")
             ok, err, mid = self.say(message, lv.choice_buttons(aid))
             if ok and a["label"] == "LIVE":
                 reserved.append(self.exposure(a))
@@ -1373,6 +1387,12 @@ class Watcher:
             return lv.HELP
         if cmd == "status":
             return self.status_text(now_ms)
+        if cmd == "regime":
+            try:
+                return regime_monitor.report(self.regime_snapshots, self.coins, self.watch, self.regime_fit, arg, now_ms)
+            except Exception as exc:
+                log(f"Regime report unavailable ({type(exc).__name__})")
+                return "Regime report unavailable. Signal rules are unchanged."
         if cmd == "rank":
             try:
                 return signal_rank.report(signal_rank.read_history(JOURNAL), arg, now_ms)

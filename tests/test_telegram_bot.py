@@ -195,6 +195,53 @@ class Bot(unittest.TestCase):
         self.w.on_update(self.msg("/nonsense"), self.now)
         self.assertIn("/help", self.sent[-1][0])
 
+    def test_failed_regime_update_drops_old_context_and_still_produces_signals(self):
+        self.w.coins, self.w.extra, self.w.watch = ["BTC"], [], []
+        self.w.regime_snapshots = {"BTC": {"4h": object()}}
+        with mock.patch.object(self.w, "update"), mock.patch.object(self.w, "coin_data", return_value=("BTCUSDT", {}, {})), \
+                mock.patch.object(sc, "load_derivs", return_value={}), mock.patch.object(sc, "btc_frames"), \
+                mock.patch.object(sc, "market_breadth"), mock.patch.object(sc, "prepare_coin", return_value={}), \
+                mock.patch.object(self.w, "keep_structure"), mock.patch.object(self.w, "confirmations", return_value=[]), \
+                mock.patch.object(self.w, "signals", return_value=[alert(label="LIVE")]), \
+                mock.patch.object(LW.regime_monitor, "snapshot", side_effect=ValueError()):
+            alerts = self.w.scan(self.now, T0, ["1h"], ["1h"])
+        self.assertEqual(alerts, [alert(label="LIVE")])
+        self.assertEqual(self.w.regime_snapshots, {})
+
+    def test_regime_report_uses_cached_scan_and_respects_chat(self):
+        self.w.coins = ["BTC"]
+        self.w.on_update(self.msg("/regime", chat=99), self.now)
+        self.assertEqual(self.sent, [])
+        self.w.on_update(self.msg("/regime"), self.now)
+        self.assertIn("No fresh", self.sent[-1][0])
+        self.assertIn("/regime", lv.HELP)
+        self.assertIn("engine/regime_monitor.py", LW.CODE_FILES)
+        reading = LW.regime_monitor.Reading(T0 - 1, "STRONG_BULL", 1, "strong", "high", 1.5, 2, "range", 1)
+        self.w.regime_snapshots = {"BTC": {"4h": reading}}
+        before = copy.deepcopy(self.w.state)
+        with mock.patch.object(self.w.feed, "candles") as fetch:
+            self.w.on_update(self.msg("/regime btc"), self.now)
+            self.assertIn("4H uptrend", self.sent[-1][0])
+            self.assertIn("ATR 1.50", self.sent[-1][0])
+            fetch.assert_not_called()
+        self.assertEqual(before, self.w.state)
+
+    def test_regime_note_cannot_change_delivery_buttons_or_push_out_risk_text(self):
+        a = dict(alert(), size={}, risk_pct=0.5, zone_r=0.2, regimes={}, warnings=["original warning"])
+        old = copy.deepcopy(a)
+        with mock.patch.object(LW.regime_monitor, "alert_note", side_effect=["Context", OSError(), "x" * 4000]), \
+                mock.patch.object(LW.signal_rank, "alert_note", return_value="Rank"):
+            self.w.deliver([a, dict(a, coin="ETH"), dict(a, coin="BTC")], self.now)
+        self.assertEqual(len(self.sent), 3)
+        self.assertIn("Context", self.sent[0][0])
+        for (text, buttons), aid in zip(self.sent, self.w.state["alerts"]):
+            self.assertIn("Rank", text)
+            self.assertIn("original warning", text)
+            self.assertIn("You place the order yourself", text)
+            self.assertLessEqual(len(text), 4000)
+            self.assertEqual(buttons, lv.choice_buttons(aid))
+        self.assertEqual(a, old)
+
     def test_rank_annotations_are_optional_and_keep_buttons_and_delivery_order(self):
         a = dict(alert(), size={}, risk_pct=0.5, zone_r=0.2, regimes={}, warnings=[])
         b = dict(a, coin="ETH")
