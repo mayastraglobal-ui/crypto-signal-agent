@@ -55543,3 +55543,20 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-19 17:30,ZEC,15m,CHOCH,bear,665.3,,,1.162,,1h,TRANSITION,with displacement,smc-1.0,Binance
 2026-12-19 17:30,ZEC,15m,ORDER_BLOCK,bear,,665.2,668.5,,,1h,TRANSITION,last bullish candle before the displacement,smc-1.0,Binance
 2026-12-19 17:45,ZEC,15m,OB_RETEST,bear,,665.2,668.5,,,1h,TRANSITION,first return into the order block,smc-1.0,Binance
+2026-12-19 19:00,BTC,30m,FVG_RETRACE,bear,,46925.0,47120.35,,,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-19 19:00,ETH,1h,FVG,bear,,1549.03,1560.9,0.695,,4h,TRANSITION,,smc-1.0,Binance
+2026-12-19 19:00,ETH,30m,FVG_RETRACE,bear,,1548.05,1560.9,,,1h,STRONG_BULL,first retrace into the gap,smc-1.0,Binance
+2026-12-19 19:00,ETH,15m,FVG_RETRACE,bear,,1548.05,1551.2,,,1h,STRONG_BULL,first retrace into the gap,smc-1.0,Binance
+2026-12-19 19:00,SOL,1h,FVG,bear,,59.88,60.15,0.441,,4h,UNCLEAR,,smc-1.0,Binance
+2026-12-19 19:00,SOL,30m,FVG_RETRACE,bear,,59.64,60.15,,,1h,STRONG_BULL,first retrace into the gap,smc-1.0,Binance
+2026-12-19 19:00,XRP,1h,FVG,bear,,0.7908,0.7959,0.712,,4h,TRANSITION,,smc-1.0,Binance
+2026-12-19 19:00,XRP,30m,FVG_RETRACE,bear,,0.7886,0.7967,,,1h,STRONG_BULL,first retrace into the gap,smc-1.0,Binance
+2026-12-19 18:45,XRP,15m,FVG_RETRACE,bear,,0.7886,0.7928,,,1h,STRONG_BULL,first retrace into the gap,smc-1.0,Binance
+2026-12-19 19:00,ZEC,30m,FVG,bull,,668.3,670.9,0.435,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-19 18:15,ZEC,15m,CHOCH,bull,670.5,,,0.977,,1h,TRANSITION,with displacement,smc-1.0,Binance
+2026-12-19 18:15,ZEC,15m,ORDER_BLOCK,bull,,657.8,668.8,,,1h,TRANSITION,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-19 18:15,ZEC,15m,OB_INVALID,bear,,665.2,668.5,,,1h,TRANSITION,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-19 18:15,ZEC,15m,FVG_FILLED,bear,,670.1,672.6,,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-19 18:15,ZEC,15m,FVG,bull,,666.2,667.7,0.365,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-19 18:30,ZEC,15m,FVG,bull,,668.3,671.4,0.77,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-19 18:45,ZEC,15m,FVG_RETRACE,bull,,668.3,671.4,,,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
