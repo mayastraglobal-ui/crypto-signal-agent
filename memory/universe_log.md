@@ -2027,3 +2027,7 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 
 ## 2026-12-19 20:11 UTC
 - **FLAG** BTC - possible wash volume: 24h volume is 1,067x the 1% order-book depth (flag only, not excluded)
+
+## 2026-12-19 22:11 UTC
+- **FLAG** BTC - possible wash volume: 24h volume is 1,094x the 1% order-book depth (flag only, not excluded)
+- **EXCLUDED** MMT - 7-day average volume $5M < $50M; suspended for the rest of the UTC day (moved more than ±25% earlier today); spread 0.121% > 0.1%; order book too thin: $13k within 1% (need $250k)
