@@ -1,6 +1,6 @@
 # 📈 Signal performance
 
-Updated 2026-12-19 01:11 UTC by the hourly scan.
+Updated 2026-12-19 02:16 UTC by the hourly scan.
 
 **Scanner models · all history**. LIVE counts approved signals at entry. These results do not establish account profit. See the journal for Telegram records and /fills on your PC.
 
@@ -147,7 +147,7 @@ Warning signs (no pause yet):
 | P01-BREAKOUT-V5 | 1h | SUI | 🔵 TEST | silent | 7 | 14 | -0.57R | +0.06R | -4.01R | 5.05R | ✅ |
 | P03-FIB-PULLBACK-V5 | 1h | SUI | 🔵 TEST | silent | 7 | 43 | +0.23R | +0.03R | +1.57R | 4.31R | ✅ |
 | P04-MACD-SUPERTREND-V2 | 30m | XRP | 🔵 TEST | silent | 5 | 80 | +1.19R | +0.17R | +5.95R | 1.04R | ✅ |
-| P04-MACD-SUPERTREND-V5 | 30m | SUI | 🔵 TEST | silent | 5 | 60 | +0.73R | +0.01R | +3.65R | 2.16R | ✅ |
+| P04-MACD-SUPERTREND-V5 | 30m | SUI | 🔵 TEST | silent | 5 | 60 | +0.73R | +0.00R | +3.65R | 2.16R | ✅ |
 | P08-SESSION-BREAKOUT-V1 | 1h | BTC | 🔵 TEST | silent | 5 | 20 | -0.32R | +0.04R | -1.60R | 2.08R | ✅ |
 | P08-SESSION-BREAKOUT-V4 | 1h | BTC | 🔵 TEST | silent | 5 | 40 | +0.10R | +0.03R | +0.49R | 1.12R | ✅ |
 | P01-BREAKOUT-V4 | 4h | ETH | 🔵 TEST | silent | 4 | 50 | +0.31R | +0.21R | +1.25R | 1.05R | ✅ |
@@ -155,8 +155,8 @@ Warning signs (no pause yet):
 | P01-BREAKOUT-V1 | 4h | XRP | 🔵 TEST | silent | 3 | 33 | +0.26R | +0.08R | +0.77R | 1.72R | ✅ |
 | P01-BREAKOUT-V4 | 4h | XRP | 🔵 TEST | silent | 3 | 33 | +0.06R | +0.06R | +0.18R | 2.06R | ✅ |
 | P04-MACD-SUPERTREND-V2 | 1h | SOL | 🔵 TEST | silent | 3 | 33 | +0.10R | +0.04R | +0.31R | 1.07R | ✅ |
-| P04-MACD-SUPERTREND-V2 | 30m | BTC | 🔵 TEST | silent | 3 | 67 | +1.25R | +0.02R | +3.76R | 0.08R | ✅ |
-| P04-MACD-SUPERTREND-V2 | 30m | SUI | 🔵 TEST | silent | 3 | 67 | +0.82R | +0.18R | +2.45R | 0.90R | ✅ |
+| P04-MACD-SUPERTREND-V2 | 30m | BTC | 🔵 TEST | silent | 3 | 67 | +1.25R | +0.03R | +3.76R | 0.08R | ✅ |
+| P04-MACD-SUPERTREND-V2 | 30m | SUI | 🔵 TEST | silent | 3 | 67 | +0.82R | +0.16R | +2.45R | 0.90R | ✅ |
 | P08-SESSION-BREAKOUT-V2 | 30m | SOL | 🔵 TEST | silent | 3 | 67 | +0.81R | +0.07R | +2.43R | 1.04R | ✅ |
 | P01-BREAKOUT-V2 | 15m | SUI | 🔵 TEST | silent | 2 | 0 | -1.12R | +0.00R | -2.24R | 2.24R | ✅ |
 | P01-BREAKOUT-V2 | 1h | SUI | 🔵 TEST | silent | 2 | 50 | +0.01R | +0.13R | +0.02R | 1.03R | ✅ |
