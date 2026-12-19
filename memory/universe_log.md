@@ -2018,3 +2018,6 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 
 ## 2026-12-19 08:11 UTC
 - **FLAG** ETH - possible wash volume: 24h volume is 1,302x the 1% order-book depth (flag only, not excluded)
+
+## 2026-12-19 15:11 UTC
+- **EXCLUDED** MMT - 7-day average volume $5M < $50M; 24h move +32.7% is beyond ±25% - suspended for the rest of the UTC day; order book too thin: $15k within 1% (need $250k)

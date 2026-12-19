@@ -8,8 +8,10 @@
  ],
  "in_streak": {},
  "out_streak": {},
- "suspended": {},
- "runs": 1868,
+ "suspended": {
+  "MMT": "2026-12-19"
+ },
+ "runs": 1869,
  "last_eligibility": {
   "BTC": [],
   "ETH": [],
@@ -187,7 +189,6 @@
   ],
   "MMT": [
    "big_move",
-   "spread",
    "thin_book",
    "volume_7d"
   ],
@@ -285,9 +286,7 @@
   "INTCB": [],
   "NVDAB": [],
   "ASTER": [],
-  "MMT": [
-   "data_degraded"
-  ],
+  "MMT": [],
   "RWUSD": [],
   "PORTAL": [
    "data_degraded"
