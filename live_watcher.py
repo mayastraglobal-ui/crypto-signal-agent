@@ -65,6 +65,7 @@ from engine import lifecycle as lc
 from engine import live as lv
 from engine import momentum_notes as mnt
 from engine import track_record as trk
+from engine import loss_review
 from engine import trend_portfolio as tpf
 from engine import regime_fit as rfit
 from engine import regime_monitor
@@ -114,7 +115,7 @@ CODE_FILES = ["live_watcher.py", "engine/risk.py", "scanner.py", "engine/live.py
               "engine/journal.py", "engine/fill_journal.py", "engine/sessions.py", "engine/strategy_spec.py",
               "engine/lifecycle.py", "engine/signal_center.py", "engine/signal_rank.py", "engine/weather.py",
               "engine/weekly_review.py", "engine/shock.py", "engine/smc.py",
-              "engine/structure.py", "engine/momentum_notes.py", "engine/track_record.py",
+              "engine/structure.py", "engine/momentum_notes.py", "engine/track_record.py", "engine/loss_review.py",
               "engine/trend_portfolio.py"]                                                    # changed -> "run update.bat"
 
 
@@ -1452,6 +1453,8 @@ class Watcher:
                        f"(information only, at most {self.SC['watch_max_per_day']} a day). /watch off to stop them."
                        if on else "/watch on to switch them on.")
                     + ("" if self.state.get("tests_on", True) else " (TEST alerts are off too: /tests on.)"))
+        if cmd == "lessons":
+            return loss_review.telegram(self.track, arg)
         if cmd == "track":
             return trk.telegram(self.track) if self.track else ("📈 No track record yet - GitHub's hourly scan writes "
                                                                "it and the watcher downloads it every hour.")
