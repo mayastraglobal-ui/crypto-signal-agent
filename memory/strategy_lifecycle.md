@@ -688,3 +688,7 @@ BACKTESTING = tested, not good enough yet · VALIDATION = passed the backtest ga
 ## 2026-12-18 01:15 UTC
 - **P01-BREAKOUT-V3@1.0 4h**: VALIDATION → **BACKTESTING** (Monte Carlo 95% worst drawdown per 100 trades 17.7R - limit 17R)
 - **R4-HLHB@1.0 1h**: BACKTESTING → **FAILED** (avg +0.09R/trade (needs +0.10R); profit factor 1.17; recovery factor 2.00 (net +24.7R / max drawdown 12.4R) - needs 3; Monte Carlo 95% worst drawdown per 100 trades 22.9R - limit 17R; not profitable in BOTH train and unseen test)
+
+## 2026-12-19 01:15 UTC
+- **donchian_breakout-VEXIT-FDISP-S1@1.0 4h**: PAPER_TRADING → **BACKTESTING** (failed the long-history test 2 runs in a row - leaves PAPER_TRADING)
+- **donchian_breakout-VEXIT-FDISP-S2@1.0 4h**: PAPER_TRADING → **BACKTESTING** (failed the long-history test 2 runs in a row - leaves PAPER_TRADING)
