@@ -1,11 +1,11 @@
 {
- "last_entry_utc": "2026-12-17 10:35",
+ "last_entry_utc": "2026-12-19 04:00",
  "days": 30,
  "all": {
-  "alerts": 107,
+  "alerts": 108,
   "took": 99,
   "skipped": 1,
-  "no_answer": 7,
+  "no_answer": 8,
   "plan_took": {
    "n": 89,
    "total_r": 49.907,
@@ -60,10 +60,10 @@
   "missing_result": 5
  },
  "recent": {
-  "alerts": 63,
+  "alerts": 64,
   "took": 58,
   "skipped": 1,
-  "no_answer": 4,
+  "no_answer": 5,
   "plan_took": {
    "n": 49,
    "total_r": -6.442,
@@ -235,10 +235,10 @@
    "missing_result": 4
   },
   "TEST": {
-   "alerts": 21,
+   "alerts": 22,
    "took": 21,
    "skipped": 0,
-   "no_answer": 0,
+   "no_answer": 1,
    "plan_took": {
     "n": 19,
     "total_r": 17.753,
@@ -396,7 +396,7 @@
   },
   {
    "cell": "P12-LEADER-V2 4h",
-   "alerts": 4,
+   "alerts": 5,
    "took": 4,
    "skipped": 0,
    "plan_avg_r": -0.6,
