@@ -2802,3 +2802,11 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
   - at entry: session -, conditions: overextended_entry, no_displacement
   - what happened: false_breakout
   - root cause / fix: (review)
+
+### SUI SHORT 4h P01-BREAKOUT-V4 v1.0 - SL -1.05R
+- timestamp: 2026-12-19 12:11 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: TEST result -1.05R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P01-BREAKOUT-V4 v1.0 · asset: SUI · timeframe: 4h · regime: WEAK_BEAR · review: 2026-12-26
+  - signal 2026-12-04 23:59 UTC, closed 2026-12-19 11:59 UTC, stage TEST
+  - MAE -1.01R / MFE +0.82R
+  - at entry: session -, conditions: overextended_entry, no_displacement
+  - what happened: regime_mismatch
+  - root cause / fix: (review)
