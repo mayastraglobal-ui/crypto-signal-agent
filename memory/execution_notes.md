@@ -358,3 +358,11 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
 ### START ZEC 5m data: DEGRADED: volume 85x normal on candle 12-20 14:00 UTC (possible bad data)
 - timestamp: 2026-12-20 14:11 UTC · source: engine: hourly scan (data check) · evidence: FACT: measured by engine/data_quality.py · confidence: measured · strategy: - · asset: ZEC · timeframe: - · regime: - · review: 2027-01-19
   - signals from this data are blocked while it lasts
+
+### END XRP 5m data: DEGRADED: volume 78x normal on candle 12-20 14:00 UTC (possible bad data)
+- timestamp: 2026-12-20 15:11 UTC · source: engine: hourly scan (data check) · evidence: FACT: the data passes the checks again · confidence: measured · strategy: - · asset: XRP · timeframe: - · regime: - · review: 2027-01-19
+  - problem first seen 2026-12-20 14:11 UTC UTC
+
+### END ZEC 5m data: DEGRADED: volume 85x normal on candle 12-20 14:00 UTC (possible bad data)
+- timestamp: 2026-12-20 15:11 UTC · source: engine: hourly scan (data check) · evidence: FACT: the data passes the checks again · confidence: measured · strategy: - · asset: ZEC · timeframe: - · regime: - · review: 2027-01-19
+  - problem first seen 2026-12-20 14:11 UTC UTC
