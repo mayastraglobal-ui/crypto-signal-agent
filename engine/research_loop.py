@@ -18,7 +18,7 @@ Rewritten here in our own, much smaller form - no code copied:
     It is due again when a cell of the card changes status later.
   * idea chains (parent -> card -> result -> next) for the weekly email and the fact sheets.
 
-The engine never writes the feedback itself (Claude explains; the engine measures). Pure functions.
+Nightly learning_memory adds measured feedback for outstanding cards. Reviews may append interpretation.
 """
 import re
 
@@ -211,23 +211,26 @@ def chain_lines(cards, rows, fb, indent="  "):
 def load(root):
     """(cards {key: card with lab flag}, registry rows, feedback records) from the repository files."""
     import csv
-    import os
+    from pathlib import Path
 
     import yaml
 
     from engine import strategy_spec as sspec
     cards = {}
     for name, lab in ((sspec.LIBRARY_FILE, False), (sspec.LAB_FILE, True)):
-        p = os.path.join(root, name)
+        p = Path(root) / name
         try:
-            items = yaml.safe_load(open(p, encoding="utf-8")) if os.path.exists(p) else []
+            items = yaml.safe_load(p.read_text(encoding="utf-8")) if p.exists() else []
         except yaml.YAMLError:
             items = []
         for c in items or []:
             if isinstance(c, dict) and c.get("id"):
                 cards[f"{c['id']}@{c.get('version')}"] = dict(c, lab=lab)
-    p = os.path.join(root, "memory", "strategy_registry.csv")
-    rows = list(csv.DictReader(open(p, encoding="utf-8"))) if os.path.exists(p) else []
-    p = os.path.join(root, "memory", "experiments.md")
-    fb = feedback_records(open(p, encoding="utf-8").read()) if os.path.exists(p) else {}
+    p = Path(root) / "memory/strategy_registry.csv"
+    rows = []
+    if p.exists():
+        with p.open(encoding="utf-8", newline="") as stream:
+            rows = list(csv.DictReader(stream))
+    p = Path(root) / "memory/experiments.md"
+    fb = feedback_records(p.read_text(encoding="utf-8")) if p.exists() else {}
     return cards, rows, fb

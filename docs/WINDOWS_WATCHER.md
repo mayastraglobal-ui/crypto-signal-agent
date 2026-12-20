@@ -68,6 +68,7 @@ Send these to your bot in Telegram (or type `/` and pick one). The bot only answ
 |---|---|
 | `/status` | Is it running, the last market check, separate PAPER, LIVE and TEST counts (strategy × timeframe), PAPER and LIVE strategy names, pause status, a newer version waiting |
 | `/trades` | The trades you took that it is following, and your results of the last 30 days |
+| `/memory` · `/memory breakout` · `/memory 1` | Find an experiment and read its results, next test and later scanner evidence. |
 | `/evaluate` · `/evaluate TEST 1` | Check strategy evidence and weaknesses before reviewing a proposal. |
 | `/lessons` · `/lessons PAPER` | Review overlapping losses and check whether patterns recur. Choose LIVE, PAPER, VALIDATION or TEST. |
 | `/regime` · `/regime BTC` | Review 4H market changes across coins or inspect one coin's closed candles and historical LIVE strategy results. |
@@ -106,6 +107,35 @@ Send these to your bot in Telegram (or type `/` and pick one). The bot only answ
 
 The follow-up messages come about 10–30 seconds after each 5-minute candle closes. They remind you what to do; they
 don't replace the stop-loss and TP orders on OKX, so always put those on OKX as soon as you enter.
+
+## Learning memory
+
+Run `windows\4_update.bat` once and let it restart the watcher. The hourly PC refresh
+downloads `reports/learning_memory.json`. No additional API key is needed.
+
+- `/memory` shows the latest reviews, the total record count and any pending versions.
+- `/memory breakout` searches version names. Substitute any part of a strategy ID.
+- `/memory 1` shows the review at that row. Search results keep the original row numbers.
+  Check the name and date, since new reviews can change the order.
+
+After nightly research saves the registry, the engine appends measured feedback to
+`memory/experiments.md` for a first lab test or a later status change. It leaves earlier records
+intact. Untested cards and control twins do not require feedback. Missing, duplicate, nonfinite
+or stale timeframe results stay pending. An offline simulation cannot publish reviews.
+The report flags snapshots older than 48 hours and hides those over five minutes ahead.
+
+Each automatic review includes the parent, hypothesis, backtest averages, held-out and higher-cost
+results, observations and a proposed experiment or a suggestion to stop that research line.
+Parent differences are child minus parent on the named timeframe in the same research run.
+Trade sets can differ. A historical improvement does not establish future profitability.
+Failed research lines appear in the daily and weekly fact sheets for future researchers.
+These records never change strategy settings, lab quotas, risk limits or approvals.
+
+The detail view also tracks closed scanner outcomes after the last review, separately by stage,
+version and timeframe. It excludes incomplete cost records, unreliable dates, missing IDs and
+conflicting copies. Multiple results in one signal minute share one vote. Results are in units
+of planned risk after modeled costs. A status change saves the previous window in the new review
+and starts a fresh window. Use `/execution` for private fill analysis.
 
 ## Independent strategy review
 
