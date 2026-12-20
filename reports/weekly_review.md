@@ -1,13 +1,13 @@
 # Weekly review · 2026-W51
 
-Made 2026-12-20 02:12 UTC by the hourly scan (engine/weekly_review.py). Forward Test Program only. Weekly totals cover 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
+Made 2026-12-20 03:11 UTC by the hourly scan (engine/weekly_review.py). Forward Test Program only. Weekly totals cover 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
 
 ## System check
 
 - ✅ nightly research ran on 7 of the last 7 days (last 2026-12-20 01:16 UTC)
-- ✅ hourly scan: last run 2026-12-20 02:12 UTC
+- ✅ hourly scan: last run 2026-12-20 03:11 UTC
 - ✅ program rotation: 93 of 93 strategy / timeframe tests re-tested in the last 7 days
-- ✅ live watcher: last heartbeat 2026-12-20 00:41 UTC (31 min ago)
+- ✅ live watcher: last heartbeat 2026-12-20 01:45 UTC (29 min ago)
 - ✅ TEST setups closed this week (GitHub record): 17
 
 ## Totals
@@ -53,6 +53,7 @@ Alert eligibility combines TEST, PAPER and LIVE with overlapping versions counte
 
 ## Failure Lab (repairs for the loss causes)
 
+- new repair P01-BREAKOUT-V3-FRETEST: P01-BREAKOUT-V3@1.0 4h lost on false_breakout - testing RETEST
 - P01-BREAKOUT-V1-FRETEST@1.0 4h (RETEST for false_breakout): +0.23R vs parent +0.19R, unseen +0.13R vs +0.13R - passed
 - P01-BREAKOUT-V2-FDISP-FNOTEXT@1.0 30m (NOTEXT for overextended_entry): +0.27R vs parent +0.05R, unseen +0.44R vs +0.18R - helped
 - P01-BREAKOUT-V2-FDISP-FRETEST@1.0 30m (RETEST for overextended_entry): +0.14R vs parent +0.05R, unseen +0.29R vs +0.18R - helped
@@ -93,7 +94,7 @@ Alert eligibility combines TEST, PAPER and LIVE with overlapping versions counte
 | P01-BREAKOUT-V3 | 4h | XRP | TEST | ✅ yes | 8 | 62 | +1.17R | +1.21R | 0 (+0.0R) | +0.25R | +1.17R over 8 trades: too early to say anything |
 | P01-BREAKOUT-V1 | 4h | SUI | TEST | ✅ yes | 5 | 20 | -0.31R | -0.29R | 0 (+0.0R) | +0.18R | -0.31R over 5 trades: too early to say anything |
 | P01-BREAKOUT-V3 | 4h | SUI | TEST | ✅ yes | 4 | 25 | -0.20R | -0.17R | 0 (+0.0R) | +0.30R | -0.20R over 4 trades: too early to say anything |
-| P01-BREAKOUT-V4 | 4h | SUI | TEST | ✅ yes | 4 | 25 | -0.40R | -0.37R | 1 (-1.1R) | +0.25R | -0.40R over 4 trades: too early to say anything |
+| P01-BREAKOUT-V4 | 4h | SUI | TEST | ✅ yes | 4 | 25 | -0.40R | -0.37R | 1 (-1.1R) | +0.23R | -0.40R over 4 trades: too early to say anything |
 | P01-BREAKOUT-V3 | 4h | BTC | TEST | ✅ yes | 3 | 0 | -0.84R | -0.81R | 0 (+0.0R) | +0.54R | -0.84R over 3 trades: too early to say anything |
 | P07-SQUEEZE-RETEST-V1 | 4h | BTC | TEST | ✅ yes | 3 | 67 | +1.28R | +1.32R | 0 (+0.0R) | +0.26R | +1.28R over 3 trades: too early to say anything |
 | P01-BREAKOUT-V1 | 4h | SOL | TEST | ✅ yes | 2 | 50 | -0.09R | -0.06R | 0 (+0.0R) | +0.32R | -0.09R over 2 trades: too early to say anything |

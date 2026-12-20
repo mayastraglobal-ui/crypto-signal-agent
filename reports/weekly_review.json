@@ -119,7 +119,7 @@
   "paused": []
  },
  "week": "2026-W51",
- "utc": "2026-12-20 02:12",
+ "utc": "2026-12-20 03:11",
  "final": false,
  "rows": [
   {
@@ -1215,9 +1215,9 @@
     }
    },
    "backtest": {
-    "n": 172,
-    "avg_r": 0.213,
-    "win_rate": 38.4
+    "n": 173,
+    "avg_r": 0.206,
+    "win_rate": 38.2
    },
    "confidence": "+0.31R over 4 trades: too early to say anything",
    "sent": false
@@ -1307,9 +1307,9 @@
     }
    },
    "backtest": {
-    "n": 60,
-    "avg_r": 0.249,
-    "win_rate": 40.0
+    "n": 61,
+    "avg_r": 0.228,
+    "win_rate": 39.3
    },
    "confidence": "-0.40R over 4 trades: too early to say anything",
    "sent": true
@@ -3997,7 +3997,7 @@
   },
   {
    "ok": true,
-   "text": "hourly scan: last run 2026-12-20 02:12 UTC"
+   "text": "hourly scan: last run 2026-12-20 03:11 UTC"
   },
   {
    "ok": true,
@@ -4005,7 +4005,7 @@
   },
   {
    "ok": true,
-   "text": "live watcher: last heartbeat 2026-12-20 00:41 UTC (31 min ago)"
+   "text": "live watcher: last heartbeat 2026-12-20 01:45 UTC (29 min ago)"
   },
   {
    "ok": true,
@@ -4048,9 +4048,10 @@
   "helped": 23,
   "passed": 5,
   "pending": 0,
-  "new": 0,
+  "new": 1,
   "retired": [],
   "lines": [
+   "new repair P01-BREAKOUT-V3-FRETEST: P01-BREAKOUT-V3@1.0 4h lost on false_breakout - testing RETEST",
    "P01-BREAKOUT-V1-FRETEST@1.0 4h (RETEST for false_breakout): +0.23R vs parent +0.19R, unseen +0.13R vs +0.13R - passed",
    "P01-BREAKOUT-V2-FDISP-FNOTEXT@1.0 30m (NOTEXT for overextended_entry): +0.27R vs parent +0.05R, unseen +0.44R vs +0.18R - helped",
    "P01-BREAKOUT-V2-FDISP-FRETEST@1.0 30m (RETEST for overextended_entry): +0.14R vs parent +0.05R, unseen +0.29R vs +0.18R - helped",
@@ -4122,7 +4123,7 @@
     "caught": false
    }
   ],
-  "checked_utc": "2026-12-20 01:12",
+  "checked_utc": "2026-12-20 02:14",
   "lines": [
    "44 shock(s) this week, 29 sent to Telegram (the rest: over the daily cap, paused or /shock off)",
    "by kind: fast move 14, broke yesterday's high 8, broke yesterday's low 9, volume spike 20",
