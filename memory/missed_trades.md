@@ -4340,3 +4340,27 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
   - liquidity_sweep_reversal v1.0 5m: blocked by the permission gate
   - rsi2_dip_buy v1.0 15m: blocked by the regime gate
   - rsi2_dip_buy v1.0 30m: blocked by the regime gate
+
+### SOL up +6.7% (5.8x ATR), 2026-12-18 14:00 -> 2026-12-19 03:00
+- timestamp: 2026-12-20 01:16 UTC · source: engine: daily research run · evidence: FACT: move of 5.8x the 1H ATR within 12 hours; 280 strategy / timeframe tests checked · confidence: measured on closed candles · strategy: all · asset: SOL · timeframe: 1h · regime: WEAK_BEAR · review: 2026-12-27
+  - verdict: a setup existed but was filtered out (see which gate) - do NOT change a rule because of one move
+  - P01-BREAKOUT-V2 v1.0 15m: blocked by the permission gate
+  - P01-BREAKOUT-V2-FDISP v1.0 15m: blocked by the permission gate
+  - P01-BREAKOUT-V2-FDISP-FRETEST v1.0 15m: blocked by the permission gate
+  - P01-BREAKOUT-V2-FDISP-S1 v1.0 15m: blocked by the permission gate
+  - P01-BREAKOUT-V2-FRETEST v1.0 15m: blocked by the permission gate
+  - P01-BREAKOUT-V5 v1.0 15m: blocked by the permission gate
+  - P01-BREAKOUT-V5-FDISP v1.0 15m: blocked by the permission gate
+  - P01-BREAKOUT-V5-FDISP-FRETEST v1.0 15m: blocked by the permission gate
+  - P01-BREAKOUT-V5-FRETEST v1.0 15m: blocked by the permission gate
+  - P05-RANGE-REVERSAL-V2 v1.0 15m: blocked by the regime gate
+  - P05-RANGE-REVERSAL-V2 v1.0 30m: blocked by the regime gate
+  - PB-B-GRADED v1.0 5m: no valid stop / target
+  - S5-SWEEP-MSS-FVG-noSMC v1.0 15m: blocked by the permission gate
+  - S6-OB-FVG-noSMC v1.0 15m: blocked by the permission gate
+  - S8-PDH-PDL-SWEEP-noSMC v1.0 30m: blocked by the permission gate
+  - TRD-H4-BREAKOUT-noT4 v1.0 15m: blocked by the permission gate
+  - TRD-H4-BREAKOUT-noT4 v1.0 5m: blocked by the permission gate
+  - TRD-H4-PULLBACK-noT4 v1.0 15m: blocked by the permission gate
+  - TRD-H4-PULLBACK-noT4 v1.0 30m: blocked by the permission gate
+  - TRD-H4-PULLBACK-noT4 v1.0 5m: blocked by the permission gate

@@ -692,3 +692,6 @@ BACKTESTING = tested, not good enough yet · VALIDATION = passed the backtest ga
 ## 2026-12-19 01:15 UTC
 - **donchian_breakout-VEXIT-FDISP-S1@1.0 4h**: PAPER_TRADING → **BACKTESTING** (failed the long-history test 2 runs in a row - leaves PAPER_TRADING)
 - **donchian_breakout-VEXIT-FDISP-S2@1.0 4h**: PAPER_TRADING → **BACKTESTING** (failed the long-history test 2 runs in a row - leaves PAPER_TRADING)
+
+## 2026-12-20 01:16 UTC
+- **P02-EMA-PULLBACK-V4-S1-S5@1.0 4h**: FORMALIZED → **BACKTESTING** (recovery factor 2.70 (net +58.6R / max drawdown 21.7R) - needs 3; Monte Carlo 95% worst drawdown per 100 trades 27.2R - limit 17R)
