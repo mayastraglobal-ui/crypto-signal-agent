@@ -164,9 +164,12 @@ class Watcher(unittest.TestCase):
             with patch.object(lw.lv, "message", return_value="original"), patch.object(lw, "log"), \
                     patch.object(lw.signal_rank, "read_history", return_value=[]), \
                     patch.object(so, "alert_note", wraps=so.alert_note, side_effect=ValueError if fail else None):
-                w.deliver([setup("BTC"), setup("ETH")], MS)
-            self.assertEqual(w.say.call_count, 2)
-            first, second = [c.args[0] for c in w.say.call_args_list]
+                w.deliver([setup("BTC"), setup("ETH"), setup("BTC", tps=[101])], MS)
+            self.assertEqual(w.say.call_count, 3)
+            first, second, third = [c.args[0] for c in w.say.call_args_list]
+            if not fail:
+                self.assertIn("0.50%", first)  # The third setup fails TP1 even in isolation.
+            self.assertIn("LIVE blocked", third)
             self.assertEqual("/overlap" in first, not fail)
             self.assertIn("original", first)
             self.assertIn("LIVE blocked", second)

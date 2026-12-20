@@ -1086,6 +1086,7 @@ class Watcher:
             alerts = [a for a in alerts if a["label"] != "TEST"] + keep
         history = None
         overlap_groups = None
+        live_preview = None
         reserved = []
         for a in alerts:
             what = f"ALERT {a['label']} {a['coin']} {a['tf']} {a['strategy']}: "
@@ -1122,7 +1123,14 @@ class Watcher:
                     from engine import signal_overlap
                     if overlap_groups is None:
                         overlap_groups = signal_overlap.current_groups(self._json("reports/risk_state.json"), now_ms)
-                    note = signal_overlap.alert_note(a, alerts, overlap_groups, self.cfg["account"]["size_usdt"])
+                    # Compare only setups eligible on their own. Actual delivery still uses reserved above.
+                    candidates = alerts
+                    if a["label"] == "LIVE":
+                        if live_preview is None:
+                            live_preview = [r for r in alerts if r["label"] == "LIVE"
+                                            and (r is a or not self.live_blocks(r, now_ms))]
+                        candidates = live_preview
+                    note = signal_overlap.alert_note(a, candidates, overlap_groups, self.cfg["account"]["size_usdt"])
                     if note and len(message) + len(note) + 1 <= 4000:
                         message += "\n" + note
                 except Exception as exc:

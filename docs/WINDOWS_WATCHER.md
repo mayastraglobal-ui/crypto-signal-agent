@@ -120,7 +120,8 @@ Links can be indirect. If the snapshot is missing, in the future or older than t
 overlap is shown. A group can change as the market changes.
 
 An alert may show the combined planned risk if all same-side candidates in its group and stage passed
-and filled. This preview covers that scan only, before LIVE blocks. Merged variants count as one setup.
+and filled. LIVE candidates must each pass the existing checks alone. The preview compares them
+before the watcher reserves slots for earlier alerts in that scan. Merged variants count as one setup.
 It excludes existing positions. Alerts, risk limits and manual approval work as before.
 
 After the next hourly scan and PC refresh, try `/overlap PAPER`, `/overlap TEST`, `/overlap VALIDATION`
