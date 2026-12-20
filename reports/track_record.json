@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-20 01:11",
+ "utc": "2026-12-20 02:12",
  "performance": {
   "by_stage": {
    "APPROVED": {
@@ -868,13 +868,13 @@
     "sd": 1.279
    },
    "backtest": {
-    "n": 60,
-    "avg_r": 0.249,
-    "win_rate": 40.0
+    "n": 61,
+    "avg_r": 0.228,
+    "win_rate": 39.3
    },
    "verdict": "watch",
    "why": [
-    "3 losses in a row - in its backtest (40% won) a run that long shows up in 39% of 4-trade periods"
+    "3 losses in a row - in its backtest (39% won) a run that long shows up in 40% of 4-trade periods"
    ],
    "last_utc": "2026-12-19 11:59",
    "sent": true
@@ -1766,9 +1766,9 @@
     "sd": 1.567
    },
    "backtest": {
-    "n": 172,
-    "avg_r": 0.213,
-    "win_rate": 38.4
+    "n": 173,
+    "avg_r": 0.206,
+    "win_rate": 38.2
    },
    "verdict": "ok",
    "why": [],

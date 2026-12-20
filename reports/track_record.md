@@ -1,6 +1,6 @@
 # 📈 Signal performance
 
-Updated 2026-12-20 01:11 UTC by the hourly scan.
+Updated 2026-12-20 02:12 UTC by the hourly scan.
 
 **Scanner models · all history**. LIVE counts approved signals at entry. These results do not establish account profit. See the journal for Telegram records and /fills on your PC.
 
@@ -96,7 +96,7 @@ Warning signs (no pause yet):
 - donchian_breakout-VEXIT-S4@1.0 4h on SUI: 3 losses in a row - in its backtest (37% won) a run that long shows up in 57% of 5-trade periods
 - P01-BREAKOUT-V2@1.0 1h on SOL: 4 losses in a row - in its backtest (34% won) a run that long shows up in 19% of 4-trade periods
 - P01-BREAKOUT-V2@1.0 30m on SUI: 4 losses in a row - in its backtest (38% won) a run that long shows up in 15% of 4-trade periods
-- P01-BREAKOUT-V4@1.0 4h on SUI: 3 losses in a row - in its backtest (40% won) a run that long shows up in 39% of 4-trade periods
+- P01-BREAKOUT-V4@1.0 4h on SUI: 3 losses in a row - in its backtest (39% won) a run that long shows up in 40% of 4-trade periods
 - donchian_breakout-VEXIT-FDISP-S2@1.0 4h on ETH: 4 losses in a row - in its backtest (46% won) a run that long shows up in 8% of 4-trade periods
 - donchian_breakout-VEXIT-FRETEST@1.0 4h on ETH: 4 losses in a row - in its backtest (47% won) a run that long shows up in 8% of 4-trade periods
 - P01-BREAKOUT-V3@1.0 4h on BTC: 3 losses in a row - in its backtest (50% won) a run that long shows up in 12% of 3-trade periods
@@ -114,7 +114,7 @@ Warning signs (no pause yet):
 | donchian_breakout-VEXIT-S4 | 4h | BTC | 🟡 PAPER | ✅ yes | 9 | 44 | +0.60R | +0.45R | +5.40R | 4.38R | ⚠️ watch |
 | P01-BREAKOUT-V1 | 4h | SUI | 🔵 TEST | ✅ yes | 5 | 20 | -0.31R | +0.18R | -1.56R | 1.85R | ⚠️ watch |
 | donchian_breakout-VEXIT-S4 | 4h | SUI | 🟡 PAPER | ✅ yes | 5 | 20 | -0.40R | +0.17R | -2.02R | 2.23R | ⚠️ watch |
-| P01-BREAKOUT-V4 | 4h | SUI | 🔵 TEST | ✅ yes | 4 | 25 | -0.40R | +0.25R | -1.59R | 3.11R | ⚠️ watch |
+| P01-BREAKOUT-V4 | 4h | SUI | 🔵 TEST | ✅ yes | 4 | 25 | -0.40R | +0.23R | -1.59R | 3.11R | ⚠️ watch |
 | donchian_breakout-VEXIT-FDISP-S2 | 4h | ETH | 🟡 PAPER | ✅ yes | 4 | 0 | -1.03R | +0.42R | -4.11R | 4.11R | ⚠️ watch |
 | donchian_breakout-VEXIT-FRETEST | 4h | ETH | 🟡 PAPER | ✅ yes | 4 | 0 | -1.02R | +0.44R | -4.10R | 4.10R | ⚠️ watch |
 | P01-BREAKOUT-V3 | 4h | BTC | 🔵 TEST | ✅ yes | 3 | 0 | -0.84R | +0.54R | -2.51R | 2.51R | ⚠️ watch |
