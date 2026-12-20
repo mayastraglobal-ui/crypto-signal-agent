@@ -400,20 +400,19 @@ class EndToEnd(unittest.TestCase):
         for name in ("research.py", "memory_guard.py"):
             shutil.copy(os.path.join(ROOT, name), tmp)
         run_copy(tmp, "-c", "pass")                                    # copies the engine and the files
-        with open(os.path.join(tmp, "scanner.py"), "a") as f:
-            f.write("\n\n_orig_ns = make_namespace\n\n\ndef make_namespace(df, feats):   # planted by the test\n"
-                    "    ns = _orig_ns(df, feats)\n    ns['peek'] = df['close'].shift(-2)\n    return ns\n")
+        shutil.copy(os.path.join(ROOT, "tests", "robust_fixture.py"), tmp)
         lib = yaml.safe_load(test_brain.read(os.path.join(tmp, "strategies.yaml")))
         peek = copy.deepcopy(next(c for c in lib if c["id"] == "donchian_breakout"))
         peek.update(id="peeker", timeframes=["1h", "30m"], long=peek["long"] + ["close < peek"],
                     short=peek["short"] + ["close > peek"])
         with open(os.path.join(tmp, "strategies.yaml"), "a") as f:
             f.write("\n" + yaml.safe_dump([peek], sort_keys=False))
-        run = lambda: subprocess.run([sys.executable, "research.py", "--offline", "--coins", "2"], cwd=tmp,
+        run = lambda: subprocess.run([sys.executable, "robust_fixture.py", "--offline", "--coins", "2"], cwd=tmp,
                                      capture_output=True, text=True, timeout=900)   # run_copy would copy the files again
         p = run()
         self.assertEqual(p.returncode, 0, p.stdout[-3000:] + p.stderr[-3000:])
         res = json.loads(test_brain.read(os.path.join(tmp, "reports", "research_offline.json")))
+        self.assertEqual(res["run_utc"], "2026-12-20 07:30")
         self.assertEqual(res["not_run"], {}, res["rule_errors"])
         for tf in ("1h", "30m"):
             c = res["cells"][f"peeker@1.0|{tf}"]
@@ -421,7 +420,7 @@ class EndToEnd(unittest.TestCase):
             self.assertTrue(c["bias"].startswith("lookahead on "), c["bias"])
             self.assertTrue(c["reasons"][0].startswith("BIASED - lookahead on "))
         others = [c for k, c in res["cells"].items() if not k.startswith("peeker")]
-        self.assertTrue(others and all(c["bias"] is None for c in others))
+        self.assertTrue(others and all(c["bias"] is None for c in others), res["robustness"]["bias"]["findings"])
         self.assertTrue(all("monte_carlo" in c["evidence"] and "rules" in c["evidence"] for c in others))
         rb = res["robustness"]
         self.assertEqual(sorted(rb["bias"]["findings"]), ["peeker@1.0"])
