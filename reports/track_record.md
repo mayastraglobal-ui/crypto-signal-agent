@@ -1,6 +1,6 @@
 # 📈 Signal performance
 
-Updated 2026-12-20 17:11 UTC by the hourly scan.
+Updated 2026-12-20 18:46 UTC by the hourly scan.
 
 **Scanner models · all history**. LIVE counts approved signals at entry. These results do not establish account profit. See the journal for Telegram records and /fills on your PC.
 
@@ -65,6 +65,53 @@ Closed scanner models after costs. TEST includes silent research.
 - More checks in track_record.json.
 
 Averages compare signal minutes with vs without the entry condition. Each period needs at least five distinct times per group. Tags describe associations only.
+
+## Correlated signals
+
+Same UTC signal minute and direction. All = 1R per model. Split = 1R shared equally. Pick uses the highest prior mean after 5 earlier closes per candidate, otherwise splits (also on ties). Overlapping models only. Scenarios are separate.
+
+Net scanner results, never actual fills. All-coins stress assumes a shared move. Only recorded groups use historical correlations. No changes to LIVE rules.
+
+### LIVE
+
+- LIVE · 2 eligible closed models · 0 with saved groups
+- No overlapping batches yet.
+
+### PAPER
+
+- PAPER · 191 eligible closed models · 0 with saved groups
+- Same coin · 170 models in 47 batches · all +41.37R · split +21.36R · pick +21.36R (0 ranked)
+- Realized drawdown · all 32.32R · split 5.88R · pick 5.88R
+- Lowest total · 2026-11-21 03:59 UTC · SHORT BTC · 7 models · -7.25R
+- All coins (stress) · 180 models in 23 batches · all +34.49R · split +14.24R · pick +14.24R (0 ranked)
+- Realized drawdown · all 38.31R · split 3.00R · pick 3.00R
+- Lowest total · 2026-11-21 03:59 UTC · SHORT BTC, ETH, SUI, ZEC · 19 models · -19.55R
+- Recorded group · no comparable batches yet
+- Frequent same-coin pair · donchian_breakout-VEXIT v1.0 4h + donchian_breakout-VEXIT-FDISP v1.0 4h · 30 batches
+
+### TEST
+
+- TEST · 350 eligible closed models · 0 with saved groups
+- Same coin · 203 models in 78 batches · all +15.36R · split +13.10R · pick +14.33R (2 ranked)
+- Realized drawdown · all 22.33R · split 8.23R · pick 8.23R
+- Lowest total · 2026-11-21 03:59 UTC · SHORT SUI · 9 models · -9.18R
+- All coins (stress) · 251 models in 63 batches · all +36.18R · split +23.71R · pick +24.92R (5 ranked)
+- Realized drawdown · all 29.42R · split 10.68R · pick 10.68R
+- Lowest total · 2026-11-21 03:59 UTC · SHORT BTC, ETH, SUI · 19 models · -19.58R
+- Recorded group · no comparable batches yet
+- Frequent same-coin pair · P01-BREAKOUT-V2 v1.0 30m + TRD-H4-BREAKOUT-S3 v1.0 1h · 14 batches
+
+### VALIDATION
+
+- VALIDATION · 33 eligible closed models · 0 with saved groups
+- Same coin · 6 models in 3 batches · all +0.61R · split +0.30R · pick +0.30R (0 ranked)
+- Realized drawdown · all 4.29R · split 2.15R · pick 2.15R
+- Lowest total · 2026-11-16 12:29 UTC · SHORT ETH · 2 models · -2.18R
+- All coins (stress) · 22 models in 8 batches · all +1.38R · split +2.47R · pick +2.47R (0 ranked)
+- Realized drawdown · all 6.43R · split 2.50R · pick 2.50R
+- Lowest total · 2026-11-16 12:29 UTC · SHORT BTC, ETH · 3 models · -3.29R
+- Recorded group · no comparable batches yet
+- Frequent same-coin pair · TRD-H4-BREAKOUT-FDISP-FNOTEXT v1.0 30m + TRD-H4-BREAKOUT-S3-FDISP-FNOTEXT v1.0 30m · 3 batches
 
 ## Drift monitor coverage
 

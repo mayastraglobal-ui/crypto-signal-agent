@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-20 17:11",
+ "utc": "2026-12-20 18:46",
  "performance": {
   "by_stage": {
    "APPROVED": {
@@ -318,6 +318,190 @@
       "status": "collecting"
      }
     ]
+   }
+  }
+ },
+ "overlap": {
+  "LIVE": {
+   "eligible": 2,
+   "repeated": null,
+   "recorded": 0,
+   "coin": {
+    "batches": 0,
+    "models": 0,
+    "ranked": 0
+   },
+   "market": {
+    "batches": 0,
+    "models": 0,
+    "ranked": 0
+   },
+   "observed": {
+    "batches": 0,
+    "models": 0,
+    "ranked": 0
+   }
+  },
+  "PAPER": {
+   "eligible": 191,
+   "repeated": {
+    "pair": [
+     "donchian_breakout-VEXIT v1.0 4h",
+     "donchian_breakout-VEXIT-FDISP v1.0 4h"
+    ],
+    "batches": 30
+   },
+   "recorded": 0,
+   "coin": {
+    "batches": 47,
+    "models": 170,
+    "ranked": 0,
+    "all_dd": 32.317,
+    "split_dd": 5.882,
+    "pick_dd": 5.882,
+    "all_r": 41.37,
+    "split_r": 21.362,
+    "pick_r": 21.362,
+    "worst_r": -7.249,
+    "worst_utc": "2026-11-21 03:59",
+    "side": "SHORT",
+    "coins": [
+     "BTC"
+    ],
+    "count": 7
+   },
+   "market": {
+    "batches": 23,
+    "models": 180,
+    "ranked": 0,
+    "all_dd": 38.314,
+    "split_dd": 2.999,
+    "pick_dd": 2.999,
+    "all_r": 34.492,
+    "split_r": 14.244,
+    "pick_r": 14.244,
+    "worst_r": -19.555,
+    "worst_utc": "2026-11-21 03:59",
+    "side": "SHORT",
+    "coins": [
+     "BTC",
+     "ETH",
+     "SUI",
+     "ZEC"
+    ],
+    "count": 19
+   },
+   "observed": {
+    "batches": 0,
+    "models": 0,
+    "ranked": 0
+   }
+  },
+  "VALIDATION": {
+   "eligible": 33,
+   "repeated": {
+    "pair": [
+     "TRD-H4-BREAKOUT-FDISP-FNOTEXT v1.0 30m",
+     "TRD-H4-BREAKOUT-S3-FDISP-FNOTEXT v1.0 30m"
+    ],
+    "batches": 3
+   },
+   "recorded": 0,
+   "coin": {
+    "batches": 3,
+    "models": 6,
+    "ranked": 0,
+    "all_dd": 4.29,
+    "split_dd": 2.145,
+    "pick_dd": 2.145,
+    "all_r": 0.608,
+    "split_r": 0.304,
+    "pick_r": 0.304,
+    "worst_r": -2.178,
+    "worst_utc": "2026-11-16 12:29",
+    "side": "SHORT",
+    "coins": [
+     "ETH"
+    ],
+    "count": 2
+   },
+   "market": {
+    "batches": 8,
+    "models": 22,
+    "ranked": 0,
+    "all_dd": 6.429,
+    "split_dd": 2.495,
+    "pick_dd": 2.495,
+    "all_r": 1.382,
+    "split_r": 2.471,
+    "pick_r": 2.471,
+    "worst_r": -3.289,
+    "worst_utc": "2026-11-16 12:29",
+    "side": "SHORT",
+    "coins": [
+     "BTC",
+     "ETH"
+    ],
+    "count": 3
+   },
+   "observed": {
+    "batches": 0,
+    "models": 0,
+    "ranked": 0
+   }
+  },
+  "TEST": {
+   "eligible": 350,
+   "repeated": {
+    "pair": [
+     "P01-BREAKOUT-V2 v1.0 30m",
+     "TRD-H4-BREAKOUT-S3 v1.0 1h"
+    ],
+    "batches": 14
+   },
+   "recorded": 0,
+   "coin": {
+    "batches": 78,
+    "models": 203,
+    "ranked": 2,
+    "all_dd": 22.33,
+    "split_dd": 8.229,
+    "pick_dd": 8.229,
+    "all_r": 15.364,
+    "split_r": 13.098,
+    "pick_r": 14.328,
+    "worst_r": -9.179,
+    "worst_utc": "2026-11-21 03:59",
+    "side": "SHORT",
+    "coins": [
+     "SUI"
+    ],
+    "count": 9
+   },
+   "market": {
+    "batches": 63,
+    "models": 251,
+    "ranked": 5,
+    "all_dd": 29.418,
+    "split_dd": 10.683,
+    "pick_dd": 10.683,
+    "all_r": 36.182,
+    "split_r": 23.707,
+    "pick_r": 24.921,
+    "worst_r": -19.577,
+    "worst_utc": "2026-11-21 03:59",
+    "side": "SHORT",
+    "coins": [
+     "BTC",
+     "ETH",
+     "SUI"
+    ],
+    "count": 19
+   },
+   "observed": {
+    "batches": 0,
+    "models": 0,
+    "ranked": 0
    }
   }
  },
