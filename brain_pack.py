@@ -461,6 +461,12 @@ def research_loop_lines(kind):
             out += [f"  - failed gates: {g}" for g in d["gates"]]
         if not due:
             out.append("- none (no lab card was tested since its last feedback)")
+    # Keep failed experiments visible to the next researcher, even when the idea chain has branched.
+    stopped = sorted(key for key, records in fb.items() if records and records[-1].get("next") == rloop.STOP)
+    if stopped:
+        out += ["", "## Research lines marked to stop",
+                "Check the recorded evidence before retrying these versions. Require a new hypothesis. "
+                "These notes do not change trading rules.", ", ".join(stopped)]
     out += ["", "## Idea chains (parent -> card [results] -> next)"] + rloop.chain_lines(cards, rows, fb, indent="")
     return out
 

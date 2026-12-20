@@ -106,6 +106,7 @@ SYNC_FILES = [("main", "config.yaml"), ("main", "events.yaml"), ("main", "strate
               ("main", "reports/market_weather.json"), ("main", "reports/program.json"),
               ("main", "reports/library_tests.json"), ("main", "reports/track_record.json"),
               ("main", "reports/risk_state.json"),
+              ("main", "reports/learning_memory.json"),
               ("main", "reports/weekly_review.json"), ("main", "reports/promotions_state.json"),
               ("main", "reports/trend_portfolio.json"),                 # 📊 2026-10-29: the paper trend portfolio
               ("live-reports", "reports/derivs_hourly.csv.gz"), ("live-reports", "reports/funding.csv.gz")]
@@ -114,6 +115,7 @@ CODE_FILES = ["live_watcher.py", "engine/risk.py", "scanner.py", "engine/live.py
               "engine/regime_monitor.py",
               "engine/journal.py", "engine/fill_journal.py", "engine/sessions.py", "engine/strategy_spec.py",
               "engine/lifecycle.py", "engine/signal_center.py", "engine/signal_rank.py", "engine/weather.py",
+              "engine/learning_memory.py", "engine/research_loop.py", "engine/memory.py",
               "engine/weekly_review.py", "engine/strategy_evaluator.py", "engine/shock.py", "engine/smc.py",
               "engine/structure.py", "engine/momentum_notes.py", "engine/track_record.py", "engine/loss_review.py",
               "engine/trend_portfolio.py"]                                                    # changed -> "run update.bat"
@@ -1439,6 +1441,13 @@ class Watcher:
                         + ("/portfolio shows it any time." if arg == "off" else "It comes once a day after the daily "
                            "close (from about 08:00 Beijing)."))
             return tpf.telegram_text(self._json("reports/trend_portfolio.json"))
+        if cmd == "memory":
+            try:
+                from engine import learning_memory
+                return learning_memory.telegram(self._json(learning_memory.PATH), arg, now_ms)
+            except Exception as exc:
+                log(f"Learning memory unavailable ({type(exc).__name__})")
+                return "Learning memory unavailable. Check nightly research and PC sync."
         if cmd == "evaluate":
             try:
                 from engine import strategy_evaluator

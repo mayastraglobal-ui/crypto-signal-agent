@@ -1708,3 +1708,315 @@ Append-only count of every strategy version ever tested (AGENT_PROMPT.md section
 | EXP-0172 | 2026-12-15 01:20 | P01-BREAKOUT-V1-FRETEST@1.0 | breakout | 4h | P01-BREAKOUT-V1@1.0 loses on false_breakout (-0.14R a trade with it, +0.56R without). One change - wait for a retest: limit order 0.5 ATR back from the signal close, valid 5 candles - should remove part of those losses and keep the rest. |
 | EXP-0173 | 2026-12-16 08:26 | P04-MACD-SUPERTREND-V1-FRETEST@1.0 | momentum | 4h | P04-MACD-SUPERTREND-V1@1.0 loses on overextended_entry (-0.07R a trade with it, +0.28R without). One change - wait for a retest: limit order 0.5 ATR back from the signal close, valid 5 candles - should remove part of those losses and keep the rest. |
 | EXP-0174 | 2026-12-20 01:16 | P02-EMA-PULLBACK-V4-S1-S5@1.0 | mtf_pullback | 4h | The rule 'rsi(close,14) < 65 / rsi(close,14) > 100 - 65' adds nothing to P02-EMA-PULLBACK-V4-S1@1.0: the simpler card without it should do at least as well on new data (fewer rules = less room for overfitting). |
+
+### Feedback: P01-BREAKOUT-V1-FRETEST@1.0
+- timestamp: 2026-12-20 16:11 UTC · source: engine automatic review · evidence: BACKTEST_EVIDENCE: registry 2026-12-20 01:16 UTC, 1 timeframe(s) · confidence: descriptive · strategy: P01-BREAKOUT-V1-FRETEST@1.0 · asset: - · timeframe: 4h · regime: - · review: 2026-12-27
+  - parent: result: P01-BREAKOUT-V1@1.0 4h
+  - hypothesis: P01-BREAKOUT-V1@1.0 loses on false_breakout (-0.14R a trade with it, +0.56R without). One change - wait for a retest: limit order 0.5 ATR back from the signal close, valid 5 candles - should remove part of those losses and keep the rest.
+  - result: 4h PAPER_TRADING, 1056 trades, mean +0.227R, held-out +0.127R, cost stress +0.209R (vs parent, overall +0.038R, held-out -0.004R)
+  - teaches: 4h did not beat the parent on both averages. Positive across all three historical checks on 4h. Historical comparisons only.
+  - next: Test for positive net R on later signal days for 4h. Separate market regimes and count simultaneous signals once.
+
+### Feedback: P01-BREAKOUT-V4-FRETEST@1.0
+- timestamp: 2026-12-20 16:11 UTC · source: engine automatic review · evidence: BACKTEST_EVIDENCE: registry 2026-12-20 01:16 UTC, 1 timeframe(s) · confidence: descriptive · strategy: P01-BREAKOUT-V4-FRETEST@1.0 · asset: - · timeframe: 4h · regime: - · review: 2026-12-27
+  - parent: result: P01-BREAKOUT-V4@1.0 4h
+  - hypothesis: P01-BREAKOUT-V4@1.0 loses on false_breakout (-0.14R a trade with it, +0.59R without). One change - wait for a retest: limit order 0.5 ATR back from the signal close, valid 5 candles - should remove part of those losses and keep the rest.
+  - result: 4h BACKTESTING, 904 trades, mean +0.225R, held-out +0.109R, cost stress +0.203R (vs parent, overall +0.035R, held-out -0.012R)
+  - teaches: 4h did not beat the parent on both averages. Positive across all three historical checks on 4h. Historical comparisons only.
+  - next: Test for positive net R on later signal days for 4h. Separate market regimes and count simultaneous signals once.
+
+### Feedback: P01-BREAKOUT-V5-FDISP-FRETEST@1.0
+- timestamp: 2026-12-20 16:11 UTC · source: engine automatic review · evidence: BACKTEST_EVIDENCE: registry 2026-12-20 01:16 UTC, 3 timeframe(s) · confidence: descriptive · strategy: P01-BREAKOUT-V5-FDISP-FRETEST@1.0 · asset: - · timeframe: 15m, 1h, 30m · regime: - · review: 2026-12-27
+  - parent: result: P01-BREAKOUT-V5-FDISP@1.0 15m
+  - hypothesis: P01-BREAKOUT-V5-FDISP@1.0 loses on false_breakout (-0.42R a trade with it, +0.28R without). One change - wait for a retest: limit order 0.5 ATR back from the signal close, valid 5 candles - should remove part of those losses and keep the rest.
+  - result: 15m BACKTESTING, 2910 trades, mean +0.013R, held-out +0.031R, cost stress -0.038R (vs parent, overall +0.139R, held-out +0.131R) / 1h BACKTESTING, 2776 trades, mean +0.099R, held-out +0.078R, cost stress +0.073R / 30m BACKTESTING, 1921 trades, mean +0.023R, held-out +0.044R, cost stress -0.015R
+  - teaches: 15m exceeded the parent on both averages. 15m nonpositive cost stress. 30m nonpositive cost stress. Positive across all three historical checks on 1h. Historical comparisons only.
+  - next: Test for positive net R on later signal days for 1h. Separate market regimes and count simultaneous signals once.
+
+### Feedback: P01-BREAKOUT-V5-FRETEST@1.0
+- timestamp: 2026-12-20 16:11 UTC · source: engine automatic review · evidence: BACKTEST_EVIDENCE: registry 2026-12-20 01:16 UTC, 3 timeframe(s) · confidence: descriptive · strategy: P01-BREAKOUT-V5-FRETEST@1.0 · asset: - · timeframe: 15m, 1h, 30m · regime: - · review: 2026-12-27
+  - parent: result: P01-BREAKOUT-V5@1.0 15m
+  - hypothesis: P01-BREAKOUT-V5@1.0 loses on false_breakout (-0.41R a trade with it, +0.33R without). One change - wait for a retest: limit order 0.5 ATR back from the signal close, valid 5 candles - should remove part of those losses and keep the rest.
+  - result: 15m BACKTESTING, 4115 trades, mean +0.019R, held-out +0.019R, cost stress -0.034R (vs parent, overall +0.139R, held-out +0.134R) / 1h BACKTESTING, 3779 trades, mean +0.080R, held-out +0.074R, cost stress +0.053R / 30m BACKTESTING, 2646 trades, mean +0.002R, held-out +0.016R, cost stress -0.036R
+  - teaches: 15m exceeded the parent on both averages. 15m nonpositive cost stress. 30m nonpositive cost stress. Positive across all three historical checks on 1h. Historical comparisons only.
+  - next: Test for positive net R on later signal days for 1h. Separate market regimes and count simultaneous signals once.
+
+### Feedback: P02-EMA-PULLBACK-V4-S1-S5@1.0
+- timestamp: 2026-12-20 16:11 UTC · source: engine automatic review · evidence: BACKTEST_EVIDENCE: registry 2026-12-20 01:16 UTC, 1 timeframe(s) · confidence: descriptive · strategy: P02-EMA-PULLBACK-V4-S1-S5@1.0 · asset: - · timeframe: 4h · regime: - · review: 2026-12-27
+  - parent: result: P02-EMA-PULLBACK-V4-S1@1.0 4h
+  - hypothesis: The rule 'rsi(close,14) < 65 / rsi(close,14) > 100 - 65' adds nothing to P02-EMA-PULLBACK-V4-S1@1.0: the simpler card without it should do at least as well on new data (fewer rules = less room for overfitting).
+  - result: 4h BACKTESTING, 409 trades, mean +0.143R, held-out +0.151R, cost stress +0.110R (vs parent, overall +0.045R, held-out +0.127R)
+  - teaches: 4h exceeded the parent on both averages. Positive across all three historical checks on 4h. Historical comparisons only.
+  - next: Test for positive net R on later signal days for 4h. Separate market regimes and count simultaneous signals once.
+
+### Feedback: P02-EMA-PULLBACK-V4-S1@1.0
+- timestamp: 2026-12-20 16:11 UTC · source: engine automatic review · evidence: BACKTEST_EVIDENCE: registry 2026-12-20 01:16 UTC, 1 timeframe(s) · confidence: descriptive · strategy: P02-EMA-PULLBACK-V4-S1@1.0 · asset: - · timeframe: 4h · regime: - · review: 2026-12-27
+  - parent: result: P02-EMA-PULLBACK-V4@1.0 4h
+  - hypothesis: The rule 'ema(close,20) > ema(close,50) / ema(close,20) < ema(close,50)' adds nothing to P02-EMA-PULLBACK-V4@1.0: the simpler card without it should do at least as well on new data (fewer rules = less room for overfitting).
+  - result: 4h BACKTESTING, 355 trades, mean +0.098R, held-out +0.024R, cost stress +0.064R
+  - teaches: Positive across all three historical checks on 4h. Historical comparisons only.
+  - next: Test for positive net R on later signal days for 4h. Separate market regimes and count simultaneous signals once.
+
+### Feedback: P02-EMA-PULLBACK-V4-S6-FHTF-S4-S2@1.0
+- timestamp: 2026-12-20 16:11 UTC · source: engine automatic review · evidence: BACKTEST_EVIDENCE: registry 2026-12-20 01:16 UTC, 1 timeframe(s) · confidence: descriptive · strategy: P02-EMA-PULLBACK-V4-S6-FHTF-S4-S2@1.0 · asset: - · timeframe: 4h · regime: - · review: 2026-12-27
+  - parent: result: P02-EMA-PULLBACK-V4-S6-FHTF-S4@1.0 4h
+  - hypothesis: The rule 'low <= ema(close,20) / high >= ema(close,20)' adds nothing to P02-EMA-PULLBACK-V4-S6-FHTF-S4@1.0: the simpler card without it should do at least as well on new data (fewer rules = less room for overfitting).
+  - result: 4h BACKTESTING, 1998 trades, mean +0.083R, held-out +0.062R, cost stress +0.046R (vs parent, overall +0.032R, held-out -0.003R)
+  - teaches: 4h did not beat the parent on both averages. Positive across all three historical checks on 4h. Historical comparisons only.
+  - next: Test for positive net R on later signal days for 4h. Separate market regimes and count simultaneous signals once.
+
+### Feedback: P02-EMA-PULLBACK-V4-S6-FHTF@1.0
+- timestamp: 2026-12-20 16:11 UTC · source: engine automatic review · evidence: BACKTEST_EVIDENCE: registry 2026-12-20 01:16 UTC, 1 timeframe(s) · confidence: descriptive · strategy: P02-EMA-PULLBACK-V4-S6-FHTF@1.0 · asset: - · timeframe: 4h · regime: - · review: 2026-12-27
+  - parent: result: P02-EMA-PULLBACK-V4-S6@1.0 4h
+  - hypothesis: P02-EMA-PULLBACK-V4-S6@1.0 loses on regime_mismatch (-0.09R a trade with it, +0.72R without). One change - only when the higher timeframe trends the same way (htf_up / htf_down) - should remove part of those losses and keep the rest.
+  - result: 4h FAILED, 296 trades, mean +0.018R, held-out -0.027R, cost stress -0.015R (vs parent, overall -0.120R, held-out -0.178R) / Scanner after 2026-10-12 15:30 UTC, net mean per minute: no eligible closes
+  - teaches: 4h did not beat the parent on both averages. 4h nonpositive held-out and cost stress. Historical comparisons only.
+  - next: stop this line
+
+### Feedback: P03-FIB-PULLBACK-V4-S2-S1@1.0
+- timestamp: 2026-12-20 16:11 UTC · source: engine automatic review · evidence: BACKTEST_EVIDENCE: registry 2026-12-20 01:16 UTC, 1 timeframe(s) · confidence: descriptive · strategy: P03-FIB-PULLBACK-V4-S2-S1@1.0 · asset: - · timeframe: 4h · regime: - · review: 2026-12-27
+  - parent: result: P03-FIB-PULLBACK-V4-S2@1.0 4h
+  - hypothesis: The rule 'fib_dir > 0 / fib_dir < 0' adds nothing to P03-FIB-PULLBACK-V4-S2@1.0: the simpler card without it should do at least as well on new data (fewer rules = less room for overfitting).
+  - result: 4h BACKTESTING, 1314 trades, mean +0.140R, held-out +0.077R, cost stress +0.096R (vs parent, overall +0.019R, held-out +0.009R)
+  - teaches: 4h exceeded the parent on both averages. Positive across all three historical checks on 4h. Historical comparisons only.
+  - next: Test for positive net R on later signal days for 4h. Separate market regimes and count simultaneous signals once.
+
+### Feedback: P03-FIB-PULLBACK-V4-S2@1.0
+- timestamp: 2026-12-20 16:11 UTC · source: engine automatic review · evidence: BACKTEST_EVIDENCE: registry 2026-12-20 01:16 UTC, 1 timeframe(s) · confidence: descriptive · strategy: P03-FIB-PULLBACK-V4-S2@1.0 · asset: - · timeframe: 4h · regime: - · review: 2026-12-27
+  - parent: result: P03-FIB-PULLBACK-V4@1.0 4h
+  - hypothesis: The rule 'low <= fib_500 / high >= fib_500' adds nothing to P03-FIB-PULLBACK-V4@1.0: the simpler card without it should do at least as well on new data (fewer rules = less room for overfitting).
+  - result: 4h BACKTESTING, 598 trades, mean +0.121R, held-out +0.068R, cost stress +0.084R (vs parent, overall +0.086R, held-out +0.044R)
+  - teaches: 4h exceeded the parent on both averages. Positive across all three historical checks on 4h. Historical comparisons only.
+  - next: Test for positive net R on later signal days for 4h. Separate market regimes and count simultaneous signals once.
+
+### Feedback: P03-FIB-PULLBACK-V5-S2@1.0
+- timestamp: 2026-12-20 16:11 UTC · source: engine automatic review · evidence: BACKTEST_EVIDENCE: registry 2026-12-20 01:16 UTC, 3 timeframe(s) · confidence: descriptive · strategy: P03-FIB-PULLBACK-V5-S2@1.0 · asset: - · timeframe: 15m, 1h, 30m · regime: - · review: 2026-12-27
+  - parent: result: P03-FIB-PULLBACK-V5@1.0 1h
+  - hypothesis: The rule 'low <= fib_500 / high >= fib_500' adds nothing to P03-FIB-PULLBACK-V5@1.0: the simpler card without it should do at least as well on new data (fewer rules = less room for overfitting).
+  - result: 15m FAILED, 12202 trades, mean -0.235R, held-out -0.180R, cost stress -0.364R / 1h FAILED, 6690 trades, mean -0.079R, held-out -0.061R, cost stress -0.134R (vs parent, overall +0.040R, held-out +0.051R) / 30m FAILED, 7448 trades, mean -0.137R, held-out -0.080R, cost stress -0.236R
+  - teaches: 1h exceeded the parent on both averages. 15m nonpositive mean and held-out and cost stress. 1h nonpositive mean and held-out and cost stress. 30m nonpositive mean and held-out and cost stress. Historical comparisons only.
+  - next: stop this line
+
+### Feedback: P04-MACD-SUPERTREND-V1-FRETEST@1.0
+- timestamp: 2026-12-20 16:11 UTC · source: engine automatic review · evidence: BACKTEST_EVIDENCE: registry 2026-12-20 01:16 UTC, 1 timeframe(s) · confidence: descriptive · strategy: P04-MACD-SUPERTREND-V1-FRETEST@1.0 · asset: - · timeframe: 4h · regime: - · review: 2026-12-27
+  - parent: result: P04-MACD-SUPERTREND-V1@1.0 4h
+  - hypothesis: P04-MACD-SUPERTREND-V1@1.0 loses on overextended_entry (-0.07R a trade with it, +0.28R without). One change - wait for a retest: limit order 0.5 ATR back from the signal close, valid 5 candles - should remove part of those losses and keep the rest.
+  - result: 4h FAILED, 292 trades, mean +0.087R, held-out -0.178R, cost stress +0.067R
+  - teaches: 4h nonpositive held-out. Historical comparisons only.
+  - next: stop this line
+
+### Feedback: P07-SQUEEZE-RETEST-V1-S2@1.0
+- timestamp: 2026-12-20 16:11 UTC · source: engine automatic review · evidence: BACKTEST_EVIDENCE: registry 2026-12-20 01:16 UTC, 1 timeframe(s) · confidence: descriptive · strategy: P07-SQUEEZE-RETEST-V1-S2@1.0 · asset: - · timeframe: 4h · regime: - · review: 2026-12-27
+  - parent: result: P07-SQUEEZE-RETEST-V1@1.0 4h
+  - hypothesis: The rule 'retest_up / retest_down' adds nothing to P07-SQUEEZE-RETEST-V1@1.0: the simpler card without it should do at least as well on new data (fewer rules = less room for overfitting).
+  - result: 4h BACKTESTING, 2482 trades, mean +0.078R, held-out +0.037R, cost stress +0.043R
+  - teaches: Positive across all three historical checks on 4h. Historical comparisons only.
+  - next: Test for positive net R on later signal days for 4h. Separate market regimes and count simultaneous signals once.
+
+### Feedback: P11-MOMENTUM-V3-FDISP-FRETEST@1.0
+- timestamp: 2026-12-20 16:11 UTC · source: engine automatic review · evidence: BACKTEST_EVIDENCE: registry 2026-12-20 01:16 UTC, 1 timeframe(s) · confidence: descriptive · strategy: P11-MOMENTUM-V3-FDISP-FRETEST@1.0 · asset: - · timeframe: 1h · regime: - · review: 2026-12-27
+  - parent: result: P11-MOMENTUM-V3-FDISP@1.0 1h
+  - hypothesis: P11-MOMENTUM-V3-FDISP@1.0 loses on false_breakout (-0.40R a trade with it, +0.31R without). One change - wait for a retest: limit order 0.5 ATR back from the signal close, valid 5 candles - should remove part of those losses and keep the rest.
+  - result: 1h FAILED, 1200 trades, mean -0.005R, held-out -0.019R, cost stress -0.048R (vs parent, overall +0.083R, held-out +0.143R)
+  - teaches: 1h exceeded the parent on both averages. 1h nonpositive mean and held-out and cost stress. Historical comparisons only.
+  - next: stop this line
+
+### Feedback: P11-MOMENTUM-V3-FRETEST@1.0
+- timestamp: 2026-12-20 16:11 UTC · source: engine automatic review · evidence: BACKTEST_EVIDENCE: registry 2026-12-20 01:16 UTC, 1 timeframe(s) · confidence: descriptive · strategy: P11-MOMENTUM-V3-FRETEST@1.0 · asset: - · timeframe: 1h · regime: - · review: 2026-12-27
+  - parent: result: P11-MOMENTUM-V3@1.0 1h
+  - hypothesis: P11-MOMENTUM-V3@1.0 loses on false_breakout (-0.44R a trade with it, +0.34R without). One change - wait for a retest: limit order 0.5 ATR back from the signal close, valid 5 candles - should remove part of those losses and keep the rest.
+  - result: 1h FAILED, 2004 trades, mean -0.091R, held-out -0.097R, cost stress -0.136R
+  - teaches: 1h nonpositive mean and held-out and cost stress. Historical comparisons only.
+  - next: stop this line
+
+### Feedback: R4-HLHB@1.0
+- timestamp: 2026-12-20 16:11 UTC · source: engine automatic review · evidence: BACKTEST_EVIDENCE: registry 2026-12-20 01:16 UTC, 2 timeframe(s) · confidence: descriptive · strategy: R4-HLHB@1.0 · asset: - · timeframe: 1h, 4h · regime: - · review: 2026-12-27
+  - parent: source: [R4] freqtrade-strategies
+  - hypothesis: When a fast EMA cross and an RSI cross of 50 happen together with ADX above 25, a new trend leg starts.
+  - result: 1h FAILED, 261 trades, mean +0.095R, held-out -0.029R, cost stress +0.048R / 4h VALIDATION, 47 trades, mean +0.317R, held-out +0.087R, cost stress +0.293R / Scanner after 2026-11-01 15:50 UTC, net mean per minute: no eligible closes
+  - teaches: 1h nonpositive held-out. Positive across all three historical checks on 4h. Historical comparisons only.
+  - next: Test for positive net R on later signal days for 4h. Separate market regimes and count simultaneous signals once.
+
+### Feedback: RANGE-BAND-REENTRY@1.0
+- timestamp: 2026-12-20 16:11 UTC · source: engine automatic review · evidence: BACKTEST_EVIDENCE: registry 2026-12-20 01:16 UTC, 1 timeframe(s) · confidence: descriptive · strategy: RANGE-BAND-REENTRY@1.0 · asset: - · timeframe: 4h · regime: - · review: 2026-12-27
+  - parent: card: R4-BBRSI@1.0
+  - hypothesis: A close back inside the band after an outside close in a four-hour range may revert toward its moving average.
+  - result: 4h FAILED, 1071 trades, mean -0.082R, held-out -0.062R, cost stress -0.123R
+  - teaches: 4h nonpositive mean and held-out and cost stress. Historical comparisons only.
+  - next: stop this line
+
+### Feedback: RANGE-CHANNEL-RECLAIM@1.0
+- timestamp: 2026-12-20 16:11 UTC · source: engine automatic review · evidence: BACKTEST_EVIDENCE: registry 2026-12-20 01:16 UTC, 1 timeframe(s) · confidence: descriptive · strategy: RANGE-CHANNEL-RECLAIM@1.0 · asset: - · timeframe: 4h · regime: - · review: 2026-12-27
+  - parent: card: R4-BBRSI@1.0
+  - hypothesis: A failed break of the previous 20-bar extreme in a four-hour range may revert toward its center.
+  - result: 4h FAILED, 841 trades, mean -0.068R, held-out -0.048R, cost stress -0.113R
+  - teaches: 4h nonpositive mean and held-out and cost stress. Historical comparisons only.
+  - next: stop this line
+
+### Feedback: TRD-H4-BREAKOUT-S3-S2@1.0
+- timestamp: 2026-12-20 16:11 UTC · source: engine automatic review · evidence: BACKTEST_EVIDENCE: registry 2026-12-20 01:16 UTC, 4 timeframe(s) · confidence: descriptive · strategy: TRD-H4-BREAKOUT-S3-S2@1.0 · asset: - · timeframe: 15m, 1h, 30m, 5m · regime: - · review: 2026-12-27
+  - parent: result: TRD-H4-BREAKOUT-S3@1.0 30m
+  - hypothesis: The rule 'close > prev(highest(high,20)) / close < prev(lowest(low,20))' adds nothing to TRD-H4-BREAKOUT-S3@1.0: the simpler card without it should do at least as well on new data (fewer rules = less room for overfitting).
+  - result: 15m FAILED, 3553 trades, mean -0.022R, held-out +0.038R, cost stress -0.056R / 1h BACKTESTING, 1861 trades, mean +0.112R, held-out +0.153R, cost stress +0.088R / 30m BACKTESTING, 2042 trades, mean +0.037R, held-out +0.146R, cost stress +0.010R (vs parent, overall +0.029R, held-out -0.066R) / 5m FAILED, 3793 trades, mean -0.052R, held-out +0.005R, cost stress -0.079R
+  - teaches: 30m did not beat the parent on both averages. 15m nonpositive mean and cost stress. 5m nonpositive mean and cost stress. Positive across all three historical checks on 1h, 30m. Historical comparisons only.
+  - next: Test for positive net R on later signal days for 1h, 30m. Separate market regimes and count simultaneous signals once.
+
+### Feedback: TRD-H4-BREAKOUT-S3@1.0
+- timestamp: 2026-12-20 16:11 UTC · source: engine automatic review · evidence: BACKTEST_EVIDENCE: registry 2026-12-20 01:16 UTC, 4 timeframe(s) · confidence: descriptive · strategy: TRD-H4-BREAKOUT-S3@1.0 · asset: - · timeframe: 15m, 1h, 30m, 5m · regime: - · review: 2026-12-27
+  - parent: result: TRD-H4-BREAKOUT@1.0 1h
+  - hypothesis: The rule 'volume > vol_sma(20) * 1.5 / volume > vol_sma(20) * 1.5' adds nothing to TRD-H4-BREAKOUT@1.0: the simpler card without it should do at least as well on new data (fewer rules = less room for overfitting).
+  - result: 15m FAILED, 1522 trades, mean -0.009R, held-out +0.104R, cost stress -0.050R / 1h PAPER_TRADING, 980 trades, mean +0.163R, held-out +0.279R, cost stress +0.140R (vs parent, overall +0.041R, held-out +0.021R) / 30m BACKTESTING, 872 trades, mean +0.008R, held-out +0.212R, cost stress -0.000R / 5m FAILED, 1647 trades, mean -0.054R, held-out -0.058R, cost stress -0.137R / Scanner after 2026-11-05 15:40 UTC, net mean per minute: PAPER 1h 13 signal minutes on 7 days, +0.435R, TEST 1h 37 signal minutes on 11 days, +0.727R
+  - teaches: 1h exceeded the parent on both averages. 15m nonpositive mean and cost stress. 30m nonpositive cost stress. 5m nonpositive mean and held-out and cost stress. Positive across all three historical checks on 1h. Historical comparisons only.
+  - next: Test for positive net R on later signal days for 1h. Separate market regimes and count simultaneous signals once.
+
+### Feedback: TRD-H4-PULLBACK-S4-S2@1.0
+- timestamp: 2026-12-20 16:11 UTC · source: engine automatic review · evidence: BACKTEST_EVIDENCE: registry 2026-12-20 01:16 UTC, 4 timeframe(s) · confidence: descriptive · strategy: TRD-H4-PULLBACK-S4-S2@1.0 · asset: - · timeframe: 15m, 1h, 30m, 5m · regime: - · review: 2026-12-27
+  - parent: result: TRD-H4-PULLBACK-S4@1.0 1h
+  - hypothesis: The rule 'low <= ema(close,20) / high >= ema(close,20)' adds nothing to TRD-H4-PULLBACK-S4@1.0: the simpler card without it should do at least as well on new data (fewer rules = less room for overfitting).
+  - result: 15m BACKTESTING, 2770 trades, mean +0.058R, held-out +0.172R, cost stress +0.015R / 1h BACKTESTING, 1667 trades, mean +0.169R, held-out +0.211R, cost stress +0.146R (vs parent, overall +0.119R, held-out +0.170R) / 30m BACKTESTING, 1637 trades, mean +0.105R, held-out +0.261R, cost stress +0.089R / 5m FAILED, 2935 trades, mean -0.015R, held-out +0.020R, cost stress -0.048R
+  - teaches: 1h exceeded the parent on both averages. 5m nonpositive mean and cost stress. Positive across all three historical checks on 15m, 1h, 30m. Historical comparisons only.
+  - next: Test for positive net R on later signal days for 15m, 1h, 30m. Separate market regimes and count simultaneous signals once.
+
+### Feedback: TRD-H4-PULLBACK-S4@1.0
+- timestamp: 2026-12-20 16:11 UTC · source: engine automatic review · evidence: BACKTEST_EVIDENCE: registry 2026-12-20 01:16 UTC, 4 timeframe(s) · confidence: descriptive · strategy: TRD-H4-PULLBACK-S4@1.0 · asset: - · timeframe: 15m, 1h, 30m, 5m · regime: - · review: 2026-12-27
+  - parent: result: TRD-H4-PULLBACK@1.0 1h
+  - hypothesis: The rule 'close > open / close < open' adds nothing to TRD-H4-PULLBACK@1.0: the simpler card without it should do at least as well on new data (fewer rules = less room for overfitting).
+  - result: 15m BACKTESTING, 2085 trades, mean +0.026R, held-out +0.118R, cost stress -0.020R / 1h BACKTESTING, 962 trades, mean +0.050R, held-out +0.041R, cost stress +0.025R (vs parent, overall +0.029R, held-out +0.026R) / 30m BACKTESTING, 1166 trades, mean +0.015R, held-out +0.174R, cost stress -0.012R / 5m FAILED, 2324 trades, mean -0.035R, held-out +0.034R, cost stress -0.044R
+  - teaches: 1h exceeded the parent on both averages. 15m nonpositive cost stress. 30m nonpositive cost stress. 5m nonpositive mean and cost stress. Positive across all three historical checks on 1h. Historical comparisons only.
+  - next: Test for positive net R on later signal days for 1h. Separate market regimes and count simultaneous signals once.
+
+### Feedback: donchian_breakout-VEXIT-FDISP-FRETEST@1.0
+- timestamp: 2026-12-20 16:11 UTC · source: engine automatic review · evidence: BACKTEST_EVIDENCE: registry 2026-12-20 01:16 UTC, 3 timeframe(s) · confidence: descriptive · strategy: donchian_breakout-VEXIT-FDISP-FRETEST@1.0 · asset: - · timeframe: 1h, 30m, 4h · regime: - · review: 2026-12-27
+  - parent: result: donchian_breakout-VEXIT-FDISP@1.0 30m
+  - hypothesis: donchian_breakout-VEXIT-FDISP@1.0 loses on false_breakout (-0.30R a trade with it, +0.41R without). One change - wait for a retest: limit order 0.5 ATR back from the signal close, valid 5 candles - should remove part of those losses and keep the rest.
+  - result: 1h BACKTESTING, 1571 trades, mean +0.121R, held-out +0.082R, cost stress +0.097R / 30m BACKTESTING, 1076 trades, mean +0.086R, held-out +0.149R, cost stress +0.052R (vs parent, overall +0.085R, held-out +0.031R) / 4h PAPER_TRADING, 577 trades, mean +0.359R, held-out +0.268R, cost stress +0.341R
+  - teaches: 30m exceeded the parent on both averages. Positive across all three historical checks on 1h, 30m, 4h. Historical comparisons only.
+  - next: Test for positive net R on later signal days for 1h, 30m, 4h. Separate market regimes and count simultaneous signals once.
+
+### Feedback: donchian_breakout-VEXIT-FDISP-S1-FNOTEXT@1.0
+- timestamp: 2026-12-20 16:11 UTC · source: engine automatic review · evidence: BACKTEST_EVIDENCE: registry 2026-12-20 01:16 UTC, 3 timeframe(s) · confidence: descriptive · strategy: donchian_breakout-VEXIT-FDISP-S1-FNOTEXT@1.0 · asset: - · timeframe: 1h, 30m, 4h · regime: - · review: 2026-12-27
+  - parent: result: donchian_breakout-VEXIT-FDISP-S1@1.0 4h
+  - hypothesis: donchian_breakout-VEXIT-FDISP-S1@1.0 loses on overextended_entry (+0.23R a trade with it, +0.59R without). One change - no entry more than 2 ATR beyond the 20 EMA (not overextended) - should remove part of those losses and keep the rest.
+  - result: 1h FAILED, 159 trades, mean -0.017R, held-out +0.108R, cost stress -0.075R / 30m BACKTESTING, 183 trades, mean +0.083R, held-out +0.366R, cost stress +0.001R / 4h VALIDATION, 42 trades, mean +0.525R, held-out +0.365R, cost stress +0.500R (vs parent, overall +0.288R, held-out +0.157R)
+  - teaches: 4h exceeded the parent on both averages. 1h nonpositive mean and cost stress. Positive across all three historical checks on 30m, 4h. Historical comparisons only.
+  - next: Test for positive net R on later signal days for 30m, 4h. Separate market regimes and count simultaneous signals once.
+
+### Feedback: donchian_breakout-VEXIT-FDISP-S1-FRETEST@1.0
+- timestamp: 2026-12-20 16:11 UTC · source: engine automatic review · evidence: BACKTEST_EVIDENCE: registry 2026-12-20 01:16 UTC, 3 timeframe(s) · confidence: descriptive · strategy: donchian_breakout-VEXIT-FDISP-S1-FRETEST@1.0 · asset: - · timeframe: 1h, 30m, 4h · regime: - · review: 2026-12-27
+  - parent: result: donchian_breakout-VEXIT-FDISP-S1@1.0 4h
+  - hypothesis: donchian_breakout-VEXIT-FDISP-S1@1.0 loses on overextended_entry (+0.23R a trade with it, +0.59R without). One change - wait for a retest: limit order 0.5 ATR back from the signal close, valid 5 candles - should remove part of those losses and keep the rest.
+  - result: 1h BACKTESTING, 1683 trades, mean +0.125R, held-out +0.097R, cost stress +0.100R / 30m BACKTESTING, 1146 trades, mean +0.085R, held-out +0.166R, cost stress +0.051R / 4h PAPER_TRADING, 792 trades, mean +0.326R, held-out +0.226R, cost stress +0.308R (vs parent, overall +0.089R, held-out +0.018R)
+  - teaches: 4h exceeded the parent on both averages. Positive across all three historical checks on 1h, 30m, 4h. Historical comparisons only.
+  - next: Test for positive net R on later signal days for 1h, 30m, 4h. Separate market regimes and count simultaneous signals once.
+
+### Feedback: donchian_breakout-VEXIT-FDISP-S1-S1@1.0
+- timestamp: 2026-12-20 16:11 UTC · source: engine automatic review · evidence: BACKTEST_EVIDENCE: registry 2026-12-20 01:16 UTC, 3 timeframe(s) · confidence: descriptive · strategy: donchian_breakout-VEXIT-FDISP-S1-S1@1.0 · asset: - · timeframe: 1h, 30m, 4h · regime: - · review: 2026-12-27
+  - parent: result: donchian_breakout-VEXIT-FDISP-S1@1.0 1h
+  - hypothesis: The rule 'close > prev(highest(high,20)) / close < prev(lowest(low,20))' adds nothing to donchian_breakout-VEXIT-FDISP-S1@1.0: the simpler card without it should do at least as well on new data (fewer rules = less room for overfitting).
+  - result: 1h BACKTESTING, 2528 trades, mean +0.051R, held-out +0.029R, cost stress +0.006R (vs parent, overall +0.021R, held-out -0.006R) / 30m FAILED, 1793 trades, mean -0.009R, held-out +0.081R, cost stress -0.068R / 4h BACKTESTING, 1146 trades, mean +0.229R, held-out +0.156R, cost stress +0.199R
+  - teaches: 1h did not beat the parent on both averages. 30m nonpositive mean and cost stress. Positive across all three historical checks on 1h, 4h. Historical comparisons only.
+  - next: Test for positive net R on later signal days for 1h, 4h. Separate market regimes and count simultaneous signals once.
+
+### Feedback: donchian_breakout-VEXIT-FDISP-S1@1.0
+- timestamp: 2026-12-20 16:11 UTC · source: engine automatic review · evidence: BACKTEST_EVIDENCE: registry 2026-12-20 01:16 UTC, 3 timeframe(s) · confidence: descriptive · strategy: donchian_breakout-VEXIT-FDISP-S1@1.0 · asset: - · timeframe: 1h, 30m, 4h · regime: - · review: 2026-12-27
+  - parent: result: donchian_breakout-VEXIT-FDISP@1.0 1h
+  - hypothesis: The rule 'htf_up / htf_down' adds nothing to donchian_breakout-VEXIT-FDISP@1.0: the simpler card without it should do at least as well on new data (fewer rules = less room for overfitting).
+  - result: 1h BACKTESTING, 1868 trades, mean +0.030R, held-out +0.035R, cost stress -0.015R (vs parent, overall +0.021R, held-out +0.042R) / 30m BACKTESTING, 1241 trades, mean +0.001R, held-out +0.122R, cost stress -0.063R / 4h BACKTESTING, 891 trades, mean +0.237R, held-out +0.208R, cost stress +0.205R
+  - teaches: 1h exceeded the parent on both averages. 1h nonpositive cost stress. 30m nonpositive cost stress. Positive across all three historical checks on 4h. Historical comparisons only.
+  - next: Test for positive net R on later signal days for 4h. Separate market regimes and count simultaneous signals once.
+
+### Feedback: donchian_breakout-VEXIT-FDISP-S2@1.0
+- timestamp: 2026-12-20 16:11 UTC · source: engine automatic review · evidence: BACKTEST_EVIDENCE: registry 2026-12-20 01:16 UTC, 3 timeframe(s) · confidence: descriptive · strategy: donchian_breakout-VEXIT-FDISP-S2@1.0 · asset: - · timeframe: 1h, 30m, 4h · regime: - · review: 2026-12-27
+  - parent: result: donchian_breakout-VEXIT-FDISP@1.0 1h
+  - hypothesis: The rule 'close > prev(highest(high,20)) / close < prev(lowest(low,20))' adds nothing to donchian_breakout-VEXIT-FDISP@1.0: the simpler card without it should do at least as well on new data (fewer rules = less room for overfitting).
+  - result: 1h FAILED, 2302 trades, mean +0.038R, held-out -0.006R, cost stress -0.006R (vs parent, overall +0.029R, held-out +0.001R) / 30m FAILED, 1684 trades, mean -0.018R, held-out +0.070R, cost stress -0.078R / 4h BACKTESTING, 821 trades, mean +0.257R, held-out +0.192R, cost stress +0.223R
+  - teaches: 1h exceeded the parent on both averages. 1h nonpositive held-out and cost stress. 30m nonpositive mean and cost stress. Positive across all three historical checks on 4h. Historical comparisons only.
+  - next: Test for positive net R on later signal days for 4h. Separate market regimes and count simultaneous signals once.
+
+### Feedback: donchian_breakout-VEXIT-FDISP@1.0
+- timestamp: 2026-12-20 16:11 UTC · source: engine automatic review · evidence: BACKTEST_EVIDENCE: registry 2026-12-20 01:16 UTC, 3 timeframe(s) · confidence: descriptive · strategy: donchian_breakout-VEXIT-FDISP@1.0 · asset: - · timeframe: 1h, 30m, 4h · regime: - · review: 2026-12-27
+  - parent: result: donchian_breakout-VEXIT@1.0 30m
+  - hypothesis: donchian_breakout-VEXIT@1.0 loses on false_breakout (-0.36R a trade with it, +0.43R without). One change - a strong candle (displacement) in the trade direction within the last 3 candles - should remove part of those losses and keep the rest.
+  - result: 1h FAILED, 1736 trades, mean +0.009R, held-out -0.007R, cost stress -0.035R / 30m BACKTESTING, 1164 trades, mean +0.001R, held-out +0.118R, cost stress -0.065R (vs parent, overall +0.043R, held-out +0.065R) / 4h APPROVED, 646 trades, mean +0.267R, held-out +0.226R, cost stress +0.231R / Scanner after 2026-10-23 18:10 UTC, net mean per minute: LIVE 4h 1 signal minute on 1 day, +2.481R, PAPER 4h 12 signal minutes on 8 days, +1.038R
+  - teaches: 30m exceeded the parent on both averages. 1h nonpositive held-out and cost stress. 30m nonpositive cost stress. Positive across all three historical checks on 4h. Historical comparisons only.
+  - next: Test for positive net R on later signal days for 4h. Separate market regimes and count simultaneous signals once.
+
+### Feedback: donchian_breakout-VEXIT-FRETEST@1.0
+- timestamp: 2026-12-20 16:11 UTC · source: engine automatic review · evidence: BACKTEST_EVIDENCE: registry 2026-12-20 01:16 UTC, 3 timeframe(s) · confidence: descriptive · strategy: donchian_breakout-VEXIT-FRETEST@1.0 · asset: - · timeframe: 1h, 30m, 4h · regime: - · review: 2026-12-27
+  - parent: result: donchian_breakout-VEXIT@1.0 30m
+  - hypothesis: donchian_breakout-VEXIT@1.0 loses on false_breakout (-0.36R a trade with it, +0.44R without). One change - wait for a retest: limit order 0.5 ATR back from the signal close, valid 5 candles - should remove part of those losses and keep the rest.
+  - result: 1h BACKTESTING, 2128 trades, mean +0.066R, held-out +0.037R, cost stress +0.041R / 30m BACKTESTING, 1483 trades, mean +0.030R, held-out +0.068R, cost stress -0.005R (vs parent, overall +0.072R, held-out +0.015R) / 4h PAPER_TRADING, 758 trades, mean +0.268R, held-out +0.192R, cost stress +0.251R
+  - teaches: 30m exceeded the parent on both averages. 30m nonpositive cost stress. Positive across all three historical checks on 1h, 4h. Historical comparisons only.
+  - next: Test for positive net R on later signal days for 1h, 4h. Separate market regimes and count simultaneous signals once.
+
+### Feedback: donchian_breakout-VEXIT-S4-FDISP-FNOTEXT@1.0
+- timestamp: 2026-12-20 16:11 UTC · source: engine automatic review · evidence: BACKTEST_EVIDENCE: registry 2026-12-20 01:16 UTC, 3 timeframe(s) · confidence: descriptive · strategy: donchian_breakout-VEXIT-S4-FDISP-FNOTEXT@1.0 · asset: - · timeframe: 1h, 30m, 4h · regime: - · review: 2026-12-27
+  - parent: result: donchian_breakout-VEXIT-S4-FDISP@1.0 30m
+  - hypothesis: donchian_breakout-VEXIT-S4-FDISP@1.0 loses on overextended_entry (+0.00R a trade with it, +0.23R without). One change - no entry more than 2 ATR beyond the 20 EMA (not overextended) - should remove part of those losses and keep the rest.
+  - result: 1h FAILED, 175 trades, mean -0.072R, held-out +0.132R, cost stress -0.119R / 30m BACKTESTING, 188 trades, mean +0.192R, held-out +0.338R, cost stress +0.123R (vs parent, overall +0.152R, held-out +0.226R) / 4h FAILED, 39 trades, mean +0.107R, held-out -0.048R, cost stress +0.084R
+  - teaches: 30m exceeded the parent on both averages. 1h nonpositive mean and cost stress. 4h nonpositive held-out. Positive across all three historical checks on 30m. Historical comparisons only.
+  - next: Test for positive net R on later signal days for 30m. Separate market regimes and count simultaneous signals once.
+
+### Feedback: donchian_breakout-VEXIT-S4-FDISP-FRETEST@1.0
+- timestamp: 2026-12-20 16:11 UTC · source: engine automatic review · evidence: BACKTEST_EVIDENCE: registry 2026-12-20 01:16 UTC, 3 timeframe(s) · confidence: descriptive · strategy: donchian_breakout-VEXIT-S4-FDISP-FRETEST@1.0 · asset: - · timeframe: 1h, 30m, 4h · regime: - · review: 2026-12-27
+  - parent: result: donchian_breakout-VEXIT-S4-FDISP@1.0 30m
+  - hypothesis: donchian_breakout-VEXIT-S4-FDISP@1.0 loses on false_breakout (-0.28R a trade with it, +0.47R without). One change - wait for a retest: limit order 0.5 ATR back from the signal close, valid 5 candles - should remove part of those losses and keep the rest.
+  - result: 1h BACKTESTING, 1251 trades, mean +0.113R, held-out +0.079R, cost stress +0.091R / 30m BACKTESTING, 885 trades, mean +0.109R, held-out +0.163R, cost stress +0.079R (vs parent, overall +0.069R, held-out +0.051R) / 4h PAPER_TRADING, 433 trades, mean +0.327R, held-out +0.334R, cost stress +0.312R
+  - teaches: 30m exceeded the parent on both averages. Positive across all three historical checks on 1h, 30m, 4h. Historical comparisons only.
+  - next: Test for positive net R on later signal days for 1h, 30m, 4h. Separate market regimes and count simultaneous signals once.
+
+### Feedback: donchian_breakout-VEXIT-S4-FDISP@1.0
+- timestamp: 2026-12-20 16:11 UTC · source: engine automatic review · evidence: BACKTEST_EVIDENCE: registry 2026-12-20 01:16 UTC, 3 timeframe(s) · confidence: descriptive · strategy: donchian_breakout-VEXIT-S4-FDISP@1.0 · asset: - · timeframe: 1h, 30m, 4h · regime: - · review: 2026-12-27
+  - parent: result: donchian_breakout-VEXIT-S4@1.1 30m
+  - hypothesis: donchian_breakout-VEXIT-S4@1.1 loses on false_breakout (-0.32R a trade with it, +0.47R without). One change - a strong candle (displacement) in the trade direction within the last 3 candles - should remove part of those losses and keep the rest.
+  - result: 1h FAILED, 1381 trades, mean -0.005R, held-out -0.006R, cost stress -0.045R / 30m BACKTESTING, 968 trades, mean +0.040R, held-out +0.112R, cost stress -0.019R (vs parent, overall +0.061R, held-out +0.070R) / 4h VALIDATION, 482 trades, mean +0.249R, held-out +0.353R, cost stress +0.219R / Scanner after 2026-11-05 15:40 UTC, net mean per minute: VALIDATION 4h 3 signal minutes on 1 day, +1.021R
+  - teaches: 30m exceeded the parent on both averages. 1h nonpositive mean and held-out and cost stress. 30m nonpositive cost stress. Positive across all three historical checks on 4h. Historical comparisons only.
+  - next: Test for positive net R on later signal days for 4h. Separate market regimes and count simultaneous signals once.
+
+### Feedback: donchian_breakout-VEXIT-S4-FRETEST-S3@1.0
+- timestamp: 2026-12-20 16:11 UTC · source: engine automatic review · evidence: BACKTEST_EVIDENCE: registry 2026-12-20 01:16 UTC, 3 timeframe(s) · confidence: descriptive · strategy: donchian_breakout-VEXIT-S4-FRETEST-S3@1.0 · asset: - · timeframe: 1h, 30m, 4h · regime: - · review: 2026-12-27
+  - parent: result: donchian_breakout-VEXIT-S4-FRETEST@1.0 30m
+  - hypothesis: The rule 'volume > vol_sma(20) * 1.5 / volume > vol_sma(20) * 1.5' adds nothing to donchian_breakout-VEXIT-S4-FRETEST@1.0: the simpler card without it should do at least as well on new data (fewer rules = less room for overfitting).
+  - result: 1h BACKTESTING, 2046 trades, mean +0.085R, held-out +0.106R, cost stress +0.062R / 30m BACKTESTING, 1755 trades, mean +0.063R, held-out +0.119R, cost stress +0.031R (vs parent, overall +0.028R, held-out +0.036R) / 4h PAPER_TRADING, 761 trades, mean +0.232R, held-out +0.220R, cost stress +0.216R
+  - teaches: 30m exceeded the parent on both averages. Positive across all three historical checks on 1h, 30m, 4h. Historical comparisons only.
+  - next: Test for positive net R on later signal days for 1h, 30m, 4h. Separate market regimes and count simultaneous signals once.
+
+### Feedback: donchian_breakout-VEXIT-S4-FRETEST-S4@1.0
+- timestamp: 2026-12-20 16:11 UTC · source: engine automatic review · evidence: BACKTEST_EVIDENCE: registry 2026-12-20 01:16 UTC, 3 timeframe(s) · confidence: descriptive · strategy: donchian_breakout-VEXIT-S4-FRETEST-S4@1.0 · asset: - · timeframe: 1h, 30m, 4h · regime: - · review: 2026-12-27
+  - parent: result: donchian_breakout-VEXIT-S4-FRETEST@1.0 4h
+  - hypothesis: The rule '(close / shift(close,126) - 1) * 100 > btc_ret(126) / (close / shift(close,126) - 1) * 100 < btc_ret(126)' adds nothing to donchian_breakout-VEXIT-S4-FRETEST@1.0: the simpler card without it should do at least as well on new data (fewer rules = less room for overfitting).
+  - result: 1h BACKTESTING, 2423 trades, mean +0.079R, held-out +0.055R, cost stress +0.054R / 30m BACKTESTING, 1771 trades, mean +0.018R, held-out +0.073R, cost stress -0.019R / 4h PAPER_TRADING, 861 trades, mean +0.248R, held-out +0.162R, cost stress +0.230R (vs parent, overall +0.009R, held-out -0.056R)
+  - teaches: 4h did not beat the parent on both averages. 30m nonpositive cost stress. Positive across all three historical checks on 1h, 4h. Historical comparisons only.
+  - next: Test for positive net R on later signal days for 1h, 4h. Separate market regimes and count simultaneous signals once.
+
+### Feedback: donchian_breakout-VEXIT-S4-FRETEST@1.0
+- timestamp: 2026-12-20 16:11 UTC · source: engine automatic review · evidence: BACKTEST_EVIDENCE: registry 2026-12-20 01:16 UTC, 3 timeframe(s) · confidence: descriptive · strategy: donchian_breakout-VEXIT-S4-FRETEST@1.0 · asset: - · timeframe: 1h, 30m, 4h · regime: - · review: 2026-12-27
+  - parent: result: donchian_breakout-VEXIT-S4@1.1 30m
+  - hypothesis: donchian_breakout-VEXIT-S4@1.1 loses on false_breakout (-0.33R a trade with it, +0.47R without). One change - wait for a retest: limit order 0.5 ATR back from the signal close, valid 5 candles - should remove part of those losses and keep the rest.
+  - result: 1h BACKTESTING, 1678 trades, mean +0.080R, held-out +0.061R, cost stress +0.058R / 30m BACKTESTING, 1233 trades, mean +0.035R, held-out +0.083R, cost stress +0.002R (vs parent, overall +0.056R, held-out +0.041R) / 4h PAPER_TRADING, 579 trades, mean +0.239R, held-out +0.218R, cost stress +0.224R
+  - teaches: 30m exceeded the parent on both averages. Positive across all three historical checks on 1h, 30m, 4h. Historical comparisons only.
+  - next: Test for positive net R on later signal days for 1h, 30m, 4h. Separate market regimes and count simultaneous signals once.
+
+### Feedback: donchian_breakout-VEXIT-S4@1.0
+- timestamp: 2026-12-20 16:11 UTC · source: engine automatic review · evidence: BACKTEST_EVIDENCE: registry 2026-12-20 01:16 UTC, 3 timeframe(s) · confidence: descriptive · strategy: donchian_breakout-VEXIT-S4@1.0 · asset: - · timeframe: 1h, 30m, 4h · regime: - · review: 2026-12-27
+  - parent: result: donchian_breakout-VEXIT@1.0 4h
+  - hypothesis: The rule 'adx(14) > 20 / adx(14) > 20' adds nothing to donchian_breakout-VEXIT@1.0: the simpler card without it should do at least as well on new data (fewer rules = less room for overfitting).
+  - result: 1h FAILED, 2658 trades, mean -0.019R, held-out +0.000R, cost stress -0.065R / 30m FAILED, 1924 trades, mean -0.048R, held-out +0.040R, cost stress -0.117R / 4h RETIRED, 958 trades, mean +0.248R, held-out +0.204R, cost stress +0.218R (vs parent, overall -0.012R, held-out -0.029R) / Scanner after 2026-10-30 15:45 UTC, net mean per minute: PAPER 4h 11 signal minutes on 8 days, +0.290R
+  - teaches: 4h did not beat the parent on both averages. 1h nonpositive mean and held-out and cost stress. 30m nonpositive mean and cost stress. 4h retired despite positive averages. Historical comparisons only.
+  - next: stop this line
+
+### Feedback: donchian_breakout-VEXIT-S4@1.1
+- timestamp: 2026-12-20 16:11 UTC · source: engine automatic review · evidence: BACKTEST_EVIDENCE: registry 2026-12-20 01:16 UTC, 3 timeframe(s) · confidence: descriptive · strategy: donchian_breakout-VEXIT-S4@1.1 · asset: - · timeframe: 1h, 30m, 4h · regime: - · review: 2026-12-27
+  - parent: source: [C03] Common Risk Factors in Cryptocurrency (Liu, Tsyvinski, Wu)
+  - hypothesis: One change to donchian_breakout-VEXIT-S4@1.0: longs only when the coin rose more than BTC over the last 126 candles (21 days on 4h), shorts only when it rose less. Coins that beat the market over 1 to 4 weeks kept beating it in the paper, among large coins; the filter should drop breakouts that go against relative strength.
+  - result: 1h FAILED, 1852 trades, mean -0.014R, held-out +0.030R, cost stress -0.055R / 30m FAILED, 1357 trades, mean -0.021R, held-out +0.042R, cost stress -0.081R / 4h PAPER_TRADING, 646 trades, mean +0.239R, held-out +0.245R, cost stress +0.211R / Scanner after 2026-11-02 16:15 UTC, net mean per minute: PAPER 4h 4 signal minutes on 3 days, +1.140R
+  - teaches: 1h nonpositive mean and cost stress. 30m nonpositive mean and cost stress. Positive across all three historical checks on 4h. Historical comparisons only.
+  - next: Test for positive net R on later signal days for 4h. Separate market regimes and count simultaneous signals once.
+
+### Feedback: donchian_breakout-VEXIT@1.0
+- timestamp: 2026-12-20 16:11 UTC · source: engine automatic review · evidence: BACKTEST_EVIDENCE: registry 2026-12-20 01:16 UTC, 3 timeframe(s) · confidence: descriptive · strategy: donchian_breakout-VEXIT@1.0 · asset: - · timeframe: 1h, 30m, 4h · regime: - · review: 2026-12-27
+  - parent: result: donchian_breakout@1.0 4h
+  - hypothesis: One change to donchian_breakout@1.0: targets 2R / 3R (50 / 50) instead of a first target below 2R. It should keep the edge of donchian_breakout@1.0 and remove part of its losses; tested because it was the strongest BACKTESTING cell this week.
+  - result: 1h FAILED, 2338 trades, mean -0.023R, held-out +0.002R, cost stress -0.066R / 30m FAILED, 1617 trades, mean -0.042R, held-out +0.053R, cost stress -0.110R / 4h APPROVED, 844 trades, mean +0.260R, held-out +0.233R, cost stress +0.230R (vs parent, overall +0.099R, held-out +0.089R) / Scanner after 2026-10-11 15:30 UTC, net mean per minute: LIVE 4h 1 signal minute on 1 day, -0.533R, PAPER 4h 15 signal minutes on 9 days, +0.791R
+  - teaches: 4h exceeded the parent on both averages. 1h nonpositive mean and cost stress. 30m nonpositive mean and cost stress. Positive across all three historical checks on 4h. Historical comparisons only.
+  - next: Test for positive net R on later signal days for 4h. Separate market regimes and count simultaneous signals once.

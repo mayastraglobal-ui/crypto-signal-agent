@@ -1119,6 +1119,13 @@ def main():
     if not args.offline:                   # roadmap step 5: per cell, the backtest result in each market regime
         with open(os.path.join(sc.REPORTS, "regime_fit.json"), "w") as f:     # (the live watcher downloads it)
             json.dump(rfit.table(all_cells), f, indent=0, sort_keys=True)
+        # Feedback is derived after every decision, never consumed by the trading gates.
+        try:
+            from engine import learning_memory
+            added, pending = learning_memory.refresh(sc.ROOT, dt.datetime.now(dt.timezone.utc), logdf, run=now_txt)
+            log(f"Learning memory: {added} new reviews, {pending} pending")
+        except Exception as exc:
+            log(f"Learning memory refresh failed ({type(exc).__name__}). Check /memory and the research log.")
     n_status = pd.Series(list(results.values())).value_counts().to_dict() if results else {}
     log(f"Research done in {out['duration_s']} s: {len(cells)} strategy/timeframe cells - {n_status}")
 
