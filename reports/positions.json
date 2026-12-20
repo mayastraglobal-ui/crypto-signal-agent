@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-20 03:11",
+ "generated_utc": "2026-12-20 04:11",
  "book": {
-  "utc": "2026-12-20 03:11",
-  "beijing": "2026-12-20 11:11",
+  "utc": "2026-12-20 04:11",
+  "beijing": "2026-12-20 12:11",
   "active": [],
   "awaiting": [],
   "paper": [
@@ -20,8 +20,8 @@
     "tp1": 64.2808395874836,
     "sim_tf": "4h",
     "since": "2026-12-19 03:59",
-    "open_r": 0.2,
-    "next_action": "HOLD \u00b7 watch: regime changed UNCLEAR -> TRANSITION"
+    "open_r": -0.17,
+    "next_action": "HOLD"
    }
   ],
   "closed_today": [],
@@ -38,10 +38,10 @@
   "empty": false
  },
  "text": [
-  "POSITION BOOK \u2014 2026-12-20 03:11 UTC / 2026-12-20 11:11 Beijing",
+  "POSITION BOOK \u2014 2026-12-20 04:11 UTC / 2026-12-20 12:11 Beijing",
   "Active:    none",
   "Awaiting:  none",
-  "Paper:     SOL \u00b7 LONG \u00b7 4h \u00b7 P12-LEADER-V2 v1.0 \u00b7 entry 59.8500 \u00b7 stop 57.6346 \u00b7 open +0.20R \u00b7 HOLD \u00b7 watch: regime changed UNCLEAR -> TRANSITION (VALIDATION)",
+  "Paper:     SOL \u00b7 LONG \u00b7 4h \u00b7 P12-LEADER-V2 v1.0 \u00b7 entry 59.8500 \u00b7 stop 57.6346 \u00b7 open -0.17R \u00b7 HOLD (VALIDATION)",
   "Closed:    none",
   "Day: +0.00R (limit -3R) \u00b7 Week: +0.00R (limit -6R) \u00b7 Heat: 0/3",
   "Risk:      no halt \u00b7 risk per trade 0.5% \u00b7 NEXT EVENT US GDP (Third Estimate), 3rd Quarter 2026 2026-12-23 13:30 UTC"
@@ -200,7 +200,7 @@
    "stage": "VALIDATION",
    "direction": "LONG",
    "state": "WATCH",
-   "rules_true": "1/4",
+   "rules_true": "0/4",
    "missing": null
   },
   {
@@ -475,7 +475,7 @@
    "stage": "VALIDATION",
    "direction": "LONG",
    "state": "WATCH",
-   "rules_true": "1/4",
+   "rules_true": "0/4",
    "missing": null
   },
   {
