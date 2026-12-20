@@ -118,6 +118,7 @@ CODE_FILES = ["live_watcher.py", "engine/risk.py", "scanner.py", "engine/live.py
               "engine/learning_memory.py", "engine/research_loop.py", "engine/memory.py",
               "engine/weekly_review.py", "engine/strategy_evaluator.py", "engine/shock.py", "engine/smc.py",
               "engine/structure.py", "engine/momentum_notes.py", "engine/track_record.py", "engine/loss_review.py",
+              "engine/signal_overlap.py",
               "engine/trend_portfolio.py"]                                                    # changed -> "run update.bat"
 
 
@@ -1084,6 +1085,8 @@ class Watcher:
                        f"daily maximum of {self.SC['max_per_day']} reached") + ") - GitHub still records it")
             alerts = [a for a in alerts if a["label"] != "TEST"] + keep
         history = None
+        overlap_groups = None
+        live_preview = None
         reserved = []
         for a in alerts:
             what = f"ALERT {a['label']} {a['coin']} {a['tf']} {a['strategy']}: "
@@ -1116,6 +1119,22 @@ class Watcher:
                         message = message.replace("\n", "\n" + context + "\n", 1)
                 except Exception as exc:
                     log(f"Regime note unavailable ({type(exc).__name__})")
+                try:
+                    from engine import signal_overlap
+                    if overlap_groups is None:
+                        overlap_groups = signal_overlap.current_groups(self._json("reports/risk_state.json"), now_ms)
+                    # Compare only setups eligible on their own. Actual delivery still uses reserved above.
+                    candidates = alerts
+                    if a["label"] == "LIVE":
+                        if live_preview is None:
+                            live_preview = [r for r in alerts if r["label"] == "LIVE"
+                                            and (r is a or not self.live_blocks(r, now_ms))]
+                        candidates = live_preview
+                    note = signal_overlap.alert_note(a, candidates, overlap_groups, self.cfg["account"]["size_usdt"])
+                    if note and len(message) + len(note) + 1 <= 4000:
+                        message += "\n" + note
+                except Exception as exc:
+                    log(f"Overlap note unavailable ({type(exc).__name__})")
             ok, err, mid = self.say(message, lv.choice_buttons(aid))
             if ok and a["label"] == "LIVE":
                 reserved.append(self.exposure(a))
@@ -1390,6 +1409,14 @@ class Watcher:
             return lv.HELP
         if cmd == "status":
             return self.status_text(now_ms)
+        if cmd == "overlap":
+            try:
+                from engine import signal_overlap
+                return signal_overlap.telegram(self._json("reports/risk_state.json"), self.state["trades"],
+                                               self.state["alerts"], self.track, arg, now_ms)
+            except Exception as exc:
+                log(f"Overlap report unavailable ({type(exc).__name__})")
+                return "Overlap report unavailable. Signal rules are unchanged."
         if cmd == "regime":
             try:
                 return regime_monitor.report(self.regime_snapshots, self.coins, self.watch, self.regime_fit, arg, now_ms)

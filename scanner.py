@@ -1648,10 +1648,11 @@ LOG_COLS = ["id", "signal_time_utc", "coin", "tf", "strategy", "direction", "ent
             "inval_level",                                                                  # step 3 invalidation
             "market_type",                                          # Forward Test Program: the market at the signal
             "fees_r",                                               # PR 3: fees + funding of a closed signal, in R
-            "structure_4h"]                                         # 🧭 4H location at the entry (verdict;loc;trend)
+            "structure_4h",                                         # 🧭 4H location at the entry (verdict;loc;trend)
+            "scan_group"]                                           # hourly correlation group when first logged
 TEXT_COLS = ["closed_time_utc", "version", "stage", "tp_split", "conditions", "regime_at_entry", "session", "tags",
              "state", "state_note", "entry_time_utc", "sim_tf", "confirm_5m_utc", "smc_5m", "close_reason",
-             "warnings", "next_action", "risk_blocks", "entry_type", "market_type", "structure_4h"]
+             "warnings", "next_action", "risk_blocks", "entry_type", "market_type", "structure_4h", "scan_group"]
 EVENT_COLS = ["time_utc", "id", "coin", "tf", "strategy", "version", "stage", "from_state", "to_state", "price", "note"]
 
 
@@ -2974,12 +2975,15 @@ def main():
     # hold all of its signals. PAPER_TRADING signals also get a PAPER email (below); VALIDATION ones are never emailed.
     existing = set(logdf["id"].astype(str))
     new_rows = []
+    last_hour_close = (started.replace(minute=0) - dt.timedelta(minutes=1)).strftime("%Y-%m-%d %H:%M")
     for p in plans:
         sid = f"{p['coin']}-{p['timeframe']}-{p['strategy']}-{p['signal_time_utc']}"
         if sid in existing:
             continue
         existing.add(sid)
         row = dict(id=sid, signal_time_utc=p["signal_time_utc"], coin=p["coin"],
+                   # Only the latest hourly boundary. No later correlation data on delayed signals.
+                   scan_group=groups.get(p["coin"], "") if p["signal_time_utc"] == last_hour_close else "",
                    tf=p["timeframe"], strategy=p["strategy"], direction=p["direction"],
                    entry=p["entry"], stop=p["stop"], tp1=p["tp1"], tp2=p["tp2"],
                    tp3=p["tp3"], max_hold_bars=p["max_hold_bars"], status="OPEN",

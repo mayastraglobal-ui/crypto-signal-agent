@@ -344,6 +344,7 @@ HELP = ("🤖 <b>Crypto watcher commands</b>\n"
         "/status - is it running, what it watches, the last check\n"
         "/trades - the trades you took (open ones are followed) and your results\n"
         "/fill - record a closed LIVE trade from exchange fills · /fills - see IDs and fill comparisons on this PC\n"
+        "/overlap - shared LIVE risk and replay · /overlap PAPER, LIVE, TEST or VALIDATION for details\n"
         "/memory - learning history · /memory breakout to search · /memory 1 for details\n"
         "/evaluate - independent strategy review · /evaluate TEST, PAPER or LIVE · add a row number for details\n"
         "/lessons - scanner loss patterns · /lessons PAPER, LIVE, TEST or VALIDATION for details\n"
@@ -398,22 +399,31 @@ def ago(ms, now_ms):
     return f"{mins}m ago" if mins < 60 else f"{mins // 60}h{mins % 60:02d}m ago"
 
 
+def stop_risk_pct(t, alerts):
+    """Planned equity downside still at risk. Older plans may not have a frozen allocation."""
+    try:
+        initial = float(alerts[t["id"]]["initial_risk_pct"])
+        distance = t["d"] * (t["entry"] - t["stop"]) / t["R"]
+        remaining = t["remaining"]
+        if (0 <= remaining <= 1 and t["R"] > 0 and initial >= 0 and math.isfinite(initial)
+                and math.isfinite(distance)):
+            return initial * remaining * max(0.0, distance)
+    except (KeyError, TypeError, ValueError, ZeroDivisionError):
+        pass
+    return None
+
+
 def exposure_text(trades, alerts, limit):
     """Remaining downside to the current stop, in percent of planned equity at entry."""
     positions = [t for t in trades.values() if t.get("label") == "LIVE" and not t.get("closed")]
     total, pending, unknown = 0.0, 0, 0
     for t in positions:
         pending += int(not t.get("filled", True))
-        try:
-            initial = float(alerts[t["id"]]["initial_risk_pct"])
-            distance = t["d"] * (t["entry"] - t["stop"]) / t["R"]
-            remaining = t["remaining"]
-            if not (0 <= remaining <= 1 and t["R"] > 0 and initial >= 0 and math.isfinite(initial)
-                    and math.isfinite(distance)):
-                raise ValueError
-            total += initial * remaining * max(0.0, distance)
-        except (KeyError, TypeError, ValueError, ZeroDivisionError):
+        risk = stop_risk_pct(t, alerts)
+        if risk is None:
             unknown += 1
+        else:
+            total += risk
     used = f"{len(positions)}/{limit}" + (f" ({pending} pending)" if pending else "")
     risk = f"{total:.2f}%" if not unknown else f"{total:.2f}% known + {unknown} unknown"
     return f"🛡 LIVE slots {used} · Planned stop risk {risk} (includes pending, before fees and gaps)"
