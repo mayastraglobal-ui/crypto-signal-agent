@@ -119,7 +119,7 @@
   "paused": []
  },
  "week": "2026-W51",
- "utc": "2026-12-20 18:46",
+ "utc": "2026-12-20 19:11",
  "final": true,
  "rows": [
   {
@@ -3997,7 +3997,7 @@
   },
   {
    "ok": true,
-   "text": "hourly scan: last run 2026-12-20 18:46 UTC"
+   "text": "hourly scan: last run 2026-12-20 19:11 UTC"
   },
   {
    "ok": true,
@@ -4005,7 +4005,7 @@
   },
   {
    "ok": true,
-   "text": "live watcher: last heartbeat 2026-12-20 16:40 UTC (33 min ago)"
+   "text": "live watcher: last heartbeat 2026-12-20 18:40 UTC (7 min ago)"
   },
   {
    "ok": true,
@@ -4061,25 +4061,25 @@
   ]
  },
  "shocks": {
-  "n": 41,
-  "sent": 27,
-  "done": 41,
-  "kept": 20,
-  "reversed": 21,
-  "avg_after_4h": 0.16,
+  "n": 52,
+  "sent": 37,
+  "done": 52,
+  "kept": 21,
+  "reversed": 31,
+  "avg_after_4h": -0.25,
   "caught": 3,
   "by_coin": {
-   "SOL": 8,
-   "BTC": 11,
-   "ZEC": 7,
-   "XRP": 7,
-   "ETH": 8
+   "SOL": 10,
+   "BTC": 13,
+   "ZEC": 10,
+   "XRP": 9,
+   "ETH": 10
   },
   "by_kind": {
    "sweep_low": 9,
-   "volume": 18,
-   "move": 12,
-   "sweep_high": 4
+   "volume": 27,
+   "move": 22,
+   "sweep_high": 6
   },
   "biggest": [
    {
@@ -4088,6 +4088,14 @@
     "side": "DOWN",
     "move_pct": -4.82,
     "after_4h": -1.15,
+    "caught": false
+   },
+   {
+    "time_utc": "2026-12-20 13:53",
+    "coin": "ZEC",
+    "side": "UP",
+    "move_pct": 3.14,
+    "after_4h": -5.79,
     "caught": false
    },
    {
@@ -4113,28 +4121,20 @@
     "move_pct": 2.63,
     "after_4h": 0.6,
     "caught": false
-   },
-   {
-    "time_utc": "2026-12-18 14:45",
-    "coin": "ZEC",
-    "side": "UP",
-    "move_pct": 2.32,
-    "after_4h": 0.58,
-    "caught": false
    }
   ],
-  "checked_utc": "2026-12-20 17:13",
+  "checked_utc": "2026-12-20 18:47",
   "lines": [
-   "41 shock(s) this week, 27 sent to Telegram (the rest: over the daily cap, paused or /shock off)",
-   "by kind: fast move 12, broke yesterday's high 4, broke yesterday's low 9, volume spike 18",
-   "by coin: BTC 11, SOL 8, ETH 8, ZEC 7, XRP 7",
-   "4 hours later: 20 kept going, 21 reversed (average +0.16% in the shock's direction)",
-   "followed by a strategy alert in the same direction within 4h: 3 of 41 - the strategies missed most shocks: material for the research (a reversal or sweep version)",
+   "52 shock(s) this week, 37 sent to Telegram (the rest: over the daily cap, paused or /shock off)",
+   "by kind: fast move 22, broke yesterday's high 6, broke yesterday's low 9, volume spike 27",
+   "by coin: BTC 13, SOL 10, ZEC 10, ETH 10, XRP 9",
+   "4 hours later: 21 kept going, 31 reversed (average -0.25% in the shock's direction)",
+   "followed by a strategy alert in the same direction within 4h: 3 of 52 - the strategies missed most shocks: material for the research (a reversal or sweep version)",
    "  2026-12-14 22:34 UTC ZEC DOWN -4.8% -> 4h later -1.1% (no strategy alert)",
+   "  2026-12-20 13:53 UTC ZEC UP +3.1% -> 4h later -5.8% (no strategy alert)",
    "  2026-12-14 20:16 UTC ZEC DOWN -2.9% -> 4h later +6.4% (no strategy alert)",
    "  2026-12-16 16:02 UTC ZEC DOWN -2.7% -> 4h later -6.0% (no strategy alert)",
-   "  2026-12-17 14:55 UTC ETH UP +2.6% -> 4h later +0.6% (no strategy alert)",
-   "  2026-12-18 14:45 UTC ZEC UP +2.3% -> 4h later +0.6% (no strategy alert)"
+   "  2026-12-17 14:55 UTC ETH UP +2.6% -> 4h later +0.6% (no strategy alert)"
   ]
  },
  "location": [
@@ -4822,5 +4822,5 @@
    }
   ]
  },
- "telegram": "\ud83d\udcca <b>Weekly review \u00b7 2026-W51</b>\nForward Test Program only\n\ud83d\udd35 <b>Your TEST alerts</b>: 7 closed this week (-6.3R) \u00b7 78 since the start (+0.33R a trade, after fees)\nSilent research records (not sent to you): 13 this week (-1.3R)\n\ud83d\udfe1 PAPER: 3 this week (-3.2R)\n\nNothing ready for PAPER yet: each needs 10+ live TEST setups, positive after fees.\n\nSystem check: \u2705 all parts ran\n\n\ud83d\udca1 1 idea(s) for new versions - in the weekly email and reports/weekly_review.md\n\n\ud83d\udd27 Failure Lab: 30 repair(s) judged - 23 beat their parent, 5 reached VALIDATION; 0 waiting for a test\n\n\u26a1 Shocks: 41 this week (27 sent) \u00b7 4h later 20 kept going, 21 reversed \u00b7 a strategy alert followed 3\n\nScanner models \u00b7 all history \u00b7 closed after costs\nLIVE 2 (+1.95R) \u00b7 PAPER 191 (+40.23R) \u00b7 VALIDATION 33 (+2.95R) \u00b7 TEST 350 (+34.32R)\n\n\ud83d\udcc8 Track record (your alerts, after fees): 77 closed \u00b7 +0.33R a trade \u00b7 +25.7R \u00b7 worst drawdown 10.5R (/track)\n\n\ud83d\udd2c 4h with vs without the 5m check: passed - (0) \u00b7 rejected -1.00R (2) - same setups, before fees\n\n\ud83e\udded By 4H location: good 8 (+0.18R) \u00b7 middle 7 (-0.27R) \u00b7 against 191 (+0.29R) \u00b7 outside 332 (+0.07R)\n\n<i>PAPER is practice. Real-money (LIVE) signals still need 20 good paper signals and your approval.</i>"
+ "telegram": "\ud83d\udcca <b>Weekly review \u00b7 2026-W51</b>\nForward Test Program only\n\ud83d\udd35 <b>Your TEST alerts</b>: 7 closed this week (-6.3R) \u00b7 78 since the start (+0.33R a trade, after fees)\nSilent research records (not sent to you): 13 this week (-1.3R)\n\ud83d\udfe1 PAPER: 3 this week (-3.2R)\n\nNothing ready for PAPER yet: each needs 10+ live TEST setups, positive after fees.\n\nSystem check: \u2705 all parts ran\n\n\ud83d\udca1 1 idea(s) for new versions - in the weekly email and reports/weekly_review.md\n\n\ud83d\udd27 Failure Lab: 30 repair(s) judged - 23 beat their parent, 5 reached VALIDATION; 0 waiting for a test\n\n\u26a1 Shocks: 52 this week (37 sent) \u00b7 4h later 21 kept going, 31 reversed \u00b7 a strategy alert followed 3\n\nScanner models \u00b7 all history \u00b7 closed after costs\nLIVE 2 (+1.95R) \u00b7 PAPER 191 (+40.23R) \u00b7 VALIDATION 33 (+2.95R) \u00b7 TEST 350 (+34.32R)\n\n\ud83d\udcc8 Track record (your alerts, after fees): 77 closed \u00b7 +0.33R a trade \u00b7 +25.7R \u00b7 worst drawdown 10.5R (/track)\n\n\ud83d\udd2c 4h with vs without the 5m check: passed - (0) \u00b7 rejected -1.00R (2) - same setups, before fees\n\n\ud83e\udded By 4H location: good 8 (+0.18R) \u00b7 middle 7 (-0.27R) \u00b7 against 191 (+0.29R) \u00b7 outside 332 (+0.07R)\n\n<i>PAPER is practice. Real-money (LIVE) signals still need 20 good paper signals and your approval.</i>"
 }
