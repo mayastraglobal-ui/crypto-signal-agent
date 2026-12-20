@@ -2034,3 +2034,6 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 
 ## 2026-12-19 23:11 UTC
 - **EXCLUDED** MMT - 7-day average volume $5M < $50M; suspended for the rest of the UTC day (moved more than ±25% earlier today); order book too thin: $11k within 1% (need $250k)
+
+## 2026-12-20 00:11 UTC
+- **EXCLUDED** MMT - 7-day average volume $13M < $50M; order book too thin: $11k within 1% (need $250k)
