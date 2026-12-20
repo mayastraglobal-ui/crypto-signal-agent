@@ -263,7 +263,7 @@ def build(now, logdf, program, reg_cells, promos_active, demoted, refused, journ
                   total=track.get("total"), yours=track.get("yours"), silent=track.get("silent"),
                   alerts_known=track.get("alerts_known"), paused=[f"{p['key'].split('@')[0]} {p['key'].split('|')[1]} {p['coin']}"
                                                     for p in track.get("paused") or []])
-    return dict(track=tk, week=f"{now.isocalendar()[0]}-W{now.isocalendar()[1]:02d}", utc=now.strftime("%Y-%m-%d %H:%M"),
+    rv = dict(track=tk, week=f"{now.isocalendar()[0]}-W{now.isocalendar()[1]:02d}", utc=now.strftime("%Y-%m-%d %H:%M"),
                 final=now.weekday() == 6 and now.hour >= 4, rows=rows, promote=promote,
                 paper=[dict(key=k, coins=cs) for k, cs in sorted((promos_active or {}).items())],
                 demoted=demoted or [], refused=refused or [], ideas=ideas(rows, journal, S),
@@ -271,6 +271,13 @@ def build(now, logdf, program, reg_cells, promos_active, demoted, refused, journ
                                                                       rows, watcher),
                 totals=totals(rows), failure_lab=failure_part(failure_lab), shocks=shocks or None,
                 location=location_part(logdf), settings=S)
+    try:
+        from engine import strategy_evaluator
+        rv["evaluation"] = strategy_evaluator.build(now, logdf, cells, reg_cells, promote)
+    except Exception as exc:
+        rv["evaluation"] = None
+        print(f"Independent review unavailable ({type(exc).__name__})")
+    return rv
 
 
 def location_part(logdf):
@@ -520,6 +527,12 @@ def render(rv):
                  f"{_r(bt.get('avg_r'))} | {r['confidence']} |")
     if not rv["rows"]:
         L.append("| - | - | - | - | - | 0 | - | - | - | - | - | no closed live setup yet |")
+    if "evaluation" in rv:
+        try:
+            from engine import strategy_evaluator
+            L.extend(strategy_evaluator.markdown(rv["evaluation"]))
+        except Exception:
+            L.append("Independent review unavailable.")
     return "\n".join(L) + "\n"
 
 
@@ -541,6 +554,8 @@ def telegram(rv):
         L.append("<b>Ready for 🟡 PAPER</b> (tap to promote):")
         L += [f"{i + 1}. {p['name'] or p['key']} {p['version']} {p['tf']} · {p['coin']}\n   {p['confidence']}"
               for i, p in enumerate(rv["promote"])]
+        if rv.get("evaluation"):
+            L.append("Check /evaluate TEST before promoting. Proposal numbers match this scan.")
     else:
         L.append("Nothing ready for PAPER yet: each needs 10+ live TEST setups, positive after fees.")
     if rv["demoted"]:

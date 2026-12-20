@@ -114,7 +114,7 @@ CODE_FILES = ["live_watcher.py", "engine/risk.py", "scanner.py", "engine/live.py
               "engine/regime_monitor.py",
               "engine/journal.py", "engine/fill_journal.py", "engine/sessions.py", "engine/strategy_spec.py",
               "engine/lifecycle.py", "engine/signal_center.py", "engine/signal_rank.py", "engine/weather.py",
-              "engine/weekly_review.py", "engine/shock.py", "engine/smc.py",
+              "engine/weekly_review.py", "engine/strategy_evaluator.py", "engine/shock.py", "engine/smc.py",
               "engine/structure.py", "engine/momentum_notes.py", "engine/track_record.py", "engine/loss_review.py",
               "engine/trend_portfolio.py"]                                                    # changed -> "run update.bat"
 
@@ -1439,6 +1439,13 @@ class Watcher:
                         + ("/portfolio shows it any time." if arg == "off" else "It comes once a day after the daily "
                            "close (from about 08:00 Beijing)."))
             return tpf.telegram_text(self._json("reports/trend_portfolio.json"))
+        if cmd == "evaluate":
+            try:
+                from engine import strategy_evaluator
+                return strategy_evaluator.telegram(self._json("reports/weekly_review.json"), arg, now_ms)
+            except Exception as exc:
+                log(f"Independent review unavailable ({type(exc).__name__})")
+                return "Independent review unavailable. Signal rules are unchanged."
         if cmd == "review":
             rv = self._json("reports/weekly_review.json")
             return (rv or {}).get("telegram") or "📊 No weekly review yet - GitHub's hourly scan writes it."
