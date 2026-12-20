@@ -2046,3 +2046,6 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 
 ## 2026-12-20 08:16 UTC
 - **EXCLUDED** ENA - 7-day average volume $31M < $50M
+
+## 2026-12-20 14:11 UTC
+- **FLAG** BTC - possible wash volume: 24h volume is 1,153x the 1% order-book depth (flag only, not excluded)

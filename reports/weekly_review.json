@@ -119,7 +119,7 @@
   "paused": []
  },
  "week": "2026-W51",
- "utc": "2026-12-20 13:11",
+ "utc": "2026-12-20 14:11",
  "final": true,
  "rows": [
   {
@@ -3997,7 +3997,7 @@
   },
   {
    "ok": true,
-   "text": "hourly scan: last run 2026-12-20 13:11 UTC"
+   "text": "hourly scan: last run 2026-12-20 14:11 UTC"
   },
   {
    "ok": true,
@@ -4005,7 +4005,7 @@
   },
   {
    "ok": true,
-   "text": "live watcher: last heartbeat 2026-12-20 11:30 UTC (42 min ago)"
+   "text": "live watcher: last heartbeat 2026-12-20 12:35 UTC (37 min ago)"
   },
   {
    "ok": true,
@@ -4123,7 +4123,7 @@
     "caught": false
    }
   ],
-  "checked_utc": "2026-12-20 12:12",
+  "checked_utc": "2026-12-20 13:12",
   "lines": [
    "41 shock(s) this week, 27 sent to Telegram (the rest: over the daily cap, paused or /shock off)",
    "by kind: fast move 12, broke yesterday's high 4, broke yesterday's low 9, volume spike 18",
@@ -4177,6 +4177,650 @@
   "idea_market_below_r": -0.2,
   "idea_fee_gap_r": 0.15,
   "idea_5m_gap_r": 0.2
+ },
+ "evaluation": {
+  "items": [
+   {
+    "stage": "TEST",
+    "key": "P01-BREAKOUT-V1@1.0|4h",
+    "coin": "BTC",
+    "proposal": null,
+    "n": 12,
+    "days": 10,
+    "verdict": "Challenge",
+    "reasons": [
+     "Model 10th percentile at or below zero"
+    ],
+    "checks": {
+     "Net per close": 0.6869166666666668,
+     "Mean across days": 0.6539,
+     "Without best day": 0.4505555555555556,
+     "Recent third": 0.45799999999999996,
+     "Extra 0.05R cost": 0.6039,
+     "Model 10th percentile": -0.09992050834289366,
+     "Unseen backtest": 0.027
+    }
+   },
+   {
+    "stage": "TEST",
+    "key": "P01-BREAKOUT-V2@1.0|15m",
+    "coin": "BTC",
+    "proposal": null,
+    "n": 17,
+    "days": 8,
+    "verdict": "Challenge",
+    "reasons": [
+     "Net per close at or below zero",
+     "Mean across days at or below zero",
+     "Without best day at or below zero",
+     "Recent third at or below zero",
+     "Extra 0.05R cost at or below zero",
+     "Model 10th percentile at or below zero"
+    ],
+    "checks": {
+     "Net per close": -0.14935294117647063,
+     "Mean across days": -0.45951666666666663,
+     "Without best day": -0.733904761904762,
+     "Recent third": -0.1914333333333332,
+     "Extra 0.05R cost": -0.5095166666666666,
+     "Model 10th percentile": -0.8369381720981638,
+     "Unseen backtest": 0.124
+    }
+   },
+   {
+    "stage": "TEST",
+    "key": "P01-BREAKOUT-V2@1.0|1h",
+    "coin": "BTC",
+    "proposal": null,
+    "n": 12,
+    "days": 8,
+    "verdict": "Challenge",
+    "reasons": [
+     "Net per close at or below zero",
+     "Without best day at or below zero",
+     "Recent third at or below zero",
+     "Extra 0.05R cost at or below zero",
+     "Model 10th percentile at or below zero"
+    ],
+    "checks": {
+     "Net per close": -0.18425000000000002,
+     "Mean across days": 0.016625,
+     "Without best day": -0.3324285714285714,
+     "Recent third": -0.37133333333333335,
+     "Extra 0.05R cost": -0.033375,
+     "Model 10th percentile": -0.5480823060438619,
+     "Unseen backtest": 0.056
+    }
+   },
+   {
+    "stage": "TEST",
+    "key": "P01-BREAKOUT-V2@1.0|30m",
+    "coin": "BTC",
+    "proposal": null,
+    "n": 12,
+    "days": 9,
+    "verdict": "Challenge",
+    "reasons": [
+     "Recent third at or below zero",
+     "Model 10th percentile at or below zero"
+    ],
+    "checks": {
+     "Net per close": 0.5256666666666666,
+     "Mean across days": 0.42433333333333323,
+     "Without best day": 0.1729999999999999,
+     "Recent third": -0.17266666666666666,
+     "Extra 0.05R cost": 0.37433333333333324,
+     "Model 10th percentile": -0.2538154628511998,
+     "Unseen backtest": 0.221
+    }
+   },
+   {
+    "stage": "TEST",
+    "key": "P01-BREAKOUT-V2@1.0|30m",
+    "coin": "ETH",
+    "proposal": null,
+    "n": 11,
+    "days": 8,
+    "verdict": "Challenge",
+    "reasons": [
+     "Net per close at or below zero",
+     "Mean across days at or below zero",
+     "Without best day at or below zero",
+     "Recent third at or below zero",
+     "Extra 0.05R cost at or below zero",
+     "Model 10th percentile at or below zero"
+    ],
+    "checks": {
+     "Net per close": -0.0409090909090909,
+     "Mean across days": -0.27247916666666666,
+     "Without best day": -0.5006904761904761,
+     "Recent third": -0.2816666666666667,
+     "Extra 0.05R cost": -0.32247916666666665,
+     "Model 10th percentile": -0.707459527834292,
+     "Unseen backtest": 0.197
+    }
+   },
+   {
+    "stage": "TEST",
+    "key": "P01-BREAKOUT-V2@1.0|30m",
+    "coin": "SOL",
+    "proposal": null,
+    "n": 11,
+    "days": 9,
+    "verdict": "Challenge",
+    "reasons": [
+     "Net per close at or below zero",
+     "Mean across days at or below zero",
+     "Without best day at or below zero",
+     "Recent third at or below zero",
+     "Extra 0.05R cost at or below zero",
+     "Model 10th percentile at or below zero"
+    ],
+    "checks": {
+     "Net per close": -0.46709090909090906,
+     "Mean across days": -0.6703888888888889,
+     "Without best day": -0.8766875000000001,
+     "Recent third": -0.7383333333333333,
+     "Extra 0.05R cost": -0.720388888888889,
+     "Model 10th percentile": -0.9443869442013764,
+     "Unseen backtest": 0.161
+    }
+   },
+   {
+    "stage": "TEST",
+    "key": "P03-FIB-PULLBACK-V5@1.0|1h",
+    "coin": "SOL",
+    "proposal": null,
+    "n": 10,
+    "days": 7,
+    "verdict": "Challenge",
+    "reasons": [
+     "Model 10th percentile at or below zero"
+    ],
+    "checks": {
+     "Net per close": 0.13010000000000002,
+     "Mean across days": 0.4761904761904763,
+     "Without best day": 0.14455555555555558,
+     "Recent third": 1.2403333333333333,
+     "Extra 0.05R cost": 0.4261904761904763,
+     "Model 10th percentile": -0.40612587125700794,
+     "Unseen backtest": 0.044
+    }
+   },
+   {
+    "stage": "TEST",
+    "key": "P04-MACD-SUPERTREND-V2@1.0|15m",
+    "coin": "ETH",
+    "proposal": null,
+    "n": 10,
+    "days": 8,
+    "verdict": "Challenge",
+    "reasons": [
+     "Without best day at or below zero",
+     "Model 10th percentile at or below zero"
+    ],
+    "checks": {
+     "Net per close": 0.17849999999999996,
+     "Mean across days": 0.27506249999999993,
+     "Without best day": -0.03721428571428574,
+     "Recent third": 1.3578333333333334,
+     "Extra 0.05R cost": 0.22506249999999994,
+     "Model 10th percentile": -0.42704008293840534,
+     "Unseen backtest": 0.145
+    }
+   },
+   {
+    "stage": "TEST",
+    "key": "P04-MACD-SUPERTREND-V5@1.0|30m",
+    "coin": "XRP",
+    "proposal": null,
+    "n": 20,
+    "days": 14,
+    "verdict": "Challenge",
+    "reasons": [
+     "Recent third at or below zero",
+     "Model 10th percentile at or below zero"
+    ],
+    "checks": {
+     "Net per close": 0.19660000000000002,
+     "Mean across days": 0.2636309523809524,
+     "Without best day": 0.09391025641025642,
+     "Recent third": -0.0005999999999999784,
+     "Extra 0.05R cost": 0.21363095238095242,
+     "Model 10th percentile": -0.29808643606827623,
+     "Unseen backtest": 0.089
+    }
+   },
+   {
+    "stage": "TEST",
+    "key": "TRD-H4-BREAKOUT-S3@1.0|1h",
+    "coin": "BTC",
+    "proposal": null,
+    "n": 15,
+    "days": 6,
+    "verdict": "Challenge",
+    "reasons": [
+     "Without best day at or below zero",
+     "Recent third at or below zero",
+     "Model 10th percentile at or below zero",
+     "Unseen backtest missing"
+    ],
+    "checks": {
+     "Net per close": 0.47979999999999995,
+     "Mean across days": 0.09888492063492067,
+     "Without best day": -0.37313809523809527,
+     "Recent third": -1.0627499999999999,
+     "Extra 0.05R cost": 0.04888492063492067,
+     "Model 10th percentile": -0.6101426444854452,
+     "Unseen backtest": null
+    }
+   },
+   {
+    "stage": "TEST",
+    "key": "TRD-H4-BREAKOUT-S3@1.0|1h",
+    "coin": "ETH",
+    "proposal": null,
+    "n": 15,
+    "days": 7,
+    "verdict": "Challenge",
+    "reasons": [
+     "Mean across days at or below zero",
+     "Without best day at or below zero",
+     "Extra 0.05R cost at or below zero",
+     "Model 10th percentile at or below zero",
+     "Unseen backtest missing"
+    ],
+    "checks": {
+     "Net per close": 0.10733333333333332,
+     "Mean across days": -0.10363571428571432,
+     "Without best day": -0.5330750000000001,
+     "Recent third": 0.5816,
+     "Extra 0.05R cost": -0.15363571428571432,
+     "Model 10th percentile": -0.673550400060247,
+     "Unseen backtest": null
+    }
+   },
+   {
+    "stage": "TEST",
+    "key": "TRD-H4-BREAKOUT-S3@1.0|1h",
+    "coin": "XRP",
+    "proposal": null,
+    "n": 18,
+    "days": 5,
+    "verdict": "Challenge",
+    "reasons": [
+     "Mean across days at or below zero",
+     "Without best day at or below zero",
+     "Extra 0.05R cost at or below zero",
+     "Model 10th percentile at or below zero",
+     "Unseen backtest missing"
+    ],
+    "checks": {
+     "Net per close": 0.8331666666666667,
+     "Mean across days": -0.12632499999999985,
+     "Without best day": -0.6698749999999999,
+     "Recent third": 1.2584375,
+     "Extra 0.05R cost": -0.17632499999999984,
+     "Model 10th percentile": -0.7705650687250594,
+     "Unseen backtest": null
+    }
+   },
+   {
+    "stage": "PAPER",
+    "key": "P01-BREAKOUT-V1-FRETEST@1.0|4h",
+    "coin": "",
+    "proposal": null,
+    "n": 3,
+    "days": 1,
+    "verdict": "Collecting",
+    "reasons": [
+     "20 closes across 10 UTC days required"
+    ],
+    "checks": {
+     "Net per close": -1.0306666666666666,
+     "Mean across days": -1.0306666666666666,
+     "Without best day": null,
+     "Recent third": null,
+     "Extra 0.05R cost": -1.0806666666666667,
+     "Model 10th percentile": null,
+     "Unseen backtest": 0.127,
+     "Cost stress backtest": 0.209
+    }
+   },
+   {
+    "stage": "PAPER",
+    "key": "P01-BREAKOUT-V2@1.0|30m",
+    "coin": "",
+    "proposal": null,
+    "n": 1,
+    "days": 1,
+    "verdict": "Challenge",
+    "reasons": [
+     "Cost stress backtest at or below zero",
+     "20 closes across 10 UTC days required"
+    ],
+    "checks": {
+     "Net per close": -1.029,
+     "Mean across days": -1.029,
+     "Without best day": null,
+     "Recent third": null,
+     "Extra 0.05R cost": -1.079,
+     "Model 10th percentile": null,
+     "Unseen backtest": 0.119,
+     "Cost stress backtest": -0.057
+    }
+   },
+   {
+    "stage": "PAPER",
+    "key": "P03-FIB-PULLBACK-V5@1.0|1h",
+    "coin": "",
+    "proposal": null,
+    "n": 0,
+    "days": 0,
+    "verdict": "Challenge",
+    "reasons": [
+     "Unseen backtest at or below zero",
+     "Cost stress backtest at or below zero",
+     "20 closes across 10 UTC days required"
+    ],
+    "checks": {
+     "Net per close": null,
+     "Mean across days": null,
+     "Without best day": null,
+     "Recent third": null,
+     "Extra 0.05R cost": null,
+     "Model 10th percentile": null,
+     "Unseen backtest": -0.112,
+     "Cost stress backtest": -0.181
+    }
+   },
+   {
+    "stage": "PAPER",
+    "key": "P13-TURTLE-C@1.0|4h",
+    "coin": "",
+    "proposal": null,
+    "n": 0,
+    "days": 0,
+    "verdict": "Collecting",
+    "reasons": [
+     "20 closes across 10 UTC days required"
+    ],
+    "checks": {
+     "Net per close": null,
+     "Mean across days": null,
+     "Without best day": null,
+     "Recent third": null,
+     "Extra 0.05R cost": null,
+     "Model 10th percentile": null,
+     "Unseen backtest": 0.17,
+     "Cost stress backtest": 0.2
+    }
+   },
+   {
+    "stage": "PAPER",
+    "key": "TRD-H4-BREAKOUT-S3@1.0|1h",
+    "coin": "",
+    "proposal": null,
+    "n": 14,
+    "days": 7,
+    "verdict": "Collecting",
+    "reasons": [
+     "20 closes across 10 UTC days required"
+    ],
+    "checks": {
+     "Net per close": 0.32814285714285724,
+     "Mean across days": 0.16489285714285723,
+     "Without best day": -0.2187916666666667,
+     "Recent third": -0.06608333333333334,
+     "Extra 0.05R cost": 0.11489285714285723,
+     "Model 10th percentile": null,
+     "Unseen backtest": 0.279,
+     "Cost stress backtest": 0.14
+    }
+   },
+   {
+    "stage": "PAPER",
+    "key": "donchian_breakout-VEXIT-FDISP-FRETEST@1.0|4h",
+    "coin": "",
+    "proposal": null,
+    "n": 6,
+    "days": 4,
+    "verdict": "Collecting",
+    "reasons": [
+     "20 closes across 10 UTC days required"
+    ],
+    "checks": {
+     "Net per close": 0.3366666666666667,
+     "Mean across days": 0.140625,
+     "Without best day": -0.641,
+     "Recent third": -1.022,
+     "Extra 0.05R cost": 0.090625,
+     "Model 10th percentile": null,
+     "Unseen backtest": 0.268,
+     "Cost stress backtest": 0.341
+    }
+   },
+   {
+    "stage": "PAPER",
+    "key": "donchian_breakout-VEXIT-FDISP-S1-FRETEST@1.0|4h",
+    "coin": "",
+    "proposal": null,
+    "n": 2,
+    "days": 1,
+    "verdict": "Collecting",
+    "reasons": [
+     "20 closes across 10 UTC days required"
+    ],
+    "checks": {
+     "Net per close": -1.028,
+     "Mean across days": -1.028,
+     "Without best day": null,
+     "Recent third": null,
+     "Extra 0.05R cost": -1.078,
+     "Model 10th percentile": null,
+     "Unseen backtest": 0.226,
+     "Cost stress backtest": 0.308
+    }
+   },
+   {
+    "stage": "LIVE",
+    "key": "donchian_breakout-VEXIT-FDISP@1.0|4h",
+    "coin": "",
+    "proposal": null,
+    "n": 1,
+    "days": 1,
+    "verdict": "Collecting",
+    "reasons": [
+     "20 closes across 10 UTC days required"
+    ],
+    "checks": {
+     "Net per close": 2.481,
+     "Mean across days": 2.481,
+     "Without best day": null,
+     "Recent third": null,
+     "Extra 0.05R cost": 2.431,
+     "Model 10th percentile": null,
+     "Unseen backtest": 0.226,
+     "Cost stress backtest": 0.231
+    }
+   },
+   {
+    "stage": "PAPER",
+    "key": "donchian_breakout-VEXIT-FRETEST@1.0|4h",
+    "coin": "",
+    "proposal": null,
+    "n": 16,
+    "days": 6,
+    "verdict": "Collecting",
+    "reasons": [
+     "20 closes across 10 UTC days required"
+    ],
+    "checks": {
+     "Net per close": -0.26125,
+     "Mean across days": -0.1363888888888889,
+     "Without best day": -0.6607666666666667,
+     "Recent third": -1.0233333333333334,
+     "Extra 0.05R cost": -0.18638888888888888,
+     "Model 10th percentile": null,
+     "Unseen backtest": 0.192,
+     "Cost stress backtest": 0.251
+    }
+   },
+   {
+    "stage": "PAPER",
+    "key": "donchian_breakout-VEXIT-S4-FDISP-FRETEST@1.0|4h",
+    "coin": "",
+    "proposal": null,
+    "n": 0,
+    "days": 0,
+    "verdict": "Collecting",
+    "reasons": [
+     "20 closes across 10 UTC days required"
+    ],
+    "checks": {
+     "Net per close": null,
+     "Mean across days": null,
+     "Without best day": null,
+     "Recent third": null,
+     "Extra 0.05R cost": null,
+     "Model 10th percentile": null,
+     "Unseen backtest": 0.334,
+     "Cost stress backtest": 0.312
+    }
+   },
+   {
+    "stage": "PAPER",
+    "key": "donchian_breakout-VEXIT-S4-FRETEST-S3@1.0|4h",
+    "coin": "",
+    "proposal": null,
+    "n": 0,
+    "days": 0,
+    "verdict": "Collecting",
+    "reasons": [
+     "20 closes across 10 UTC days required"
+    ],
+    "checks": {
+     "Net per close": null,
+     "Mean across days": null,
+     "Without best day": null,
+     "Recent third": null,
+     "Extra 0.05R cost": null,
+     "Model 10th percentile": null,
+     "Unseen backtest": 0.22,
+     "Cost stress backtest": 0.216
+    }
+   },
+   {
+    "stage": "PAPER",
+    "key": "donchian_breakout-VEXIT-S4-FRETEST-S4@1.0|4h",
+    "coin": "",
+    "proposal": null,
+    "n": 3,
+    "days": 1,
+    "verdict": "Collecting",
+    "reasons": [
+     "20 closes across 10 UTC days required"
+    ],
+    "checks": {
+     "Net per close": -1.0306666666666666,
+     "Mean across days": -1.0306666666666666,
+     "Without best day": null,
+     "Recent third": null,
+     "Extra 0.05R cost": -1.0806666666666667,
+     "Model 10th percentile": null,
+     "Unseen backtest": 0.162,
+     "Cost stress backtest": 0.23
+    }
+   },
+   {
+    "stage": "PAPER",
+    "key": "donchian_breakout-VEXIT-S4-FRETEST@1.0|4h",
+    "coin": "",
+    "proposal": null,
+    "n": 0,
+    "days": 0,
+    "verdict": "Collecting",
+    "reasons": [
+     "20 closes across 10 UTC days required"
+    ],
+    "checks": {
+     "Net per close": null,
+     "Mean across days": null,
+     "Without best day": null,
+     "Recent third": null,
+     "Extra 0.05R cost": null,
+     "Model 10th percentile": null,
+     "Unseen backtest": 0.218,
+     "Cost stress backtest": 0.224
+    }
+   },
+   {
+    "stage": "PAPER",
+    "key": "donchian_breakout-VEXIT-S4@1.1|4h",
+    "coin": "",
+    "proposal": null,
+    "n": 8,
+    "days": 3,
+    "verdict": "Collecting",
+    "reasons": [
+     "20 closes across 10 UTC days required"
+    ],
+    "checks": {
+     "Net per close": 0.739125,
+     "Mean across days": 1.1417777777777778,
+     "Without best day": 1.0006666666666666,
+     "Recent third": 0.8683333333333333,
+     "Extra 0.05R cost": 1.0917777777777777,
+     "Model 10th percentile": null,
+     "Unseen backtest": 0.245,
+     "Cost stress backtest": 0.211
+    }
+   },
+   {
+    "stage": "LIVE",
+    "key": "donchian_breakout-VEXIT@1.0|4h",
+    "coin": "",
+    "proposal": null,
+    "n": 1,
+    "days": 1,
+    "verdict": "Collecting",
+    "reasons": [
+     "20 closes across 10 UTC days required"
+    ],
+    "checks": {
+     "Net per close": -0.533,
+     "Mean across days": -0.533,
+     "Without best day": null,
+     "Recent third": null,
+     "Extra 0.05R cost": -0.5830000000000001,
+     "Model 10th percentile": null,
+     "Unseen backtest": 0.233,
+     "Cost stress backtest": 0.23
+    }
+   },
+   {
+    "stage": "LIVE",
+    "key": "donchian_breakout@1.0|4h",
+    "coin": "",
+    "proposal": null,
+    "n": 0,
+    "days": 0,
+    "verdict": "Collecting",
+    "reasons": [
+     "20 closes across 10 UTC days required"
+    ],
+    "checks": {
+     "Net per close": null,
+     "Mean across days": null,
+     "Without best day": null,
+     "Recent third": null,
+     "Extra 0.05R cost": null,
+     "Model 10th percentile": null,
+     "Unseen backtest": 0.144,
+     "Cost stress backtest": 0.128
+    }
+   }
+  ]
  },
  "telegram": "\ud83d\udcca <b>Weekly review \u00b7 2026-W51</b>\nForward Test Program only\n\ud83d\udd35 <b>Your TEST alerts</b>: 7 closed this week (-6.3R) \u00b7 78 since the start (+0.33R a trade, after fees)\nSilent research records (not sent to you): 13 this week (-1.3R)\n\ud83d\udfe1 PAPER: 3 this week (-3.2R)\n\nNothing ready for PAPER yet: each needs 10+ live TEST setups, positive after fees.\n\nSystem check: \u2705 all parts ran\n\n\ud83d\udca1 1 idea(s) for new versions - in the weekly email and reports/weekly_review.md\n\n\ud83d\udd27 Failure Lab: 30 repair(s) judged - 23 beat their parent, 5 reached VALIDATION; 0 waiting for a test\n\n\u26a1 Shocks: 41 this week (27 sent) \u00b7 4h later 20 kept going, 21 reversed \u00b7 a strategy alert followed 3\n\nScanner models \u00b7 all history \u00b7 closed after costs\nLIVE 2 (+1.95R) \u00b7 PAPER 191 (+40.23R) \u00b7 VALIDATION 33 (+2.95R) \u00b7 TEST 350 (+34.32R)\n\n\ud83d\udcc8 Track record (your alerts, after fees): 77 closed \u00b7 +0.33R a trade \u00b7 +25.7R \u00b7 worst drawdown 10.5R (/track)\n\n\ud83d\udd2c 4h with vs without the 5m check: passed - (0) \u00b7 rejected -1.00R (2) - same setups, before fees\n\n\ud83e\udded By 4H location: good 8 (+0.18R) \u00b7 middle 7 (-0.27R) \u00b7 against 191 (+0.29R) \u00b7 outside 332 (+0.07R)\n\n<i>PAPER is practice. Real-money (LIVE) signals still need 20 good paper signals and your approval.</i>"
 }
