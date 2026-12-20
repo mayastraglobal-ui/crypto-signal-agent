@@ -68,6 +68,7 @@ Send these to your bot in Telegram (or type `/` and pick one). The bot only answ
 |---|---|
 | `/status` | Is it running, the last market check, separate PAPER, LIVE and TEST counts (strategy × timeframe), PAPER and LIVE strategy names, pause status, a newer version waiting |
 | `/trades` | The trades you took that it is following, and your results of the last 30 days |
+| `/evaluate` · `/evaluate TEST 1` | Check strategy evidence and weaknesses before reviewing a proposal. |
 | `/lessons` · `/lessons PAPER` | Review overlapping losses and check whether patterns recur. Choose LIVE, PAPER, VALIDATION or TEST. |
 | `/regime` · `/regime BTC` | Review 4H market changes across coins or inspect one coin's closed candles and historical LIVE strategy results. |
 | `/rank` · `/rank check` | Review recent alerts by experimental score, then check past errors and ordering. |
@@ -105,6 +106,39 @@ Send these to your bot in Telegram (or type `/` and pick one). The bot only answ
 
 The follow-up messages come about 10–30 seconds after each 5-minute candle closes. They remind you what to do; they
 don't replace the stop-loss and TP orders on OKX, so always put those on OKX as soon as you enter.
+
+## Independent strategy review
+
+Use `/evaluate` after the hourly GitHub scan and the PC refresh. The same scan writes
+`reports/weekly_review.md` and `reports/weekly_review.json`. The watcher hides verdicts older than
+three hours or dated over five minutes ahead. Check the UTC scan time and strategy name before
+matching a review to an older Telegram message. Row numbers can change.
+
+- `/evaluate TEST` lists proposed TEST-to-PAPER pairs first in the same order as that scan's
+  buttons, then research pairs with at least ten usable closes. Research includes silent signals.
+- `/evaluate PAPER` and `/evaluate LIVE` show current registry entries across coins, including
+  practice-only strategies and entries with zero closes. LIVE means monitoring only.
+- `/evaluate TEST 1` shows the first row's evidence. Replace TEST with PAPER or LIVE as needed.
+
+**Challenge** flags a nonpositive unseen backtest or registry cost stress result, or a forward
+check at or below zero once enough outcomes exist. **Collecting** means evidence is missing or
+too sparse and no check has yet raised a challenge. **Review only** means all available required
+checks cleared zero. None of these changes eligibility, buttons, pauses, rankings, sizing or orders.
+
+The evaluator uses closed scanner results in R after modeled costs. Manual fills stay separate.
+It requires matching strategy, version, timeframe and stage at signal time, and the same coin for
+TEST. It excludes missing IDs, conflicting copies, invalid timestamps and outcomes after the scan.
+Exact duplicate IDs with identical rows count once. Missing fee records prevent a favorable review.
+The display minimum is 10 closes over 5 distinct UTC signal days for TEST and 20 over 10 for PAPER
+and LIVE. These are review settings only.
+
+In addition to net R per close, the model averages simultaneous signals by minute and then weights
+signal days equally. It checks the mean after dropping the best day, the latest third of days
+(rounded up), and a separate hypothetical extra 0.05R cost per close. The recent period overlaps
+the sample. A local Bayesian bootstrap adds one hypothetical −1R day and draws 2,048 reproducible
+sets of day weights. The 10th percentile describes the lower end of those modeled means.
+These assumptions are exploratory. Days can still be correlated and many strategies are tested.
+The results cannot estimate your probability of profit. No external AI service or API key is used.
 
 ## Learning from losses
 
