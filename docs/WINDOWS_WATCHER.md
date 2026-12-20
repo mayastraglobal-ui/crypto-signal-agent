@@ -68,6 +68,7 @@ Send these to your bot in Telegram (or type `/` and pick one). The bot only answ
 |---|---|
 | `/status` | Is it running, the last market check, separate PAPER, LIVE and TEST counts (strategy × timeframe), PAPER and LIVE strategy names, pause status, a newer version waiting |
 | `/trades` | The trades you took that it is following, and your results of the last 30 days |
+| `/overlap` · `/overlap PAPER` | Check shared LIVE risk or review overlapping scanner results by stage. |
 | `/memory` · `/memory breakout` · `/memory 1` | Find an experiment and read its results, next test and later scanner evidence. |
 | `/evaluate` · `/evaluate TEST 1` | Check strategy evidence and weaknesses before reviewing a proposal. |
 | `/lessons` · `/lessons PAPER` | Review overlapping losses and check whether patterns recur. Choose LIVE, PAPER, VALIDATION or TEST. |
@@ -107,6 +108,36 @@ Send these to your bot in Telegram (or type `/` and pick one). The bot only answ
 
 The follow-up messages come about 10–30 seconds after each 5-minute candle closes. They remind you what to do; they
 don't replace the stop-loss and TP orders on OKX, so always put those on OKX as soon as you enter.
+
+## Correlated signals
+
+Run `windows\4_update.bat` once. After restart, `/overlap` shows the PC's open and pending LIVE
+plans by direction and correlation group. It uses the same capped allocation, remaining size and current
+stop as `/status`. Missing sizes stay unknown. Fees and gaps can change the loss.
+
+The scanner groups coins using hourly returns. The configured threshold is 0.70 over up to 720 bars.
+Links can be indirect. If the snapshot is missing, in the future or older than two hours, only same-coin
+overlap is shown. A group can change as the market changes.
+
+An alert may show the combined planned risk if all same-side candidates in its group and stage passed
+and filled. This preview covers that scan only, before LIVE blocks. Merged variants count as one setup.
+It excludes existing positions. Alerts, risk limits and manual approval work as before.
+
+After the next hourly scan and PC refresh, try `/overlap PAPER`, `/overlap TEST`, `/overlap VALIDATION`
+or `/overlap LIVE`. The same replay appears in `reports/track_record.md`.
+
+- Each batch contains two or more closed scanner models in the same stage, direction and UTC signal
+  minute. Compare same-coin variants, an all-coins stress scenario and the groups actually recorded
+  at the latest hourly close. Older and delayed signals have no saved group. The scenarios overlap,
+  so never add their totals together.
+- **All** assigns 1R to every model. **Split** divides one 1R budget equally across the batch.
+  **Pick** assigns 1R to the highest prior mean net R. It requires five earlier closes for every
+  candidate in the same stage, coin, direction, strategy version and timeframe. Ties and thin history
+  use Split. The ranked count shows how often a single candidate was chosen.
+- Results already include modeled costs. Realized drawdown groups simultaneous exits together.
+  These are closed-model comparisons. They exclude unfilled, blocked, unresolved and uncosted rows.
+  A batch can change as other models close. The replay cannot predict fills or reconstruct your account.
+  Lower drawdown can simply reflect risking less. Compare Pick with Split at equal risk.
 
 ## Learning memory
 

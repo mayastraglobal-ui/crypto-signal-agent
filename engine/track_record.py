@@ -253,7 +253,12 @@ def build(logdf, now_utc, research=None, program=None, prev=None, S=None, alerts
         review = loss_review.build(closed, now_utc, REPORT_STAGES) if performance is not None else None
     except Exception:  # Optional analysis must not suppress the existing drift report.
         review = None
-    return dict(utc=now_utc, performance=performance, loss_review=review, settings=S, total=total,
+    try:
+        from engine import signal_overlap
+        overlap = signal_overlap.build(closed, now_utc, REPORT_STAGES) if performance is not None else None
+    except Exception:  # Optional analysis is independent of pauses and loss review.
+        overlap = None
+    return dict(utc=now_utc, performance=performance, loss_review=review, overlap=overlap, settings=S, total=total,
                 yours=yours, silent=silent,
                 alerts_known=alerts is not None,
                 by_stage=by_stage, pairs=pairs, paused=paused, resumed=resumed, curve=curve_rows,
@@ -282,6 +287,12 @@ def md_lines(tr):
             L += ["Loss review unavailable.", ""]
     else:
         L += ["Loss review unavailable.", ""]
+    if tr.get("overlap"):
+        try:
+            from engine import signal_overlap
+            L += signal_overlap.markdown(tr["overlap"])
+        except Exception:
+            L += ["Signal overlap unavailable.", ""]
     L += ["## Drift monitor coverage", "", tr["note"], "",
           "| Scope | Closed | Win % | Average | Total | Worst drawdown | Longest losing run |",
           "|---|---:|---:|---:|---:|---:|---:|"]
