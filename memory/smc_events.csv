@@ -56284,3 +56284,37 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-21 02:15,XRP,15m,FVG_RETRACE,bear,,0.7723,0.774,,Asia,1h,RANGE,first retrace into the gap,smc-1.0,Binance
 2026-12-21 02:15,XRP,15m,FVG_FILLED,bear,,0.7715,0.7724,,Asia,1h,RANGE,,smc-1.0,Binance
 2026-12-21 02:15,ZEC,15m,FVG,bull,,658.6,660.4,0.341,Asia,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-21 03:00,BTC,1h,BOS,bear,45738.0,,,0.225,Asia,4h,RANGE,with displacement,smc-1.0,Binance
+2026-12-21 03:00,BTC,1h,ORDER_BLOCK,bear,,45775.0,46135.89,,Asia,4h,RANGE,last bullish candle before the displacement,smc-1.0,Binance
+2026-12-21 02:30,BTC,30m,FVG_FILLED,bear,,46039.22,46203.0,,Asia,1h,RANGE,,smc-1.0,Binance
+2026-12-21 03:00,BTC,30m,CHOCH,bear,45738.0,,,0.318,Asia,1h,WEAK_BEAR,with displacement,smc-1.0,Binance
+2026-12-21 03:00,BTC,30m,ORDER_BLOCK,bear,,45877.6,46135.89,,Asia,1h,WEAK_BEAR,last bullish candle before the displacement,smc-1.0,Binance
+2026-12-21 03:00,BTC,15m,SWEEP,bull,45555.56,,,0.204,Asia,1h,WEAK_BEAR,"sell-side liquidity swept (PDL, equal lows, swing low)",smc-1.0,Binance
+2026-12-21 03:00,BTC,15m,BOS,bear,45775.0,,,0.594,Asia,1h,WEAK_BEAR,with displacement,smc-1.0,Binance
+2026-12-21 03:00,BTC,15m,ORDER_BLOCK,bear,,45877.6,46210.36,,Asia,1h,WEAK_BEAR,last bullish candle before the displacement,smc-1.0,Binance
+2026-12-21 03:00,BTC,15m,OB_INVALID,bull,,45712.16,45857.05,,Asia,1h,WEAK_BEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-21 03:00,BTC,15m,FVG,bear,,45869.99,45994.0,0.54,Asia,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-21 03:00,ETH,1h,BOS,bear,1515.13,,,1.027,Asia,4h,UNCLEAR,with displacement,smc-1.0,Binance
+2026-12-21 03:00,ETH,1h,ORDER_BLOCK,bear,,1525.5,1542.82,,Asia,4h,UNCLEAR,last bullish candle before the displacement,smc-1.0,Binance
+2026-12-21 03:00,ETH,1h,OB_RETEST,bull,,1490.32,1501.6,,Asia,4h,UNCLEAR,first return into the order block,smc-1.0,Binance
+2026-12-21 03:00,ETH,1h,FVG_RETRACE,bull,,1501.6,1509.45,,Asia,4h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-21 03:00,ETH,1h,FVG_FILLED,bull,,1501.6,1509.45,,Asia,4h,UNCLEAR,,smc-1.0,Binance
+2026-12-21 02:30,ETH,30m,BOS,bear,1515.51,,,0.207,Asia,1h,RANGE,no displacement,smc-1.0,Binance
+2026-12-21 03:00,ETH,30m,OB_RETEST,bull,,1493.49,1499.44,,Asia,1h,RANGE,first return into the order block,smc-1.0,Binance
+2026-12-21 03:00,ETH,30m,FVG_FILLED,bull,,1499.44,1513.86,,Asia,1h,RANGE,,smc-1.0,Binance
+2026-12-21 02:45,ETH,15m,BOS,bear,1511.44,,,0.647,Asia,1h,RANGE,no displacement,smc-1.0,Binance
+2026-12-21 02:45,ETH,15m,FVG_FILLED,bull,,1506.24,1523.76,,Asia,1h,RANGE,,smc-1.0,Binance
+2026-12-21 03:00,ETH,15m,FVG_RETRACE,bull,,1497.9,1501.16,,Asia,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-21 03:00,ETH,15m,FVG_FILLED,bull,,1497.9,1501.16,,Asia,1h,RANGE,,smc-1.0,Binance
+2026-12-21 03:00,ETH,15m,FVG,bear,,1507.15,1512.16,0.562,Asia,1h,RANGE,,smc-1.0,Binance
+2026-12-21 02:30,SOL,30m,FVG_FILLED,bear,,58.87,59.18,,Asia,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-21 03:00,SOL,15m,FVG,bear,,58.93,59.03,0.279,Asia,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-21 03:00,XRP,30m,SWEEP,bull,0.7657,,,0.346,Asia,1h,UNCLEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-21 03:00,XRP,30m,BOS,bear,0.7677,,,0.265,Asia,1h,UNCLEAR,no displacement,smc-1.0,Binance
+2026-12-21 02:45,XRP,15m,SWEEP,bull,0.7668,,,0.209,Asia,1h,RANGE,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-21 03:00,XRP,15m,SWEEP,bull,0.7657,,,0.498,Asia,1h,UNCLEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-21 03:00,XRP,15m,WEAK_BREAK,bear,0.7668,,,0.117,Asia,1h,UNCLEAR,no displacement,smc-1.0,Binance
+2026-12-21 03:00,XRP,15m,FVG,bear,,0.7681,0.7703,0.636,Asia,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-21 02:30,ZEC,15m,SWEEP,bear,669.2,,,0.133,Asia,1h,WEAK_BEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-21 03:00,ZEC,15m,FVG_RETRACE,bull,,658.6,660.4,,Asia,1h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-21 03:00,ZEC,15m,FVG_FILLED,bull,,658.6,660.4,,Asia,1h,WEAK_BEAR,,smc-1.0,Binance
