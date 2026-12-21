@@ -8,9 +8,9 @@ Last journal entry: 2026-12-19 17:30 UTC
   - PAPER · 77 alerts · plan +0.43R avg over 69 · 69 taken · /result +0.72R avg over 57
   - TEST · 22 alerts · plan +0.93R avg over 19 · 22 taken · /result +0.97R avg over 18
 - Combined journal labels below.
-- Last 30 days: 50 alerts · took 45 · skipped 1 · no answer 4
-  - plan result: took -0.16R avg over 38 · skipped +2.50R avg over 1 · no answer +0.75R avg over 4
-  - self-reported results: -0.15R avg over 34 · gap to the plan +0.01R per trade (34)
+- Last 30 days: 46 alerts · took 42 · skipped 1 · no answer 3
+  - plan result: took -0.08R avg over 35 · skipped +2.50R avg over 1 · no answer +1.33R avg over 3
+  - self-reported results: -0.07R avg over 31 · gap to the plan +0.01R per trade (31)
 - All time: 108 alerts · took 100 · skipped 1 · no answer 7
   - plan result: took +0.56R avg over 89 · skipped +2.50R avg over 1 · no answer +0.00R avg over 7
   - self-reported results: +0.76R avg over 84 · gap to the plan +0.18R per trade (84)
