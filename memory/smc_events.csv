@@ -56486,3 +56486,33 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-21 13:30,ZEC,30m,FVG_RETRACE,bear,,646.7,648.8,,NY AM,1h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
 2026-12-21 14:00,ZEC,15m,SWEEP,bull,641.6,,,0.199,NY AM,1h,WEAK_BEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
 2026-12-21 14:00,ZEC,15m,FVG_RETRACE,bull,,639.2,641.0,,NY AM,1h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-21 15:00,BTC,1h,FVG_RETRACE,bull,,44355.68,44682.55,,NY AM,4h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-21 14:30,BTC,30m,FVG_FILLED,bear,,45238.82,45317.93,,NY AM,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-21 15:00,BTC,30m,SWEEP,bull,44900.01,,,0.827,NY AM,1h,WEAK_BEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-21 15:00,BTC,30m,FVG_RETRACE,bull,,44284.61,44682.55,,NY AM,1h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-21 14:45,BTC,15m,BOS,bear,44900.01,,,0.88,NY AM,1h,WEAK_BEAR,with displacement,smc-1.0,Binance
+2026-12-21 14:45,BTC,15m,ORDER_BLOCK,bear,,45017.0,45183.37,,NY AM,1h,WEAK_BEAR,last bullish candle before the displacement,smc-1.0,Binance
+2026-12-21 14:45,BTC,15m,OB_INVALID,bull,,44778.4,45150.57,,NY AM,1h,WEAK_BEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-21 15:00,BTC,15m,BREAKER_RETEST,bear,,44778.4,45150.57,,NY AM,1h,WEAK_BEAR,failed order block retested from the other side,smc-1.0,Binance
+2026-12-21 15:00,BTC,15m,OB_RETEST,bear,,45017.0,45183.37,,NY AM,1h,WEAK_BEAR,first return into the order block,smc-1.0,Binance
+2026-12-21 15:15,BTC,15m,OB_INVALID,bear,,45017.0,45183.37,,Silver Bullet,1h,WEAK_BEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-21 14:45,ETH,15m,BOS,bear,1480.01,,,0.896,NY AM,1h,TRANSITION,with displacement,smc-1.0,Binance
+2026-12-21 14:45,ETH,15m,ORDER_BLOCK,bear,,1480.56,1493.68,,NY AM,1h,TRANSITION,last bullish candle before the displacement,smc-1.0,Binance
+2026-12-21 14:45,ETH,15m,OB_RETEST,bull,,1468.2,1476.42,,NY AM,1h,TRANSITION,first return into the order block,smc-1.0,Binance
+2026-12-21 14:45,ETH,15m,FVG_FILLED,bull,,1476.42,1481.39,,NY AM,1h,TRANSITION,,smc-1.0,Binance
+2026-12-21 15:15,ETH,15m,OB_RETEST,bear,,1480.56,1493.68,,Silver Bullet,1h,TRANSITION,first return into the order block,smc-1.0,Binance
+2026-12-21 15:00,SOL,30m,OB_RETEST,bull,,57.09,57.35,,NY AM,1h,TRANSITION,first return into the order block,smc-1.0,Binance
+2026-12-21 15:00,SOL,30m,FVG_FILLED,bull,,57.35,57.8,,NY AM,1h,TRANSITION,,smc-1.0,Binance
+2026-12-21 14:45,SOL,15m,OB_RETEST,bull,,57.09,57.35,,NY AM,1h,TRANSITION,first return into the order block,smc-1.0,Binance
+2026-12-21 14:45,SOL,15m,FVG_RETRACE,bull,,57.31,57.42,,NY AM,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-21 14:45,SOL,15m,FVG_FILLED,bull,,57.31,57.42,,NY AM,1h,TRANSITION,,smc-1.0,Binance
+2026-12-21 15:00,XRP,1h,SWEEP,bull,0.7483,,,0.272,NY AM,4h,UNCLEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-21 15:00,XRP,30m,SWEEP,bull,0.7483,,,0.416,NY AM,1h,STRONG_BEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-21 14:45,XRP,15m,BREAKER_RETEST,bull,,0.7453,0.7479,,NY AM,1h,STRONG_BEAR,failed order block retested from the other side,smc-1.0,Binance
+2026-12-21 14:45,XRP,15m,FVG_RETRACE,bull,,0.7462,0.7469,,NY AM,1h,STRONG_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-21 14:30,ZEC,30m,BOS,bear,643.8,,,0.055,NY AM,1h,WEAK_BEAR,no displacement,smc-1.0,Binance
+2026-12-21 14:45,ZEC,15m,CHOCH,bear,641.6,,,0.958,NY AM,1h,WEAK_BEAR,with displacement,smc-1.0,Binance
+2026-12-21 14:45,ZEC,15m,ORDER_BLOCK,bear,,642.4,645.5,,NY AM,1h,WEAK_BEAR,last bullish candle before the displacement,smc-1.0,Binance
+2026-12-21 14:45,ZEC,15m,OB_RETEST,bull,,635.1,639.2,,NY AM,1h,WEAK_BEAR,first return into the order block,smc-1.0,Binance
+2026-12-21 14:45,ZEC,15m,FVG_FILLED,bull,,639.2,641.0,,NY AM,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-21 15:00,ZEC,15m,OB_RETEST,bear,,642.4,645.5,,NY AM,1h,WEAK_BEAR,first return into the order block,smc-1.0,Binance
