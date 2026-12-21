@@ -1,23 +1,24 @@
 {
- "utc": "2026-12-21 21:11",
+ "utc": "2026-12-21 22:11",
  "verdict": {
-  "code": "MIXED",
-  "icon": "\u26c5",
-  "title": "Mixed day",
-  "meaning": "BTC has a direction, but most coins don't follow it.",
+  "code": "TREND_DOWN",
+  "icon": "\ud83c\udf27",
+  "title": "Trend day \u2193",
+  "meaning": "BTC and most coins point down on 1D / 4H / 1H.",
   "fits": [
-   "only coins whose own timeframes agree",
-   "smaller expectations"
+   "shorts with the trend, on bounces",
+   "only coins marked trend down"
   ],
   "avoid": [
-   "trading coins marked choppy"
+   "longs / buying the dip",
+   "chasing a candle that already fell"
   ]
  },
  "breadth": {
   "UP": 0,
-  "DOWN": 2,
+  "DOWN": 3,
   "RANGE": 0,
-  "CHOPPY": 3
+  "CHOPPY": 2
  },
  "coins": [
   {
@@ -35,7 +36,7 @@
    "adx": {
     "1d": 45.0,
     "4h": 14.0,
-    "1h": 38.0
+    "1h": 39.0
    },
    "vol": {
     "atr_pct": 5.24,
@@ -64,27 +65,27 @@
    },
    "crowd": {
     "funding_pct": -0.0001,
-    "oi_24h_pct": 0.3,
+    "oi_24h_pct": 2.1,
     "label": "neutral"
    },
-   "change_24h": -3.73
+   "change_24h": -3.08
   },
   {
    "coin": "ETH",
-   "verdict": "CHOPPY",
-   "permission": "NO TRADE",
-   "turning": "down",
-   "why": "timeframes disagree (1D WEAK_BEAR, 4H UNCLEAR, 1H TRANSITION)",
+   "verdict": "DOWN",
+   "permission": "SHORT allowed",
+   "turning": null,
+   "why": "1D/1H bearish, 1W WEAK_BEAR",
    "labels": {
     "1w": "WEAK_BEAR",
     "1d": "WEAK_BEAR",
     "4h": "UNCLEAR",
-    "1h": "TRANSITION"
+    "1h": "WEAK_BEAR"
    },
    "adx": {
     "1d": 36.0,
     "4h": 22.0,
-    "1h": 39.0
+    "1h": 40.0
    },
    "vol": {
     "atr_pct": 5.69,
@@ -113,10 +114,10 @@
    },
    "crowd": {
     "funding_pct": 0.0019,
-    "oi_24h_pct": -6.7,
+    "oi_24h_pct": -3.0,
     "label": "neutral"
    },
-   "change_24h": -4.63
+   "change_24h": -3.91
   },
   {
    "coin": "SOL",
@@ -133,7 +134,7 @@
    "adx": {
     "1d": 36.0,
     "4h": 21.0,
-    "1h": 46.0
+    "1h": 47.0
    },
    "vol": {
     "atr_pct": 5.45,
@@ -162,10 +163,10 @@
    },
    "crowd": {
     "funding_pct": 0.0006,
-    "oi_24h_pct": -2.5,
+    "oi_24h_pct": 1.8,
     "label": "neutral"
    },
-   "change_24h": -4.69
+   "change_24h": -3.01
   },
   {
    "coin": "XRP",
@@ -211,10 +212,10 @@
    },
    "crowd": {
     "funding_pct": 0.0003,
-    "oi_24h_pct": -3.1,
+    "oi_24h_pct": 0.0,
     "label": "neutral"
    },
-   "change_24h": -4.31
+   "change_24h": -3.34
   },
   {
    "coin": "ZEC",
@@ -231,7 +232,7 @@
    "adx": {
     "1d": 24.0,
     "4h": 16.0,
-    "1h": 27.0
+    "1h": 29.0
    },
    "vol": {
     "atr_pct": 9.3,
@@ -263,32 +264,32 @@
     "oi_24h_pct": -5.1,
     "label": "neutral"
    },
-   "change_24h": -8.12
+   "change_24h": -7.39
   }
  ],
- "alts_vs_btc_24h": -0.93,
+ "alts_vs_btc_24h": -0.54,
  "fear_greed": {
   "value": 14,
   "label": "Extreme Fear",
   "yesterday": 13
  },
  "btc_dominance": {
-  "pct": 53.004,
-  "utc": "2026-12-21 21:11",
-  "ch24": -1.23,
-  "ch7": -0.94,
+  "pct": 53.054,
+  "utc": "2026-12-21 22:11",
+  "ch24": -1.09,
+  "ch7": -0.92,
   "read": "BTC down + BTC.D down: altcoins falling less than BTC"
  },
  "events": [
   {
    "start_utc": "2026-12-23 13:30",
    "name": "US GDP (Third Estimate), 3rd Quarter 2026",
-   "hours": 40.3
+   "hours": 39.3
   },
   {
    "start_utc": "2026-12-23 13:30",
    "name": "US PCE / Personal Income and Outlays (Nov data)",
-   "hours": 40.3
+   "hours": 39.3
   }
  ],
  "blackout_now": [],
@@ -303,5 +304,5 @@
   "min_similar": 30
  },
  "note": "Explains the market. It never creates a signal and never changes a rule, a size or an approval.",
- "telegram": "\u26c5 <b>Market weather \u00b7 12-22 05:11 Beijing</b>\nVerdict: <b>Mixed day</b>\nBTC has a direction, but most coins don't follow it.\n\nBTC price trend (daily chart): <b>DOWN \u00b7 -21.2% in 30 days</b>\nStrategy alerts (need 4H and 1H to agree): 1D WEAK_BEAR \u00b7 4H RANGE \u00b7 1H STRONG_BEAR\nVolatility: high (daily range 5.2%, higher than 88% of the last year)\nUsual range: BTC usually moves \u00b11.5% in 24h; on 8 of 10 similar days it closed within \u00b13.5% (44,838 \u2013 48,048) - measured from the past, not a forecast\nCrowding: neutral (funding -0.0001%/8h, open interest +0.3% in 24h)\nAltcoins vs BTC (24h): -0.9%\nBTC dominance: 53.0% \u00b7 24h -1.23 pt \u00b7 7d -0.94 pt\n   BTC down + BTC.D down: altcoins falling less than BTC\nMood (Fear & Greed): Extreme Fear 14\n\n<b>Coins</b>\n\ud83d\udd34 BTC: trend down\n\u2198\ufe0f ETH: turning down (not confirmed)\n\u2198\ufe0f SOL: downtrend on the daily chart (not confirmed)\n\ud83d\udd34 XRP: trend down\n\u2198\ufe0f ZEC: downtrend on the daily chart (not confirmed)\n\n<b>Events</b>\n\u2022 US GDP (Third Estimate), 3rd Quarter 2026 12-23 21:30 Beijing\n\u2022 US PCE / Personal Income and Outlays (Nov data) 12-23 21:30 Beijing\n\n\u26a0\ufe0f BTC&#x27;s daily range is high (top 12% of the year): stops need room - the alerts&#x27; size at your fixed % risk already gets smaller when the stop is wider.\n\nFits today: only coins whose own timeframes agree; smaller expectations\nAvoid: trading coins marked choppy\n\n<i>Explains the market only - it never creates a signal or changes your risk rules.</i>"
+ "telegram": "\ud83c\udf27 <b>Market weather \u00b7 12-22 06:11 Beijing</b>\nVerdict: <b>Trend day \u2193</b>\nBTC and most coins point down on 1D / 4H / 1H.\n\nBTC price trend (daily chart): <b>DOWN \u00b7 -21.2% in 30 days</b>\nStrategy alerts (need 4H and 1H to agree): 1D WEAK_BEAR \u00b7 4H RANGE \u00b7 1H STRONG_BEAR\nVolatility: high (daily range 5.2%, higher than 88% of the last year)\nUsual range: BTC usually moves \u00b11.5% in 24h; on 8 of 10 similar days it closed within \u00b13.5% (44,838 \u2013 48,048) - measured from the past, not a forecast\nCrowding: neutral (funding -0.0001%/8h, open interest +2.1% in 24h)\nAltcoins vs BTC (24h): -0.5%\nBTC dominance: 53.1% \u00b7 24h -1.09 pt \u00b7 7d -0.92 pt\n   BTC down + BTC.D down: altcoins falling less than BTC\nMood (Fear & Greed): Extreme Fear 14\n\n<b>Coins</b>\n\ud83d\udd34 BTC: trend down\n\ud83d\udd34 ETH: trend down\n\u2198\ufe0f SOL: downtrend on the daily chart (not confirmed)\n\ud83d\udd34 XRP: trend down\n\u2198\ufe0f ZEC: downtrend on the daily chart (not confirmed)\n\n<b>Events</b>\n\u2022 US GDP (Third Estimate), 3rd Quarter 2026 12-23 21:30 Beijing\n\u2022 US PCE / Personal Income and Outlays (Nov data) 12-23 21:30 Beijing\n\n\u26a0\ufe0f BTC&#x27;s daily range is high (top 12% of the year): stops need room - the alerts&#x27; size at your fixed % risk already gets smaller when the stop is wider.\n\nFits today: shorts with the trend, on bounces; only coins marked trend down\nAvoid: longs / buying the dip; chasing a candle that already fell\n\n<i>Explains the market only - it never creates a signal or changes your risk rules.</i>"
 }
