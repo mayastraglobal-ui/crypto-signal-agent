@@ -56318,3 +56318,18 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-21 02:30,ZEC,15m,SWEEP,bear,669.2,,,0.133,Asia,1h,WEAK_BEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
 2026-12-21 03:00,ZEC,15m,FVG_RETRACE,bull,,658.6,660.4,,Asia,1h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
 2026-12-21 03:00,ZEC,15m,FVG_FILLED,bull,,658.6,660.4,,Asia,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-21 04:00,BTC,1h,OB_RETEST,bear,,45775.0,46135.89,,Asia,4h,RANGE,first return into the order block,smc-1.0,Binance
+2026-12-21 03:15,BTC,15m,BREAKER_RETEST,bear,,45712.16,45857.05,,Asia,1h,WEAK_BEAR,failed order block retested from the other side,smc-1.0,Binance
+2026-12-21 04:00,BTC,15m,FVG,bear,,45611.43,45703.43,0.444,Asia,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-21 04:00,ETH,4h,WEAK_BREAK,bear,1531.21,,,0.724,,1d,WEAK_BEAR,no displacement,smc-1.0,Binance
+2026-12-21 03:15,ETH,15m,FVG_RETRACE,bear,,1507.15,1512.16,,Asia,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-21 03:30,ETH,15m,FVG_FILLED,bear,,1507.15,1512.16,,Asia,1h,RANGE,,smc-1.0,Binance
+2026-12-21 03:15,SOL,15m,FVG_RETRACE,bear,,58.93,59.03,,Asia,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-21 03:15,SOL,15m,FVG_FILLED,bear,,58.93,59.03,,Asia,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-21 03:30,SOL,15m,FVG,bull,,58.93,59.08,0.432,Asia,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-21 03:45,SOL,15m,FVG_RETRACE,bull,,58.93,59.08,,Asia,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-21 04:00,SOL,15m,FVG_FILLED,bull,,58.93,59.08,,Asia,1h,TRANSITION,,smc-1.0,Binance
+2026-12-21 04:00,XRP,30m,OB_INVALID,bull,,0.7661,0.7704,,Asia,1h,UNCLEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-21 03:15,XRP,15m,FVG_RETRACE,bear,,0.7681,0.7703,,Asia,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-21 04:00,XRP,15m,OB_INVALID,bull,,0.7661,0.768,,Asia,1h,UNCLEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-21 04:00,XRP,15m,FVG,bear,,0.7667,0.7677,0.322,Asia,1h,UNCLEAR,,smc-1.0,Binance

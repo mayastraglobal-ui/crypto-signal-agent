@@ -2810,3 +2810,11 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
   - at entry: session -, conditions: overextended_entry, no_displacement
   - what happened: regime_mismatch
   - root cause / fix: (review)
+
+### SOL LONG 4h P12-LEADER-V2 v1.0 - time -0.45R
+- timestamp: 2026-12-21 04:11 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: VALIDATION result -0.45R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P12-LEADER-V2 v1.0 · asset: SOL · timeframe: 4h · regime: UNCLEAR · review: 2026-12-28
+  - signal 2026-12-19 03:59 UTC, closed 2026-12-21 03:59 UTC, stage VALIDATION
+  - MAE -0.93R / MFE +0.78R
+  - at entry: session -, conditions: htf_conflict, overextended_entry
+  - what happened: false_breakout
+  - root cause / fix: (review)

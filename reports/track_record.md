@@ -1,6 +1,6 @@
 # 📈 Signal performance
 
-Updated 2026-12-21 03:11 UTC by the hourly scan.
+Updated 2026-12-21 04:11 UTC by the hourly scan.
 
 **Scanner models · all history**. LIVE counts approved signals at entry. These results do not establish account profit. See the journal for Telegram records and /fills on your PC.
 
@@ -8,10 +8,10 @@ Updated 2026-12-21 03:11 UTC by the hourly scan.
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | LIVE | 34 | 0 | 0 | 32 | 0 | 0 | 2 | 50.0% | +0.97R | +1.95R | 0.53R |
 | PAPER | 199 | 0 | 0 | 0 | 8 | 0 | 191 | 44.5% | +0.21R | +40.23R | 36.59R |
-| VALIDATION | 34 | 1 | 0 | 0 | 0 | 0 | 33 | 42.4% | +0.09R | +2.95R | 6.48R |
+| VALIDATION | 34 | 0 | 0 | 0 | 0 | 0 | 34 | 41.2% | +0.07R | +2.50R | 6.93R |
 | TEST | 377 | 1 | 0 | 0 | 26 | 0 | 350 | 36.6% | +0.10R | +34.32R | 47.91R |
 
-644 raw rows · 576 closed across stages · 0 duplicate rows · 0 conflicting rows · 0 unknown stage rows. The last three groups are excluded.
+644 raw rows · 577 closed across stages · 0 duplicate rows · 0 conflicting rows · 0 unknown stage rows. The last three groups are excluded.
 Only closed results count. Net R includes modeled costs. Drawdown uses close order within each stage.
 
 ## Learning from losses
@@ -34,13 +34,12 @@ Closed scanner models after costs. TEST includes silent research.
 - Review shared exposure before treating these as separate mistakes.
 - No entry condition meets the review criteria yet.
 
-- VALIDATION · 19 losses in 33 closed models across 19 signal times
-- Current run · 6 losses from 3 signal times
+- VALIDATION · 20 losses in 34 closed models across 20 signal times
+- Current run · 7 losses from 4 signal times
 - 3 share 2026-12-16 15:59 UTC · BTC, ETH, XRP
-- Known at entry · overextended entry (5), no displacement (2), late entry (1)
-- Observed afterward · false breakout (4), regime mismatch (2), indicator lag (1)
+- Known at entry · overextended entry (6), htf conflict (2), no displacement (2)
+- Observed afterward · false breakout (5), regime mismatch (2), indicator lag (1)
 - Checks · 0 repeated · 0 not repeated · 0 awaiting more data
-- Review shared exposure before treating these as separate mistakes.
 - No entry condition meets the review criteria yet.
 
 - TEST · 222 losses in 350 closed models across 162 signal times
@@ -103,7 +102,7 @@ Net scanner results, never actual fills. All-coins stress assumes a shared move.
 
 ### VALIDATION
 
-- VALIDATION · 33 eligible closed models · 0 with saved groups
+- VALIDATION · 34 eligible closed models · 0 with saved groups
 - Same coin · 6 models in 3 batches · all +0.61R · split +0.30R · pick +0.30R (0 ranked)
 - Realized drawdown · all 4.29R · split 2.15R · pick 2.15R
 - Lowest total · 2026-11-16 12:29 UTC · SHORT ETH · 2 models · -2.18R

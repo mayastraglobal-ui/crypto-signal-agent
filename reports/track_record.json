@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-21 03:11",
+ "utc": "2026-12-21 04:11",
  "performance": {
   "by_stage": {
    "APPROVED": {
@@ -48,19 +48,19 @@
     "blocked": 0,
     "unfilled": 0,
     "pending": 0,
-    "open": 1,
+    "open": 0,
     "unresolved": 0,
-    "n": 33,
+    "n": 34,
     "wins": 14,
-    "win_rate": 42.4,
-    "avg_r": 0.089,
-    "total_r": 2.95,
-    "max_dd_r": 6.48,
-    "cur_loss_run": 6,
-    "max_loss_run": 6,
-    "sd": 1.361,
-    "fees_known": 33,
-    "fees_r": 1.021
+    "win_rate": 41.2,
+    "avg_r": 0.074,
+    "total_r": 2.5,
+    "max_dd_r": 6.93,
+    "cur_loss_run": 7,
+    "max_loss_run": 7,
+    "sd": 1.344,
+    "fees_known": 34,
+    "fees_r": 1.064
    },
    "TEST": {
     "label": "TEST",
@@ -97,7 +97,7 @@
   "duplicates": 0,
   "conflicts": 0,
   "unknown": 0,
-  "closed": 576
+  "closed": 577
  },
  "loss_review": {
   "excluded_times": 0,
@@ -145,11 +145,11 @@
     "patterns": []
    },
    "VALIDATION": {
-    "closed": 33,
-    "losses": 19,
-    "times": 19,
-    "streak": 6,
-    "streak_times": 3,
+    "closed": 34,
+    "losses": 20,
+    "times": 20,
+    "streak": 7,
+    "streak_times": 4,
     "largest_utc": "2026-12-16 15:59",
     "largest_count": 3,
     "coins": [
@@ -158,12 +158,12 @@
      "XRP"
     ],
     "entry": {
-     "overextended_entry": 5,
-     "no_displacement": 2,
-     "late_entry": 1
+     "overextended_entry": 6,
+     "htf_conflict": 2,
+     "no_displacement": 2
     },
     "outcomes": {
-     "false_breakout": 4,
+     "false_breakout": 5,
      "regime_mismatch": 2,
      "indicator_lag": 1
     },
@@ -398,7 +398,7 @@
    }
   },
   "VALIDATION": {
-   "eligible": 33,
+   "eligible": 34,
    "repeated": {
     "pair": [
      "TRD-H4-BREAKOUT-FDISP-FNOTEXT v1.0 30m",
