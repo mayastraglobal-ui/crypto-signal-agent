@@ -2648,6 +2648,7 @@ def main():
     gate_counts = {}                        # (id, version, tf) -> signal candles blocked by each gate
     rule_errors = {}                        # id@version -> problems while evaluating its rules
     live = []      # candidate signals
+    ml_inputs = {}  # isolated trigger snapshots for research
     SCP = scx.settings(cfg.get("signal_center"))     # 🎯 2026-10-25: TEST setups use the pullback entry (as live)
     promoted_cells = (read_json("promotions_state", args.offline) or {}).get("active") or {}
     snap = {}      # coin snapshot for report
@@ -2803,6 +2804,12 @@ def main():
                                      session=ctx["kz"][t_i] or ("outside killzones" if ctx["intraday"] else "n/a"),
                                      rsi=float(ns["rsi"](ns["close"], 14).iloc[t_i]),
                                      vol_ratio=float(df["volume"].iloc[t_i] / ns["vol_sma"](20).iloc[t_i])))
+                    try:
+                        from engine import intelligence
+                        sid = f"{base}-{tf}-{s['id']}-{fmt_ms(live[-1]['signal_time'])}"
+                        ml_inputs[sid] = intelligence.capture(df, feats, t_i, live[-1], trade_costs(cfg, d))
+                    except Exception as exc:
+                        log(f"Ranking context unavailable ({type(exc).__name__})")
                     break
         del pc
 
@@ -3111,6 +3118,7 @@ def main():
     track = track_record(started, logdf, cfg, args.offline, registry)           # 📈 the live track record + drift monitor
     challenger_report(now_txt, logdf, shadow_rows, registry, cards, cfg, args.offline,
                       data, quality, m5_by_coin, exits)
+    intelligence_report(dt.datetime.now(dt.timezone.utc), logdf, new_rows, ml_inputs, args.offline)
     weekly_review(started, logdf, registry, cfg, args.offline)          # PR 3: the Forward Test Program review
     weekly = None
     if digest.is_weekly_time(started):
@@ -3497,6 +3505,29 @@ def track_record(now, logdf, cfg, offline, registry=None):
         return tr
     except Exception as e:
         log(f"track record not built ({type(e).__name__}: {e})")
+        return None
+
+
+def intelligence_report(now, logdf, new_rows, snapshots, offline):
+    """Keep forecasts and their audit separate from the risk book and scanner decision files."""
+    try:
+        from engine import intelligence
+        ledger_path = log_path(offline, "intelligence_ledger.json")
+        previous = None
+        if os.path.exists(ledger_path):
+            with open(ledger_path, encoding="utf-8") as f:
+                previous = json.load(f)
+        ledger, report = intelligence.build(now.strftime("%Y-%m-%d %H:%M"), logdf,
+                                            {r["id"] for r in new_rows}, snapshots, previous)
+        for path, body in [(ledger_path, json.dumps(ledger, sort_keys=True, allow_nan=False)),
+                           (log_path(offline, "intelligence.json"), json.dumps(report, indent=1, allow_nan=False)),
+                           (log_path(offline, "intelligence.md"), intelligence.markdown(report))]:
+            with open(path + ".tmp", "w", encoding="utf-8") as f:
+                f.write(body + "\n")
+            os.replace(path + ".tmp", path)
+        return report
+    except Exception as exc:
+        log(f"Intelligence report unavailable ({type(exc).__name__}: {exc})")
         return None
 
 

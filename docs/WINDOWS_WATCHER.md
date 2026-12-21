@@ -75,6 +75,7 @@ Send these to your bot in Telegram (or type `/` and pick one). The bot only answ
 | `/challengers` · `/challengers 1` | List competing strategies or inspect the numbered comparison. |
 | `/adaptive` · `/adaptive BTC` | Check whether strategy results in current conditions have repeated on later scanner signals. |
 | `/regime` · `/regime BTC` | Review 4H market changes across coins or inspect one coin's closed candles and historical LIVE strategy results. |
+| `/intelligence` · `/intelligence check` · `/intelligence replay` | Review scanner forecasts, forward results and the separate historical comparison. |
 | `/rank` · `/rank check` | Review recent alerts by experimental score, then check past errors and ordering. |
 | `/execution` | Review manually recorded LIVE fills in your configured private chat. Add `7d`, `30d` or `90d` for a rolling window. |
 | `/fill` · `/fills` | Record fills for a closed LIVE trade and compare them with the alert. Use `/fills` for IDs and `/fills ID` for details. |
@@ -354,6 +355,48 @@ no fresh 4H reading or the message is already full.
 
 This view runs on the PC without extra API calls or scheduled messages. It leaves signal
 selection, risk limits, ranking, the approval buttons and manual trade control unchanged.
+
+## Scanner intelligence
+
+After the update is merged, run `windows\4_update.bat` once. Allow an hourly scan and a PC sync.
+The watcher reads `reports/intelligence.json`. All model training runs on the scanner.
+Use `/rank` for the existing PC alert journal. The scanner can record several strategy models
+for one move, including setups that never become alerts. These scores never filter signals,
+change risk or position size, promote strategies, place orders or bypass your approval.
+
+- `/intelligence` shows recent models from the last seven days, newest trigger minute first.
+  Within each minute and stage, the larger estimated net R appears first. The percentage estimates
+  the chance of a positive result **if filled**. One R is the model's planned risk. Check the status
+  because some setups have already expired or closed. Estimates can be poorly calibrated.
+- `/intelligence check` compares saved forecasts with subsequently closed scanner outcomes after
+  simulated costs. A forecast must have been saved before the closing minute. The scanner scores
+  only newly logged open setups with no recorded result or partial target. No scores are backfilled.
+  The first report can have no forward results.
+- `/intelligence replay` shows a separate diagnostic frozen on the first run. The final fifth of
+  distinct trigger minutes in each stage is held out together. Training uses only earlier closes.
+  Old rows lack the new candle snapshots. This replay cannot validate those new features.
+- Append `LIVE`, `PAPER`, `VALIDATION` or `TEST` to any command, for example
+  `/intelligence check PAPER`. A missing, future-dated or over-three-hour-old report needs a sync.
+
+Each stage trains separately on up to 180 days. A trigger minute has one unit of weight shared
+across its models. Training needs 20 distinct minutes on 10 UTC dates, with at least five minutes
+containing a gain and five containing a nonpositive result. Until then the report shows *learning*.
+Features use strategy and version, timeframe, direction, coin, time, market structure and available
+trigger context. New snapshots add momentum, volatility, volume, BTC movement, derivatives and a
+planned cost estimate. Only eligible filled outcomes with recorded costs enter the comparison.
+
+Ridge regression estimates net R with training targets capped at ±3R. Logistic regression estimates
+the positive-result probability. The reference is the historical average and positive share.
+At 100 trigger minutes across 25 days the Linux scanner also tests LightGBM and a 50/50 blend
+against the linear models on matching rows. Neither can take over the ranking. If the tree model
+is unavailable the linear estimates still work.
+
+Lower mean absolute error (MAE) and Brier score mean smaller return and probability errors.
+MAE uses actual uncapped outcomes. Calibration groups show predicted and observed positive shares
+with model counts. Ordering measures how often two comparable models from the same minute were
+ranked correctly. Tied outcomes or scores equal at two decimals are excluded. Minutes count equally.
+Few comparisons can give misleading percentages. LIVE here means a LIVE-stage scanner model.
+Use `/execution` for your actual fills.
 
 ## Experimental signal ranking
 

@@ -4,3 +4,5 @@ requests>=2.28
 pyyaml>=6.0
 tzdata>=2023.3
 matplotlib>=3.7
+# Tree challenger on Linux runners only. Windows watchers just read the report.
+lightgbm>=4.5,<5; sys_platform == "linux" and platform_machine == "x86_64"
