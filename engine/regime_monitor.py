@@ -11,7 +11,7 @@ FRAMES = ("1d", "4h", "1h")
 WINDOW = 6
 
 
-def _family(label):
+def family_name(label):
     if label in regime.BULL:
         return "uptrend"
     if label in regime.BEAR:
@@ -31,10 +31,15 @@ class Reading:
     count: int
     previous: str | None
     changes: int | None
+    events: tuple = ()
+
+    def overlays(self):
+        vol = (self.volatility + " volatility",) if self.volatility in ("high", "normal", "low") else ()
+        return vol + self.events
 
     def phase(self):
         # Historical labels have no expansion direction. Count the expansion, not its direction.
-        name = _family(self.label)
+        name = family_name(self.label)
         if name == "unclear":
             return name
         if self.previous and self.count == 1:
@@ -43,14 +48,28 @@ class Reading:
         return f"{name} · {bars} closes"
 
 
-def _reading(times, labels, rec, tf, now_ms):
+def _events(features):
+    """Only events already visible at this close. No outcome tags or order book assumptions."""
+    if features is None or features.empty:
+        return ()
+    row = features.iloc[-1]
+    events = []
+    if (math.isfinite(row["range_atr"]) and row["range_atr"] >= 2
+            and math.isfinite(row["rel_vol"]) and row["rel_vol"] >= 2):
+        events.append("liquidity shock proxy")
+    if features[["failed_breakout_up", "failed_breakout_down"]].tail(3).any().any():
+        events.append("failed breakout")
+    return tuple(events)
+
+
+def _reading(times, labels, rec, tf, now_ms, features=None):
     step = TF_MS[tf]
     closed = now_ms // step * step - 1
     if not len(times) or len(times) != len(labels) or times[-1] != closed or labels[-1] != rec["label"]:
         return None
     history = []
     for i, label in enumerate(reversed(labels)):
-        family = _family(label)
+        family = family_name(label)
         if times[-1-i] != closed - step * i or family == "unclear":
             break
         history.append(family)
@@ -60,9 +79,13 @@ def _reading(times, labels, rec, tf, now_ms):
     if len(history) >= WINDOW:
         changes = sum(a != b for a, b in zip(history[:WINDOW-1], history[1:WINDOW]))
     atr = rec.get("values", {}).get("atr_ratio")
+    try:
+        events = _events(features)
+    except (KeyError, TypeError, ValueError, OverflowError):
+        events = ()
     return Reading(closed, rec["label"], regime.direction(rec["label"], rec.get("expansion_dir")),
                    rec.get("confidence", "unknown"), rec.get("states", {}).get("volatility", "unknown"),
-                   atr if atr is not None and math.isfinite(atr) else None, count, previous, changes)
+                   atr if atr is not None and math.isfinite(atr) else None, count, previous, changes, events)
 
 
 def snapshot(coin, pc, quality, now_ms):
@@ -74,13 +97,23 @@ def snapshot(coin, pc, quality, now_ms):
         rec = pc["recs"].get(tf)
         if not series or not rec or quality.get(key, {}).get("state") != data_quality.GOOD:
             continue
-        reading = _reading(*series, rec, tf, now_ms)
+        reading = _reading(*series, rec, tf, now_ms, pc.get("context_features", {}).get(tf))
         if reading:
             result[tf] = reading
     return result
 
 
-def _fresh(snapshot, now_ms):
+def signal_context(snapshot, tf, signal_ms, label):
+    """Require the exact regime candle that was available at the signal, even for a delayed scan."""
+    frame = lifecycle.regime_tf(tf)
+    reading = snapshot.get(frame)
+    expected = (signal_ms + 1) // TF_MS[frame] * TF_MS[frame] - 1
+    if not reading or reading.close_ms != expected or reading.label != label:
+        return ""
+    return ";".join(reading.overlays())
+
+
+def fresh(snapshot, now_ms):
     # Expire each timeframe independently while a refresh is pending or failed.
     return {tf: r for tf, r in snapshot.items() if r.close_ms == now_ms // TF_MS[tf] * TF_MS[tf] - 1}
 
@@ -119,7 +152,7 @@ def summary(current, side=None):
 
 
 def alert_note(snapshot, side, now_ms):
-    current = _fresh(snapshot, now_ms)
+    current = fresh(snapshot, now_ms)
     return "At delivery · " + summary(current, side) if "4h" in current else ""
 
 
@@ -153,7 +186,7 @@ def report(snapshots, coins, watch, fit, arg, now_ms):
     coin = (arg or "").strip().upper().removesuffix("-USDT-SWAP").removesuffix("USDT")
     if coin and coin not in coins:
         return "Use /regime or /regime followed by a watched coin, for example /regime BTC."
-    current = {c: _fresh(snapshots.get(c, {}), now_ms) for c in coins}
+    current = {c: fresh(snapshots.get(c, {}), now_ms) for c in coins}
     if not any(current.values()):
         return "No fresh closed candles yet. Try /regime again after the next watcher scan."
     if not coin:

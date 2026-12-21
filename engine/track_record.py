@@ -258,7 +258,14 @@ def build(logdf, now_utc, research=None, program=None, prev=None, S=None, alerts
         overlap = signal_overlap.build(closed, now_utc, REPORT_STAGES) if performance is not None else None
     except Exception:  # Optional analysis is independent of pauses and loss review.
         overlap = None
-    return dict(utc=now_utc, performance=performance, loss_review=review, overlap=overlap, settings=S, total=total,
+    try:
+        from engine import adaptive
+        history = (prev or {}).get("adaptive")
+        analysis = adaptive.build(closed, now_utc, REPORT_STAGES, history) if performance is not None else None
+    except Exception:  # Never let optional research change the drift monitor.
+        analysis = None
+    return dict(utc=now_utc, performance=performance, loss_review=review, overlap=overlap, adaptive=analysis,
+                settings=S, total=total,
                 yours=yours, silent=silent,
                 alerts_known=alerts is not None,
                 by_stage=by_stage, pairs=pairs, paused=paused, resumed=resumed, curve=curve_rows,
@@ -293,6 +300,12 @@ def md_lines(tr):
             L += signal_overlap.markdown(tr["overlap"])
         except Exception:
             L += ["Signal overlap unavailable.", ""]
+    if tr.get("adaptive") is not None:
+        try:
+            from engine import adaptive
+            L += adaptive.markdown(tr["adaptive"])
+        except Exception:
+            L += ["Adaptive analysis unavailable.", ""]
     L += ["## Drift monitor coverage", "", tr["note"], "",
           "| Scope | Closed | Win % | Average | Total | Worst drawdown | Longest losing run |",
           "|---|---:|---:|---:|---:|---:|---:|"]

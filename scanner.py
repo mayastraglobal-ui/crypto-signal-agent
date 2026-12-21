@@ -858,7 +858,7 @@ def prepare_coin(sym, base, data, quality, tfs, cfg, derivs=None, btc=None, flow
     add_h4_context(pairs)
 
     # market regime per timeframe: the report record, and the full history for the gates
-    recs, reg_hist, rg_ser = {}, {}, {}
+    recs, reg_hist, rg_ser, context_features = {}, {}, {}, {}
     for rtf in rg_cfg["timeframes"]:
         df_r, q = data.get((sym, rtf)), quality.get((base, rtf))
         if df_r is None or len(df_r) == 0 or (q is not None and q["state"] == dq.UNSAFE):
@@ -870,6 +870,8 @@ def prepare_coin(sym, base, data, quality, tfs, cfg, derivs=None, btc=None, flow
         f_r = pairs[rtf][1] if rtf in pairs else fe.compute(df_r, TF_MS[rtf], fe_cfg)
         r_r = rg.compute(df_r, rtf, f_r, rg_cfg)
         recs[rtf] = rg.describe(r_r, -1, rg_cfg)
+        if rtf in ("1d", "4h", "1h"):
+            context_features[rtf] = f_r.tail(3)
         rg_ser[(base, rtf)] = (df_r["close_time"].to_numpy(), r_r["label"].to_numpy())
         reg_hist[rtf] = pd.DataFrame({"close_time": df_r["close_time"].to_numpy(),
                                       "label": r_r["label"].to_numpy(dtype=object),
@@ -893,7 +895,7 @@ def prepare_coin(sym, base, data, quality, tfs, cfg, derivs=None, btc=None, flow
         df["_atr"] = ns["atr"](14)
         frames[tf] = dict(df=df, feats=feats, ns=ns, reg=reg, n=len(df))
     add_trend4h(frames)
-    return dict(frames=frames, smc=smc_out, recs=recs, rg_series=rg_ser)
+    return dict(frames=frames, smc=smc_out, recs=recs, rg_series=rg_ser, context_features=context_features)
 
 
 def fast_trend(close):
@@ -1649,10 +1651,12 @@ LOG_COLS = ["id", "signal_time_utc", "coin", "tf", "strategy", "direction", "ent
             "market_type",                                          # Forward Test Program: the market at the signal
             "fees_r",                                               # PR 3: fees + funding of a closed signal, in R
             "structure_4h",                                         # 🧭 4H location at the entry (verdict;loc;trend)
-            "scan_group"]                                           # hourly correlation group when first logged
+            "scan_group",                                           # hourly correlation group when first logged
+            "market_context"]                                       # closed-candle overlays, never outcome tags
 TEXT_COLS = ["closed_time_utc", "version", "stage", "tp_split", "conditions", "regime_at_entry", "session", "tags",
              "state", "state_note", "entry_time_utc", "sim_tf", "confirm_5m_utc", "smc_5m", "close_reason",
-             "warnings", "next_action", "risk_blocks", "entry_type", "market_type", "structure_4h", "scan_group"]
+             "warnings", "next_action", "risk_blocks", "entry_type", "market_type", "structure_4h", "scan_group",
+             "market_context"]
 EVENT_COLS = ["time_utc", "id", "coin", "tf", "strategy", "version", "stage", "from_state", "to_state", "price", "note"]
 
 
@@ -2654,6 +2658,7 @@ def main():
     ev_frames = {tf: [] for tf in tfs}      # candle evidence input, per timeframe
     rg_cfg = rg.settings(cfg.get("regime"))
     regimes = {}
+    context_by_coin = {}
     daily_hlc = {}                          # coin -> closed 1D (high, low, close), for the market weather
     rg_series = {}                          # (coin, tf) -> (close_time array, label array) for stamping
     lb = int(cfg["signals"]["lookback_bars"])
@@ -2684,6 +2689,11 @@ def main():
         if m5 is not None:
             m5_by_coin[base] = m5
         rg_series.update(pc["rg_series"])
+        try:
+            from engine import regime_monitor
+            context_by_coin[base] = regime_monitor.snapshot(base, pc, quality, int(started.timestamp() * 1000))
+        except Exception as exc:
+            log(f"{base} market context unavailable ({type(exc).__name__})")
         verdict_now, reason = rg.permission(pc["recs"])
         regimes[base] = dict(timeframes=pc["recs"], permission=verdict_now, permission_reason=reason)
         d1 = data.get((sym, "1d"))           # upgrade 10: the market weather's volatility and usual 24h move
@@ -3000,6 +3010,12 @@ def main():
                    entry_type=p["entry_type"], limit_bars=p["limit_bars"] or np.nan,
                    inval_level=p.get("inval") if p.get("inval") is not None else np.nan,
                    market_type=p.get("market_type") or "", structure_4h=p.get("structure_4h") or "")
+        if p["coin"] in context_by_coin:
+            try:
+                row["market_context"] = regime_monitor.signal_context(
+                    context_by_coin[p["coin"]], p["timeframe"], p["signal_ms"], row["regime_at_entry"])
+            except Exception as exc:
+                log(f"{sid} market context unavailable ({type(exc).__name__})")
         if p["state"] == pos.AWAITING_FILL:
             row.update(entry_time_utc="", bars_5m=0,
                        state_note=f"limit order at {p['entry']:g}, valid {p['limit_bars']} {p['timeframe']} candles",

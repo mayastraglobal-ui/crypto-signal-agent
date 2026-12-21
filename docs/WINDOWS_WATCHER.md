@@ -72,6 +72,7 @@ Send these to your bot in Telegram (or type `/` and pick one). The bot only answ
 | `/memory` · `/memory breakout` · `/memory 1` | Find an experiment and read its results, next test and later scanner evidence. |
 | `/evaluate` · `/evaluate TEST 1` | Check strategy evidence and weaknesses before reviewing a proposal. |
 | `/lessons` · `/lessons PAPER` | Review overlapping losses and check whether patterns recur. Choose LIVE, PAPER, VALIDATION or TEST. |
+| `/adaptive` · `/adaptive BTC` | Check whether strategy results in current conditions have repeated on later scanner signals. |
 | `/regime` · `/regime BTC` | Review 4H market changes across coins or inspect one coin's closed candles and historical LIVE strategy results. |
 | `/rank` · `/rank check` | Review recent alerts by experimental score, then check past errors and ordering. |
 | `/execution` | Review manually recorded LIVE fills in your configured private chat. Add `7d`, `30d` or `90d` for a rolling window. |
@@ -108,6 +109,42 @@ Send these to your bot in Telegram (or type `/` and pick one). The bot only answ
 
 The follow-up messages come about 10–30 seconds after each 5-minute candle closes. They remind you what to do; they
 don't replace the stop-loss and TP orders on OKX, so always put those on OKX as soon as you enter.
+
+## Adaptive market intelligence
+
+After the upgrade merges, run `windows\4_update.bat` once. Allow an hourly scan and a PC refresh.
+Use `/adaptive` for the LIVE overview or `/adaptive BTC` for details. Replace BTC with a watched coin.
+Use `/adaptive BTC PAPER` or `/adaptive BTC TEST` to change stages. The hourly
+`reports/track_record.md` and JSON also cover VALIDATION and strategies outside the watch list.
+
+The coin selects the current market conditions. Each strategy's history pools coins and directions
+within its stage, version and timeframe. Returns are scanner simulations after costs in units of
+planned risk (R). Several coins at the same signal minute contribute their average once. Numbers in
+parentheses count distinct signal minutes. Check `/fills` for personal execution results.
+
+- **Conditions** come from the latest good closed 1D, 4H or 1H candle used by that strategy.
+  Shorter strategies use 1H. Uptrends and downtrends each combine strong and weak readings.
+  Other groups cover ranges, volatile ranges, compression, expansion and transition.
+- **Additional conditions** include high, normal or low volatility, a failed breakout detected
+  during the last three closes and a liquidity shock proxy. The proxy requires both candle range
+  of at least twice the prior ATR and at least twice normal volume. It cannot measure order book
+  depth. These groups overlap and are evaluated separately. Only newly logged signals with
+  matching candle times and labels receive these fields. Later trade outcomes never supply them.
+- **Collecting** means no stable baseline yet. The hourly scan freezes a baseline once at least
+  10 distinct signal minutes span at least five UTC dates, the average is at least 0.10R from
+  zero and its sign survives removing the most influential day in that direction.
+- **Checking** compares the frozen average to closed signals triggered strictly after that scan.
+  Only unique closed models with known costs and valid timestamps count. A missing baseline
+  starts a new check from the current scan. Earlier history cannot confirm itself.
+- **Positive repeated** or **negative repeated** requires the same evidence in the later sample,
+  including the same sign over its last five signal minutes. **Weakened** or **loss pattern faded**
+  means the overall or recent average no longer supports the baseline direction.
+  **Mixed** means the later evidence misses the stability test. A later sample with enough data
+  goes stale after 30 days without another qualifying signal. The PC rejects future reports and
+  reports older than three hours and expires each candle independently.
+
+These are exploratory observations. A repeated result can happen by chance. The report cannot
+approve trades, promote strategies, override risk checks, change sizing or pause signals.
 
 ## Correlated signals
 
