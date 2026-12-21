@@ -56516,3 +56516,21 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-21 14:45,ZEC,15m,OB_RETEST,bull,,635.1,639.2,,NY AM,1h,WEAK_BEAR,first return into the order block,smc-1.0,Binance
 2026-12-21 14:45,ZEC,15m,FVG_FILLED,bull,,639.2,641.0,,NY AM,1h,WEAK_BEAR,,smc-1.0,Binance
 2026-12-21 15:00,ZEC,15m,OB_RETEST,bear,,642.4,645.5,,NY AM,1h,WEAK_BEAR,first return into the order block,smc-1.0,Binance
+2026-12-21 15:30,BTC,15m,BREAKER_RETEST,bull,,45017.0,45183.37,,Silver Bullet,1h,WEAK_BEAR,failed order block retested from the other side,smc-1.0,Binance
+2026-12-21 16:00,ETH,4h,FVG_RETRACE,bull,,1448.14,1481.39,,,1d,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-21 16:00,SOL,4h,FVG,bear,,57.94,58.91,0.764,,1d,WEAK_BEAR,,smc-1.0,Binance
+2026-12-21 16:00,XRP,4h,SWEEP,bull,0.7483,,,0.151,,1d,WEAK_BEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-21 16:00,XRP,4h,FVG,bear,,0.7594,0.7645,0.352,,1d,WEAK_BEAR,,smc-1.0,Binance
+2026-12-21 16:00,XRP,1h,FVG_FILLED,bull,,0.7462,0.7483,,Silver Bullet,4h,UNCLEAR,,smc-1.0,Binance
+2026-12-21 16:00,XRP,30m,FVG_FILLED,bull,,0.7462,0.7483,,Silver Bullet,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-21 15:45,XRP,15m,SWEEP,bull,0.7467,,,0.194,Silver Bullet,1h,STRONG_BEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-21 15:45,XRP,15m,FVG_FILLED,bull,,0.7462,0.7469,,Silver Bullet,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-21 16:00,ZEC,1h,FVG_RETRACE,bull,,611.91,622.57,,Silver Bullet,4h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-21 15:30,ZEC,30m,FVG_FILLED,bull,,630.64,636.14,,Silver Bullet,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-21 16:00,ZEC,30m,SWEEP,bull,624.36,,,0.597,Silver Bullet,1h,WEAK_BEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-21 16:00,ZEC,30m,FVG_RETRACE,bull,,614.03,622.57,,Silver Bullet,1h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-21 16:00,ZEC,30m,FVG,bear,,630.6,637.0,0.951,Silver Bullet,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-21 15:30,ZEC,15m,OB_INVALID,bull,,635.1,639.2,,Silver Bullet,1h,WEAK_BEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-21 15:45,ZEC,15m,BREAKER_RETEST,bull,,615.3,620.8,,Silver Bullet,1h,WEAK_BEAR,failed order block retested from the other side,smc-1.0,Binance
+2026-12-21 15:45,ZEC,15m,FVG_RETRACE,bull,,617.55,622.57,,Silver Bullet,1h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-21 15:45,ZEC,15m,FVG,bear,,630.6,640.1,1.801,Silver Bullet,1h,WEAK_BEAR,,smc-1.0,Binance

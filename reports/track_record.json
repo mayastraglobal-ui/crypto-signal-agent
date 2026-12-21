@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-21 15:16",
+ "utc": "2026-12-21 16:11",
  "performance": {
   "by_stage": {
    "APPROVED": {
@@ -502,6 +502,2046 @@
     "batches": 0,
     "models": 0,
     "ranked": 0
+   }
+  }
+ },
+ "adaptive": {
+  "LIVE": {
+   "donchian_breakout-VEXIT-FDISP@1.0|4h": {
+    "expansion": {
+     "base": {
+      "n": 1,
+      "days": 1,
+      "avg_r": 2.481,
+      "sign": 0,
+      "recent_r": 2.481,
+      "last_utc": "2026-12-03 19:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   },
+   "donchian_breakout-VEXIT@1.0|4h": {
+    "expansion": {
+     "base": {
+      "n": 1,
+      "days": 1,
+      "avg_r": -0.533,
+      "sign": 0,
+      "recent_r": -0.533,
+      "last_utc": "2026-12-04 23:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   }
+  },
+  "PAPER": {
+   "P01-BREAKOUT-V1-FRETEST@1.0|4h": {
+    "downtrend": {
+     "base": {
+      "n": 1,
+      "days": 1,
+      "avg_r": -1.0307,
+      "sign": 0,
+      "recent_r": -1.0307,
+      "last_utc": "2026-12-16 15:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   },
+   "P01-BREAKOUT-V2@1.0|30m": {
+    "downtrend": {
+     "base": {
+      "n": 1,
+      "days": 1,
+      "avg_r": -1.029,
+      "sign": 0,
+      "recent_r": -1.029,
+      "last_utc": "2026-12-05 12:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   },
+   "TRD-H4-BREAKOUT-S3@1.0|1h": {
+    "downtrend": {
+     "base": {
+      "n": 8,
+      "days": 4,
+      "avg_r": 0.6674,
+      "sign": 0,
+      "recent_r": -0.1195,
+      "last_utc": "2026-12-16 17:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    },
+    "expansion": {
+     "base": {
+      "n": 4,
+      "days": 3,
+      "avg_r": -0.5388,
+      "sign": 0,
+      "recent_r": -0.5388,
+      "last_utc": "2026-12-03 12:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    },
+    "transition": {
+     "base": {
+      "n": 1,
+      "days": 1,
+      "avg_r": 2.467,
+      "sign": 0,
+      "recent_r": 2.467,
+      "last_utc": "2026-11-19 21:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   },
+   "donchian_breakout-VEXIT-FDISP-FRETEST@1.0|4h": {
+    "downtrend": {
+     "base": {
+      "n": 1,
+      "days": 1,
+      "avg_r": -1.028,
+      "sign": 0,
+      "recent_r": -1.028,
+      "last_utc": "2026-12-16 15:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    },
+    "expansion": {
+     "base": {
+      "n": 4,
+      "days": 3,
+      "avg_r": 1.019,
+      "sign": 0,
+      "recent_r": 1.019,
+      "last_utc": "2026-12-05 15:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   },
+   "donchian_breakout-VEXIT-FDISP-S1-FRETEST@1.0|4h": {
+    "downtrend": {
+     "base": {
+      "n": 1,
+      "days": 1,
+      "avg_r": -1.028,
+      "sign": 0,
+      "recent_r": -1.028,
+      "last_utc": "2026-12-16 15:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   },
+   "donchian_breakout-VEXIT-FDISP-S1@1.0|4h": {
+    "downtrend": {
+     "base": {
+      "n": 1,
+      "days": 1,
+      "avg_r": -1.0315,
+      "sign": 0,
+      "recent_r": -1.0315,
+      "last_utc": "2026-12-16 15:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   },
+   "donchian_breakout-VEXIT-FDISP-S2@1.0|4h": {
+    "downtrend": {
+     "base": {
+      "n": 2,
+      "days": 2,
+      "avg_r": -0.783,
+      "sign": 0,
+      "recent_r": -0.783,
+      "last_utc": "2026-12-16 15:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    },
+    "expansion": {
+     "base": {
+      "n": 8,
+      "days": 4,
+      "avg_r": 0.3963,
+      "sign": 0,
+      "recent_r": 0.5504,
+      "last_utc": "2026-12-05 15:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   },
+   "donchian_breakout-VEXIT-FDISP@1.0|4h": {
+    "downtrend": {
+     "base": {
+      "n": 9,
+      "days": 7,
+      "avg_r": 0.9757,
+      "sign": 0,
+      "recent_r": 0.1939,
+      "last_utc": "2026-11-20 19:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    },
+    "expansion": {
+     "base": {
+      "n": 4,
+      "days": 2,
+      "avg_r": 0.7831,
+      "sign": 0,
+      "recent_r": 0.7831,
+      "last_utc": "2026-11-21 03:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    },
+    "uptrend": {
+     "base": {
+      "n": 1,
+      "days": 1,
+      "avg_r": -1.084,
+      "sign": 0,
+      "recent_r": -1.084,
+      "last_utc": "2026-10-21 15:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   },
+   "donchian_breakout-VEXIT-FRETEST@1.0|4h": {
+    "downtrend": {
+     "base": {
+      "n": 3,
+      "days": 3,
+      "avg_r": -0.818,
+      "sign": 0,
+      "recent_r": -0.818,
+      "last_utc": "2026-12-16 15:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    },
+    "expansion": {
+     "base": {
+      "n": 6,
+      "days": 4,
+      "avg_r": 0.6964,
+      "sign": 0,
+      "recent_r": 1.0408,
+      "last_utc": "2026-12-05 15:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   },
+   "donchian_breakout-VEXIT-S4-FRETEST-S4@1.0|4h": {
+    "downtrend": {
+     "base": {
+      "n": 1,
+      "days": 1,
+      "avg_r": -1.0307,
+      "sign": 0,
+      "recent_r": -1.0307,
+      "last_utc": "2026-12-16 15:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   },
+   "donchian_breakout-VEXIT-S4@1.0|4h": {
+    "downtrend": {
+     "base": {
+      "n": 6,
+      "days": 5,
+      "avg_r": 0.2068,
+      "sign": 0,
+      "recent_r": -0.2405,
+      "last_utc": "2026-12-04 23:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    },
+    "expansion": {
+     "base": {
+      "n": 6,
+      "days": 4,
+      "avg_r": 0.185,
+      "sign": 0,
+      "recent_r": 0.1542,
+      "last_utc": "2026-12-05 15:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   },
+   "donchian_breakout-VEXIT-S4@1.1|4h": {
+    "downtrend": {
+     "base": {
+      "n": 4,
+      "days": 3,
+      "avg_r": 1.1396,
+      "sign": 0,
+      "recent_r": 1.1396,
+      "last_utc": "2026-11-13 03:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   },
+   "donchian_breakout-VEXIT@1.0|4h": {
+    "downtrend": {
+     "base": {
+      "n": 13,
+      "days": 7,
+      "avg_r": 0.8739,
+      "sign": 1,
+      "recent_r": -0.6775,
+      "last_utc": "2026-11-20 19:59"
+     },
+     "frozen_utc": "2026-12-21 16:11",
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "checking"
+    },
+    "expansion": {
+     "base": {
+      "n": 4,
+      "days": 2,
+      "avg_r": 0.6764,
+      "sign": 0,
+      "recent_r": 0.6764,
+      "last_utc": "2026-11-21 03:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    },
+    "uptrend": {
+     "base": {
+      "n": 1,
+      "days": 1,
+      "avg_r": -1.084,
+      "sign": 0,
+      "recent_r": -1.084,
+      "last_utc": "2026-10-21 15:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   },
+   "donchian_breakout@1.0|4h": {
+    "downtrend": {
+     "base": {
+      "n": 9,
+      "days": 5,
+      "avg_r": 0.483,
+      "sign": 0,
+      "recent_r": 0.423,
+      "last_utc": "2026-11-20 19:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    },
+    "expansion": {
+     "base": {
+      "n": 4,
+      "days": 2,
+      "avg_r": 0.2049,
+      "sign": 0,
+      "recent_r": 0.2049,
+      "last_utc": "2026-11-21 03:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    },
+    "uptrend": {
+     "base": {
+      "n": 1,
+      "days": 1,
+      "avg_r": -1.084,
+      "sign": 0,
+      "recent_r": -1.084,
+      "last_utc": "2026-10-21 15:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   }
+  },
+  "VALIDATION": {
+   "P01-BREAKOUT-V3@1.0|4h": {
+    "downtrend": {
+     "base": {
+      "n": 3,
+      "days": 2,
+      "avg_r": -0.2949,
+      "sign": 0,
+      "recent_r": -0.2949,
+      "last_utc": "2026-12-16 15:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    },
+    "expansion": {
+     "base": {
+      "n": 5,
+      "days": 3,
+      "avg_r": 0.9585,
+      "sign": 0,
+      "recent_r": 0.9585,
+      "last_utc": "2026-12-05 15:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   },
+   "P12-LEADER-V2@1.0|4h": {
+    "downtrend": {
+     "base": {
+      "n": 3,
+      "days": 2,
+      "avg_r": -0.319,
+      "sign": 0,
+      "recent_r": -0.319,
+      "last_utc": "2026-12-06 11:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    },
+    "range": {
+     "base": {
+      "n": 2,
+      "days": 2,
+      "avg_r": -1.029,
+      "sign": 0,
+      "recent_r": -1.029,
+      "last_utc": "2026-12-01 07:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    },
+    "transition": {
+     "base": {
+      "n": 1,
+      "days": 1,
+      "avg_r": -1.037,
+      "sign": 0,
+      "recent_r": -1.037,
+      "last_utc": "2026-12-09 15:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   },
+   "TRD-H4-BREAKOUT-FDISP-FNOTEXT@1.0|30m": {
+    "range": {
+     "base": {
+      "n": 3,
+      "days": 2,
+      "avg_r": 0.1013,
+      "sign": 0,
+      "recent_r": 0.1013,
+      "last_utc": "2026-11-19 15:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   },
+   "TRD-H4-BREAKOUT-S3-FDISP-FNOTEXT@1.0|30m": {
+    "downtrend": {
+     "base": {
+      "n": 1,
+      "days": 1,
+      "avg_r": 2.474,
+      "sign": 0,
+      "recent_r": 2.474,
+      "last_utc": "2026-11-14 15:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    },
+    "range": {
+     "base": {
+      "n": 3,
+      "days": 2,
+      "avg_r": 0.0977,
+      "sign": 0,
+      "recent_r": 0.0977,
+      "last_utc": "2026-11-19 15:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   },
+   "donchian_breakout-VEXIT-S4-FDISP@1.0|4h": {
+    "downtrend": {
+     "base": {
+      "n": 1,
+      "days": 1,
+      "avg_r": -1.028,
+      "sign": 0,
+      "recent_r": -1.028,
+      "last_utc": "2026-11-14 23:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    },
+    "expansion": {
+     "base": {
+      "n": 3,
+      "days": 1,
+      "avg_r": 1.2387,
+      "sign": 0,
+      "recent_r": 1.2387,
+      "last_utc": "2026-11-14 23:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   }
+  },
+  "TEST": {
+   "P01-BREAKOUT-V1@1.0|4h": {
+    "downtrend": {
+     "base": {
+      "n": 7,
+      "days": 6,
+      "avg_r": 0.0779,
+      "sign": 0,
+      "recent_r": -0.1725,
+      "last_utc": "2026-12-16 15:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    },
+    "expansion": {
+     "base": {
+      "n": 10,
+      "days": 6,
+      "avg_r": 0.7084,
+      "sign": 1,
+      "recent_r": 1.0035,
+      "last_utc": "2026-12-05 15:59"
+     },
+     "frozen_utc": "2026-12-21 16:11",
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "checking"
+    },
+    "uptrend": {
+     "base": {
+      "n": 1,
+      "days": 1,
+      "avg_r": -1.084,
+      "sign": 0,
+      "recent_r": -1.084,
+      "last_utc": "2026-10-21 15:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   },
+   "P01-BREAKOUT-V2@1.0|15m": {
+    "downtrend": {
+     "base": {
+      "n": 13,
+      "days": 8,
+      "avg_r": 0.1098,
+      "sign": 0,
+      "recent_r": 0.0804,
+      "last_utc": "2026-12-16 15:44"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    },
+    "expansion": {
+     "base": {
+      "n": 4,
+      "days": 3,
+      "avg_r": -1.0793,
+      "sign": 0,
+      "recent_r": -1.0793,
+      "last_utc": "2026-12-03 12:14"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    },
+    "uptrend": {
+     "base": {
+      "n": 2,
+      "days": 1,
+      "avg_r": -1.0185,
+      "sign": 0,
+      "recent_r": -1.0185,
+      "last_utc": "2026-10-21 14:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   },
+   "P01-BREAKOUT-V2@1.0|1h": {
+    "expansion": {
+     "base": {
+      "n": 14,
+      "days": 10,
+      "avg_r": -0.1346,
+      "sign": 0,
+      "recent_r": -0.9372,
+      "last_utc": "2026-12-04 22:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    },
+    "uptrend": {
+     "base": {
+      "n": 2,
+      "days": 1,
+      "avg_r": -0.9575,
+      "sign": 0,
+      "recent_r": -0.9575,
+      "last_utc": "2026-10-21 14:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   },
+   "P01-BREAKOUT-V2@1.0|30m": {
+    "downtrend": {
+     "base": {
+      "n": 11,
+      "days": 9,
+      "avg_r": 0.017,
+      "sign": 0,
+      "recent_r": 0.0959,
+      "last_utc": "2026-12-05 12:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    },
+    "expansion": {
+     "base": {
+      "n": 18,
+      "days": 11,
+      "avg_r": -0.0018,
+      "sign": 0,
+      "recent_r": -0.4683,
+      "last_utc": "2026-12-05 12:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    },
+    "uptrend": {
+     "base": {
+      "n": 2,
+      "days": 1,
+      "avg_r": 0.1195,
+      "sign": 0,
+      "recent_r": 0.1195,
+      "last_utc": "2026-10-21 14:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   },
+   "P01-BREAKOUT-V3@1.0|4h": {
+    "downtrend": {
+     "base": {
+      "n": 10,
+      "days": 6,
+      "avg_r": 0.7846,
+      "sign": 1,
+      "recent_r": -0.653,
+      "last_utc": "2026-11-20 19:59"
+     },
+     "frozen_utc": "2026-12-21 16:11",
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "checking"
+    },
+    "expansion": {
+     "base": {
+      "n": 2,
+      "days": 2,
+      "avg_r": 0.1405,
+      "sign": 0,
+      "recent_r": 0.1405,
+      "last_utc": "2026-11-21 03:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   },
+   "P01-BREAKOUT-V4@1.0|4h": {
+    "downtrend": {
+     "base": {
+      "n": 4,
+      "days": 4,
+      "avg_r": -1.042,
+      "sign": 0,
+      "recent_r": -1.042,
+      "last_utc": "2026-12-16 15:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    },
+    "expansion": {
+     "base": {
+      "n": 6,
+      "days": 4,
+      "avg_r": 0.7515,
+      "sign": 0,
+      "recent_r": 0.6012,
+      "last_utc": "2026-12-04 23:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   },
+   "P01-BREAKOUT-V5@1.0|1h": {
+    "downtrend": {
+     "base": {
+      "n": 1,
+      "days": 1,
+      "avg_r": -1.102,
+      "sign": 0,
+      "recent_r": -1.102,
+      "last_utc": "2026-10-12 23:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    },
+    "expansion": {
+     "base": {
+      "n": 11,
+      "days": 9,
+      "avg_r": -0.6915,
+      "sign": -1,
+      "recent_r": -0.4893,
+      "last_utc": "2026-12-05 12:59"
+     },
+     "frozen_utc": "2026-12-21 16:11",
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "checking"
+    }
+   },
+   "P01-BREAKOUT-V5@1.0|30m": {
+    "downtrend": {
+     "base": {
+      "n": 4,
+      "days": 4,
+      "avg_r": -1.0893,
+      "sign": 0,
+      "recent_r": -1.0893,
+      "last_utc": "2026-11-24 15:29"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    },
+    "expansion": {
+     "base": {
+      "n": 4,
+      "days": 2,
+      "avg_r": -0.8765,
+      "sign": 0,
+      "recent_r": -0.8765,
+      "last_utc": "2026-11-21 04:29"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   },
+   "P02-EMA-PULLBACK-V1@1.0|4h": {
+    "downtrend": {
+     "base": {
+      "n": 1,
+      "days": 1,
+      "avg_r": -0.459,
+      "sign": 0,
+      "recent_r": -0.459,
+      "last_utc": "2026-11-27 23:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   },
+   "P02-EMA-PULLBACK-V4@1.0|4h": {
+    "expansion": {
+     "base": {
+      "n": 1,
+      "days": 1,
+      "avg_r": 3.773,
+      "sign": 0,
+      "recent_r": 3.773,
+      "last_utc": "2026-11-05 15:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   },
+   "P03-FIB-PULLBACK-V2@1.0|1h": {
+    "downtrend": {
+     "base": {
+      "n": 1,
+      "days": 1,
+      "avg_r": 2.477,
+      "sign": 0,
+      "recent_r": 2.477,
+      "last_utc": "2026-11-20 08:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   },
+   "P03-FIB-PULLBACK-V5@1.0|1h": {
+    "downtrend": {
+     "base": {
+      "n": 16,
+      "days": 11,
+      "avg_r": 0.2453,
+      "sign": 0,
+      "recent_r": 1.03,
+      "last_utc": "2026-11-20 08:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   },
+   "P04-MACD-SUPERTREND-V1@1.0|4h": {
+    "downtrend": {
+     "base": {
+      "n": 3,
+      "days": 3,
+      "avg_r": 0.14,
+      "sign": 0,
+      "recent_r": 0.14,
+      "last_utc": "2026-11-20 15:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    },
+    "uptrend": {
+     "base": {
+      "n": 1,
+      "days": 1,
+      "avg_r": -1.019,
+      "sign": 0,
+      "recent_r": -1.019,
+      "last_utc": "2026-10-29 15:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   },
+   "P04-MACD-SUPERTREND-V2@1.0|15m": {
+    "downtrend": {
+     "base": {
+      "n": 7,
+      "days": 6,
+      "avg_r": 0.725,
+      "sign": 0,
+      "recent_r": 0.7268,
+      "last_utc": "2026-12-16 14:29"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    },
+    "expansion": {
+     "base": {
+      "n": 3,
+      "days": 2,
+      "avg_r": -1.0967,
+      "sign": 0,
+      "recent_r": -1.0967,
+      "last_utc": "2026-11-20 04:29"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   },
+   "P04-MACD-SUPERTREND-V2@1.0|1h": {
+    "downtrend": {
+     "base": {
+      "n": 5,
+      "days": 4,
+      "avg_r": 0.3486,
+      "sign": 0,
+      "recent_r": 0.3486,
+      "last_utc": "2026-12-04 18:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   },
+   "P04-MACD-SUPERTREND-V2@1.0|30m": {
+    "downtrend": {
+     "base": {
+      "n": 10,
+      "days": 7,
+      "avg_r": 1.3067,
+      "sign": 1,
+      "recent_r": 0.7886,
+      "last_utc": "2026-12-16 13:59"
+     },
+     "frozen_utc": "2026-12-21 16:11",
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "checking"
+    },
+    "expansion": {
+     "base": {
+      "n": 1,
+      "days": 1,
+      "avg_r": -0.902,
+      "sign": 0,
+      "recent_r": -0.902,
+      "last_utc": "2026-11-21 03:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   },
+   "P04-MACD-SUPERTREND-V3@1.0|4h": {
+    "downtrend": {
+     "base": {
+      "n": 1,
+      "days": 1,
+      "avg_r": -1.035,
+      "sign": 0,
+      "recent_r": -1.035,
+      "last_utc": "2026-11-20 15:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   },
+   "P04-MACD-SUPERTREND-V4@1.0|4h": {
+    "uptrend": {
+     "base": {
+      "n": 1,
+      "days": 1,
+      "avg_r": -1.019,
+      "sign": 0,
+      "recent_r": -1.019,
+      "last_utc": "2026-10-29 15:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   },
+   "P04-MACD-SUPERTREND-V5@1.0|30m": {
+    "downtrend": {
+     "base": {
+      "n": 25,
+      "days": 18,
+      "avg_r": 0.3032,
+      "sign": 1,
+      "recent_r": -0.0006,
+      "last_utc": "2026-12-16 08:59"
+     },
+     "frozen_utc": "2026-12-21 16:11",
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "checking"
+    }
+   },
+   "P05-RANGE-REVERSAL-V4@1.0|4h": {
+    "range": {
+     "base": {
+      "n": 1,
+      "days": 1,
+      "avg_r": -1.057,
+      "sign": 0,
+      "recent_r": -1.057,
+      "last_utc": "2026-10-30 03:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   },
+   "P07-SQUEEZE-RETEST-V1@1.0|4h": {
+    "downtrend": {
+     "base": {
+      "n": 4,
+      "days": 4,
+      "avg_r": 1.5928,
+      "sign": 0,
+      "recent_r": 1.5928,
+      "last_utc": "2026-11-20 07:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    },
+    "uptrend": {
+     "base": {
+      "n": 1,
+      "days": 1,
+      "avg_r": -1.112,
+      "sign": 0,
+      "recent_r": -1.112,
+      "last_utc": "2026-10-21 15:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   },
+   "P07-SQUEEZE-RETEST-V2@1.0|1h": {
+    "expansion": {
+     "base": {
+      "n": 2,
+      "days": 2,
+      "avg_r": -1.0515,
+      "sign": 0,
+      "recent_r": -1.0515,
+      "last_utc": "2026-12-03 19:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   },
+   "P07-SQUEEZE-RETEST-V2@1.0|30m": {
+    "downtrend": {
+     "base": {
+      "n": 6,
+      "days": 5,
+      "avg_r": -1.0405,
+      "sign": 0,
+      "recent_r": -1.0252,
+      "last_utc": "2026-12-16 16:29"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    },
+    "expansion": {
+     "base": {
+      "n": 2,
+      "days": 2,
+      "avg_r": -0.2805,
+      "sign": 0,
+      "recent_r": -0.2805,
+      "last_utc": "2026-11-20 02:29"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   },
+   "P07-SQUEEZE-RETEST-V3@1.0|4h": {
+    "downtrend": {
+     "base": {
+      "n": 3,
+      "days": 3,
+      "avg_r": 2.47,
+      "sign": 0,
+      "recent_r": 2.47,
+      "last_utc": "2026-11-20 07:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   },
+   "P07-SQUEEZE-RETEST-V4@1.0|4h": {
+    "expansion": {
+     "base": {
+      "n": 1,
+      "days": 1,
+      "avg_r": 2.072,
+      "sign": 0,
+      "recent_r": 2.072,
+      "last_utc": "2026-11-14 23:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    },
+    "uptrend": {
+     "base": {
+      "n": 1,
+      "days": 1,
+      "avg_r": -1.112,
+      "sign": 0,
+      "recent_r": -1.112,
+      "last_utc": "2026-10-21 15:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   },
+   "P07-SQUEEZE-RETEST-V5@1.0|1h": {
+    "expansion": {
+     "base": {
+      "n": 1,
+      "days": 1,
+      "avg_r": -0.488,
+      "sign": 0,
+      "recent_r": -0.488,
+      "last_utc": "2026-11-02 20:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   },
+   "P08-SESSION-BREAKOUT-V1@1.0|1h": {
+    "downtrend": {
+     "base": {
+      "n": 4,
+      "days": 4,
+      "avg_r": -0.137,
+      "sign": 0,
+      "recent_r": -0.137,
+      "last_utc": "2026-12-05 12:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    },
+    "expansion": {
+     "base": {
+      "n": 1,
+      "days": 1,
+      "avg_r": -1.052,
+      "sign": 0,
+      "recent_r": -1.052,
+      "last_utc": "2026-12-03 09:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   },
+   "P08-SESSION-BREAKOUT-V2@1.0|15m": {
+    "downtrend": {
+     "base": {
+      "n": 1,
+      "days": 1,
+      "avg_r": -1.056,
+      "sign": 0,
+      "recent_r": -1.056,
+      "last_utc": "2026-12-05 12:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   },
+   "P08-SESSION-BREAKOUT-V2@1.0|30m": {
+    "downtrend": {
+     "base": {
+      "n": 5,
+      "days": 4,
+      "avg_r": 1.4661,
+      "sign": 0,
+      "recent_r": 1.4661,
+      "last_utc": "2026-12-16 14:29"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   },
+   "P08-SESSION-BREAKOUT-V3@1.0|1h": {
+    "downtrend": {
+     "base": {
+      "n": 1,
+      "days": 1,
+      "avg_r": 1.531,
+      "sign": 0,
+      "recent_r": 1.531,
+      "last_utc": "2026-11-10 10:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   },
+   "P08-SESSION-BREAKOUT-V4@1.0|1h": {
+    "downtrend": {
+     "base": {
+      "n": 6,
+      "days": 6,
+      "avg_r": -0.0963,
+      "sign": 0,
+      "recent_r": 0.0978,
+      "last_utc": "2026-12-05 12:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   },
+   "P12-LEADER-V1@1.0|4h": {
+    "range": {
+     "base": {
+      "n": 3,
+      "days": 3,
+      "avg_r": -0.642,
+      "sign": 0,
+      "recent_r": -0.642,
+      "last_utc": "2026-12-01 11:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    },
+    "transition": {
+     "base": {
+      "n": 1,
+      "days": 1,
+      "avg_r": -1.027,
+      "sign": 0,
+      "recent_r": -1.027,
+      "last_utc": "2026-11-23 15:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   },
+   "P12-LEADER-V3@1.0|1h": {
+    "compression": {
+     "base": {
+      "n": 1,
+      "days": 1,
+      "avg_r": -1.041,
+      "sign": 0,
+      "recent_r": -1.041,
+      "last_utc": "2026-12-09 12:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    },
+    "range": {
+     "base": {
+      "n": 1,
+      "days": 1,
+      "avg_r": -1.038,
+      "sign": 0,
+      "recent_r": -1.038,
+      "last_utc": "2026-12-10 02:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    },
+    "uptrend": {
+     "base": {
+      "n": 2,
+      "days": 1,
+      "avg_r": -1.039,
+      "sign": 0,
+      "recent_r": -1.039,
+      "last_utc": "2026-12-01 14:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   },
+   "TRD-H4-BREAKOUT-S3@1.0|1h": {
+    "downtrend": {
+     "base": {
+      "n": 27,
+      "days": 8,
+      "avg_r": 0.9415,
+      "sign": 1,
+      "recent_r": 2.4886,
+      "last_utc": "2026-12-04 19:59"
+     },
+     "frozen_utc": "2026-12-21 16:11",
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "checking"
+    },
+    "expansion": {
+     "base": {
+      "n": 14,
+      "days": 7,
+      "avg_r": 0.1651,
+      "sign": 0,
+      "recent_r": 0.2425,
+      "last_utc": "2026-12-04 22:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    },
+    "range": {
+     "base": {
+      "n": 2,
+      "days": 1,
+      "avg_r": -1.078,
+      "sign": 0,
+      "recent_r": -1.078,
+      "last_utc": "2026-11-18 16:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    },
+    "transition": {
+     "base": {
+      "n": 1,
+      "days": 1,
+      "avg_r": -1.042,
+      "sign": 0,
+      "recent_r": -1.042,
+      "last_utc": "2026-11-10 15:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
    }
   }
  },

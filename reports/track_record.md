@@ -1,6 +1,6 @@
 # 📈 Signal performance
 
-Updated 2026-12-21 15:16 UTC by the hourly scan.
+Updated 2026-12-21 16:11 UTC by the hourly scan.
 
 **Scanner models · all history**. LIVE counts approved signals at entry. These results do not establish account profit. See the journal for Telegram records and /fills on your PC.
 
@@ -111,6 +111,110 @@ Net scanner results, never actual fills. All-coins stress assumes a shared move.
 - Lowest total · 2026-11-16 12:29 UTC · SHORT BTC, ETH · 3 models · -3.29R
 - Recorded group · no comparable batches yet
 - Frequent same-coin pair · TRD-H4-BREAKOUT-FDISP-FNOTEXT v1.0 30m + TRD-H4-BREAKOUT-S3-FDISP-FNOTEXT v1.0 30m · 3 batches
+
+## Adaptive market intelligence
+
+Closed scanner models after costs, pooled across coins and directions. Each signal minute counts once. Conditions overlap. Counts are minutes.
+A baseline freezes after at least 10 distinct signal minutes over 5 UTC days and a stable sign. Only signals after that scan can confirm it. Research only.
+
+| Stage | Strategy | Condition | Baseline | Frozen UTC | Forward | Evidence |
+|---|---|---|---:|---|---:|---|
+| LIVE | donchian_breakout-VEXIT-FDISP@1.0 4h | expansion | +2.48R (1) | — | — | collecting |
+| LIVE | donchian_breakout-VEXIT@1.0 4h | expansion | -0.53R (1) | — | — | collecting |
+| PAPER | P01-BREAKOUT-V1-FRETEST@1.0 4h | downtrend | -1.03R (1) | — | — | collecting |
+| PAPER | P01-BREAKOUT-V2@1.0 30m | downtrend | -1.03R (1) | — | — | collecting |
+| PAPER | TRD-H4-BREAKOUT-S3@1.0 1h | downtrend | +0.67R (8) | — | — | collecting |
+| PAPER | TRD-H4-BREAKOUT-S3@1.0 1h | expansion | -0.54R (4) | — | — | collecting |
+| PAPER | TRD-H4-BREAKOUT-S3@1.0 1h | transition | +2.47R (1) | — | — | collecting |
+| PAPER | donchian_breakout-VEXIT-FDISP-FRETEST@1.0 4h | downtrend | -1.03R (1) | — | — | collecting |
+| PAPER | donchian_breakout-VEXIT-FDISP-FRETEST@1.0 4h | expansion | +1.02R (4) | — | — | collecting |
+| PAPER | donchian_breakout-VEXIT-FDISP-S1-FRETEST@1.0 4h | downtrend | -1.03R (1) | — | — | collecting |
+| PAPER | donchian_breakout-VEXIT-FDISP-S1@1.0 4h | downtrend | -1.03R (1) | — | — | collecting |
+| PAPER | donchian_breakout-VEXIT-FDISP-S2@1.0 4h | downtrend | -0.78R (2) | — | — | collecting |
+| PAPER | donchian_breakout-VEXIT-FDISP-S2@1.0 4h | expansion | +0.40R (8) | — | — | collecting |
+| PAPER | donchian_breakout-VEXIT-FDISP@1.0 4h | downtrend | +0.98R (9) | — | — | collecting |
+| PAPER | donchian_breakout-VEXIT-FDISP@1.0 4h | expansion | +0.78R (4) | — | — | collecting |
+| PAPER | donchian_breakout-VEXIT-FDISP@1.0 4h | uptrend | -1.08R (1) | — | — | collecting |
+| PAPER | donchian_breakout-VEXIT-FRETEST@1.0 4h | downtrend | -0.82R (3) | — | — | collecting |
+| PAPER | donchian_breakout-VEXIT-FRETEST@1.0 4h | expansion | +0.70R (6) | — | — | collecting |
+| PAPER | donchian_breakout-VEXIT-S4-FRETEST-S4@1.0 4h | downtrend | -1.03R (1) | — | — | collecting |
+| PAPER | donchian_breakout-VEXIT-S4@1.0 4h | downtrend | +0.21R (6) | — | — | collecting |
+| PAPER | donchian_breakout-VEXIT-S4@1.0 4h | expansion | +0.18R (6) | — | — | collecting |
+| PAPER | donchian_breakout-VEXIT-S4@1.1 4h | downtrend | +1.14R (4) | — | — | collecting |
+| PAPER | donchian_breakout-VEXIT@1.0 4h | downtrend | +0.87R (13) | 2026-12-21 16:11 | — | checking |
+| PAPER | donchian_breakout-VEXIT@1.0 4h | expansion | +0.68R (4) | — | — | collecting |
+| PAPER | donchian_breakout-VEXIT@1.0 4h | uptrend | -1.08R (1) | — | — | collecting |
+| PAPER | donchian_breakout@1.0 4h | downtrend | +0.48R (9) | — | — | collecting |
+| PAPER | donchian_breakout@1.0 4h | expansion | +0.20R (4) | — | — | collecting |
+| PAPER | donchian_breakout@1.0 4h | uptrend | -1.08R (1) | — | — | collecting |
+| VALIDATION | P01-BREAKOUT-V3@1.0 4h | downtrend | -0.29R (3) | — | — | collecting |
+| VALIDATION | P01-BREAKOUT-V3@1.0 4h | expansion | +0.96R (5) | — | — | collecting |
+| VALIDATION | P12-LEADER-V2@1.0 4h | downtrend | -0.32R (3) | — | — | collecting |
+| VALIDATION | P12-LEADER-V2@1.0 4h | range | -1.03R (2) | — | — | collecting |
+| VALIDATION | P12-LEADER-V2@1.0 4h | transition | -1.04R (1) | — | — | collecting |
+| VALIDATION | TRD-H4-BREAKOUT-FDISP-FNOTEXT@1.0 30m | range | +0.10R (3) | — | — | collecting |
+| VALIDATION | TRD-H4-BREAKOUT-S3-FDISP-FNOTEXT@1.0 30m | downtrend | +2.47R (1) | — | — | collecting |
+| VALIDATION | TRD-H4-BREAKOUT-S3-FDISP-FNOTEXT@1.0 30m | range | +0.10R (3) | — | — | collecting |
+| VALIDATION | donchian_breakout-VEXIT-S4-FDISP@1.0 4h | downtrend | -1.03R (1) | — | — | collecting |
+| VALIDATION | donchian_breakout-VEXIT-S4-FDISP@1.0 4h | expansion | +1.24R (3) | — | — | collecting |
+| TEST | P01-BREAKOUT-V1@1.0 4h | downtrend | +0.08R (7) | — | — | collecting |
+| TEST | P01-BREAKOUT-V1@1.0 4h | expansion | +0.71R (10) | 2026-12-21 16:11 | — | checking |
+| TEST | P01-BREAKOUT-V1@1.0 4h | uptrend | -1.08R (1) | — | — | collecting |
+| TEST | P01-BREAKOUT-V2@1.0 15m | downtrend | +0.11R (13) | — | — | collecting |
+| TEST | P01-BREAKOUT-V2@1.0 15m | expansion | -1.08R (4) | — | — | collecting |
+| TEST | P01-BREAKOUT-V2@1.0 15m | uptrend | -1.02R (2) | — | — | collecting |
+| TEST | P01-BREAKOUT-V2@1.0 1h | expansion | -0.13R (14) | — | — | collecting |
+| TEST | P01-BREAKOUT-V2@1.0 1h | uptrend | -0.96R (2) | — | — | collecting |
+| TEST | P01-BREAKOUT-V2@1.0 30m | downtrend | +0.02R (11) | — | — | collecting |
+| TEST | P01-BREAKOUT-V2@1.0 30m | expansion | -0.00R (18) | — | — | collecting |
+| TEST | P01-BREAKOUT-V2@1.0 30m | uptrend | +0.12R (2) | — | — | collecting |
+| TEST | P01-BREAKOUT-V3@1.0 4h | downtrend | +0.78R (10) | 2026-12-21 16:11 | — | checking |
+| TEST | P01-BREAKOUT-V3@1.0 4h | expansion | +0.14R (2) | — | — | collecting |
+| TEST | P01-BREAKOUT-V4@1.0 4h | downtrend | -1.04R (4) | — | — | collecting |
+| TEST | P01-BREAKOUT-V4@1.0 4h | expansion | +0.75R (6) | — | — | collecting |
+| TEST | P01-BREAKOUT-V5@1.0 1h | downtrend | -1.10R (1) | — | — | collecting |
+| TEST | P01-BREAKOUT-V5@1.0 1h | expansion | -0.69R (11) | 2026-12-21 16:11 | — | checking |
+| TEST | P01-BREAKOUT-V5@1.0 30m | downtrend | -1.09R (4) | — | — | collecting |
+| TEST | P01-BREAKOUT-V5@1.0 30m | expansion | -0.88R (4) | — | — | collecting |
+| TEST | P02-EMA-PULLBACK-V1@1.0 4h | downtrend | -0.46R (1) | — | — | collecting |
+| TEST | P02-EMA-PULLBACK-V4@1.0 4h | expansion | +3.77R (1) | — | — | collecting |
+| TEST | P03-FIB-PULLBACK-V2@1.0 1h | downtrend | +2.48R (1) | — | — | collecting |
+| TEST | P03-FIB-PULLBACK-V5@1.0 1h | downtrend | +0.25R (16) | — | — | collecting |
+| TEST | P04-MACD-SUPERTREND-V1@1.0 4h | downtrend | +0.14R (3) | — | — | collecting |
+| TEST | P04-MACD-SUPERTREND-V1@1.0 4h | uptrend | -1.02R (1) | — | — | collecting |
+| TEST | P04-MACD-SUPERTREND-V2@1.0 15m | downtrend | +0.72R (7) | — | — | collecting |
+| TEST | P04-MACD-SUPERTREND-V2@1.0 15m | expansion | -1.10R (3) | — | — | collecting |
+| TEST | P04-MACD-SUPERTREND-V2@1.0 1h | downtrend | +0.35R (5) | — | — | collecting |
+| TEST | P04-MACD-SUPERTREND-V2@1.0 30m | downtrend | +1.31R (10) | 2026-12-21 16:11 | — | checking |
+| TEST | P04-MACD-SUPERTREND-V2@1.0 30m | expansion | -0.90R (1) | — | — | collecting |
+| TEST | P04-MACD-SUPERTREND-V3@1.0 4h | downtrend | -1.03R (1) | — | — | collecting |
+| TEST | P04-MACD-SUPERTREND-V4@1.0 4h | uptrend | -1.02R (1) | — | — | collecting |
+| TEST | P04-MACD-SUPERTREND-V5@1.0 30m | downtrend | +0.30R (25) | 2026-12-21 16:11 | — | checking |
+| TEST | P05-RANGE-REVERSAL-V4@1.0 4h | range | -1.06R (1) | — | — | collecting |
+| TEST | P07-SQUEEZE-RETEST-V1@1.0 4h | downtrend | +1.59R (4) | — | — | collecting |
+| TEST | P07-SQUEEZE-RETEST-V1@1.0 4h | uptrend | -1.11R (1) | — | — | collecting |
+| TEST | P07-SQUEEZE-RETEST-V2@1.0 1h | expansion | -1.05R (2) | — | — | collecting |
+| TEST | P07-SQUEEZE-RETEST-V2@1.0 30m | downtrend | -1.04R (6) | — | — | collecting |
+| TEST | P07-SQUEEZE-RETEST-V2@1.0 30m | expansion | -0.28R (2) | — | — | collecting |
+| TEST | P07-SQUEEZE-RETEST-V3@1.0 4h | downtrend | +2.47R (3) | — | — | collecting |
+| TEST | P07-SQUEEZE-RETEST-V4@1.0 4h | expansion | +2.07R (1) | — | — | collecting |
+| TEST | P07-SQUEEZE-RETEST-V4@1.0 4h | uptrend | -1.11R (1) | — | — | collecting |
+| TEST | P07-SQUEEZE-RETEST-V5@1.0 1h | expansion | -0.49R (1) | — | — | collecting |
+| TEST | P08-SESSION-BREAKOUT-V1@1.0 1h | downtrend | -0.14R (4) | — | — | collecting |
+| TEST | P08-SESSION-BREAKOUT-V1@1.0 1h | expansion | -1.05R (1) | — | — | collecting |
+| TEST | P08-SESSION-BREAKOUT-V2@1.0 15m | downtrend | -1.06R (1) | — | — | collecting |
+| TEST | P08-SESSION-BREAKOUT-V2@1.0 30m | downtrend | +1.47R (5) | — | — | collecting |
+| TEST | P08-SESSION-BREAKOUT-V3@1.0 1h | downtrend | +1.53R (1) | — | — | collecting |
+| TEST | P08-SESSION-BREAKOUT-V4@1.0 1h | downtrend | -0.10R (6) | — | — | collecting |
+| TEST | P12-LEADER-V1@1.0 4h | range | -0.64R (3) | — | — | collecting |
+| TEST | P12-LEADER-V1@1.0 4h | transition | -1.03R (1) | — | — | collecting |
+| TEST | P12-LEADER-V3@1.0 1h | compression | -1.04R (1) | — | — | collecting |
+| TEST | P12-LEADER-V3@1.0 1h | range | -1.04R (1) | — | — | collecting |
+| TEST | P12-LEADER-V3@1.0 1h | uptrend | -1.04R (2) | — | — | collecting |
+| TEST | TRD-H4-BREAKOUT-S3@1.0 1h | downtrend | +0.94R (27) | 2026-12-21 16:11 | — | checking |
+| TEST | TRD-H4-BREAKOUT-S3@1.0 1h | expansion | +0.17R (14) | — | — | collecting |
+| TEST | TRD-H4-BREAKOUT-S3@1.0 1h | range | -1.08R (2) | — | — | collecting |
+| TEST | TRD-H4-BREAKOUT-S3@1.0 1h | transition | -1.04R (1) | — | — | collecting |
 
 ## Drift monitor coverage
 

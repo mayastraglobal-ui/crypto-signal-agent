@@ -1,5 +1,5 @@
 {
- "last_entry_utc": "2026-12-19 17:30",
+ "last_entry_utc": "2026-12-21 16:00",
  "days": 30,
  "all": {
   "alerts": 108,
@@ -7,9 +7,9 @@
   "skipped": 1,
   "no_answer": 7,
   "plan_took": {
-   "n": 89,
-   "total_r": 49.907,
-   "avg_r": 0.561,
+   "n": 90,
+   "total_r": 49.147,
+   "avg_r": 0.546,
    "wins": 45
   },
   "plan_skipped": {
@@ -25,9 +25,9 @@
    "wins": 2
   },
   "plan_all": {
-   "n": 97,
-   "total_r": 52.407,
-   "avg_r": 0.54,
+   "n": 98,
+   "total_r": 51.647,
+   "avg_r": 0.527,
    "wins": 48
   },
   "yours": {
@@ -65,9 +65,9 @@
   "skipped": 1,
   "no_answer": 3,
   "plan_took": {
-   "n": 35,
-   "total_r": -2.942,
-   "avg_r": -0.084,
+   "n": 36,
+   "total_r": -3.702,
+   "avg_r": -0.103,
    "wins": 12
   },
   "plan_skipped": {
@@ -83,9 +83,9 @@
    "wins": 2
   },
   "plan_all": {
-   "n": 39,
-   "total_r": 3.558,
-   "avg_r": 0.091,
+   "n": 40,
+   "total_r": 2.798,
+   "avg_r": 0.07,
    "wins": 15
   },
   "yours": {
@@ -240,9 +240,9 @@
    "skipped": 0,
    "no_answer": 0,
    "plan_took": {
-    "n": 19,
-    "total_r": 17.753,
-    "avg_r": 0.934,
+    "n": 20,
+    "total_r": 16.993,
+    "avg_r": 0.85,
     "wins": 11
    },
    "plan_skipped": {
@@ -258,9 +258,9 @@
     "wins": 0
    },
    "plan_all": {
-    "n": 19,
-    "total_r": 17.753,
-    "avg_r": 0.934,
+    "n": 20,
+    "total_r": 16.993,
+    "avg_r": 0.85,
     "wins": 11
    },
    "yours": {
@@ -399,8 +399,8 @@
    "alerts": 5,
    "took": 5,
    "skipped": 0,
-   "plan_avg_r": -0.6,
-   "plan_n": 3,
+   "plan_avg_r": -0.64,
+   "plan_n": 4,
    "your_avg_r": -0.6,
    "your_n": 3
   },
@@ -509,8 +509,8 @@
    "avg_r": -1.0
   },
   "P12-LEADER-V2": {
-   "n": 3,
-   "avg_r": -0.6
+   "n": 4,
+   "avg_r": -0.64
   },
   "TRD-H4-BREAKOUT-S3": {
    "n": 7,
@@ -538,9 +538,9 @@
     "wins": 0
    },
    "sent": {
-    "n": 67,
-    "total_r": 38.16,
-    "avg_r": 0.57,
+    "n": 68,
+    "total_r": 37.4,
+    "avg_r": 0.55,
     "wins": 34
    }
   }
