@@ -168,8 +168,8 @@ def _stage(rows):
                 **{name: _summary(list(b.values())) for name, b in batches.items()})
 
 
-def build(closed, now_utc, labels):
-    """Only costed, closed models from track_record.accounting. Never reconstruct old correlations."""
+def eligible(closed, now_utc):
+    """Unique costed models with complete identity and chronology from track_record.accounting."""
     now = pd.to_datetime(now_utc, utc=True, errors="raise")
     d = closed.copy()
     start = pd.to_datetime(d["signal_time_utc"], utc=True, errors="coerce")
@@ -183,7 +183,11 @@ def build(closed, now_utc, labels):
     d = d[valid].copy()
     # One result per cell and minute. Ambiguous repeats cannot boost a cell's history.
     d["cell"] = list(zip(d["coin"], d["strategy"], d["version"], d["tf"], d["direction"]))
-    d = d[~d.duplicated(["stage", "start", "cell"], keep=False)]
+    return d[~d.duplicated(["stage", "start", "cell"], keep=False)]
+
+
+def build(closed, now_utc, labels):
+    d = eligible(closed, now_utc)
     return {label: _stage(d[d["stage"] == stage].to_dict("records")) for stage, label in labels.items()}
 
 
