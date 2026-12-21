@@ -511,6 +511,7 @@ def main():
     plain5 = {}                               # 5m-confirmed cells: the same signals WITHOUT the 5m check
     S5 = c5m.settings(cfg.get("confirm_5m"))
     spans, hist, skipped, rule_errors = {}, {}, {}, {}
+    audit_offsets = {}
     sources = {}                              # tf -> {coin: where its candles came from} (OKX timeframes only)
     runs_per_coin = {}                        # email redesign: backtests (strategy x timeframe) run per coin today
     moves_all, move_found = [], {}           # missed-move learning (section 17.4)
@@ -623,6 +624,13 @@ def main():
         for tf, fr in pc["frames"].items():
             df, n = fr["df"], fr["n"]
             ctx = att.context(df, fr["feats"], fr["reg"], sc.TF_MS[tf])
+            try:
+                from engine import robustness
+                offset = robustness.window(df, tf, now_ms)
+                if offset is not None and (tf != "5m" or m5 is not None):
+                    audit_offsets.setdefault(tf, {})[base] = offset
+            except Exception as exc:
+                log(f"Robustness calendar unavailable for {base} {tf} ({type(exc).__name__})")
             hist.setdefault(tf, {})[base] = (int(df["open_time"].iloc[0]), int(df["close_time"].iloc[-1]), n)
             spans.setdefault(tf, []).append((int(df["open_time"].iloc[min(250, n - 1)]), int(df["close_time"].iloc[-1])))
             for s in strategies:
@@ -1126,6 +1134,15 @@ def main():
             log(f"Learning memory: {added} new reviews, {pending} pending")
         except Exception as exc:
             log(f"Learning memory refresh failed ({type(exc).__name__}). Check /memory and the research log.")
+    # Diagnostic only, after all lifecycle decisions. Use a separate clock for prospective selection.
+    try:
+        from engine import robustness
+        selected = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M")
+        audit = robustness.publish(sc.REPORTS, args.offline, selected, now_txt, per, audit_offsets,
+                                   confirm_keys, all_cells, len(trial_rows), alpha, logdf)
+        log(f"Robustness audit: {len(audit['locked'])} selections locked for forward review")
+    except Exception as exc:
+        log(f"Robustness report unavailable ({type(exc).__name__}: {exc})")
     n_status = pd.Series(list(results.values())).value_counts().to_dict() if results else {}
     log(f"Research done in {out['duration_s']} s: {len(cells)} strategy/timeframe cells - {n_status}")
 

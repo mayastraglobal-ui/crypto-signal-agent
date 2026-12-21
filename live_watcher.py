@@ -106,14 +106,14 @@ SYNC_FILES = [("main", "config.yaml"), ("main", "events.yaml"), ("main", "strate
               ("main", "reports/market_weather.json"), ("main", "reports/program.json"),
               ("main", "reports/library_tests.json"), ("main", "reports/track_record.json"),
               ("main", "reports/risk_state.json"),
-              ("main", "reports/intelligence.json"),
+              ("main", "reports/intelligence.json"), ("main", "reports/robustness.json"),
               ("main", "reports/learning_memory.json"), ("main", "reports/challengers.json"),
               ("main", "reports/weekly_review.json"), ("main", "reports/promotions_state.json"),
               ("main", "reports/trend_portfolio.json"),                 # 📊 2026-10-29: the paper trend portfolio
               ("live-reports", "reports/derivs_hourly.csv.gz"), ("live-reports", "reports/funding.csv.gz")]
 CODE_FILES = ["live_watcher.py", "engine/risk.py", "scanner.py", "engine/live.py", "engine/follow.py", "engine/scalp_playbook.py",
               "engine/manage.py", "engine/flow_history.py", "engine/trend4h.py", "engine/regime_fit.py",
-              "engine/regime_monitor.py", "engine/intelligence.py",
+              "engine/regime_monitor.py", "engine/intelligence.py", "engine/robustness.py",
               "engine/journal.py", "engine/fill_journal.py", "engine/sessions.py", "engine/strategy_spec.py",
               "engine/lifecycle.py", "engine/signal_center.py", "engine/signal_rank.py", "engine/weather.py",
               "engine/learning_memory.py", "engine/research_loop.py", "engine/memory.py",
@@ -1418,6 +1418,13 @@ class Watcher:
             except Exception as exc:
                 log(f"Overlap report unavailable ({type(exc).__name__})")
                 return "Overlap report unavailable. Signal rules are unchanged."
+        if cmd == "robustness":
+            try:
+                from engine import robustness
+                return robustness.telegram(self._json(robustness.PATH), arg, now_ms)
+            except Exception as exc:
+                log(f"Robustness unavailable ({type(exc).__name__})")
+                return "Robustness unavailable. Signal rules are unchanged."
         if cmd == "intelligence":
             try:
                 from engine import intelligence
