@@ -1,0 +1,63 @@
+# Scanner intelligence
+
+## Scanner intelligence · 7 days · report 2026-12-21 17:12 UTC
+
+- Experimental net R and chance of positive R if filled. Ranked within a trigger minute.
+- Research only. These are scanner models and may have expired or closed.
+- LIVE · 2 training minutes / 2 days · learning
+- No new forecasts.
+- PAPER · 34 training minutes / 15 days · training minimum met
+- No new forecasts.
+- VALIDATION · 20 training minutes / 13 days · training minimum met
+- No new forecasts.
+- TEST · 162 training minutes / 48 days · training minimum met
+- No new forecasts.
+- Small samples can mislead. No change to signals, orders or approvals.
+- /intelligence check · /intelligence replay
+
+## Forward check · report 2026-12-21 17:12 UTC
+
+- Lower errors are better. Calibration counts are filled models.
+- Linear = ridge and logistic. Tree and blend are research only.
+- LIVE · 2 training minutes / 2 days · learning
+- No scored outcomes yet.
+- PAPER · 34 training minutes / 15 days · training minimum met
+- No scored outcomes yet.
+- VALIDATION · 20 training minutes / 13 days · training minimum met
+- No scored outcomes yet.
+- TEST · 162 training minutes / 48 days · training minimum met
+- No scored outcomes yet.
+- Small samples can mislead. No change to signals, orders or approvals.
+
+## Historical replay · frozen 2026-12-21 17:12 UTC · report 2026-12-21 17:12 UTC
+
+- Lower errors are better. Calibration counts are filled models.
+- Linear = ridge and logistic. Tree and blend are research only.
+- LIVE · 2 training minutes / 2 days · learning
+- Holdout from 2026-12-04 23:59 UTC · tree learning
+- No scored outcomes yet.
+- PAPER · 34 training minutes / 15 days · training minimum met
+- Holdout from 2026-12-04 22:59 UTC · tree learning
+- linear vs average · 38 models / 7 minutes
+- MAE 1.019 vs 1.323R · Brier 0.269 vs 0.283
+- Ordering · 9% over 4 minutes
+- Predicted → observed · 49% → 20% (37), 67% → 0% (1)
+- VALIDATION · 20 training minutes / 13 days · training minimum met
+- Holdout from 2026-12-06 11:59 UTC · tree learning
+- No scored outcomes yet.
+- TEST · 162 training minutes / 48 days · training minimum met
+- Holdout from 2026-12-04 05:59 UTC · tree shadow
+- linear vs average · 67 models / 33 minutes
+- MAE 1.603 vs 1.491R · Brier 0.291 vs 0.273
+- Ordering · 69% over 10 minutes
+- Predicted → observed · 25% → 53% (35), 39% → 45% (32)
+- tree vs linear · 67 models / 33 minutes
+- MAE 1.546 vs 1.603R · Brier 0.272 vs 0.291
+- Ordering · 68% over 10 minutes
+- Predicted → observed · 25% → 45% (24), 42% → 50% (43)
+- blend vs linear · 67 models / 33 minutes
+- MAE 1.563 vs 1.603R · Brier 0.280 vs 0.291
+- Ordering · 70% over 10 minutes
+- Predicted → observed · 25% → 49% (28), 39% → 48% (39)
+- Small samples can mislead. No change to signals, orders or approvals.
+

@@ -1,0 +1,242 @@
+{
+ "utc": "2026-12-21 17:12",
+ "replay_utc": "2026-12-21 17:12",
+ "stages": {
+  "LIVE": {
+   "training": {
+    "minutes": 2,
+    "days": 2,
+    "ready": false,
+    "tree": "learning"
+   },
+   "recent": [],
+   "check": {},
+   "replay": {
+    "cutoff": "2026-12-04 23:59",
+    "training": {
+     "minutes": 0,
+     "days": 0,
+     "ready": false,
+     "tree": "learning"
+    },
+    "metrics": {}
+   }
+  },
+  "PAPER": {
+   "training": {
+    "minutes": 34,
+    "days": 15,
+    "ready": true,
+    "tree": "learning"
+   },
+   "recent": [],
+   "check": {},
+   "replay": {
+    "cutoff": "2026-12-04 22:59",
+    "training": {
+     "minutes": 21,
+     "days": 12,
+     "ready": true,
+     "tree": "learning"
+    },
+    "metrics": {
+     "linear": {
+      "n": 38,
+      "minutes": 7,
+      "reference": "average",
+      "model": {
+       "mae": 1.0191,
+       "brier": 0.2687,
+       "calibration": [
+        {
+         "n": 37,
+         "predicted": 0.4908,
+         "observed": 0.197
+        },
+        {
+         "n": 1,
+         "predicted": 0.6717,
+         "observed": 0.0
+        }
+       ],
+       "ranked_minutes": 4,
+       "ordering": 0.0859
+      },
+      "baseline": {
+       "mae": 1.3235,
+       "brier": 0.2829,
+       "calibration": [
+        {
+         "n": 38,
+         "predicted": 0.5465,
+         "observed": 0.1688
+        }
+       ],
+       "ranked_minutes": 0,
+       "ordering": null
+      }
+     }
+    }
+   }
+  },
+  "VALIDATION": {
+   "training": {
+    "minutes": 20,
+    "days": 13,
+    "ready": true,
+    "tree": "learning"
+   },
+   "recent": [],
+   "check": {},
+   "replay": {
+    "cutoff": "2026-12-06 11:59",
+    "training": {
+     "minutes": 11,
+     "days": 7,
+     "ready": false,
+     "tree": "learning"
+    },
+    "metrics": {}
+   }
+  },
+  "TEST": {
+   "training": {
+    "minutes": 162,
+    "days": 48,
+    "ready": true,
+    "tree": "eligible"
+   },
+   "recent": [],
+   "check": {},
+   "replay": {
+    "cutoff": "2026-12-04 05:59",
+    "training": {
+     "minutes": 127,
+     "days": 39,
+     "ready": true,
+     "tree": "shadow"
+    },
+    "metrics": {
+     "linear": {
+      "n": 67,
+      "minutes": 33,
+      "reference": "average",
+      "model": {
+       "mae": 1.6035,
+       "brier": 0.2914,
+       "calibration": [
+        {
+         "n": 35,
+         "predicted": 0.2466,
+         "observed": 0.5278
+        },
+        {
+         "n": 32,
+         "predicted": 0.3927,
+         "observed": 0.447
+        }
+       ],
+       "ranked_minutes": 10,
+       "ordering": 0.6857
+      },
+      "baseline": {
+       "mae": 1.4913,
+       "brier": 0.2734,
+       "calibration": [
+        {
+         "n": 67,
+         "predicted": 0.3311,
+         "observed": 0.4848
+        }
+       ],
+       "ranked_minutes": 0,
+       "ordering": null
+      }
+     },
+     "tree": {
+      "n": 67,
+      "minutes": 33,
+      "reference": "linear",
+      "model": {
+       "mae": 1.5456,
+       "brier": 0.2717,
+       "calibration": [
+        {
+         "n": 24,
+         "predicted": 0.2493,
+         "observed": 0.4483
+        },
+        {
+         "n": 43,
+         "predicted": 0.4158,
+         "observed": 0.5017
+        }
+       ],
+       "ranked_minutes": 10,
+       "ordering": 0.6757
+      },
+      "baseline": {
+       "mae": 1.6035,
+       "brier": 0.2914,
+       "calibration": [
+        {
+         "n": 35,
+         "predicted": 0.2466,
+         "observed": 0.5278
+        },
+        {
+         "n": 32,
+         "predicted": 0.3927,
+         "observed": 0.447
+        }
+       ],
+       "ranked_minutes": 10,
+       "ordering": 0.6857
+      }
+     },
+     "blend": {
+      "n": 67,
+      "minutes": 33,
+      "reference": "linear",
+      "model": {
+       "mae": 1.5627,
+       "brier": 0.2798,
+       "calibration": [
+        {
+         "n": 28,
+         "predicted": 0.2479,
+         "observed": 0.4933
+        },
+        {
+         "n": 39,
+         "predicted": 0.3949,
+         "observed": 0.4803
+        }
+       ],
+       "ranked_minutes": 10,
+       "ordering": 0.698
+      },
+      "baseline": {
+       "mae": 1.6035,
+       "brier": 0.2914,
+       "calibration": [
+        {
+         "n": 35,
+         "predicted": 0.2466,
+         "observed": 0.5278
+        },
+        {
+         "n": 32,
+         "predicted": 0.3927,
+         "observed": 0.447
+        }
+       ],
+       "ranked_minutes": 10,
+       "ordering": 0.6857
+      }
+     }
+    }
+   }
+  }
+ }
+}

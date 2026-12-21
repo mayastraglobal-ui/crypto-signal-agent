@@ -1,13 +1,13 @@
 # Weekly review · 2026-W52
 
-Made 2026-12-21 16:11 UTC by the hourly scan (engine/weekly_review.py). Forward Test Program only. Weekly totals cover 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
+Made 2026-12-21 17:11 UTC by the hourly scan (engine/weekly_review.py). Forward Test Program only. Weekly totals cover 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
 
 ## System check
 
 - ✅ nightly research ran on 7 of the last 7 days (last 2026-12-21 01:20 UTC)
-- ✅ hourly scan: last run 2026-12-21 16:11 UTC
+- ✅ hourly scan: last run 2026-12-21 17:11 UTC
 - ✅ program rotation: 93 of 93 strategy / timeframe tests re-tested in the last 7 days
-- ✅ live watcher: last heartbeat 2026-12-21 15:05 UTC (12 min ago)
+- ✅ live watcher: last heartbeat 2026-12-21 16:10 UTC (3 min ago)
 - ✅ TEST setups closed this week (GitHub record): 17
 
 ## Totals
@@ -28,10 +28,10 @@ None this week (each needs 10+ closed live TEST setups, positive after fees, and
 
 ## With vs without the 5m check (before fees)
 
-- watcher alerts (5m-confirmed): 19 plan results, +0.93R a trade
+- watcher alerts (5m-confirmed): 20 plan results, +0.85R a trade
 - every TEST setup (GitHub, no 5m check - your alerts and the silent records): 350, +0.14R a trade
 - the same setups side by side (live watcher twins, `confirm_5m.compare_tfs`):
-  - 4h: every setup without the 5m check -1.00R over 2 · the ones the 5m check passed none yet · the ones it rejected -1.00R over 2 · alerts sent (5m entry) +0.57R over 67 (plan results, before fees)
+  - 4h: every setup without the 5m check -1.00R over 2 · the ones the 5m check passed none yet · the ones it rejected -1.00R over 2 · alerts sent (5m entry) +0.55R over 68 (plan results, before fees)
 
 ## 📈 Scanner models and drift monitor
 
