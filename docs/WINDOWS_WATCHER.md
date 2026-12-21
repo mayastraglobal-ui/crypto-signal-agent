@@ -72,6 +72,7 @@ Send these to your bot in Telegram (or type `/` and pick one). The bot only answ
 | `/memory` · `/memory breakout` · `/memory 1` | Find an experiment and read its results, next test and later scanner evidence. |
 | `/evaluate` · `/evaluate TEST 1` | Check strategy evidence and weaknesses before reviewing a proposal. |
 | `/lessons` · `/lessons PAPER` | Review overlapping losses and check whether patterns recur. Choose LIVE, PAPER, VALIDATION or TEST. |
+| `/challengers` · `/challengers 1` | List competing strategies or inspect the numbered comparison. |
 | `/adaptive` · `/adaptive BTC` | Check whether strategy results in current conditions have repeated on later scanner signals. |
 | `/regime` · `/regime BTC` | Review 4H market changes across coins or inspect one coin's closed candles and historical LIVE strategy results. |
 | `/rank` · `/rank check` | Review recent alerts by experimental score, then check past errors and ordering. |
@@ -109,6 +110,50 @@ Send these to your bot in Telegram (or type `/` and pick one). The bot only answ
 
 The follow-up messages come about 10–30 seconds after each 5-minute candle closes. They remind you what to do; they
 don't replace the stop-loss and TP orders on OKX, so always put those on OKX as soon as you enter.
+
+## Champion and challenger tests
+
+After merge, run `windows\4_update.bat` once. Allow an hourly scan and PC sync.
+Send `/challengers` to see the list. Send `/challengers 1` with the current row number for details.
+The watcher reads `reports/challengers.json` and rejects reports older than three hours or dated in the future.
+The same analysis appears in `reports/challengers.md`. The order is LIVE first, then PAPER, by name.
+
+A champion is an active LIVE or PAPER strategy. A challenger is a PAPER variant with an explicit
+link to that version. Both must run on the same timeframe. A variant can have originated from
+research on a different timeframe. A result reference without a variant link applies only to
+its named timeframe. Control twins do not compete. The report lists LIVE strategies with no eligible variant.
+
+### Reading the comparison
+
+- **Historical results** come from the registry. Both cards need the same research run within
+  48 hours, no bias flag, and complete figures. The challenger must beat zero and the champion
+  on net, held-out and stressed averages, with no larger drawdown. Each backtest can cover
+  different dates and trades. The scanner refreshes these checks with each new research run.
+- **Parallel results** start with triggers strictly after registration. A stage change or missing
+  registration starts a new comparison. PAPER uses the original scanner log. LIVE uses a separate
+  simulation of plans before portfolio blocks, including rejected plans. This makes entry and exit
+  rules comparable while preserving every actual risk decision. The separate ledger
+  `reports/challenger_shadow.csv` cannot send alerts, reserve risk, or affect the track record.
+- **Matches** need the same coin, direction and UTC signal minute. Unmatched signals are counted
+  separately. A confirmed expiry or invalidation without entry earns zero. Open, ambiguous or
+  uncosted results keep the entire matched minute unresolved. Simultaneous matches share one
+  unit of planned risk equally. Separate minutes may still be correlated.
+- **Drawdown** uses settled outcomes in signal order. R is the planned stop risk. The cost
+  check subtracts another half of each positive recorded fee and funding cost from its net return.
+  These hypothetical results do not establish account returns.
+
+### What the labels mean
+
+**Collecting** needs at least 20 distinct filled signal minutes over 10 UTC dates on each side.
+**Evidence gap** identifies a failed comparison or missing evidence. The forward check requires
+positive net and stressed averages above the champion, no worse drawdown, and a positive mean
+daily advantage after removing the best day. At least one known market regime needs five minutes
+of evidence. No such regime can have a negative average difference. Pending matches, a latest
+settled trigger older than 30 days, or failing the existing numeric approval checks on all
+costed challenger PAPER fills also prevent a positive review.
+
+**Review only** invites inspection. It cannot change strategy status, promote a lab card,
+disable a LIVE strategy, or place a trade. The existing approval process still applies.
 
 ## Adaptive market intelligence
 
