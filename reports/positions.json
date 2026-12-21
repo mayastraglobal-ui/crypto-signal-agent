@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-21 20:11",
+ "generated_utc": "2026-12-21 21:11",
  "book": {
-  "utc": "2026-12-21 20:11",
-  "beijing": "2026-12-22 04:11",
+  "utc": "2026-12-21 21:11",
+  "beijing": "2026-12-22 05:11",
   "active": [],
   "awaiting": [],
   "paper": [],
@@ -34,7 +34,7 @@
   "empty": false
  },
  "text": [
-  "POSITION BOOK \u2014 2026-12-21 20:11 UTC / 2026-12-22 04:11 Beijing",
+  "POSITION BOOK \u2014 2026-12-21 21:11 UTC / 2026-12-22 05:11 Beijing",
   "Active:    none",
   "Awaiting:  none",
   "Paper:     none",
@@ -91,6 +91,17 @@
  "watching": [
   {
    "coin": "XRP",
+   "tf": "1h",
+   "strategy": "P03-FIB-PULLBACK-V5",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "SETUP_FORMING",
+   "rules_true": "4/5",
+   "missing": "high >= fib_500"
+  },
+  {
+   "coin": "ZEC",
    "tf": "1h",
    "strategy": "P03-FIB-PULLBACK-V5",
    "version": "1.0",
@@ -704,17 +715,6 @@
    "state": "WATCH",
    "rules_true": "0/1",
    "missing": "close < 0"
-  },
-  {
-   "coin": "ZEC",
-   "tf": "1h",
-   "strategy": "P03-FIB-PULLBACK-V5",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "3/5",
-   "missing": null
   },
   {
    "coin": "ZEC",
