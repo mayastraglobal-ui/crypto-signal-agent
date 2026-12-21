@@ -106,7 +106,7 @@ SYNC_FILES = [("main", "config.yaml"), ("main", "events.yaml"), ("main", "strate
               ("main", "reports/market_weather.json"), ("main", "reports/program.json"),
               ("main", "reports/library_tests.json"), ("main", "reports/track_record.json"),
               ("main", "reports/risk_state.json"),
-              ("main", "reports/learning_memory.json"),
+              ("main", "reports/learning_memory.json"), ("main", "reports/challengers.json"),
               ("main", "reports/weekly_review.json"), ("main", "reports/promotions_state.json"),
               ("main", "reports/trend_portfolio.json"),                 # 📊 2026-10-29: the paper trend portfolio
               ("live-reports", "reports/derivs_hourly.csv.gz"), ("live-reports", "reports/funding.csv.gz")]
@@ -118,7 +118,7 @@ CODE_FILES = ["live_watcher.py", "engine/risk.py", "scanner.py", "engine/live.py
               "engine/learning_memory.py", "engine/research_loop.py", "engine/memory.py",
               "engine/weekly_review.py", "engine/strategy_evaluator.py", "engine/shock.py", "engine/smc.py",
               "engine/structure.py", "engine/momentum_notes.py", "engine/track_record.py", "engine/loss_review.py",
-              "engine/signal_overlap.py", "engine/adaptive.py",
+              "engine/signal_overlap.py", "engine/adaptive.py", "engine/challengers.py",
               "engine/trend_portfolio.py"]                                                    # changed -> "run update.bat"
 
 
@@ -1417,6 +1417,13 @@ class Watcher:
             except Exception as exc:
                 log(f"Overlap report unavailable ({type(exc).__name__})")
                 return "Overlap report unavailable. Signal rules are unchanged."
+        if cmd == "challengers":
+            try:
+                from engine import challengers
+                return challengers.telegram(self._json(challengers.PATH), arg, now_ms)
+            except Exception as exc:
+                log(f"Challengers unavailable ({type(exc).__name__})")
+                return "Challenger report unavailable. Signal rules are unchanged."
         if cmd == "adaptive":
             try:
                 from engine import adaptive

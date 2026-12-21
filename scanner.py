@@ -2984,7 +2984,7 @@ def main():
     # EVERY plan is logged (not only the best one per coin shown above): each strategy's paper record must
     # hold all of its signals. PAPER_TRADING signals also get a PAPER email (below); VALIDATION ones are never emailed.
     existing = set(logdf["id"].astype(str))
-    new_rows = []
+    new_rows, shadow_rows = [], []
     last_hour_close = (started.replace(minute=0) - dt.timedelta(minutes=1)).strftime("%Y-%m-%d %H:%M")
     for p in plans:
         sid = f"{p['coin']}-{p['timeframe']}-{p['strategy']}-{p['signal_time_utc']}"
@@ -3021,6 +3021,9 @@ def main():
                        state_note=f"limit order at {p['entry']:g}, valid {p['limit_bars']} {p['timeframe']} candles",
                        next_action=f"limit order at {p['entry']:g}; cancel it if not filled within "
                                    f"{p['limit_bars']} {p['timeframe']} candles")
+        if p["stage"] == "APPROVED":
+            # A separate hypothetical baseline, including plans the risk book rejected.
+            shadow_rows.append(dict(row, stage="SHADOW"))
         if p["no_trade"]:
             why = "; ".join(rk.STEPS[x] for x in p["risk_blocks"])
             row.update(state=pos.NO_TRADE, status=pos.NO_TRADE, close_reason=pos.NO_TRADE, closed_time_utc=now_txt,
@@ -3106,6 +3109,8 @@ def main():
                        sys_state,
                        (research or {}).get("changes", []), (research or {}).get("run_utc"), risk_out, len(final))
     track = track_record(started, logdf, cfg, args.offline, registry)           # 📈 the live track record + drift monitor
+    challenger_report(now_txt, logdf, shadow_rows, registry, cards, cfg, args.offline,
+                      data, quality, m5_by_coin, exits)
     weekly_review(started, logdf, registry, cfg, args.offline)          # PR 3: the Forward Test Program review
     weekly = None
     if digest.is_weekly_time(started):
@@ -3492,6 +3497,59 @@ def track_record(now, logdf, cfg, offline, registry=None):
         return tr
     except Exception as e:
         log(f"track record not built ({type(e).__name__}: {e})")
+        return None
+
+
+def challenger_report(now_txt, logdf, rows, registry, cards, cfg, offline, data, quality, m5_by_coin, exits):
+    """Replay pre-block copies only in a separate ledger. Discard all events. No extra market requests."""
+    try:
+        from engine import challengers
+        ledger = log_path(offline, "challenger_shadow.csv")
+        shadow = load_log(ledger)
+        if rows:
+            known = set(shadow["id"])
+            additions = pd.DataFrame([r for r in rows if r["id"] not in known], columns=LOG_COLS)
+            if not additions.empty:
+                shadow = pd.concat([shadow, additions], ignore_index=True) if len(shadow) else additions
+                for col in TEXT_COLS:
+                    shadow[col] = shadow[col].astype(object)
+        if not shadow["stage"].eq(challengers.SHADOW).all():
+            raise ValueError("invalid shadow ledger")
+        # Keep an unavailable coin open rather than substituting a different feed or missing its exit rule.
+        ready = set()
+        for r in shadow[shadow["status"] == "OPEN"].to_dict("records"):
+            key = f"{r['strategy']}@{r['version']}"
+            coin, tf = r["coin"], r["tf"]
+            if key not in cards or any(quality.get((coin, t), {}).get("state") != dq.GOOD
+                                       or (coin + cfg["market"]["quote"], t) not in data for t in (tf, r["sim_tf"])):
+                continue
+            if (cards[key].get("exit_long") or cards[key].get("exit_short")) and (coin, tf, key) not in exits:
+                continue
+            candles = data[(coin + cfg["market"]["quote"], r["sim_tf"])]
+            if candles.empty or candles["open_time"].iloc[0] > ts_ms(r["signal_time_utc"]) + 60_000:
+                continue
+            ready.add(r["id"])
+        if ready:
+            shadow = resolve_pending(shadow, m5_by_coin, cfg, [], now_txt, only=ready)
+            shadow = resolve_limits(shadow, data, quality, cfg, [], now_txt, only=ready)
+            shadow, _ = update_forward(shadow, data, quality, None, cfg, cards, exits=exits,
+                                       now_txt=now_txt, only=ready)
+        shadow.to_csv(ledger + ".tmp", index=False)
+        os.replace(ledger + ".tmp", ledger)
+        path = log_path(offline, "challengers.json")
+        previous = None
+        if os.path.exists(path):
+            with open(path, encoding="utf-8") as f:
+                previous = json.load(f)
+        result = challengers.build(now_txt, cards, registry["cells"], logdf, shadow, previous, cfg.get("approval"))
+        for dest, body in [(path, json.dumps(result, indent=1, allow_nan=False)),
+                           (log_path(offline, "challengers.md"), challengers.markdown(result))]:
+            with open(dest + ".tmp", "w", encoding="utf-8") as f:
+                f.write(body + "\n")
+            os.replace(dest + ".tmp", dest)
+        return result
+    except Exception as exc:
+        log(f"Challenger report unavailable ({type(exc).__name__}: {exc})")
         return None
 
 
