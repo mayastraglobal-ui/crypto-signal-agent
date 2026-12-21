@@ -1,13 +1,13 @@
 # Weekly review · 2026-W52
 
-Made 2026-12-21 02:19 UTC by the hourly scan (engine/weekly_review.py). Forward Test Program only. Weekly totals cover 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
+Made 2026-12-21 02:26 UTC by the hourly scan (engine/weekly_review.py). Forward Test Program only. Weekly totals cover 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
 
 ## System check
 
 - ✅ nightly research ran on 7 of the last 7 days (last 2026-12-21 01:20 UTC)
-- ✅ hourly scan: last run 2026-12-21 02:19 UTC
+- ✅ hourly scan: last run 2026-12-21 02:26 UTC
 - ✅ program rotation: 93 of 93 strategy / timeframe tests re-tested in the last 7 days
-- ✅ live watcher: last heartbeat 2026-12-21 01:10 UTC (3 min ago)
+- ✅ live watcher: last heartbeat 2026-12-21 02:15 UTC (5 min ago)
 - ✅ TEST setups closed this week (GitHub record): 17
 
 ## Totals
@@ -53,21 +53,21 @@ Alert eligibility combines TEST, PAPER and LIVE with overlapping versions counte
 
 ## Failure Lab (repairs for the loss causes)
 
-- new repair P01-BREAKOUT-V3-FRETEST: P01-BREAKOUT-V3@1.0 4h lost on false_breakout - testing RETEST
+- new repair P04-MACD-SUPERTREND-V1-FRETEST-FNOTEXT: P04-MACD-SUPERTREND-V1-FRETEST@1.0 4h lost on overextended_entry - testing NOTEXT
 - P01-BREAKOUT-V1-FRETEST@1.0 4h (RETEST for false_breakout): +0.23R vs parent +0.19R, unseen +0.13R vs +0.13R - passed
 - P01-BREAKOUT-V2-FDISP-FNOTEXT@1.0 30m (NOTEXT for overextended_entry): +0.27R vs parent +0.05R, unseen +0.44R vs +0.18R - helped
 - P01-BREAKOUT-V2-FDISP-FRETEST@1.0 30m (RETEST for overextended_entry): +0.14R vs parent +0.05R, unseen +0.29R vs +0.18R - helped
 - P01-BREAKOUT-V2-FDISP@1.0 30m (DISP for false_breakout): +0.05R vs parent +0.01R, unseen +0.18R vs +0.12R - helped
-- P01-BREAKOUT-V2-FRETEST@1.0 30m (RETEST for false_breakout): +0.07R vs parent +0.01R, unseen +0.16R vs +0.12R - helped
-- repair record: RETEST helped 12 of 15, DISP helped 6 of 9, NOTEXT helped 5 of 5, HTF helped 0 of 1
+- P01-BREAKOUT-V2-FRETEST@1.0 30m (RETEST for false_breakout): +0.07R vs parent +0.01R, unseen +0.17R vs +0.12R - helped
+- repair record: RETEST helped 13 of 16, DISP helped 6 of 9, NOTEXT helped 5 of 5, HTF helped 0 of 1
 
 ## ⚡ Shock alarm (sudden moves between candle closes, information only)
 
-- 52 shock(s) this week, 37 sent to Telegram (the rest: over the daily cap, paused or /shock off)
-- by kind: fast move 22, broke yesterday's high 6, broke yesterday's low 9, volume spike 27
-- by coin: BTC 13, SOL 10, ZEC 10, ETH 10, XRP 9
-- 4 hours later: 21 kept going, 31 reversed (average -0.25% in the shock's direction)
-- followed by a strategy alert in the same direction within 4h: 3 of 52 - the strategies missed most shocks: material for the research (a reversal or sweep version)
+- 49 shock(s) this week, 36 sent to Telegram (the rest: over the daily cap, paused or /shock off)
+- by kind: fast move 22, broke yesterday's high 6, broke yesterday's low 6, volume spike 26
+- by coin: BTC 12, ETH 10, XRP 9, ZEC 9, SOL 9
+- 4 hours later: 21 kept going, 28 reversed (average -0.22% in the shock's direction)
+- followed by a strategy alert in the same direction within 4h: 3 of 49 - the strategies missed most shocks: material for the research (a reversal or sweep version)
 -   2026-12-14 22:34 UTC ZEC DOWN -4.8% -> 4h later -1.1% (no strategy alert)
 -   2026-12-20 13:53 UTC ZEC UP +3.1% -> 4h later -5.8% (no strategy alert)
 -   2026-12-14 20:16 UTC ZEC DOWN -2.9% -> 4h later +6.4% (no strategy alert)
@@ -219,7 +219,7 @@ Net per close -0.467R · Mean across days -0.670R · Without best day -0.877R ·
 **Challenge** · 10 closes across 7 UTC signal days.
 Model 10th percentile at or below zero
 
-Net per close +0.130R · Mean across days +0.476R · Without best day +0.145R · Recent third +1.240R · Extra 0.05R cost +0.426R · Model 10th percentile -0.406R · Unseen backtest +0.044R
+Net per close +0.130R · Mean across days +0.476R · Without best day +0.145R · Recent third +1.240R · Extra 0.05R cost +0.426R · Model 10th percentile -0.406R · Unseen backtest +0.055R
 
 ### TEST · P04-MACD-SUPERTREND-V2@1.0 / 15m ETH
 
@@ -268,14 +268,14 @@ Net per close -1.031R · Mean across days -1.031R · Without best day unavailabl
 **Challenge** · 1 close across 1 UTC signal day.
 Cost stress backtest at or below zero · 20 closes across 10 UTC days required
 
-Net per close -1.029R · Mean across days -1.029R · Without best day unavailable · Recent third unavailable · Extra 0.05R cost -1.079R · Model 10th percentile unavailable · Unseen backtest +0.119R · Cost stress backtest -0.057R
+Net per close -1.029R · Mean across days -1.029R · Without best day unavailable · Recent third unavailable · Extra 0.05R cost -1.079R · Model 10th percentile unavailable · Unseen backtest +0.120R · Cost stress backtest -0.057R
 
 ### PAPER · P03-FIB-PULLBACK-V5@1.0 / 1h
 
 **Challenge** · 0 closes across 0 UTC signal days.
 Unseen backtest at or below zero · Cost stress backtest at or below zero · 20 closes across 10 UTC days required
 
-Net per close unavailable · Mean across days unavailable · Without best day unavailable · Recent third unavailable · Extra 0.05R cost unavailable · Model 10th percentile unavailable · Unseen backtest -0.112R · Cost stress backtest -0.181R
+Net per close unavailable · Mean across days unavailable · Without best day unavailable · Recent third unavailable · Extra 0.05R cost unavailable · Model 10th percentile unavailable · Unseen backtest -0.111R · Cost stress backtest -0.181R
 
 ### PAPER · P13-TURTLE-C@1.0 / 4h
 
@@ -289,7 +289,7 @@ Net per close unavailable · Mean across days unavailable · Without best day un
 **Collecting** · 14 closes across 7 UTC signal days.
 20 closes across 10 UTC days required
 
-Net per close +0.328R · Mean across days +0.165R · Without best day -0.219R · Recent third -0.066R · Extra 0.05R cost +0.115R · Model 10th percentile unavailable · Unseen backtest +0.279R · Cost stress backtest +0.140R
+Net per close +0.328R · Mean across days +0.165R · Without best day -0.219R · Recent third -0.066R · Extra 0.05R cost +0.115R · Model 10th percentile unavailable · Unseen backtest +0.288R · Cost stress backtest +0.140R
 
 ### PAPER · donchian_breakout-VEXIT-FDISP-FRETEST@1.0 / 4h
 
