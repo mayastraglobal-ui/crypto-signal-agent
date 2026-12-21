@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-21 08:11",
+ "generated_utc": "2026-12-21 09:11",
  "book": {
-  "utc": "2026-12-21 08:11",
-  "beijing": "2026-12-21 16:11",
+  "utc": "2026-12-21 09:11",
+  "beijing": "2026-12-21 17:11",
   "active": [],
   "awaiting": [],
   "paper": [],
@@ -34,7 +34,7 @@
   "empty": false
  },
  "text": [
-  "POSITION BOOK \u2014 2026-12-21 08:11 UTC / 2026-12-21 16:11 Beijing",
+  "POSITION BOOK \u2014 2026-12-21 09:11 UTC / 2026-12-21 17:11 Beijing",
   "Active:    none",
   "Awaiting:  none",
   "Paper:     none",
@@ -96,9 +96,9 @@
    "version": "1.0",
    "stage": "PAPER_TRADING",
    "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "0/2",
-   "missing": null
+   "state": "SETUP_FORMING",
+   "rules_true": "1/2",
+   "missing": "trend4h_short == 1"
   },
   {
    "coin": "BTC",
@@ -107,9 +107,9 @@
    "version": "1.0",
    "stage": "PAPER_TRADING",
    "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "3/5",
-   "missing": null
+   "state": "SETUP_FORMING",
+   "rules_true": "4/5",
+   "missing": "high >= fib_500"
   },
   {
    "coin": "BTC",
@@ -118,9 +118,9 @@
    "version": "1.0",
    "stage": "VALIDATION",
    "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "1/5",
-   "missing": null
+   "state": "SETUP_FORMING",
+   "rules_true": "4/5",
+   "missing": "trend4h_short == 1"
   },
   {
    "coin": "BTC",
@@ -129,9 +129,9 @@
    "version": "1.0",
    "stage": "VALIDATION",
    "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "1/4",
-   "missing": null
+   "state": "SETUP_FORMING",
+   "rules_true": "3/4",
+   "missing": "trend4h_short == 1"
   },
   {
    "coin": "BTC",
@@ -669,7 +669,7 @@
    "stage": "PAPER_TRADING",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "2/5",
+   "rules_true": "3/5",
    "missing": null
   },
   {
