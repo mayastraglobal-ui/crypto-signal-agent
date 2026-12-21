@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-21 17:12",
+ "utc": "2026-12-21 18:17",
  "replay_utc": "2026-12-21 17:12",
  "stages": {
   "LIVE": {
@@ -13,13 +13,13 @@
    "check": {},
    "replay": {
     "cutoff": "2026-12-04 23:59",
+    "metrics": {},
     "training": {
-     "minutes": 0,
      "days": 0,
+     "minutes": 0,
      "ready": false,
      "tree": "learning"
-    },
-    "metrics": {}
+    }
    }
   },
   "PAPER": {
@@ -33,49 +33,49 @@
    "check": {},
    "replay": {
     "cutoff": "2026-12-04 22:59",
-    "training": {
-     "minutes": 21,
-     "days": 12,
-     "ready": true,
-     "tree": "learning"
-    },
     "metrics": {
      "linear": {
-      "n": 38,
-      "minutes": 7,
-      "reference": "average",
-      "model": {
-       "mae": 1.0191,
-       "brier": 0.2687,
-       "calibration": [
-        {
-         "n": 37,
-         "predicted": 0.4908,
-         "observed": 0.197
-        },
-        {
-         "n": 1,
-         "predicted": 0.6717,
-         "observed": 0.0
-        }
-       ],
-       "ranked_minutes": 4,
-       "ordering": 0.0859
-      },
       "baseline": {
-       "mae": 1.3235,
        "brier": 0.2829,
        "calibration": [
         {
          "n": 38,
-         "predicted": 0.5465,
-         "observed": 0.1688
+         "observed": 0.1688,
+         "predicted": 0.5465
         }
        ],
-       "ranked_minutes": 0,
-       "ordering": null
-      }
+       "mae": 1.3235,
+       "ordering": null,
+       "ranked_minutes": 0
+      },
+      "minutes": 7,
+      "model": {
+       "brier": 0.2687,
+       "calibration": [
+        {
+         "n": 37,
+         "observed": 0.197,
+         "predicted": 0.4908
+        },
+        {
+         "n": 1,
+         "observed": 0.0,
+         "predicted": 0.6717
+        }
+       ],
+       "mae": 1.0191,
+       "ordering": 0.0859,
+       "ranked_minutes": 4
+      },
+      "n": 38,
+      "reference": "average"
      }
+    },
+    "training": {
+     "days": 12,
+     "minutes": 21,
+     "ready": true,
+     "tree": "learning"
     }
    }
   },
@@ -90,13 +90,13 @@
    "check": {},
    "replay": {
     "cutoff": "2026-12-06 11:59",
+    "metrics": {},
     "training": {
-     "minutes": 11,
      "days": 7,
+     "minutes": 11,
      "ready": false,
      "tree": "learning"
-    },
-    "metrics": {}
+    }
    }
   },
   "TEST": {
@@ -110,131 +110,131 @@
    "check": {},
    "replay": {
     "cutoff": "2026-12-04 05:59",
-    "training": {
-     "minutes": 127,
-     "days": 39,
-     "ready": true,
-     "tree": "shadow"
-    },
     "metrics": {
-     "linear": {
-      "n": 67,
-      "minutes": 33,
-      "reference": "average",
-      "model": {
-       "mae": 1.6035,
-       "brier": 0.2914,
-       "calibration": [
-        {
-         "n": 35,
-         "predicted": 0.2466,
-         "observed": 0.5278
-        },
-        {
-         "n": 32,
-         "predicted": 0.3927,
-         "observed": 0.447
-        }
-       ],
-       "ranked_minutes": 10,
-       "ordering": 0.6857
-      },
-      "baseline": {
-       "mae": 1.4913,
-       "brier": 0.2734,
-       "calibration": [
-        {
-         "n": 67,
-         "predicted": 0.3311,
-         "observed": 0.4848
-        }
-       ],
-       "ranked_minutes": 0,
-       "ordering": null
-      }
-     },
-     "tree": {
-      "n": 67,
-      "minutes": 33,
-      "reference": "linear",
-      "model": {
-       "mae": 1.5456,
-       "brier": 0.2717,
-       "calibration": [
-        {
-         "n": 24,
-         "predicted": 0.2493,
-         "observed": 0.4483
-        },
-        {
-         "n": 43,
-         "predicted": 0.4158,
-         "observed": 0.5017
-        }
-       ],
-       "ranked_minutes": 10,
-       "ordering": 0.6757
-      },
-      "baseline": {
-       "mae": 1.6035,
-       "brier": 0.2914,
-       "calibration": [
-        {
-         "n": 35,
-         "predicted": 0.2466,
-         "observed": 0.5278
-        },
-        {
-         "n": 32,
-         "predicted": 0.3927,
-         "observed": 0.447
-        }
-       ],
-       "ranked_minutes": 10,
-       "ordering": 0.6857
-      }
-     },
      "blend": {
-      "n": 67,
+      "baseline": {
+       "brier": 0.2914,
+       "calibration": [
+        {
+         "n": 35,
+         "observed": 0.5278,
+         "predicted": 0.2466
+        },
+        {
+         "n": 32,
+         "observed": 0.447,
+         "predicted": 0.3927
+        }
+       ],
+       "mae": 1.6035,
+       "ordering": 0.6857,
+       "ranked_minutes": 10
+      },
       "minutes": 33,
-      "reference": "linear",
       "model": {
-       "mae": 1.5627,
        "brier": 0.2798,
        "calibration": [
         {
          "n": 28,
-         "predicted": 0.2479,
-         "observed": 0.4933
+         "observed": 0.4933,
+         "predicted": 0.2479
         },
         {
          "n": 39,
-         "predicted": 0.3949,
-         "observed": 0.4803
+         "observed": 0.4803,
+         "predicted": 0.3949
         }
        ],
-       "ranked_minutes": 10,
-       "ordering": 0.698
+       "mae": 1.5627,
+       "ordering": 0.698,
+       "ranked_minutes": 10
       },
+      "n": 67,
+      "reference": "linear"
+     },
+     "linear": {
       "baseline": {
-       "mae": 1.6035,
+       "brier": 0.2734,
+       "calibration": [
+        {
+         "n": 67,
+         "observed": 0.4848,
+         "predicted": 0.3311
+        }
+       ],
+       "mae": 1.4913,
+       "ordering": null,
+       "ranked_minutes": 0
+      },
+      "minutes": 33,
+      "model": {
        "brier": 0.2914,
        "calibration": [
         {
          "n": 35,
-         "predicted": 0.2466,
-         "observed": 0.5278
+         "observed": 0.5278,
+         "predicted": 0.2466
         },
         {
          "n": 32,
-         "predicted": 0.3927,
-         "observed": 0.447
+         "observed": 0.447,
+         "predicted": 0.3927
         }
        ],
-       "ranked_minutes": 10,
-       "ordering": 0.6857
-      }
+       "mae": 1.6035,
+       "ordering": 0.6857,
+       "ranked_minutes": 10
+      },
+      "n": 67,
+      "reference": "average"
+     },
+     "tree": {
+      "baseline": {
+       "brier": 0.2914,
+       "calibration": [
+        {
+         "n": 35,
+         "observed": 0.5278,
+         "predicted": 0.2466
+        },
+        {
+         "n": 32,
+         "observed": 0.447,
+         "predicted": 0.3927
+        }
+       ],
+       "mae": 1.6035,
+       "ordering": 0.6857,
+       "ranked_minutes": 10
+      },
+      "minutes": 33,
+      "model": {
+       "brier": 0.2717,
+       "calibration": [
+        {
+         "n": 24,
+         "observed": 0.4483,
+         "predicted": 0.2493
+        },
+        {
+         "n": 43,
+         "observed": 0.5017,
+         "predicted": 0.4158
+        }
+       ],
+       "mae": 1.5456,
+       "ordering": 0.6757,
+       "ranked_minutes": 10
+      },
+      "n": 67,
+      "reference": "linear"
      }
+    },
+    "training": {
+     "days": 39,
+     "minutes": 127,
+     "ready": true,
+     "tree": "shadow"
     }
    }
   }

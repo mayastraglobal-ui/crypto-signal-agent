@@ -1,6 +1,6 @@
 # Scanner intelligence
 
-## Scanner intelligence · 7 days · report 2026-12-21 17:12 UTC
+## Scanner intelligence · 7 days · report 2026-12-21 18:17 UTC
 
 - Experimental net R and chance of positive R if filled. Ranked within a trigger minute.
 - Research only. These are scanner models and may have expired or closed.
@@ -15,7 +15,7 @@
 - Small samples can mislead. No change to signals, orders or approvals.
 - /intelligence check · /intelligence replay
 
-## Forward check · report 2026-12-21 17:12 UTC
+## Forward check · report 2026-12-21 18:17 UTC
 
 - Lower errors are better. Calibration counts are filled models.
 - Linear = ridge and logistic. Tree and blend are research only.
@@ -29,7 +29,7 @@
 - No scored outcomes yet.
 - Small samples can mislead. No change to signals, orders or approvals.
 
-## Historical replay · frozen 2026-12-21 17:12 UTC · report 2026-12-21 17:12 UTC
+## Historical replay · frozen 2026-12-21 17:12 UTC · report 2026-12-21 18:17 UTC
 
 - Lower errors are better. Calibration counts are filled models.
 - Linear = ridge and logistic. Tree and blend are research only.
@@ -47,6 +47,10 @@
 - No scored outcomes yet.
 - TEST · 162 training minutes / 48 days · training minimum met
 - Holdout from 2026-12-04 05:59 UTC · tree shadow
+- blend vs linear · 67 models / 33 minutes
+- MAE 1.563 vs 1.603R · Brier 0.280 vs 0.291
+- Ordering · 70% over 10 minutes
+- Predicted → observed · 25% → 49% (28), 39% → 48% (39)
 - linear vs average · 67 models / 33 minutes
 - MAE 1.603 vs 1.491R · Brier 0.291 vs 0.273
 - Ordering · 69% over 10 minutes
@@ -55,9 +59,5 @@
 - MAE 1.546 vs 1.603R · Brier 0.272 vs 0.291
 - Ordering · 68% over 10 minutes
 - Predicted → observed · 25% → 45% (24), 42% → 50% (43)
-- blend vs linear · 67 models / 33 minutes
-- MAE 1.563 vs 1.603R · Brier 0.280 vs 0.291
-- Ordering · 70% over 10 minutes
-- Predicted → observed · 25% → 49% (28), 39% → 48% (39)
 - Small samples can mislead. No change to signals, orders or approvals.
 
