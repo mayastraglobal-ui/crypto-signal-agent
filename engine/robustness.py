@@ -115,7 +115,7 @@ def compare(series, trials):
         days = np.count_nonzero(values)
         blocks = np.count_nonzero(values.reshape(BLOCKS, -1).any(axis=1))
         if days < 20 or blocks < 5:
-            excluded[key] = f"nonzero results on {days} days in {blocks} blocks (need 20 days in 5 blocks)"
+            excluded[key] = f"days with nonzero results {days} (need 20) · blocks {blocks} (need 5)"
             continue
         if values.std() < 1e-12:
             excluded[key] = "no return variation"
@@ -126,7 +126,7 @@ def compare(series, trials):
     if len(groups) < 3:
         for group in groups:
             for key in group:
-                excluded[key] = f"only {len(groups)} distinct eligible paths (need 3)"
+                excluded[key] = f"distinct eligible paths {len(groups)} (need 3)"
         return out
     matrix = np.array(list(paths)).T
     ratios = _sharpe(matrix)
@@ -262,7 +262,7 @@ def lines(r, view=""):
                     out.append("No eligible scanner closes.")
                 for x in matches:
                     avg = "insufficient" if x["avg_r"] is None else f"{x['avg_r']:+.3f}R per trigger minute"
-                    out.append(f"{x['stage']} · {x['minutes']} minutes / {x['days']} days · {avg}")
+                    out.append(f"{x['stage']} · trigger minutes {x['minutes']} · days {x['days']} · {avg}")
         else:
             out.append("No completed forward period yet.")
         out.append("Only costed scanner closes by the deadline. Unresolved setups are excluded.")
@@ -272,8 +272,11 @@ def lines(r, view=""):
             p = r["panels"][tf]
             if view and tf != view:
                 continue
-            out.append(f"\n{tf} · {len(p['coins'])} coins · {p['eligible']}/{p['considered']} eligible · "
-                       f"{p['distinct']} distinct paths")
+            out.append(f"\n{tf} · coins {len(p['coins'])} · {p['eligible']}/{p['considered']} eligible · "
+                       f"distinct paths {p['distinct']}")
+            if not p["coins"]:
+                out.append("No complete 120-day candle history with warm-up.")
+                continue
             warning = " · unstable" if p["pbo"] is not None and p["pbo"] >= .5 else ""
             out.append(f"PBO {_pct(p['pbo'])} · {p['splits']}/70 usable splits" + warning)
             if p["rows"] and not p["leader"]:
