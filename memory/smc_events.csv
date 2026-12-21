@@ -56547,3 +56547,19 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-21 18:00,SOL,15m,BOS,bear,57.29,,,0.182,,1h,TRANSITION,no displacement,smc-1.0,Binance
 2026-12-21 17:15,ZEC,15m,BOS,bear,620.5,,,0.165,,1h,WEAK_BEAR,no displacement,smc-1.0,Binance
 2026-12-21 19:00,ETH,15m,BOS,bear,1476.04,,,0.222,,1h,TRANSITION,no displacement,smc-1.0,Binance
+2026-12-21 20:00,SOL,4h,FVG_RETRACE,bull,,56.47,57.09,,,1d,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-21 20:00,SOL,4h,FVG_FILLED,bull,,56.47,57.09,,,1d,WEAK_BEAR,,smc-1.0,Binance
+2026-12-21 20:00,SOL,1h,SWEEP,bull,57.09,,,1.458,,4h,UNCLEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-21 20:00,SOL,1h,FVG_RETRACE,bull,,56.33,56.68,,,4h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-21 20:00,SOL,1h,FVG_FILLED,bull,,56.33,56.68,,,4h,UNCLEAR,,smc-1.0,Binance
+2026-12-21 20:00,SOL,30m,SWEEP,bull,57.09,,,2.179,,1h,TRANSITION,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-21 20:00,SOL,30m,FVG_FILLED,bull,,56.33,56.68,,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-21 20:00,SOL,30m,FVG_FILLED,bull,,57.07,57.37,,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-21 20:00,SOL,15m,SWEEP,bull,57.09,,,3.263,,1h,TRANSITION,sell-side liquidity swept (equal lows),smc-1.0,Binance
+2026-12-21 20:00,SOL,15m,BREAKER_RETEST,bull,,56.29,56.46,,,1h,TRANSITION,failed order block retested from the other side,smc-1.0,Binance
+2026-12-21 20:00,SOL,15m,OB_RETEST,bull,,55.96,56.35,,,1h,TRANSITION,first return into the order block,smc-1.0,Binance
+2026-12-21 20:00,SOL,15m,FVG_FILLED,bull,,56.35,56.68,,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-21 20:00,SOL,15m,FVG_FILLED,bull,,56.95,57.32,,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-21 19:15,XRP,15m,SWEEP,bull,0.7488,,,0.28,,1h,STRONG_BEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-21 19:30,XRP,15m,BOS,bear,0.7488,,,0.551,,1h,STRONG_BEAR,no displacement,smc-1.0,Binance
+2026-12-21 20:00,ZEC,4h,FVG,bear,,628.7,643.8,0.729,,1d,UNCLEAR,,smc-1.0,Binance
