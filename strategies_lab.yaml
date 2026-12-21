@@ -6710,3 +6710,90 @@
     kind: RETEST
     tf: 4h
     parent_cell: P01-BREAKOUT-V3@1.0|4h
+- id: P04-MACD-SUPERTREND-V1-FRETEST-FNOTEXT
+  version: '1.0'
+  status: FORMALIZED
+  family: momentum
+  gate: intraday
+  regimes:
+  - STRONG_BULL
+  - WEAK_BULL
+  - STRONG_BEAR
+  - WEAK_BEAR
+  - EXPANSION
+  source: 'engine failure lab: a repair of P04-MACD-SUPERTREND-V1-FRETEST@1.0 for its loss tag overextended_entry'
+  evidence_class: BACKTEST_EVIDENCE
+  parent: 'result: P04-MACD-SUPERTREND-V1-FRETEST@1.0 4h'
+  hypothesis: P04-MACD-SUPERTREND-V1-FRETEST@1.0 loses on overextended_entry (-0.13R a trade with it, +0.27R without).
+    One change - no entry more than 2 ATR beyond the 20 EMA (not overextended) - should remove part of those losses
+    and keep the rest.
+  timeframes:
+  - 4h
+  description: Supertrend(10,3) is up and the MACD line crosses above its signal line while above zero (shorts mirrored);
+    exit when the Supertrend flips.
+  params:
+    st_n: 10
+    st_x: 3.0
+    f_ext: 2.0
+  long:
+  - supertrend_dir({st_n},{st_x}) > 0
+  - cross_up(macd_line(close), macd_signal(close))
+  - macd_line(close) > 0
+  - close - ema(close,20) < {f_ext} * atr(14)
+  short:
+  - supertrend_dir({st_n},{st_x}) < 0
+  - cross_down(macd_line(close), macd_signal(close))
+  - macd_line(close) < 0
+  - ema(close,20) - close < {f_ext} * atr(14)
+  exit_long:
+  - supertrend_dir({st_n},{st_x}) < 0
+  exit_short:
+  - supertrend_dir({st_n},{st_x}) > 0
+  stop:
+    method: atr
+    atr: 2.0
+  targets:
+    long:
+    - 2R
+    - 3R
+    short:
+    - 2R
+    - 3R
+    split:
+    - 0.5
+    - 0.5
+  time_stop_bars: 60
+  cooldown_bars: 0
+  known_weaknesses: 'Lagging indicators: entries come after part of the move; many whipsaws when the trend is flat.'
+  edge:
+    type: behavioural
+    works_in:
+    - STRONG_BULL
+    - WEAK_BULL
+    - STRONG_BEAR
+    - WEAK_BEAR
+    - EXPANSION
+    who_pays: traders who fade momentum and anchor to the old price level
+    mechanism: momentum persists over short horizons (time-series momentum); a MACD push with the Supertrend shows
+      the trend accelerating again
+    fails_when: flat or choppy markets where MACD crosses back and forth
+    kill_rule: FAILED when the unseen-data part of the backtest turns negative; demoted by the weekly review when
+      its live results turn negative
+  changelog:
+  - '1.0 (2026-12-21): engine failure lab - P04-MACD-SUPERTREND-V1-FRETEST@1.0 repaired for overextended_entry:
+    no entry more than 2 ATR beyond the 20 EMA (not overextended)'
+  added: '2026-12-21'
+  entry:
+    type: limit
+    offset_atr: 0.5
+    valid_bars: 5
+  factory: failure
+  variant_of: P04-MACD-SUPERTREND-V1-FRETEST@1.0
+  factory_evidence: 'overextended_entry in 50% of losses, n=94 losing trades (P04-MACD-SUPERTREND-V1-FRETEST@1.0
+    4h: 292 trades, avg +0.087R, FAILED; trades with overextended_entry -0.132R, without +0.265R); repair NOTEXT:
+    no entry more than 2 ATR beyond the 20 EMA (not overextended)'
+  repair:
+    tag: overextended_entry
+    kind: NOTEXT
+    tf: 4h
+    parent_cell: P04-MACD-SUPERTREND-V1-FRETEST@1.0|4h

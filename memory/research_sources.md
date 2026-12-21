@@ -2040,3 +2040,30 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
   - derived hypothesis (tested): P02-EMA-PULLBACK-V4-S1-S5@1.0 makes money after fees in regimes STRONG_BULL, WEAK_BULL, STRONG_BEAR, WEAK_BEAR, EXPANSION on 4h
   - limitations: Fails in ranges (every EMA touch looks like a pullback); late in a trend the bounce is often the last one.
   - test results: `memory/strategy_registry.csv` / report section 3
+
+### P01-BREAKOUT-V2-FDISP-FRETEST-S1@1.0 - Price closes above the highest high of the last 20 candles with 1.5x volume and ADX above 20 (shorts: below the lowest low).
+- timestamp: 2026-12-21 01:20 UTC · source: strategies_lab.yaml card P01-BREAKOUT-V2-FDISP-FRETEST-S1@1.0 · evidence: BACKTEST_EVIDENCE: not tested when recorded · confidence: untested idea · strategy: P01-BREAKOUT-V2-FDISP-FRETEST-S1 v1.0 · asset: research coins · timeframe: 1h, 30m, 15m · regime: STRONG_BULL, WEAK_BULL, STRONG_BEAR, WEAK_BEAR, EXPANSION · review: 2027-03-21
+  - title / source: engine rule-significance test: P01-BREAKOUT-V2-FDISP-FRETEST@1.0 without one entry rule
+  - URL: none recorded
+  - claim: The rule 'close > prev(highest(high,20)) / close < prev(lowest(low,20))' adds nothing to P01-BREAKOUT-V2-FDISP-FRETEST@1.0: the simpler card without it should do at least as well on new data (fewer rules = less room for overfitting).
+  - derived hypothesis (tested): P01-BREAKOUT-V2-FDISP-FRETEST-S1@1.0 makes money after fees in regimes STRONG_BULL, WEAK_BULL, STRONG_BEAR, WEAK_BEAR, EXPANSION on 1h, 30m, 15m
+  - limitations: Many false breakouts in chop; wide stops; most of the profit comes from a few big trends.
+  - test results: `memory/strategy_registry.csv` / report section 3
+
+### TRD-H4-PULLBACK-S3@1.0 - Inside the 4H Donchian trend window: price dips to the EMA20 and closes back above it with a bullish candle (shorts mirrored); limit entry 0.25 ATR below the close.
+- timestamp: 2026-12-21 01:20 UTC · source: strategies_lab.yaml card TRD-H4-PULLBACK-S3@1.0 · evidence: BACKTEST_EVIDENCE: not tested when recorded · confidence: untested idea · strategy: TRD-H4-PULLBACK-S3 v1.0 · asset: research coins · timeframe: 1h, 30m, 15m, 5m · regime: STRONG_BULL, WEAK_BULL, STRONG_BEAR, WEAK_BEAR, EXPANSION, COMPRESSION, RANGE, TRANSITION · review: 2027-03-21
+  - title / source: engine rule-significance test: TRD-H4-PULLBACK@1.0 without one entry rule
+  - URL: none recorded
+  - claim: The rule 'close > ema(close,20) / close < ema(close,20)' adds nothing to TRD-H4-PULLBACK@1.0: the simpler card without it should do at least as well on new data (fewer rules = less room for overfitting).
+  - derived hypothesis (tested): TRD-H4-PULLBACK-S3@1.0 makes money after fees in regimes STRONG_BULL, WEAK_BULL, STRONG_BEAR, WEAK_BEAR, EXPANSION, COMPRESSION, RANGE, TRANSITION on 1h, 30m, 15m, 5m
+  - limitations: Only trades while a 4H breakout is active (a few windows a month per coin); on 5m most stops are too close for the fee cap; the limit misses pullbacks that turn at once.
+  - test results: `memory/strategy_registry.csv` / report section 3
+
+### P01-BREAKOUT-V3-FRETEST@1.0 - Price closes above the highest high of the last 20 candles with 1.5x volume and ADX above 20 (shorts: below the lowest low).
+- timestamp: 2026-12-21 01:20 UTC · source: strategies_lab.yaml card P01-BREAKOUT-V3-FRETEST@1.0 · evidence: BACKTEST_EVIDENCE: not tested when recorded · confidence: untested idea · strategy: P01-BREAKOUT-V3-FRETEST v1.0 · asset: research coins · timeframe: 4h · regime: STRONG_BULL, WEAK_BULL, STRONG_BEAR, WEAK_BEAR, EXPANSION · review: 2027-03-21
+  - title / source: engine failure lab: a repair of P01-BREAKOUT-V3@1.0 for its loss tag false_breakout
+  - URL: none recorded
+  - claim: P01-BREAKOUT-V3@1.0 loses on false_breakout (-0.13R a trade with it, +0.67R without). One change - wait for a retest: limit order 0.5 ATR back from the signal close, valid 5 candles - should remove part of those losses and keep the rest.
+  - derived hypothesis (tested): P01-BREAKOUT-V3-FRETEST@1.0 makes money after fees in regimes STRONG_BULL, WEAK_BULL, STRONG_BEAR, WEAK_BEAR, EXPANSION on 4h
+  - limitations: Many false breakouts in chop; wide stops; most of the profit comes from a few big trends.
+  - test results: `memory/strategy_registry.csv` / report section 3

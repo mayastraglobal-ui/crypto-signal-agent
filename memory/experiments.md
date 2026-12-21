@@ -2020,3 +2020,33 @@ Append-only count of every strategy version ever tested (AGENT_PROMPT.md section
   - result: 1h FAILED, 2338 trades, mean -0.023R, held-out +0.002R, cost stress -0.066R / 30m FAILED, 1617 trades, mean -0.042R, held-out +0.053R, cost stress -0.110R / 4h APPROVED, 844 trades, mean +0.260R, held-out +0.233R, cost stress +0.230R (vs parent, overall +0.099R, held-out +0.089R) / Scanner after 2026-10-11 15:30 UTC, net mean per minute: LIVE 4h 1 signal minute on 1 day, -0.533R, PAPER 4h 15 signal minutes on 9 days, +0.791R
   - teaches: 4h exceeded the parent on both averages. 1h nonpositive mean and cost stress. 30m nonpositive mean and cost stress. Positive across all three historical checks on 4h. Historical comparisons only.
   - next: Test for positive net R on later signal days for 4h. Separate market regimes and count simultaneous signals once.
+
+| # | First tested (UTC) | Strategy | Family | Timeframes | Hypothesis |
+|---|---|---|---|---|---|
+| EXP-0175 | 2026-12-21 01:20 | P01-BREAKOUT-V2-FDISP-FRETEST-S1@1.0 | breakout | 1h, 30m, 15m | The rule 'close > prev(highest(high,20)) / close < prev(lowest(low,20))' adds nothing to P01-BREAKOUT-V2-FDISP-FRETEST@1.0: the simpler card without it should do at least as well on new data (fewer rules = less room for overfitting). |
+| EXP-0176 | 2026-12-21 01:20 | TRD-H4-PULLBACK-S3@1.0 | mtf_pullback | 1h, 30m, 15m, 5m | The rule 'close > ema(close,20) / close < ema(close,20)' adds nothing to TRD-H4-PULLBACK@1.0: the simpler card without it should do at least as well on new data (fewer rules = less room for overfitting). |
+| EXP-0177 | 2026-12-21 01:20 | P01-BREAKOUT-V3-FRETEST@1.0 | breakout | 4h | P01-BREAKOUT-V3@1.0 loses on false_breakout (-0.13R a trade with it, +0.67R without). One change - wait for a retest: limit order 0.5 ATR back from the signal close, valid 5 candles - should remove part of those losses and keep the rest. |
+
+### Feedback: P01-BREAKOUT-V2-FDISP-FRETEST-S1@1.0
+- timestamp: 2026-12-21 02:17 UTC · source: engine automatic review · evidence: BACKTEST_EVIDENCE: registry 2026-12-21 01:20 UTC, 3 timeframe(s) · confidence: descriptive · strategy: P01-BREAKOUT-V2-FDISP-FRETEST-S1@1.0 · asset: - · timeframe: 15m, 1h, 30m · regime: - · review: 2026-12-28
+  - parent: result: P01-BREAKOUT-V2-FDISP-FRETEST@1.0 1h
+  - hypothesis: The rule 'close > prev(highest(high,20)) / close < prev(lowest(low,20))' adds nothing to P01-BREAKOUT-V2-FDISP-FRETEST@1.0: the simpler card without it should do at least as well on new data (fewer rules = less room for overfitting).
+  - result: 15m BACKTESTING, 1869 trades, mean +0.043R, held-out +0.102R, cost stress -0.002R / 1h BACKTESTING, 1778 trades, mean +0.136R, held-out +0.117R, cost stress +0.113R (vs parent, overall +0.019R, held-out +0.017R) / 30m BACKTESTING, 1219 trades, mean +0.143R, held-out +0.274R, cost stress +0.111R
+  - teaches: 1h exceeded the parent on both averages. 15m nonpositive cost stress. Positive across all three historical checks on 1h, 30m. Historical comparisons only.
+  - next: Test for positive net R on later signal days for 1h, 30m. Separate market regimes and count simultaneous signals once.
+
+### Feedback: P01-BREAKOUT-V3-FRETEST@1.0
+- timestamp: 2026-12-21 02:17 UTC · source: engine automatic review · evidence: BACKTEST_EVIDENCE: registry 2026-12-21 01:20 UTC, 1 timeframe(s) · confidence: descriptive · strategy: P01-BREAKOUT-V3-FRETEST@1.0 · asset: - · timeframe: 4h · regime: - · review: 2026-12-28
+  - parent: result: P01-BREAKOUT-V3@1.0 4h
+  - hypothesis: P01-BREAKOUT-V3@1.0 loses on false_breakout (-0.13R a trade with it, +0.67R without). One change - wait for a retest: limit order 0.5 ATR back from the signal close, valid 5 candles - should remove part of those losses and keep the rest.
+  - result: 4h VALIDATION, 342 trades, mean +0.281R, held-out +0.236R, cost stress +0.265R (vs parent, overall +0.062R, held-out +0.007R)
+  - teaches: 4h exceeded the parent on both averages. Positive across all three historical checks on 4h. Historical comparisons only.
+  - next: Test for positive net R on later signal days for 4h. Separate market regimes and count simultaneous signals once.
+
+### Feedback: TRD-H4-PULLBACK-S3@1.0
+- timestamp: 2026-12-21 02:17 UTC · source: engine automatic review · evidence: BACKTEST_EVIDENCE: registry 2026-12-21 01:20 UTC, 4 timeframe(s) · confidence: descriptive · strategy: TRD-H4-PULLBACK-S3@1.0 · asset: - · timeframe: 15m, 1h, 30m, 5m · regime: - · review: 2026-12-28
+  - parent: result: TRD-H4-PULLBACK@1.0 1h
+  - hypothesis: The rule 'close > ema(close,20) / close < ema(close,20)' adds nothing to TRD-H4-PULLBACK@1.0: the simpler card without it should do at least as well on new data (fewer rules = less room for overfitting).
+  - result: 15m FAILED, 2615 trades, mean -0.012R, held-out +0.071R, cost stress -0.057R / 1h BACKTESTING, 980 trades, mean +0.039R, held-out +0.055R, cost stress +0.012R (vs parent, overall +0.018R, held-out +0.053R) / 30m FAILED, 1359 trades, mean -0.043R, held-out +0.084R, cost stress -0.068R / 5m FAILED, 2925 trades, mean -0.036R, held-out +0.000R, cost stress -0.054R
+  - teaches: 1h exceeded the parent on both averages. 15m nonpositive mean and cost stress. 30m nonpositive mean and cost stress. 5m nonpositive mean and held-out and cost stress. Positive across all three historical checks on 1h. Historical comparisons only.
+  - next: Test for positive net R on later signal days for 1h. Separate market regimes and count simultaneous signals once.

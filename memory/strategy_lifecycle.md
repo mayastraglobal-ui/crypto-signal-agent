@@ -695,3 +695,13 @@ BACKTESTING = tested, not good enough yet · VALIDATION = passed the backtest ga
 
 ## 2026-12-20 01:16 UTC
 - **P02-EMA-PULLBACK-V4-S1-S5@1.0 4h**: FORMALIZED → **BACKTESTING** (recovery factor 2.70 (net +58.6R / max drawdown 21.7R) - needs 3; Monte Carlo 95% worst drawdown per 100 trades 27.2R - limit 17R)
+
+## 2026-12-21 01:20 UTC
+- **P01-BREAKOUT-V2-FDISP-FRETEST-S1@1.0 15m**: FORMALIZED → **BACKTESTING** (avg +0.04R/trade (needs +0.10R); profit factor 1.08; recovery factor 0.96 (net +80.6R / max drawdown 84.2R) - needs 3; Monte Carlo 95% worst drawdown per 100 trades 25.1R - limit 17R; not profitable in BOTH train and unseen test)
+- **P01-BREAKOUT-V2-FDISP-FRETEST-S1@1.0 1h**: FORMALIZED → **BACKTESTING** (Monte Carlo 95% worst drawdown per 100 trades 19.6R - limit 17R)
+- **P01-BREAKOUT-V2-FDISP-FRETEST-S1@1.0 30m**: FORMALIZED → **BACKTESTING** (Monte Carlo 95% worst drawdown per 100 trades 20.7R - limit 17R)
+- **P01-BREAKOUT-V3-FRETEST@1.0 4h**: FORMALIZED → **VALIDATION** (multiple-testing bar: t-statistic 3.52 of the average trade, needs 3.81 after 708 trials)
+- **TRD-H4-PULLBACK-S3@1.0 15m**: FORMALIZED → **FAILED** (avg -0.01R/trade (needs +0.10R); profit factor 0.98; recovery factor -0.22 (net -30.9R / max drawdown 139.2R) - needs 3; Monte Carlo 95% worst drawdown per 100 trades 28.8R - limit 17R; longest drawdown 1788 days = 99% of the tested period (limit 55%); not profitable in BOTH train and unseen test)
+- **TRD-H4-PULLBACK-S3@1.0 1h**: FORMALIZED → **BACKTESTING** (avg +0.04R/trade (needs +0.10R); profit factor 1.07; recovery factor 0.86 (net +37.7R / max drawdown 43.6R) - needs 3; Monte Carlo 95% worst drawdown per 100 trades 24.2R - limit 17R; longest drawdown 1977 days = 59% of the tested period (limit 55%))
+- **TRD-H4-PULLBACK-S3@1.0 30m**: FORMALIZED → **FAILED** (avg -0.04R/trade (needs +0.10R); profit factor 0.93; recovery factor -0.46 (net -58.2R / max drawdown 125.8R) - needs 3; Monte Carlo 95% worst drawdown per 100 trades 30.1R - limit 17R; longest drawdown 1788 days = 99% of the tested period (limit 55%); not profitable in BOTH train and unseen test)
+- **TRD-H4-PULLBACK-S3@1.0 5m**: FORMALIZED → **FAILED** (avg -0.04R/trade (needs +0.10R); profit factor 0.94; recovery factor -0.56 (net -104.1R / max drawdown 186.0R) - needs 3; Monte Carlo 95% worst drawdown per 100 trades 30.9R - limit 17R; longest drawdown 682 days = 94% of the tested period (limit 55%); not profitable in BOTH train and unseen test)
