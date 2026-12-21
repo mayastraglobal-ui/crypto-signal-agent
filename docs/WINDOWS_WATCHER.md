@@ -75,6 +75,7 @@ Send these to your bot in Telegram (or type `/` and pick one). The bot only answ
 | `/challengers` · `/challengers 1` | List competing strategies or inspect the numbered comparison. |
 | `/adaptive` · `/adaptive BTC` | Check whether strategy results in current conditions have repeated on later scanner signals. |
 | `/regime` · `/regime BTC` | Review 4H market changes across coins or inspect one coin's closed candles and historical LIVE strategy results. |
+| `/robustness` · `/robustness live` · `/robustness forward` | Check overfitting risk, LIVE evidence and the next locked review date. |
 | `/intelligence` · `/intelligence check` · `/intelligence replay` | Review scanner forecasts, forward results and the separate historical comparison. |
 | `/rank` · `/rank check` | Review recent alerts by experimental score, then check past errors and ordering. |
 | `/execution` | Review manually recorded LIVE fills in your configured private chat. Add `7d`, `30d` or `90d` for a rolling window. |
@@ -355,6 +356,63 @@ no fresh 4H reading or the message is already full.
 
 This view runs on the PC without extra API calls or scheduled messages. It leaves signal
 selection, risk limits, ranking, the approval buttons and manual trade control unchanged.
+
+## Overfitting review
+
+After merge, run `windows\4_update.bat` once. Wait for **daily research** and a PC sync.
+The watcher reads `reports/robustness.json`. A missing, future-dated or over-48-hour-old
+report needs a refresh. This review cannot change alerts, approvals, strategy stages,
+position sizes, risk limits or orders.
+
+- `/robustness` shows the top historical result per timeframe and how often the training
+  winner ranked at or below the median on the other half of the data (PBO). A value of
+  50% or more is flagged as unstable. This is a comparison of the whole candidate set.
+- `/robustness 1h` shows up to eight distinct results. Other available timeframes work too.
+  **Selected** shows how often that strategy won the training half. A low number means
+  the choice changed across splits. Identical paths share a ranking.
+- `/robustness live` shows the strategies marked LIVE at selection, including reasons
+  for missing estimates. These are historical simulations. Use `/execution` for real fills.
+- `/robustness forward` shows the locked names, dates and latest completed check.
+  The selection date stays fixed even when the daily research heartbeat updates.
+
+### Reading the evidence
+
+Each timeframe uses the previous 120 full UTC days on the same set of coins with continuous
+candles and 250 prior bars. The diagnostic uses net simulated R on the exit day, sums trades
+per coin and averages across coins, including zero days. R measures planned trade risk.
+These series are research comparisons with equal units of risk. Account returns depend on
+actual sizing and execution. A trade must start and finish in the same 15-day block.
+Missing coin histories, incomplete 5m confirmation coverage and known bias exclude a candidate.
+
+The audit requires variation, 20 nonzero days across at least five blocks and at least
+three distinct eligible paths. It checks all 70 ways to choose four of eight blocks for
+training, then ranks the winner on the remaining four. Tied training winners and undefined
+ratios invalidate a split. Test ties use the average rank. At least 35 usable splits are
+needed for PBO and selection frequency. The splits overlap and are not independent trials.
+
+**Deflated Sharpe (DSR)** accounts for the daily Sharpe spread, skewness, kurtosis and sample
+length. The estimate treats the lifetime trial count as independent and uses the current
+timeframe's spread, so related variants can make the benchmark too strict. DSR is not a win
+probability. The separate **adjusted p** uses a one-sided normal approximation for the daily
+mean with five lags of Bartlett-weighted autocovariances and a Bonferroni correction over the
+trial count. The configured research alpha sets the warnings. Both checks are approximate.
+
+### Forward check
+
+For each timeframe with enough usable splits, a unique positive top Sharpe locks the exact
+strategy, version, timeframe and coins. A weak candidate can still be tracked for research.
+The audit freezes its comparison and starts a 30-day window at the next UTC midnight. It
+waits seven more days for closes before reading outcomes. The regular scanner and existing
+research continue independently. The lock applies to this review only.
+
+Only unique, costed scanner results triggered in the window and closed before the release
+deadline count. Unfilled, unresolved and late outcomes are excluded, which can bias results.
+The review separates stages at trigger time. Simultaneous results share one minute's weight.
+Fewer than ten trigger minutes or five UTC dates gives insufficient evidence. A strategy that
+never triggered has no result. The next audit retains the last completed summary.
+
+Method references include [The Probability of Backtest Overfitting](https://www.davidhbailey.com/dhbpapers/backtest-prob.pdf)
+and [The Deflated Sharpe Ratio](https://www.davidhbailey.com/dhbpapers/deflated-sharpe.pdf).
 
 ## Scanner intelligence
 
