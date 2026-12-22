@@ -1,5 +1,5 @@
 """
-Claude's full reports (briefings, daily reviews, weekly research - reports/claude/) as clean HTML pages on the
+AI research reports (briefings, daily reviews, weekly research - reports/claude/) as clean HTML pages on the
 dashboard (email redesign): the emails show only the core and link here.
 
 A small markdown reader of our own (headings, paragraphs, lists, tables, code blocks, bold / italic / code, links):
@@ -117,7 +117,7 @@ def page(md, source_path, back="../../index.html"):
     t = html.escape(re.sub(r"[*`_]", "", title_of(md)))
     return ("<!DOCTYPE html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" "
             f"content=\"width=device-width,initial-scale=1\"><title>{t}</title><style>{CSS}</style></head><body><main>"
-            f"<nav><a href=\"{back}\">← Dashboard</a> · written by Claude from the engine's numbers</nav>"
+            f"<nav><a href=\"{back}\">← Dashboard</a> · research from the engine's numbers</nav>"
             f"<article>{to_html(md)}</article><footer>Source: {html.escape(source_path)} · Research signal. Not "
             "financial advice.</footer></main></body></html>\n")
 

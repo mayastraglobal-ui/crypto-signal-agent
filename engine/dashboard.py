@@ -2,7 +2,7 @@
 The web dashboard (AGENT_PROMPT.md sections 2 and 27.4 step 16, "optional: web dashboard") - Phase 16.
 
 One self-contained HTML page (no external scripts, fonts or images; charts are inline SVG drawn here), rebuilt
-from the engine's own report files after every hourly scan, daily research run and Claude briefing, and published
+from the engine's own report files after every hourly scan, daily research run and AI briefing, and published
 to GitHub Pages (branch gh-pages). Deterministic code only: it shows the engine's numbers, never computes new ones.
 BACKTEST, PAPER and LIVE are always labelled and never added together (section 24).
 
@@ -44,7 +44,7 @@ def price(x):
 
 
 # ---------------------------------------------------------------------------------------------------------------
-# small, safe markdown (Claude's files): escape first, then a few patterns; links only http(s)
+# small, safe markdown (AI reports): escape first, then a few patterns; links only http(s)
 # ---------------------------------------------------------------------------------------------------------------
 def md(text, max_lines=200):
     out, in_list = [], False
@@ -237,7 +237,7 @@ def render(inp):
             f'<span id="age" class="badge ok" data-utc="{esc(gen)}">updated {esc(gen)} UTC</span></div>'
             '<nav><a href="#book">Positions</a><a href="#market">Market</a><a href="#signals">Signals</a>'
             '<a href="#strategies">Strategies</a><a href="#approval">Approval</a><a href="#risk">Risk</a>'
-            '<a href="#claude">Claude</a><a href="chart.html">Backtest charts</a></nav></header>')
+            '<a href="#claude">AI research</a><a href="chart.html">Backtest charts</a></nav></header>')
     if not rep:
         S.append('<section><h2>No engine report yet</h2><p>The hourly scan has not published '
                  '<code>reports/latest.json</code> yet. This page fills in after the next scan.</p></section>')
@@ -441,9 +441,10 @@ def render(inp):
                   + "; ".join(esc("+".join(g) if isinstance(g, list) else g) for g in groups) + "</p>")
     S.append("".join(rk) + "</section>")
 
-    # ---------- 7. Claude ----------
-    cl = ['<section id="claude"><h2>7. Claude (written by the AI - the numbers above are the facts)</h2>']
-    for label, item in (("Latest briefing", inp.get("briefing")), ("Latest daily review", inp.get("review"))):
+    # ---------- 7. AI research ----------
+    cl = ['<section id="claude"><h2>7. AI research (written by the AI - the numbers above are the facts)</h2>']
+    for label, item in (("Latest briefing", inp.get("briefing")), ("Latest daily review", inp.get("review")),
+                        ("Latest weekly research", inp.get("weekly_research"))):
         if item:
             path, text = item
             cl.append(f'<details {"open" if label == "Latest briefing" else ""}><summary><span class="badge ai">AI</span>'
@@ -453,7 +454,7 @@ def render(inp):
             cl.append(f'<p class="small mut">{esc(label)}: none yet.</p>')
     mem = rep.get("memory") or {}
     if mem.get("due"):
-        cl.append(f'<p class="small">Memory reviews due: {len(mem["due"])} (the daily review handles them).</p>')
+        cl.append(f'<p class="small">Memory reviews due: {len(mem["due"])}.</p>')
     S.append("".join(cl) + "</section>")
 
     foot = (f'<footer>Built {esc(inp.get("built_utc", ""))} UTC from the engine\'s report files · '

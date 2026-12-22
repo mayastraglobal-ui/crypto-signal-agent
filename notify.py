@@ -1,25 +1,25 @@
 #!/usr/bin/env python3
 """
-Email alerts for the Crypto Signal Agent (works without Claude). Email format v2: every email is a short HTML card
+Email alerts for the Crypto Signal Agent (works without ChatGPT). Email format v2: every email is a short HTML card
 with a plain-text copy (engine/emails.py) - a type pill first, an ACTION box always; the long text lives on the
 dashboard.
 
   python notify.py          -> LIVE signal / update emails (APPROVED) and PAPER signal / update / complete emails
                                (PAPER_TRADING, at most 3 PAPER emails an hour) from reports/latest.json; every update
                                is a reply in its trade's email thread
-  python notify.py daily    -> the scan's backstops when Claude's report and the Brain's late email are both missing:
+  python notify.py daily    -> the scan's backstops when ChatGPT's report and the Brain's late email are both missing:
                                the 08:20 BRIEFING from engine numbers only (from 04:00 UTC), and the DAILY review
                                (from 19:00 UTC) - each once per day
   python notify.py weekly   -> the WEEKLY report, once per week (Sunday, first scan from 04:00 UTC)
   python notify.py system   -> ALERT once when market data turns unsafe (the system, or a SIGNAL coin), FIXED once when
                                it recovers; ALERT / FIXED when a risk halt starts / ends; reminders
   python notify.py brain result.json -> the BRIEFING (08:20; 14:20 / 21:20: the changes, or a short "No change") and DAILY
-                               emails for Claude's reports the Brain guard applied, and an ALERT when the guard refused
-                               a Claude task's push (FIXED when that task's next push is applied)
+                               emails for ChatGPT's reports the Brain guard applied, and an ALERT when the guard refused
+                               a ChatGPT task's push (FIXED when that task's next push is applied)
   python notify.py watchdog -> (the Brain workflow, hourly at minute 47) the BRIEFING (08:20 / 14:20 / 21:20) or the
-                               DAILY review from engine numbers only when Claude's file is 40 minutes late - also
-                               when the task wrote nothing at all (once per slot: a later Claude file sends no
-                               second email); ALERT when no scan ran for 2 hours or a Claude task (briefing, daily
+                               DAILY review from engine numbers only when ChatGPT's file is 40 minutes late - also
+                               when the task wrote nothing at all (once per slot: a later ChatGPT file sends no
+                               second email); ALERT when no scan ran for 2 hours or a ChatGPT task (briefing, daily
                                review, weekly research) is 60 minutes late; FIXED when it is back
   python notify.py failed | research_failed | brain_failed
                             -> ALERT, but only when the previous run of the same workflow failed too
@@ -59,7 +59,7 @@ MEMORY = os.path.join(ROOT, "memory")
 STATE = os.path.join(REPORTS, "notified.json")
 REMINDERS_SENT = os.path.join(REPORTS, "reminders_sent.json")
 WEEKLY_SENT = os.path.join(REPORTS, "weekly_sent.json")
-BRAIN_SENT = os.path.join(REPORTS, "brain_sent.json")            # Claude reports emailed (written by the Brain run)
+BRAIN_SENT = os.path.join(REPORTS, "brain_sent.json")            # ChatGPT reports emailed (written by the Brain run)
 FALLBACK_SENT = os.path.join(REPORTS, "fallback_sent.json")      # engine-only briefing / review emails (the scan)
 CURRICULUM = os.path.join(MEMORY, "beginner_course.md")          # the operator's lessons (not the reading plan)
 CURRICULUM_SENT = os.path.join(REPORTS, "curriculum_sent.json")
@@ -75,16 +75,14 @@ BRIEFING_FALLBACK_HOURS = range(4, 6)        # UTC: 12:00-13:59 Beijing, the sca
 REVIEW_FALLBACK_HOURS = range(19, 24)        # UTC: 03:00-07:59 Beijing, the same backstop for the 23:30 review
 PAPER_PER_HOUR = 3                           # flood guard: at most 3 PAPER emails an hour; the rest in the next briefing
 SCAN_STALE_H = 2                             # ALERT: no scan for 2 hours
-TASK_LATE_MIN = 60                           # ALERT: a Claude task not delivered 60 minutes after its time
+TASK_LATE_MIN = 60                           # ALERT: a ChatGPT task not delivered 60 minutes after its time
 LATE_BRIEF_MIN = 40                          # a briefing / daily review not on main 40 minutes after -> the engine's email
 LATE_BRIEF_MAX_H = 3                         # ... but not a stale one: only up to 3 hours after (then the scan's backstop)
-LATE_NOTE = "(engine only - Claude's briefing was late)"
-LATE_NOTE_DAILY = "(engine only - Claude's daily review was late)"
+LATE_NOTE = "(engine only - ChatGPT's briefing was late)"
+LATE_NOTE_DAILY = "(engine only - ChatGPT's daily review was late)"
 TASKS_DUE = [("briefing", "08:20", (0, 20)), ("briefing", "14:20", (6, 20)), ("briefing", "21:20", (13, 20)),
              ("daily", "23:30", (15, 30))]   # (task, Beijing slot, UTC hour / minute); the weekly: Sunday 02:00 UTC
-CLAUDE_SLOTS = ("08:20",)                    # 2026-10-23 (operator: "fix brain 1 a day"): Claude writes only the 08:20
-                                             # briefing; 14:20 / 21:20 are the engine's changes-only emails at their time
-                                             # (no late note, no "missing" ALERT). Its Claude tasks had hit the weekly limit
+AI_SLOTS = ("08:20",)  # Only the morning briefing waits for ChatGPT. Other briefings use the engine.
 WEEKLY_DUE = (2, 0)
 WORKFLOWS = {"failed": "scan", "research_failed": "research", "brain_failed": "brain"}
 THING = {"scan": "hourly scan", "research": "daily research run", "brain": "Brain workflow", "tests": "tests on main"}
@@ -146,7 +144,7 @@ def pages_base():
 
 
 def page_url(report_rel):
-    """The dashboard page of a Claude report (build_dashboard.py publishes every report as a page)."""
+    """The dashboard page of a ChatGPT report (build_dashboard.py publishes every report as a page)."""
     from engine import mdpage
     return pages_base().rstrip("/") + "/" + mdpage.page_path(report_rel)
 
@@ -536,7 +534,7 @@ def daily_mail(rel, rep, day, utc, lesson=None, note=None):
 
 
 def send_daily_review(rel, rep, day, utc, note=None):
-    """The DAILY email (with Claude's block when rel is given) + the beginner lesson page."""
+    """The DAILY email (with ChatGPT's block when rel is given) + the beginner lesson page."""
     lesson_rel, title, after = beginner_lesson(day)
     if send_mail(daily_mail(rel, rep, day, utc, dict(title=title, url=page_url(lesson_rel)) if lesson_rel else None,
                             note)):
@@ -547,7 +545,7 @@ def send_daily_review(rel, rep, day, utc, note=None):
 
 
 def daily_email():
-    """Backstops (the scan, hourly): Claude's 08:20 briefing or 23:30 daily review did not arrive and the Brain's
+    """Backstops (the scan, hourly): ChatGPT's 08:20 briefing or 23:30 daily review did not arrive and the Brain's
     late email (late_tasks, 40 minutes after) did not go out either -> the same email from the engine's numbers
     only, once. The Brain run sends the real ones (brain_email)."""
     rep = latest()
@@ -619,15 +617,15 @@ def brain_email(result_path):
         task = task_of(r.get("branch", ""))
         if r["status"] == "rejected":
             alert_open("brain", f"refused|{task}", dict(
-                title=f"Claude {task} refused", impact="nothing reached main", utc=r.get("when") or utc_text(now_utc()),
-                thing=f"Claude {task}", cause="the Brain guard refused a push", auto="the next task run tries again",
+                title=f"ChatGPT {task} refused", impact="nothing reached main", utc=r.get("when") or utc_text(now_utc()),
+                thing=f"ChatGPT {task}", cause="the Brain guard refused a push", auto="the next task run tries again",
                 nothing="The guard kept everything out of main. The next task run tries again.",
                 broke=f"The Brain guard refused {r.get('branch')} ({str(r.get('sha'))[:8]})",
-                impact_long="Claude's work of this run is not on main and not emailed. Signals and engine emails are "
+                impact_long="ChatGPT's work of this run is not on main and not emailed. Signals and engine emails are "
                             "not affected.",
                 tried="Checked every file of the push against the rules; one or more broke them.",
                 open_trades=open_trades(rep),
-                meaning="Claude wrote something the rules do not allow, so none of it was used. That is the guard "
+                meaning="ChatGPT wrote something the rules do not allow, so none of it was used. That is the guard "
                         "working.",
                 details=r.get("problems") or [], buttons=[("Open the Brain runs", repo_link("/actions/workflows/brain.yml"))]))
             continue
@@ -657,10 +655,10 @@ def brain_email(result_path):
 
 # ---------------------------------------------------------------- watchdog (the Brain workflow) ---------------------
 def late_tasks(now=None):
-    """The Claude briefing (CLAUDE_SLOTS: 08:20) and the 23:30 daily review: Claude's file is not on main 40 minutes
+    """The ChatGPT briefing (AI_SLOTS: 08:20) and the 23:30 daily review: ChatGPT's file is not on main 40 minutes
     after its time (the task ran late, failed, or could not run a single command and wrote nothing) -> the engine's own email
     from its numbers only, marked LATE_NOTE / LATE_NOTE_DAILY, once. The slot's file goes into brain_sent.json, so
-    a Claude file that arrives later sends no second email. The other briefing slots (14:20 / 21:20) have no Claude
+    a ChatGPT file that arrives later sends no second email. The other briefing slots (14:20 / 21:20) have no ChatGPT
     task: the engine's changes-only email goes out at their time, without the late note."""
     now = now or now_utc()
     rep = latest()
@@ -671,8 +669,8 @@ def late_tasks(now=None):
         for back in (1, 0):
             d = (now - dt.timedelta(days=back)).date()
             t = dt.datetime(d.year, d.month, d.day, h, mi, tzinfo=dt.timezone.utc)
-            claude = task != "briefing" or slot in CLAUDE_SLOTS
-            wait = dt.timedelta(minutes=LATE_BRIEF_MIN if claude else 0)   # an engine-only slot: no Claude file to wait for
+            expected = task != "briefing" or slot in AI_SLOTS
+            wait = dt.timedelta(minutes=LATE_BRIEF_MIN if expected else 0)   # an engine-only slot: no ChatGPT file to wait for
             if not t + wait <= now < t + dt.timedelta(hours=LATE_BRIEF_MAX_H):
                 continue
             bj_day = t.astimezone(em.BJ).strftime("%Y-%m-%d")
@@ -683,10 +681,10 @@ def late_tasks(now=None):
                 rel = f"reports/claude/daily/{t:%Y-%m-%d}.md"
                 scan_sent = done.get("review") == f"{t:%Y-%m-%d}"
             if rel in sent or scan_sent or os.path.exists(os.path.join(ROOT, rel)):
-                continue                       # Claude's file arrived (the Brain run emails it) or already sent
+                continue                       # ChatGPT's file arrived (the Brain run emails it) or already sent
             if task == "briefing":
                 ok = send_mail(briefing_mail(None, rep, slot, rep.get("generated_utc"), "brain",
-                                             note=LATE_NOTE if claude else None))
+                                             note=LATE_NOTE if expected else None))
                 if ok:
                     save_snapshot("brain", rep, slot)
             else:
@@ -694,18 +692,18 @@ def late_tasks(now=None):
             if ok:
                 sent.append(rel)
                 save(BRAIN_SENT, sent[-500:])
-                print(f"{slot} {task}: " + ("Claude's file is late - the engine's email went out." if claude else
-                                            "the engine's email went out (no Claude task at this time)."))
+                print(f"{slot} {task}: " + ("ChatGPT's file is late - the engine's email went out." if expected else
+                                            "the engine's email went out (no ChatGPT task at this time)."))
 
 
 def due_times(now):
-    """[(key, task, due UTC)] of the Claude tasks due in the last 24 hours (their time + 60 minutes has passed)."""
+    """[(key, task, due UTC)] of the ChatGPT tasks due in the last 24 hours (their time + 60 minutes has passed)."""
     out = []
     for back in (1, 0):
         d = (now - dt.timedelta(days=back)).date()
         for task, slot, (h, mi) in TASKS_DUE:
-            if task == "briefing" and slot not in CLAUDE_SLOTS:
-                continue                       # no Claude task at this time: nothing can be missing
+            if task == "briefing" and slot not in AI_SLOTS:
+                continue                       # no ChatGPT task at this time: nothing can be missing
             t = dt.datetime(d.year, d.month, d.day, h, mi, tzinfo=dt.timezone.utc)
             bj_day = t.astimezone(em.BJ).strftime("%Y-%m-%d")
             rel = (f"reports/claude/briefings/{bj_day}-{slot.replace(':', '')}.md" if task == "briefing" else
@@ -726,7 +724,7 @@ def newer_report(rel):
 
 
 def watchdog(now=None):
-    """ALERT when no scan ran for 2 hours, or a Claude task (briefing, daily review, weekly research) was not delivered
+    """ALERT when no scan ran for 2 hours, or a ChatGPT task (briefing, daily review, weekly research) was not delivered
     60 minutes after its time; FIXED when it is back. One ALERT per problem."""
     now = now or now_utc()
     rep = latest() or {}
@@ -737,30 +735,40 @@ def watchdog(now=None):
             title="No scan for 2 hours", impact="no signals, no trade updates", utc=utc, since_utc=utc_text(last),
             thing="hourly scan", cause="the scan did not run", auto="nothing the agent can restart",
             steps=["Open the scan runs (button below).", "Screenshot the newest run, or the empty list.",
-                   "Send the screenshot to Claude."],
+                   "Review the error in the run log."],
             broke=f"The newest scan report is from {em.bj(rep.get('generated_utc'), '%H:%M')} Beijing",
             impact_long="No new signals and no trade updates. Open trades keep the stops you set.",
-            tried="The watchdog checks every 15 minutes.", open_trades=open_trades(rep),
+            tried="The watchdog runs twice per hour when scheduled.", open_trades=open_trades(rep),
             meaning="GitHub did not run the hourly scan, or it keeps failing before it saves. Set your stops by hand.",
             buttons=[("Open the scan runs", repo_link("/actions/workflows/scan.yml")), ("Dashboard", pages_base())]))
     elif last is not None:
         alert_close("brain", "scan_stale", utc, cause="the scan runs again")
     reg = load(rp("alerts_brain.json"), {})
+    # Preserve open incidents across the provider change without claiming a recovery or sending duplicates.
+    migrated = False
+    for key in ("missing|briefing", "missing|daily", "missing|weekly"):
+        for field in ("thing", "title"):
+            value = reg.get(key, {}).get(field)
+            if value and value.startswith("Claude "):
+                reg[key][field] = "Research " + value[7:]
+                migrated = True
+    if migrated:
+        save(rp("alerts_brain.json"), reg)
     for task, slot, t, rel in due_times(now):
         key = f"missing|{task}"
         if os.path.exists(os.path.join(ROOT, rel)) or key in reg or newer_report(rel):
             continue                           # delivered, already reported, or the task works again since
         name = {"briefing": f"{slot} briefing", "daily": "daily review", "weekly": "weekly research"}[task]
         alert_open("brain", key, dict(
-            title=f"Claude {name} missing", impact="the engine sends its numbers", utc=utc, since_utc=utc_text(t),
-            thing=f"Claude {task if task != 'daily' else 'daily review'}", cause="the task did not deliver",
+            title=f"ChatGPT {name} missing", impact="the engine sends its numbers", utc=utc, since_utc=utc_text(t),
+            thing=f"ChatGPT {task if task != 'daily' else 'daily review'}", cause="the task did not deliver",
             file=os.path.basename(rel),
             auto="the engine's own email goes out instead" if task != "weekly" else "the weekly numbers still go out",
-            nothing="The engine's numbers still arrive. If it happens again tomorrow, open the Claude task.",
+            nothing="The engine's numbers still arrive. If it happens again tomorrow, open the ChatGPT task.",
             broke=f"No {rel.split('/')[-1]} 60 minutes after {em.bj(utc_text(t), '%H:%M')} Beijing",
-            impact_long="Claude's summary is missing from this email; signals and the engine's numbers are not affected.",
-            tried="The Brain workflow looks for it every hour (minute 47).", open_trades=open_trades(rep),
-            meaning="The scheduled Claude task did not run, stopped early, or its push was refused.",
+            impact_long="ChatGPT's summary is missing from this email; signals and the engine's numbers are not affected.",
+            tried="The Brain workflow checks new submissions on push and twice per hour.", open_trades=open_trades(rep),
+            meaning="The scheduled ChatGPT task did not run, stopped early, or its push was refused.",
             buttons=[("Open the Brain runs", repo_link("/actions/workflows/brain.yml"))]))
     folder = {"missing|briefing": "briefings", "missing|daily": "daily", "missing|weekly": "weekly"}
     for key, sub in folder.items():
@@ -917,7 +925,7 @@ FAIL_WHAT = {
                                                 "keep the stops you set."),
     "research": ("strategy statuses frozen", "Strategy statuses stay as they were. Hourly scans and signals keep "
                                              "running."),
-    "brain": ("Claude's reports not saved", "Claude's briefings and reviews are not saved or emailed. Signals from "
+    "brain": ("ChatGPT's reports not saved", "ChatGPT's briefings and reviews are not saved or emailed. Signals from "
                                             "the engine are not affected."),
     "tests": ("a code change broke a test", "The last change to the code broke an automatic test. The running agent "
                                             "uses the same code, so a part of it may be wrong until it is fixed."),
@@ -930,7 +938,7 @@ def failure_alert(what, first_fail_utc, now, run_url):
     return em.alert(dict(title=title, impact=impact, utc=now, since_utc=first_fail_utc,
                          auto="the agent retries every run" if what != "tests" else "the next push tests again",
                          steps=["Open the failed run (button below).", "Screenshot the step with the red ✕.",
-                                "Send the screenshot to Claude."],
+                                "Review the error in the run log."],
                          broke=f"The {THING[what]} ended with an error" + (" twice in a row" if what != "tests" else ""),
                          impact_long=impact[0].upper() + impact[1:] + ".", tried="Retried on the next run." if
                          what != "tests" else "The tests run on every push.", open_trades=open_trades(latest()),

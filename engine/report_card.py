@@ -207,10 +207,10 @@ def lines(rc):
                                                       if m["verdicts"] else ""))
     fp = rc["failed"]
     L.append(f"  8. Pages that failed to open: {len(fp['feeds'])} feed source(s) now, {len(fp['pages'])} page(s) "
-             "listed by Claude's tasks" + (" - " + "; ".join((fp["feeds"] + fp["pages"])[:5]) if fp["feeds"] or
+             "listed by the research tasks" + (" - " + "; ".join((fp["feeds"] + fp["pages"])[:5]) if fp["feeds"] or
                                            fp["pages"] else ""))
     r = rc["runs"]
-    L.append("  9. Claude task runs: " + "; ".join(
+    L.append("  9. AI research task runs: " + "; ".join(
         f"{k} {v['delivered']}/{v['expected']}" + (f" (~{v['minutes_median']} min)" if v["minutes_median"] else "")
         + (f", {v['reported_problems']} reported a problem" if v["reported_problems"] else "")
         for k, v in r.items() if isinstance(v, dict)) + f"; {r['refused_pushes']} push(es) refused by the guard"

@@ -8,7 +8,7 @@ import subprocess
 PATH = "reports/autonomy.json"
 STAMP = "%Y-%m-%d %H:%M"
 TASKS = {"briefing": (0, 20), "daily": (15, 30), "weekly": (2, 0)}
-BRANCHES = {"claude/brain-" + name: name for name in TASKS}
+BRANCHES = {"chatgpt/brain-" + name: name for name in TASKS}
 VERSION = 1
 
 
@@ -107,6 +107,21 @@ def _experiment(folder, track, history):
     return field_trials.advance(history, data, track["utc"])
 
 
+def briefing_risk(folder, now, scan):
+    """Only fixed names of failed checks are public. Do not expose the position book or event text."""
+    try:
+        from engine import debate
+        report = _object(folder, "latest")
+        if (not fresh(scan, now, 2) or report.get("generated_utc") != scan
+                or not report.get("risk") or not report.get("position_book")):
+            return "VETO - incomplete or stale risk snapshot"
+        result = debate.risk_manager(report, now)
+        failed = [name for name, veto, _ in result["checks"] if veto]
+        return "VETO - " + ", ".join(failed) if failed else "no veto"
+    except Exception:
+        return "VETO - risk snapshot unavailable"
+
+
 def snapshot(folder, now, heads, previous):
     stamp = now.strftime(STAMP)
     if previous and (previous["version"] != VERSION or utc(previous["utc"]) > now or not isinstance(previous["trials"], list)):
@@ -115,7 +130,7 @@ def snapshot(folder, now, heads, previous):
     tasks = deliveries(_object(folder, "claude/state"), heads, now)
     for name, info in tasks.items():
         if info["status"] != "current":
-            checks["Claude " + name] = info["status"]
+            checks["ChatGPT " + name] = info["status"]
 
     track = _object(folder, "track_record")
     watch = _object(folder, "watcher_health")
@@ -174,14 +189,14 @@ def snapshot(folder, now, heads, previous):
     events = [e for e in previous.get("events", []) if fresh(e["utc"], now, 90 * 24)]
     for name in sorted(set(issues) | set(old)):
         if old.get(name) != issues.get(name):
-            events.append(dict(utc=stamp, component=name, note=checks.get(name, "recovered")))
+            events.append(dict(utc=stamp, component=name, note=checks.get(name, "provider retired" if name.startswith("Claude ") else "recovered")))
     cases = {}
     for component, issue in issues.items():
         if now - utc(issue["since"]) < dt.timedelta(hours=2):
             continue
         kind = component.split()[0]
         guidance = {
-            "Claude": "Inspect scheduled task history, environment and repository connection. Recheck the task branch.",
+            "ChatGPT": "Inspect scheduled task history, environment and repository connection. Recheck the task branch.",
             "PC": "Check power, watcher version and heartbeat access on the PC.",
             "Telegram": "Verify the private watcher connection locally.",
             "scanner": "Inspect the last completed scan and its publication step.",
@@ -194,6 +209,7 @@ def snapshot(folder, now, heads, previous):
         }
         cases[component] = guidance[kind]
     return dict(version=VERSION, utc=stamp, cases=cases, started=previous.get("started", stamp), tasks=tasks,
+                briefing_risk=briefing_risk(folder, now, track.get("utc")),
                 issues=issues, events=events[-500:], trials=trials, scan=track.get("utc"),
                 research=last, watcher=watch.get("last_utc"), records=memory.get("records"),
                 pending=len(memory.get("pending") or []), days=len(daily), daily=daily,
@@ -207,10 +223,10 @@ def lines(data, view=""):
                    f"PC heartbeat {data['watcher'] or 'missing'} UTC"]
         result += [f"{k} · {v['note']} since {v['since']}" for k, v in data["issues"].items()] or ["All checks current."]
         if view == "health":
-            result += [f"Claude {k} · last handled {v['handled'] or 'unknown'} · due {v['expected']} UTC"
+            result += [f"ChatGPT {k} · last handled {v['handled'] or 'unknown'} · due {v['expected']} UTC"
                        for k, v in data["tasks"].items()]
             result += [f"{k} · {v}" for k, v in data.get("cases", {}).items()]
-            result += ["Check Claude Scheduled tasks for missing submissions. Check Brain runs for pending work."]
+            result += ["Check ChatGPT tasks for missing submissions and Brain runs for pending work."]
     if view in ("", "research"):
         from engine.field_trials import describe
         result += [f"Last 90 days · {data['days']} research dates · {data['new_cards']} new cards",

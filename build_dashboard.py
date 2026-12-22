@@ -6,7 +6,7 @@ Build the web dashboard (Phase 16; engine/dashboard.py) and, with --publish, put
   python build_dashboard.py --publish  ... and force-push it to the branch gh-pages as ONE commit (no history)
 
 Reads (every one may be missing - the page then says so): reports/latest.json and reports/dashboard_data.json
-(hourly scan), reports/research.json (daily research run), the newest Claude briefing and daily review
+(hourly scan), reports/research.json (daily research run), the newest AI briefing and daily review
 (reports/claude/), reports/pine/. The workflows run `python publish_live.py --restore` first so the large files
 are there. One-time setup: GitHub -> Settings -> Pages -> Source "Deploy from a branch" -> gh-pages / (root).
 """
@@ -77,7 +77,7 @@ def manifest_files(man):
 
 def chart_data(offline_prev=None):
     """(manifest, [site paths to publish]): this run's chart data copied into site/charts/, or - when this run has none
-    (hourly scan, Claude tasks) - the file list of the published copy, which publish() then keeps."""
+    (hourly scan, AI tasks) - the file list of the published copy, which publish() then keeps."""
     import shutil
     dest = os.path.join(SITE, "charts")
     if os.path.exists(os.path.join(CHART_DATA, "index.json")):
@@ -90,7 +90,7 @@ def chart_data(offline_prev=None):
 
 
 def claude_pages():
-    """Every Claude report (reports/claude/briefings|daily|weekly/*.md, + the engine's beginner lesson pages) as a clean HTML page (email redesign: the
+    """Every AI report (reports/claude/briefings|daily|weekly/*.md, + the engine's beginner lesson pages) as a clean HTML page (email redesign: the
     emails link to these). Returns the site paths."""
     out = []
     for folder in ("briefings", "daily", "weekly", "lessons"):
@@ -112,7 +112,7 @@ def inputs(now):
     pine_dir = os.path.join(REPORTS, "pine")
     return dict(latest=load("latest.json"), research=load("research.json"), candles=load("dashboard_data.json"),
                 progress=mailfacts.progress_series(load("research_counts.json")),
-                briefing=newest("briefings"), review=newest("daily"),
+                briefing=newest("briefings"), review=newest("daily"), weekly_research=newest("weekly"),
                 pine_files=[f"reports/pine/{x}" for x in sorted(os.listdir(pine_dir)) if x.endswith(".pine")]
                 if os.path.isdir(pine_dir) else [],
                 repo_url=f"https://github.com/{REPO}", built_utc=now.strftime("%Y-%m-%d %H:%M"))
@@ -138,7 +138,7 @@ def build(now=None, prev=None):
         f.write("")
     pages = claude_pages()
     print(f"dashboard: site/index.html ({len(page.encode()) // 1024} KB), chart.html, "
-          f"{len(chart_paths)} chart data file(s), {len(pages)} Claude report page(s)")
+          f"{len(chart_paths)} chart data file(s), {len(pages)} AI report page(s)")
     return (["site/index.html", "site/.nojekyll", "site/chart.html"] + [f"site/{v}" for v in VENDOR] + chart_paths
             + pages)
 

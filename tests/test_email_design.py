@@ -393,7 +393,7 @@ class Numbers(unittest.TestCase):
         t = em.briefing(b)["text"]
         for part in ("BTC: 84,571 (1D up · 4H up)", "Mood (Fear & Greed): Greed 74 (yesterday 71)",
                      "BTC  | 84,571 | ▲ Up        | +1.4%", "SUI  | 1.1467 | ⚡ Fast move | −2.5%",
-                     "Wed 30 · 20:30 | US PCE", "Claude's summary is missing",
+                     "Wed 30 · 20:30 | US PCE", "ChatGPT's summary is missing",
                      "TEST: 460 backtests on 10 coins at 08:40, incl. new R4-BBRSI", "CHECK: A v1.0 4h – needs +0.05R",
                      "STUDY: C01 Time Series Momentum", "Approved 1 · Paper 1 · Testing 2 · Failed 2",
                      "Closest: A v1.0 4h: +0.05R of +0.10R", "System ✓ OK · last scan 09:07 · data GOOD"):
@@ -755,14 +755,14 @@ class Alerts(unittest.TestCase):
                 f.write("# x\n")
         with mock.patch.object(notify, "ROOT", self.tmp):
             notify.watchdog(dt.datetime(2026, 9, 26, 1, 30, tzinfo=dt.timezone.utc))
-            self.assertEqual(self.subjects(), ["! Claude 08:20 briefing missing · the engine sends its numbers"])
+            self.assertEqual(self.subjects(), ["! ChatGPT 08:20 briefing missing · the engine sends its numbers"])
             notify.watchdog(dt.datetime(2026, 9, 26, 3, 30, tzinfo=dt.timezone.utc))
             self.assertEqual(self.subjects(), ["! No scan for 2 hours · no signals, no trade updates"])
             with open(os.path.join(self.rep, "claude", "briefings", "2026-09-26-0820.md"), "w") as f:
                 f.write("# late\n")
             self.write("latest.json", dict(rep_file(), generated_utc="2026-09-26 03:07"))
             notify.watchdog(dt.datetime(2026, 9, 26, 3, 40, tzinfo=dt.timezone.utc))
-            self.assertEqual(sorted(self.subjects()), ["✓ Fixed · Claude briefing OK", "✓ Fixed · hourly scan OK"])
+            self.assertEqual(sorted(self.subjects()), ["✓ Fixed · ChatGPT briefing OK", "✓ Fixed · hourly scan OK"])
             notify.watchdog(dt.datetime(2026, 9, 26, 3, 55, tzinfo=dt.timezone.utc))
             self.assertEqual(self.subjects(), [])                                     # nothing twice
 
@@ -790,13 +790,13 @@ class Alerts(unittest.TestCase):
         at = lambda h, m: dt.datetime(2026, 9, 26, h, m, tzinfo=dt.timezone.utc)  # noqa: E731
         with mock.patch.object(notify, "ROOT", self.tmp), mock.patch.object(notify, "BRAIN_SENT", sent_path), \
                 mock.patch.object(notify, "FALLBACK_SENT", os.path.join(self.rep, "fallback_sent.json")), \
-                mock.patch.object(notify, "CLAUDE_SLOTS", ("08:20", "14:20", "21:20")):   # the old 3-a-day Claude task
-            notify.late_tasks(at(13, 55))                                 # 35 minutes: Claude still has time
+                mock.patch.object(notify, "AI_SLOTS", ("08:20", "14:20", "21:20")):   # simulate all three slots
+            notify.late_tasks(at(13, 55))                                 # 35 minutes: ChatGPT still has time
             self.assertEqual(self.subjects(), [])
             notify.late_tasks(at(14, 0))                                  # 40 minutes: the engine's email
             m = self.sent[0]
             self.assertEqual(self.subjects(), ["21:20 · No change since 14:20 · 1 trade open"])
-            self.assertIn("(engine only - Claude's briefing was late)", m["text"])
+            self.assertIn("(engine only - ChatGPT's briefing was late)", m["text"])
             self.assertEqual(m["pill"], "BRIEFING")
             with open(sent_path) as f:
                 self.assertIn(rel, json.load(f))
@@ -805,17 +805,17 @@ class Alerts(unittest.TestCase):
             notify.late_tasks(at(14, 15))
             self.assertEqual(self.subjects(), [])                             # once per slot
             notify.watchdog(at(14, 20))                                       # the same ALERT as before at 60 minutes
-            self.assertEqual(self.subjects(), ["! Claude 21:20 briefing missing · the engine sends its numbers"])
-            with open(os.path.join(self.tmp, rel), "w") as f:                 # Claude's file arrives late
+            self.assertEqual(self.subjects(), ["! ChatGPT 21:20 briefing missing · the engine sends its numbers"])
+            with open(os.path.join(self.tmp, rel), "w") as f:                 # ChatGPT's file arrives late
                 f.write(SummaryBlock.GOOD)
             res = os.path.join(self.tmp, "res.json")
             with open(res, "w") as f:
-                json.dump([dict(status="applied", branch="claude/brain-briefing", sha="a" * 40,
+                json.dump([dict(status="applied", branch="chatgpt/brain-briefing", sha="a" * 40,
                                 when="2026-09-26 14:30", applied=[rel], problems=[])], f)
             notify.brain_email(res)
             self.assertEqual(self.subjects(), [])                             # no second email for the slot
             notify.watchdog(at(14, 35))
-            self.assertEqual(self.subjects(), ["✓ Fixed · Claude briefing OK"])
+            self.assertEqual(self.subjects(), ["✓ Fixed · ChatGPT briefing OK"])
             os.remove(sent_path)
             with open(os.path.join(self.rep, "claude", "daily", "2026-09-26.md"), "w") as f:
                 f.write("# x\n")                                             # (the 23:30 review arrived)
@@ -824,9 +824,9 @@ class Alerts(unittest.TestCase):
             self.assertEqual(self.subjects(), [])
 
     def test_1420_2120_are_engine_only_since_23_oct(self):
-        """2026-10-23 (operator: "fix brain 1 a day"): Claude writes only the 08:20 briefing. 14:20 / 21:20 = the
+        """ChatGPT writes only the 08:20 briefing. 14:20 / 21:20 = the
         engine's changes-only email at its time, no late note, and never a "missing" ALERT."""
-        self.assertEqual(notify.CLAUDE_SLOTS, ("08:20",))
+        self.assertEqual(notify.AI_SLOTS, ("08:20",))
         self.write("latest.json", dict(rep_file(), generated_utc="2026-09-26 13:07"))
         os.makedirs(os.path.join(self.rep, "claude", "daily"))
         for rel in ("briefings/2026-09-26-0820.md", "daily/2026-09-25.md"):
@@ -836,7 +836,7 @@ class Alerts(unittest.TestCase):
         at = lambda h, m: dt.datetime(2026, 9, 26, h, m, tzinfo=dt.timezone.utc)  # noqa: E731
         with mock.patch.object(notify, "ROOT", self.tmp), mock.patch.object(notify, "BRAIN_SENT", sent_path), \
                 mock.patch.object(notify, "FALLBACK_SENT", os.path.join(self.rep, "fallback_sent.json")):
-            notify.late_tasks(at(13, 20))                                 # 21:20 Beijing: no waiting for Claude
+            notify.late_tasks(at(13, 20))                                 # 21:20 Beijing: no waiting for ChatGPT
             self.assertNotIn("late", self.sent[0]["text"])
             self.assertEqual(self.subjects(), ["21:20 · No change since 14:20 · 1 trade open"])
             notify.late_tasks(at(13, 50))
@@ -846,7 +846,7 @@ class Alerts(unittest.TestCase):
             self.assertEqual([x for x in notify.due_times(at(14, 30)) if x[0] == "briefing" and x[1] != "08:20"], [])
 
     def test_task_wrote_nothing_0820_briefing_and_daily_review_still_go_out(self):
-        """28 Sep: the Claude task could not run a single command, so it wrote nothing - the emails still go out."""
+        """28 Sep: the ChatGPT task could not run a single command, so it wrote nothing - the emails still go out."""
         self.write("latest.json", dict(rep_file(), generated_utc="2026-09-26 00:07"))
         os.makedirs(os.path.join(self.rep, "claude", "daily"))
         for rel in ("briefings/2026-09-25-1420.md", "briefings/2026-09-25-2120.md", "daily/2026-09-25.md"):
@@ -862,7 +862,7 @@ class Alerts(unittest.TestCase):
             notify.late_tasks(at(1, 0))                                       # 40 minutes: 09:00 Beijing
             m = self.sent[0]
             self.assertEqual(self.subjects(), ["08:20 · No trade · BTC up · PCE Wed 20:30"])
-            self.assertIn("(engine only - Claude's briefing was late)", m["text"])
+            self.assertIn("(engine only - ChatGPT's briefing was late)", m["text"])
             notify.late_tasks(at(1, 15))
             self.assertEqual(self.subjects(), [])                             # once
             self.write("latest.json", dict(rep_file(), generated_utc="2026-09-26 16:07"))
@@ -876,15 +876,15 @@ class Alerts(unittest.TestCase):
             s = self.subjects()
             self.assertEqual(len(s), 1)
             self.assertTrue(s[0].startswith("Daily · "), s)
-            self.assertIn("(engine only - Claude's daily review was late)", m["text"])
+            self.assertIn("(engine only - ChatGPT's daily review was late)", m["text"])
             with open(sent_path) as f:
                 self.assertEqual(json.load(f), ["reports/claude/briefings/2026-09-26-0820.md",
                                                 "reports/claude/daily/2026-09-26.md"])
             notify.late_tasks(at(16, 25))
             self.assertEqual(self.subjects(), [])                             # once
-            res = os.path.join(self.tmp, "res.json")                          # Claude's files arrive much later
+            res = os.path.join(self.tmp, "res.json")                          # ChatGPT's files arrive much later
             with open(res, "w") as f:
-                json.dump([dict(status="applied", branch="claude/brain-daily", sha="a" * 40, when="2026-09-26 17:00",
+                json.dump([dict(status="applied", branch="chatgpt/brain-daily", sha="a" * 40, when="2026-09-26 17:00",
                                 applied=["reports/claude/briefings/2026-09-26-0820.md",
                                          "reports/claude/daily/2026-09-26.md"], problems=[])], f)
             notify.brain_email(res)
@@ -894,24 +894,24 @@ class Alerts(unittest.TestCase):
         b = mf.changes(rep_file(), "14:20", "08:20", "2026-09-26 07:00", [("◆", "Data GOOD → DEGRADED")], None)
         t = em.changes(dict(b, note=notify.LATE_NOTE))["text"]
         self.assertIn("1 change since 08:20.", t)
-        self.assertIn("(engine only - Claude's briefing was late)", t)
+        self.assertIn("(engine only - ChatGPT's briefing was late)", t)
         self.assertNotIn("engine only", em.changes(b)["text"])
 
     def test_brain_refusal_alert_and_fixed(self):
         self.write("latest.json", rep_file())
         res = os.path.join(self.tmp, "res.json")
         with open(res, "w") as f:
-            json.dump([dict(status="rejected", branch="claude/brain-daily", sha="a" * 40, when="2026-09-26 15:40",
+            json.dump([dict(status="rejected", branch="chatgpt/brain-daily", sha="a" * 40, when="2026-09-26 15:40",
                             applied=[], problems=["memory/lessons.md: a line was changed"])], f)
         with mock.patch.object(notify, "BRAIN_SENT", os.path.join(self.rep, "brain_sent.json")):
             notify.brain_email(res)
             notify.brain_email(res)
-            self.assertEqual(self.subjects(), ["! Claude daily review refused · nothing reached main"])
+            self.assertEqual(self.subjects(), ["! ChatGPT daily review refused · nothing reached main"])
             with open(res, "w") as f:
-                json.dump([dict(status="applied", branch="claude/brain-daily", sha="b" * 40, when="2026-09-27 15:40",
+                json.dump([dict(status="applied", branch="chatgpt/brain-daily", sha="b" * 40, when="2026-09-27 15:40",
                                 applied=[], problems=[])], f)
             notify.brain_email(res)
-            self.assertEqual(self.subjects(), ["✓ Fixed · Claude daily review OK"])
+            self.assertEqual(self.subjects(), ["✓ Fixed · ChatGPT daily review OK"])
 
 
 class NotifyRun(unittest.TestCase):
@@ -954,7 +954,7 @@ class NotifyRun(unittest.TestCase):
             f.write("# D\n## Email summary\n- lesson: Low volume breakouts fail.\n- tomorrow: Watch PCE.\n")
         res = os.path.join(self.tmp, "res.json")
         with open(res, "w") as f:
-            json.dump([dict(status="applied", branch="claude/brain-briefing", sha="a" * 40, when="2026-09-26 00:40",
+            json.dump([dict(status="applied", branch="chatgpt/brain-briefing", sha="a" * 40, when="2026-09-26 00:40",
                             applied=[rel, "reports/claude/daily/2026-09-26.md"], problems=[])], f)
         out = self.run_notify("brain", res)
         s = self.subjects(out)
@@ -973,7 +973,7 @@ class NotifyRun(unittest.TestCase):
         with open(os.path.join(self.tmp, rel2), "w") as f:
             f.write(SummaryBlock.GOOD)
         with open(res, "w") as f:
-            json.dump([dict(status="applied", branch="claude/brain-briefing", sha="c" * 40, when="2026-09-26 06:40",
+            json.dump([dict(status="applied", branch="chatgpt/brain-briefing", sha="c" * 40, when="2026-09-26 06:40",
                             applied=[rel2], problems=[])], f)
         out = self.run_notify("brain", res)
         self.assertEqual(self.subjects(out), ["14:20 · No change since 08:20 · 1 trade open"])  # never skipped
@@ -987,7 +987,7 @@ class NotifyRun(unittest.TestCase):
         with open(os.path.join(self.tmp, "strategies_lab.yaml"), "w") as f:
             f.write("- id: R4-BBRSI\n  version: '1.0'\n")
         with open(res, "w") as f:
-            json.dump([dict(status="applied", branch="claude/brain-briefing", sha="d" * 40, when="2026-09-26 13:40",
+            json.dump([dict(status="applied", branch="chatgpt/brain-briefing", sha="d" * 40, when="2026-09-26 13:40",
                             applied=[rel3], problems=[])], f)
         out = self.run_notify("brain", res)
         self.assertEqual(self.subjects(out), ["21:20 · 1 change · still no trade"])
@@ -1010,7 +1010,7 @@ class NotifyRun(unittest.TestCase):
         self.write("latest.json", dict(rep, generated_utc="2026-09-27 04:07"))
         with open(os.path.join(self.tmp, "reports/claude/briefings/2026-09-27-0820.md"), "w") as f:
             f.write("# x\n")
-        self.assertEqual(self.subjects(self.run_notify("daily")), [])                 # Claude's briefing is there
+        self.assertEqual(self.subjects(self.run_notify("daily")), [])                 # ChatGPT's briefing is there
         self.write("brain_sent.json", ["reports/claude/briefings/2026-09-28-0820.md"])
         self.write("latest.json", dict(rep, generated_utc="2026-09-28 04:07"))
         self.assertEqual(self.subjects(self.run_notify("daily")), [])                 # the Brain's late email went out
