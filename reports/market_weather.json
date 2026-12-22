@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-22 07:16",
+ "utc": "2026-12-22 09:11",
  "verdict": {
   "code": "DOWNTREND_WAIT",
   "icon": "\ud83c\udf27",
@@ -26,7 +26,7 @@
    "coin": "BTC",
    "verdict": "CHOPPY",
    "permission": "NO TRADE",
-   "turning": "down",
+   "turning": null,
    "why": "timeframes disagree (1D WEAK_BEAR, 4H RANGE, 1H TRANSITION)",
    "labels": {
     "1w": "EXPANSION",
@@ -36,8 +36,8 @@
    },
    "adx": {
     "1d": 44.0,
-    "4h": 14.0,
-    "1h": 29.0
+    "4h": 13.0,
+    "1h": 27.0
    },
    "vol": {
     "atr_pct": 5.26,
@@ -65,11 +65,11 @@
     "price": 45047.52
    },
    "crowd": {
-    "funding_pct": -0.0017,
-    "oi_24h_pct": 0.5,
+    "funding_pct": 0.0011,
+    "oi_24h_pct": 1.9,
     "label": "neutral"
    },
-   "change_24h": -2.3
+   "change_24h": 0.41
   },
   {
    "coin": "ETH",
@@ -85,7 +85,7 @@
    },
    "adx": {
     "1d": 35.0,
-    "4h": 22.0,
+    "4h": 23.0,
     "1h": 32.0
    },
    "vol": {
@@ -114,17 +114,17 @@
     "price": 1487.46
    },
    "crowd": {
-    "funding_pct": 0.0033,
-    "oi_24h_pct": -5.4,
+    "funding_pct": 0.0029,
+    "oi_24h_pct": -4.0,
     "label": "neutral"
    },
-   "change_24h": -4.47
+   "change_24h": -1.39
   },
   {
    "coin": "SOL",
    "verdict": "CHOPPY",
    "permission": "NO TRADE",
-   "turning": "down",
+   "turning": null,
    "why": "timeframes disagree (1D WEAK_BEAR, 4H UNCLEAR, 1H TRANSITION)",
    "labels": {
     "1w": "TRANSITION",
@@ -134,8 +134,8 @@
    },
    "adx": {
     "1d": 35.0,
-    "4h": 20.0,
-    "1h": 36.0
+    "4h": 21.0,
+    "1h": 35.0
    },
    "vol": {
     "atr_pct": 5.49,
@@ -163,11 +163,11 @@
     "price": 58.03
    },
    "crowd": {
-    "funding_pct": 0.0052,
-    "oi_24h_pct": -1.1,
+    "funding_pct": 0.0085,
+    "oi_24h_pct": 0.7,
     "label": "neutral"
    },
-   "change_24h": -4.15
+   "change_24h": -0.67
   },
   {
    "coin": "XRP",
@@ -212,11 +212,11 @@
     "price": 0.7544
    },
    "crowd": {
-    "funding_pct": 0.0007,
-    "oi_24h_pct": -3.9,
+    "funding_pct": 0.0012,
+    "oi_24h_pct": -3.1,
     "label": "neutral"
    },
-   "change_24h": -4.08
+   "change_24h": -1.85
   },
   {
    "coin": "ZEC",
@@ -233,7 +233,7 @@
    "adx": {
     "1d": 24.0,
     "4h": 16.0,
-    "1h": 31.0
+    "1h": 30.0
    },
    "vol": {
     "atr_pct": 9.57,
@@ -261,41 +261,42 @@
     "price": 610.2
    },
    "crowd": {
-    "funding_pct": -0.0051,
-    "oi_24h_pct": 4.0,
-    "label": "neutral"
+    "funding_pct": -0.0364,
+    "oi_24h_pct": 8.7,
+    "label": "crowded short"
    },
-   "change_24h": -8.13
+   "change_24h": -5.05
   }
  ],
- "alts_vs_btc_24h": -2.01,
+ "alts_vs_btc_24h": -2.03,
  "fear_greed": {
   "value": 12,
   "label": "Extreme Fear",
   "yesterday": 14
  },
  "btc_dominance": {
-  "pct": 53.18,
-  "utc": "2026-12-22 07:16",
-  "ch24": -0.89,
-  "ch7": -0.03,
-  "read": "BTC down + BTC.D down: altcoins falling less than BTC"
+  "pct": 54.258,
+  "utc": "2026-12-22 09:11",
+  "ch24": 0.26,
+  "ch7": 0.78,
+  "read": "BTC up + BTC.D up: BTC leads, altcoins lag"
  },
  "events": [
   {
    "start_utc": "2026-12-23 13:30",
    "name": "US GDP (Third Estimate), 3rd Quarter 2026",
-   "hours": 30.2
+   "hours": 28.3
   },
   {
    "start_utc": "2026-12-23 13:30",
    "name": "US PCE / Personal Income and Outlays (Nov data)",
-   "hours": 30.2
+   "hours": 28.3
   }
  ],
  "blackout_now": [],
  "warnings": [
-  "BTC's daily range is high (top 12% of the year): stops need room - the alerts' size at your fixed % risk already gets smaller when the stop is wider."
+  "BTC's daily range is high (top 12% of the year): stops need room - the alerts' size at your fixed % risk already gets smaller when the stop is wider.",
+  "ZEC is crowded short: many traders are short and paying for it - a sharp move against them (a squeeze) is more likely than usual."
  ],
  "settings": {
   "funding_long_pct": 0.03,
@@ -305,5 +306,5 @@
   "min_similar": 30
  },
  "note": "Explains the market. It never creates a signal and never changes a rule, a size or an approval.",
- "telegram": "\ud83c\udf27 <b>Market weather \u00b7 12-22 15:16 Beijing</b>\nVerdict: <b>Downtrend - the strategies wait for a clean 4H / 1H</b>\nBTC is falling on the daily chart (the price trend line below). The strategy filter is stricter: it trades a SHORT only when 4H and 1H both show a clean downtrend, because a grinding fall with bounces stops out early shorts. A SHORT alert comes once they agree.\n\nBTC price trend (daily chart): <b>DOWN \u00b7 -25.2% in 30 days</b>\nStrategy alerts (need 4H and 1H to agree): 1D WEAK_BEAR \u00b7 4H RANGE \u00b7 1H TRANSITION\nVolatility: high (daily range 5.3%, higher than 88% of the last year)\nUsual range: BTC usually moves \u00b11.5% in 24h; on 8 of 10 similar days it closed within \u00b13.5% (43,491 \u2013 46,604) - measured from the past, not a forecast\nCrowding: neutral (funding -0.0017%/8h, open interest +0.5% in 24h)\nAltcoins vs BTC (24h): -2.0%\nBTC dominance: 53.2% \u00b7 24h -0.89 pt \u00b7 7d -0.03 pt\n   BTC down + BTC.D down: altcoins falling less than BTC\nMood (Fear & Greed): Extreme Fear 12\n\n<b>Coins</b>\n\u2198\ufe0f BTC: downtrend on the daily chart (not confirmed)\n\u2198\ufe0f ETH: turning down (not confirmed)\n\u2198\ufe0f SOL: downtrend on the daily chart (not confirmed)\n\u2198\ufe0f XRP: downtrend on the daily chart (not confirmed)\n\ud83d\udd34 ZEC: trend down\n\n<b>Events</b>\n\u2022 US GDP (Third Estimate), 3rd Quarter 2026 12-23 21:30 Beijing\n\u2022 US PCE / Personal Income and Outlays (Nov data) 12-23 21:30 Beijing\n\n\u26a0\ufe0f BTC&#x27;s daily range is high (top 12% of the year): stops need room - the alerts&#x27; size at your fixed % risk already gets smaller when the stop is wider.\n\nFits today: no longs, no buying the dip; checking the stop of any open long; waiting for a SHORT alert - it often comes after a bounce fails\nAvoid: buying the dip (catching a falling knife); shorting by hand right after a big red candle, at the lows\n\n<i>Explains the market only - it never creates a signal or changes your risk rules.</i>"
+ "telegram": "\ud83c\udf27 <b>Market weather \u00b7 12-22 17:11 Beijing</b>\nVerdict: <b>Downtrend - the strategies wait for a clean 4H / 1H</b>\nBTC is falling on the daily chart (the price trend line below). The strategy filter is stricter: it trades a SHORT only when 4H and 1H both show a clean downtrend, because a grinding fall with bounces stops out early shorts. A SHORT alert comes once they agree.\n\nBTC price trend (daily chart): <b>DOWN \u00b7 -25.2% in 30 days</b>\nStrategy alerts (need 4H and 1H to agree): 1D WEAK_BEAR \u00b7 4H RANGE \u00b7 1H TRANSITION\nVolatility: high (daily range 5.3%, higher than 88% of the last year)\nUsual range: BTC usually moves \u00b11.5% in 24h; on 8 of 10 similar days it closed within \u00b13.5% (43,491 \u2013 46,604) - measured from the past, not a forecast\nCrowding: neutral (funding +0.0011%/8h, open interest +1.9% in 24h)\nAltcoins vs BTC (24h): -2.0%\nBTC dominance: 54.3% \u00b7 24h +0.26 pt \u00b7 7d +0.78 pt\n   BTC up + BTC.D up: BTC leads, altcoins lag\nMood (Fear & Greed): Extreme Fear 12\n\n<b>Coins</b>\n\u2198\ufe0f BTC: downtrend on the daily chart (not confirmed)\n\u2198\ufe0f ETH: turning down (not confirmed)\n\u2198\ufe0f SOL: downtrend on the daily chart (not confirmed)\n\u2198\ufe0f XRP: downtrend on the daily chart (not confirmed)\n\ud83d\udd34 ZEC: trend down \u00b7 crowded short\n\n<b>Events</b>\n\u2022 US GDP (Third Estimate), 3rd Quarter 2026 12-23 21:30 Beijing\n\u2022 US PCE / Personal Income and Outlays (Nov data) 12-23 21:30 Beijing\n\n\u26a0\ufe0f BTC&#x27;s daily range is high (top 12% of the year): stops need room - the alerts&#x27; size at your fixed % risk already gets smaller when the stop is wider.\n\u26a0\ufe0f ZEC is crowded short: many traders are short and paying for it - a sharp move against them (a squeeze) is more likely than usual.\n\nFits today: no longs, no buying the dip; checking the stop of any open long; waiting for a SHORT alert - it often comes after a bounce fails\nAvoid: buying the dip (catching a falling knife); shorting by hand right after a big red candle, at the lows\n\n<i>Explains the market only - it never creates a signal or changes your risk rules.</i>"
 }

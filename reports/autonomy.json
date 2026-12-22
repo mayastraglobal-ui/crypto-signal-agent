@@ -1,0 +1,164 @@
+{
+ "version": 1,
+ "utc": "2026-12-22 09:13",
+ "cases": {},
+ "started": "2026-12-22 09:13",
+ "tasks": {
+  "briefing": {
+   "status": "no current report submitted",
+   "handled": "2026-11-19 00:22",
+   "expected": "2026-12-22 00:20"
+  },
+  "daily": {
+   "status": "no current report submitted",
+   "handled": "2026-11-18 15:26",
+   "expected": "2026-12-21 15:30"
+  },
+  "weekly": {
+   "status": "no current report submitted",
+   "handled": "2026-11-01 03:58",
+   "expected": "2026-12-20 02:00"
+  }
+ },
+ "issues": {
+  "Claude briefing": {
+   "note": "no current report submitted",
+   "since": "2026-12-22 09:13"
+  },
+  "Claude daily": {
+   "note": "no current report submitted",
+   "since": "2026-12-22 09:13"
+  },
+  "Claude weekly": {
+   "note": "no current report submitted",
+   "since": "2026-12-22 09:13"
+  },
+  "PC": {
+   "note": "update or restart watcher, then wait for heartbeat",
+   "since": "2026-12-22 09:13"
+  },
+  "forward": {
+   "note": "verify daily coverage with /forward",
+   "since": "2026-12-22 09:13"
+  }
+ },
+ "events": [
+  {
+   "utc": "2026-12-22 09:13",
+   "component": "Claude briefing",
+   "note": "no current report submitted"
+  },
+  {
+   "utc": "2026-12-22 09:13",
+   "component": "Claude daily",
+   "note": "no current report submitted"
+  },
+  {
+   "utc": "2026-12-22 09:13",
+   "component": "Claude weekly",
+   "note": "no current report submitted"
+  },
+  {
+   "utc": "2026-12-22 09:13",
+   "component": "PC",
+   "note": "update or restart watcher, then wait for heartbeat"
+  },
+  {
+   "utc": "2026-12-22 09:13",
+   "component": "forward",
+   "note": "verify daily coverage with /forward"
+  }
+ ],
+ "trials": [
+  {
+   "stage": "TEST",
+   "filter": "trend",
+   "exclude": false,
+   "registered": "2026-12-22 09:11",
+   "start": "2026-12-23",
+   "end": "2027-01-22",
+   "release": "2027-01-29",
+   "historical": {
+    "minutes": 159,
+    "days": 46,
+    "affected": 57,
+    "retained": 123,
+    "baseline": 0.11938,
+    "filtered": 0.2376,
+    "difference": 0.11822,
+    "remaining_gain": 13.52323
+   },
+   "screened": 20,
+   "status": "waiting"
+  }
+ ],
+ "scan": "2026-12-22 09:11",
+ "research": "2026-12-22 01:16",
+ "watcher": "2026-12-22 08:10",
+ "records": 109,
+ "pending": 0,
+ "days": 60,
+ "daily": {
+  "2026-10-23": 0,
+  "2026-10-24": 1,
+  "2026-10-25": 3,
+  "2026-10-26": 1,
+  "2026-10-27": 1,
+  "2026-10-28": 0,
+  "2026-10-29": 0,
+  "2026-10-30": 0,
+  "2026-10-31": 1,
+  "2026-11-01": 5,
+  "2026-11-02": 1,
+  "2026-11-03": 1,
+  "2026-11-04": 0,
+  "2026-11-05": 0,
+  "2026-11-06": 0,
+  "2026-11-07": 1,
+  "2026-11-08": 3,
+  "2026-11-09": 1,
+  "2026-11-10": 1,
+  "2026-11-11": 0,
+  "2026-11-12": 0,
+  "2026-11-13": 0,
+  "2026-11-14": 1,
+  "2026-11-15": 3,
+  "2026-11-16": 1,
+  "2026-11-17": 1,
+  "2026-11-18": 0,
+  "2026-11-19": 0,
+  "2026-11-20": 0,
+  "2026-11-21": 1,
+  "2026-11-22": 3,
+  "2026-11-23": 1,
+  "2026-11-24": 1,
+  "2026-11-25": 0,
+  "2026-11-26": 0,
+  "2026-11-27": 0,
+  "2026-11-28": 1,
+  "2026-11-29": 3,
+  "2026-11-30": 1,
+  "2026-12-01": 1,
+  "2026-12-02": 0,
+  "2026-12-04": 0,
+  "2026-12-05": 1,
+  "2026-12-06": 3,
+  "2026-12-07": 1,
+  "2026-12-08": 1,
+  "2026-12-09": 0,
+  "2026-12-10": 2,
+  "2026-12-11": 0,
+  "2026-12-12": 1,
+  "2026-12-13": 3,
+  "2026-12-14": 1,
+  "2026-12-15": 1,
+  "2026-12-16": 0,
+  "2026-12-17": 0,
+  "2026-12-18": 0,
+  "2026-12-19": 1,
+  "2026-12-20": 3,
+  "2026-12-21": 1,
+  "2026-12-22": 1
+ },
+ "new_cards": 58
+}
