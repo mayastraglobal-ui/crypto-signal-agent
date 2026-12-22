@@ -1,6 +1,6 @@
 # Scanner intelligence
 
-## Scanner intelligence · 7 days · report 2026-12-22 16:12 UTC
+## Scanner intelligence · 7 days · report 2026-12-22 17:11 UTC
 
 - Experimental net R and chance of positive R if filled. Ranked within a trigger minute.
 - Research only. These are scanner models and may have expired or closed.
@@ -11,11 +11,12 @@
 - VALIDATION · 20 training minutes / 13 days · training minimum met
 - No new forecasts.
 - TEST · 162 training minutes / 48 days · training minimum met
-- No new forecasts.
+- Latest tree comparison · shadow
+- 12-22 16:59 · XRP SHORT P04-MACD-SUPERTREND-V5@1.0 30m · +0.54R · 51% · OPEN
 - Small samples can mislead. No change to signals, orders or approvals.
 - /intelligence check · /intelligence replay
 
-## Forward check · report 2026-12-22 16:12 UTC
+## Forward check · report 2026-12-22 17:11 UTC
 
 - Lower errors are better. Calibration counts are filled models.
 - Linear = ridge and logistic. Tree and blend are research only.
@@ -29,7 +30,7 @@
 - No scored outcomes yet.
 - Small samples can mislead. No change to signals, orders or approvals.
 
-## Historical replay · frozen 2026-12-21 17:12 UTC · report 2026-12-22 16:12 UTC
+## Historical replay · frozen 2026-12-21 17:12 UTC · report 2026-12-22 17:11 UTC
 
 - Lower errors are better. Calibration counts are filled models.
 - Linear = ridge and logistic. Tree and blend are research only.

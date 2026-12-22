@@ -1,6 +1,6 @@
 {
  "version": 1,
- "utc": "2026-12-22 16:12",
+ "utc": "2026-12-22 17:11",
  "cases": {
   "forward": "Check frozen panel coverage. Never backfill a missing day."
  },
@@ -14,7 +14,7 @@
   "daily": {
    "status": "submission refused",
    "handled": "2026-12-22 15:28",
-   "expected": "2026-12-21 15:30"
+   "expected": "2026-12-22 15:30"
   },
   "weekly": {
    "status": "branch missing",
@@ -131,9 +131,9 @@
    "status": "waiting"
   }
  ],
- "scan": "2026-12-22 16:11",
+ "scan": "2026-12-22 17:09",
  "research": "2026-12-22 01:16",
- "watcher": "2026-12-22 16:05",
+ "watcher": "2026-12-22 17:05",
  "records": 109,
  "pending": 0,
  "days": 60,

@@ -1,14 +1,14 @@
 # Research monitor
 
-- Research monitor · 2026-12-22 16:12 UTC
-- Scanner 2026-12-22 16:11 · research 2026-12-22 01:16 UTC
-- PC heartbeat 2026-12-22 16:05 UTC
+- Research monitor · 2026-12-22 17:11 UTC
+- Scanner 2026-12-22 17:09 · research 2026-12-22 01:16 UTC
+- PC heartbeat 2026-12-22 17:05 UTC
 - ChatGPT briefing · branch missing since 2026-12-22 15:12
 - ChatGPT daily · submission refused since 2026-12-22 16:12
 - ChatGPT weekly · branch missing since 2026-12-22 15:12
 - forward · verify daily coverage with /forward since 2026-12-22 09:13
 - ChatGPT briefing · last handled unknown · due 2026-12-22 00:20 UTC
-- ChatGPT daily · last handled 2026-12-22 15:28 · due 2026-12-21 15:30 UTC
+- ChatGPT daily · last handled 2026-12-22 15:28 · due 2026-12-22 15:30 UTC
 - ChatGPT weekly · last handled unknown · due 2026-12-20 02:00 UTC
 - forward · Check frozen panel coverage. Never backfill a missing day.
 - Check ChatGPT tasks for missing submissions and Brain runs for pending work.
