@@ -4,15 +4,14 @@ Journal sync (operator request 2026-10-06): the operator's own trades teach the 
 The live watcher writes journal/my_trades.csv on the operator's PC: every alert it sent ("alert"), the Telegram
 buttons ("took", "skipped", "closed by you"), the follow-up of a trade they took ("tp1", "stop", ...), the PLAN
 result of EVERY alert ("plan" - the same rules as the backtests, followed silently, also for skipped alerts) and the
-operator's real result in R ("your result", the /result command). With a GitHub token it uploads that file to the
-branch `journal`; the hourly scan reads it back (journal_review.py) and this module turns it into facts:
+operator's real result in R ("your result", the /result command). The journal stays on the watcher PC. A local review compares:
 
   * which alerts the operator takes and skips, and how both groups did by the plan
   * the gap between the operator's real results and the plan for the same trades (fees, slippage, late entries,
     early exits): the part of the backtest the operator does not get
   * what closing early did, and the same per strategy
 
-It only REPORTS (weekly email, Claude's fact sheet, reports/journal_review.md). It never changes a gate, a cost, a
+It only reports locally. It never changes a gate, a cost, a
 strategy or an approval: a finding that the real costs look higher than the backtest's is a suggestion for the
 operator. Findings need MIN_N trades in the group (a few trades say nothing).
 Pure: no internet, no files.
