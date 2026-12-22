@@ -2067,3 +2067,12 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
   - derived hypothesis (tested): P01-BREAKOUT-V3-FRETEST@1.0 makes money after fees in regimes STRONG_BULL, WEAK_BULL, STRONG_BEAR, WEAK_BEAR, EXPANSION on 4h
   - limitations: Many false breakouts in chop; wide stops; most of the profit comes from a few big trends.
   - test results: `memory/strategy_registry.csv` / report section 3
+
+### P04-MACD-SUPERTREND-V1-FRETEST-FNOTEXT@1.0 - Supertrend(10,3) is up and the MACD line crosses above its signal line while above zero (shorts mirrored); exit when the Supertrend flips.
+- timestamp: 2026-12-22 01:16 UTC · source: strategies_lab.yaml card P04-MACD-SUPERTREND-V1-FRETEST-FNOTEXT@1.0 · evidence: BACKTEST_EVIDENCE: not tested when recorded · confidence: untested idea · strategy: P04-MACD-SUPERTREND-V1-FRETEST-FNOTEXT v1.0 · asset: research coins · timeframe: 4h · regime: STRONG_BULL, WEAK_BULL, STRONG_BEAR, WEAK_BEAR, EXPANSION · review: 2027-03-22
+  - title / source: engine failure lab: a repair of P04-MACD-SUPERTREND-V1-FRETEST@1.0 for its loss tag overextended_entry
+  - URL: none recorded
+  - claim: P04-MACD-SUPERTREND-V1-FRETEST@1.0 loses on overextended_entry (-0.13R a trade with it, +0.27R without). One change - no entry more than 2 ATR beyond the 20 EMA (not overextended) - should remove part of those losses and keep the rest.
+  - derived hypothesis (tested): P04-MACD-SUPERTREND-V1-FRETEST-FNOTEXT@1.0 makes money after fees in regimes STRONG_BULL, WEAK_BULL, STRONG_BEAR, WEAK_BEAR, EXPANSION on 4h
+  - limitations: Lagging indicators: entries come after part of the move; many whipsaws when the trend is flat.
+  - test results: `memory/strategy_registry.csv` / report section 3

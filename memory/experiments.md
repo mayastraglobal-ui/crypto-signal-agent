@@ -2050,3 +2050,15 @@ Append-only count of every strategy version ever tested (AGENT_PROMPT.md section
   - result: 15m FAILED, 2615 trades, mean -0.012R, held-out +0.071R, cost stress -0.057R / 1h BACKTESTING, 980 trades, mean +0.039R, held-out +0.055R, cost stress +0.012R (vs parent, overall +0.018R, held-out +0.053R) / 30m FAILED, 1359 trades, mean -0.043R, held-out +0.084R, cost stress -0.068R / 5m FAILED, 2925 trades, mean -0.036R, held-out +0.000R, cost stress -0.054R
   - teaches: 1h exceeded the parent on both averages. 15m nonpositive mean and cost stress. 30m nonpositive mean and cost stress. 5m nonpositive mean and held-out and cost stress. Positive across all three historical checks on 1h. Historical comparisons only.
   - next: Test for positive net R on later signal days for 1h. Separate market regimes and count simultaneous signals once.
+
+| # | First tested (UTC) | Strategy | Family | Timeframes | Hypothesis |
+|---|---|---|---|---|---|
+| EXP-0178 | 2026-12-22 01:16 | P04-MACD-SUPERTREND-V1-FRETEST-FNOTEXT@1.0 | momentum | 4h | P04-MACD-SUPERTREND-V1-FRETEST@1.0 loses on overextended_entry (-0.13R a trade with it, +0.27R without). One change - no entry more than 2 ATR beyond the 20 EMA (not overextended) - should remove part of those losses and keep the rest. |
+
+### Feedback: P04-MACD-SUPERTREND-V1-FRETEST-FNOTEXT@1.0
+- timestamp: 2026-12-22 02:26 UTC · source: engine automatic review · evidence: BACKTEST_EVIDENCE: registry 2026-12-22 01:16 UTC, 1 timeframe(s) · confidence: descriptive · strategy: P04-MACD-SUPERTREND-V1-FRETEST-FNOTEXT@1.0 · asset: - · timeframe: 4h · regime: - · review: 2026-12-29
+  - parent: result: P04-MACD-SUPERTREND-V1-FRETEST@1.0 4h
+  - hypothesis: P04-MACD-SUPERTREND-V1-FRETEST@1.0 loses on overextended_entry (-0.13R a trade with it, +0.27R without). One change - no entry more than 2 ATR beyond the 20 EMA (not overextended) - should remove part of those losses and keep the rest.
+  - result: 4h FAILED, 165 trades, mean +0.242R, held-out -0.059R, cost stress +0.220R (vs parent, overall +0.155R, held-out +0.137R)
+  - teaches: 4h exceeded the parent on both averages. 4h nonpositive held-out. Historical comparisons only.
+  - next: stop this line

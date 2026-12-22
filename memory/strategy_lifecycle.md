@@ -705,3 +705,6 @@ BACKTESTING = tested, not good enough yet · VALIDATION = passed the backtest ga
 - **TRD-H4-PULLBACK-S3@1.0 1h**: FORMALIZED → **BACKTESTING** (avg +0.04R/trade (needs +0.10R); profit factor 1.07; recovery factor 0.86 (net +37.7R / max drawdown 43.6R) - needs 3; Monte Carlo 95% worst drawdown per 100 trades 24.2R - limit 17R; longest drawdown 1977 days = 59% of the tested period (limit 55%))
 - **TRD-H4-PULLBACK-S3@1.0 30m**: FORMALIZED → **FAILED** (avg -0.04R/trade (needs +0.10R); profit factor 0.93; recovery factor -0.46 (net -58.2R / max drawdown 125.8R) - needs 3; Monte Carlo 95% worst drawdown per 100 trades 30.1R - limit 17R; longest drawdown 1788 days = 99% of the tested period (limit 55%); not profitable in BOTH train and unseen test)
 - **TRD-H4-PULLBACK-S3@1.0 5m**: FORMALIZED → **FAILED** (avg -0.04R/trade (needs +0.10R); profit factor 0.94; recovery factor -0.56 (net -104.1R / max drawdown 186.0R) - needs 3; Monte Carlo 95% worst drawdown per 100 trades 30.9R - limit 17R; longest drawdown 682 days = 94% of the tested period (limit 55%); not profitable in BOTH train and unseen test)
+
+## 2026-12-22 01:16 UTC
+- **P04-MACD-SUPERTREND-V1-FRETEST-FNOTEXT@1.0 4h**: FORMALIZED → **FAILED** (Monte Carlo 95% worst drawdown per 100 trades 18.5R - limit 17R; not profitable in BOTH train and unseen test)

@@ -1,9 +1,20 @@
 {
- "utc": "2026-12-21 02:17",
- "registry_utc": "2026-12-21 01:20",
+ "utc": "2026-12-22 02:26",
+ "registry_utc": "2026-12-22 01:16",
  "pending": [],
- "records": 108,
+ "records": 109,
  "items": [
+  {
+   "timestamp": "2026-12-22 02:26",
+   "parent": "result: P04-MACD-SUPERTREND-V1-FRETEST@1.0 4h",
+   "hypothesis": "P04-MACD-SUPERTREND-V1-FRETEST@1.0 loses on overextended_entry (-0.13R a trade with it, +0.27R without). One change - no entry more than 2 ATR beyond the 20 EMA (not overextended) - should remove part of those losses and keep the rest.",
+   "result": "4h FAILED, 165 trades, mean +0.242R, held-out -0.059R, cost stress +0.220R (vs parent, overall +0.155R, held-out +0.137R)",
+   "teaches": "4h exceeded the parent on both averages. 4h nonpositive held-out. Historical comparisons only.",
+   "next": "stop this line",
+   "key": "P04-MACD-SUPERTREND-V1-FRETEST-FNOTEXT@1.0",
+   "reviews": 1,
+   "forward": []
+  },
   {
    "timestamp": "2026-12-21 02:17",
    "parent": "result: P01-BREAKOUT-V2-FDISP-FRETEST@1.0 1h",
