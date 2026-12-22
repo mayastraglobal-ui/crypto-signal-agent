@@ -56695,3 +56695,13 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-22 01:15,ZEC,15m,FVG,bear,,608.7,609.8,0.285,Asia,1h,STRONG_BEAR,,smc-1.0,Binance
 2026-12-22 01:30,ZEC,15m,FVG_RETRACE,bear,,608.7,609.8,,Asia,1h,STRONG_BEAR,first retrace into the gap,smc-1.0,Binance
 2026-12-22 01:30,ZEC,15m,FVG_FILLED,bear,,608.7,609.8,,Asia,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-22 02:30,BTC,30m,WEAK_BREAK,bull,45244.76,,,0.418,Asia,1h,WEAK_BEAR,no displacement,smc-1.0,Binance
+2026-12-22 02:30,BTC,15m,CHOCH,bull,45166.66,,,1.12,Asia,1h,WEAK_BEAR,with displacement,smc-1.0,Binance
+2026-12-22 02:30,BTC,15m,ORDER_BLOCK,bull,,44802.6,44899.25,,Asia,1h,WEAK_BEAR,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-22 02:30,BTC,15m,FVG_RETRACE,bull,,44899.25,45032.89,,Asia,1h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-22 02:30,ETH,30m,SWEEP,bear,1496.0,,,0.137,Asia,1h,TRANSITION,buy-side liquidity swept (equal highs),smc-1.0,Binance
+2026-12-22 02:30,ETH,15m,SWEEP,bear,1496.0,,,0.206,Asia,1h,TRANSITION,buy-side liquidity swept (equal highs),smc-1.0,Binance
+2026-12-22 02:30,ETH,15m,CHOCH,bull,1490.49,,,0.837,Asia,1h,TRANSITION,with displacement,smc-1.0,Binance
+2026-12-22 02:30,ETH,15m,ORDER_BLOCK,bull,,1478.94,1483.66,,Asia,1h,TRANSITION,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-22 02:30,ETH,15m,OB_INVALID,bear,,1480.56,1493.68,,Asia,1h,TRANSITION,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-22 02:30,ETH,15m,FVG_RETRACE,bull,,1480.56,1486.36,,Asia,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance

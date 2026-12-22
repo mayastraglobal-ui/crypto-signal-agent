@@ -2,7 +2,7 @@
 
 What kind of day it is, from the hourly scan's own numbers (engine/weather.py). Explains the market only: it never creates a signal or changes a rule.
 
-- verdict (2026-12-22 02:28 UTC): **Trend day ↓** - BTC and most coins point down on 1D / 4H / 1H.
+- verdict (2026-12-22 02:36 UTC): **Trend day ↓** - BTC and most coins point down on 1D / 4H / 1H.
 - coins: BTC trend down, ETH choppy, SOL downtrend on the daily chart (not confirmed), XRP trend down, ZEC trend down
 - fits: shorts with the trend, on bounces; only coins marked trend down · avoid: longs / buying the dip; chasing a candle that already fell
 - BTC: daily price trend DOWN · -25.2% in 30 days; 1D WEAK_BEAR / 4H RANGE / 1H WEAK_BEAR (1D/1H bearish, 1W EXPANSION); volatility high (higher than 88% of the last year); usual 24h move ±1.5%, 8 of 10 similar days within ±3.5%; crowding neutral (funding -0.0017%/8h, OI +2.5% 24h)
@@ -11,7 +11,7 @@ What kind of day it is, from the hourly scan's own numbers (engine/weather.py). 
 - XRP: daily price trend DOWN · -19.1% in 30 days; 1D WEAK_BEAR / 4H UNCLEAR / 1H STRONG_BEAR (1D/1H bearish, 1W EXPANSION); volatility normal (higher than 51% of the last year); usual 24h move ±1.6%, 8 of 10 similar days within ±3.5%; crowding neutral (funding +0.0007%/8h, OI -2.0% 24h)
 - ZEC: daily price trend DOWN · -21.8% in 30 days; 1D WEAK_BEAR / 4H RANGE / 1H STRONG_BEAR (1D/1H bearish, 1W TRANSITION); volatility normal (higher than 48% of the last year); usual 24h move ±3.4%, 8 of 10 similar days within ±7.3%; crowding neutral (funding -0.0051%/8h, OI +0.9% 24h)
 - altcoins vs BTC (24h, median): -0.7%
-- BTC dominance (CoinGecko): 53.17%, 24h -1.02 pt, 7d -0.67 pt - BTC down + BTC.D down: altcoins falling less than BTC
+- BTC dominance (CoinGecko): 53.19%, 24h -0.99 pt, 7d -0.64 pt - BTC down + BTC.D down: altcoins falling less than BTC
 - event: US GDP (Third Estimate), 3rd Quarter 2026 2026-12-23 13:30 UTC
 - event: US PCE / Personal Income and Outlays (Nov data) 2026-12-23 13:30 UTC
 - warning: BTC's daily range is high (top 12% of the year): stops need room - the alerts' size at your fixed % risk already gets smaller when the stop is wider.
