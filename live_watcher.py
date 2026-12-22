@@ -108,12 +108,14 @@ SYNC_FILES = [("main", "config.yaml"), ("main", "events.yaml"), ("main", "strate
               ("main", "reports/risk_state.json"), ("main", "reports/signals_log.csv"),
               ("main", "reports/intelligence.json"), ("main", "reports/robustness.json"),
               ("main", "reports/learning_memory.json"), ("main", "reports/challengers.json"),
+              ("main", "reports/autonomy.json"),
               ("main", "reports/weekly_review.json"), ("main", "reports/promotions_state.json"),
               ("main", "reports/trend_portfolio.json"),                 # 📊 2026-10-29: the paper trend portfolio
               ("live-reports", "reports/derivs_hourly.csv.gz"), ("live-reports", "reports/funding.csv.gz")]
 CODE_FILES = ["live_watcher.py", "engine/risk.py", "scanner.py", "engine/live.py", "engine/follow.py", "engine/scalp_playbook.py",
               "engine/manage.py", "engine/flow_history.py", "engine/trend4h.py", "engine/regime_fit.py",
               "engine/regime_monitor.py", "engine/intelligence.py", "engine/robustness.py",
+              "engine/autonomy.py", "engine/field_trials.py",
               "engine/reconciliation.py", "engine/forward_audit.py",
               "engine/journal.py", "engine/fill_journal.py", "engine/sessions.py", "engine/strategy_spec.py",
               "engine/lifecycle.py", "engine/signal_center.py", "engine/signal_rank.py", "engine/weather.py",
@@ -816,6 +818,32 @@ class Watcher:
             self.weekly_review(self.now_fn())
             self.drift_notes()
             self.portfolio_note()
+            self.monitor_note()
+
+    def monitor_note(self):
+        """Send health transitions once in the operator's private chat. Never block a market check."""
+        try:
+            from engine import autonomy
+            if not os.environ.get("TELEGRAM_CHAT_ID", "").strip().isdigit():
+                return
+            data = self._json(autonomy.PATH)
+            now = dt.datetime.fromtimestamp(self.now_fn() / 1000, dt.timezone.utc)
+            if not data or data.get("version") != autonomy.VERSION or not autonomy.fresh(data.get("utc"), now, 3):
+                key = "stale"
+                note = "Research monitor stale or missing. Check /autonomy health and PC refresh."
+            else:
+                key = sorted((k + " " + v["note"]) for k, v in data["issues"].items())
+                if not key and "monitor_state" not in self.state:
+                    return
+                note = (f"Research monitor · {len(key)} open checks. See /autonomy health." if key
+                        else "Research monitor recovered. All current checks passed.")
+            if self.state.get("monitor_state") != key:
+                ok, _ = telegram(note)
+                if ok:
+                    self.state["monitor_state"] = key
+                    self._save_state()
+        except Exception as exc:
+            log(f"Research monitor unavailable ({type(exc).__name__})")
 
     def portfolio_note(self):
         """📊 The paper trend portfolio (GitHub books it once per daily close): one Telegram message per new day, unless
@@ -1410,7 +1438,7 @@ class Watcher:
         if int(m.get("date") or 0) * 1000 < now_ms - 10 * 60_000:  # sent while the watcher was off: too old
             return
         cmd, arg = lv.parse_command(m.get("text"))
-        if (cmd in {"execution", "fill", "fills", "result", "profit", "profitability", "reconcile", "forward"}
+        if (cmd in {"execution", "fill", "fills", "result", "profit", "profitability", "reconcile", "forward", "autonomy"}
                 and m["chat"].get("type") != "private"):
             return self.say("Execution reports are available only in a configured private chat.")
         self.say(self.command(cmd, arg, now_ms))
@@ -1428,6 +1456,13 @@ class Watcher:
             except Exception as exc:
                 log(f"Overlap report unavailable ({type(exc).__name__})")
                 return "Overlap report unavailable. Signal rules are unchanged."
+        if cmd == "autonomy":
+            try:
+                from engine import autonomy
+                return autonomy.telegram(self._json(autonomy.PATH), arg, now_ms)
+            except Exception as exc:
+                log(f"Research monitor unavailable ({type(exc).__name__})")
+                return "Monitor unavailable. Check scanner and PC sync."
         if cmd in ("profit", "profitability", "reconcile"):
             try:
                 from engine import reconciliation
@@ -2419,7 +2454,7 @@ class Watcher:
     def beat(self, now_ms):
         """The hourly "I am running" note for GitHub (Heartbeat). Never raises; a failure is logged once."""
         lt = self.last_tick
-        info = dict(started_utc=dt.datetime.fromtimestamp(self.started_ms / 1000, dt.timezone.utc)
+        info = dict(maintenance_version=1, started_utc=dt.datetime.fromtimestamp(self.started_ms / 1000, dt.timezone.utc)
                     .strftime("%Y-%m-%d %H:%M"), feed=self.feed.name, coins=list(self.coins),
                     last_check_utc=dt.datetime.fromtimestamp(lt[0] / 1000, dt.timezone.utc).strftime("%Y-%m-%d %H:%M")
                     if lt else None, last_check_ok=bool(lt[1]) if lt else None, fails=self.fails,
