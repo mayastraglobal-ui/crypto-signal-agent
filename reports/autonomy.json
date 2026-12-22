@@ -1,47 +1,40 @@
 {
  "version": 1,
- "utc": "2026-12-22 14:13",
+ "utc": "2026-12-22 15:12",
  "cases": {
-  "Claude briefing": "Inspect scheduled task history, environment and repository connection. Recheck the task branch.",
-  "Claude daily": "Inspect scheduled task history, environment and repository connection. Recheck the task branch.",
-  "Claude weekly": "Inspect scheduled task history, environment and repository connection. Recheck the task branch.",
-  "PC": "Check power, watcher version and heartbeat access on the PC.",
   "forward": "Check frozen panel coverage. Never backfill a missing day."
  },
  "started": "2026-12-22 09:13",
  "tasks": {
   "briefing": {
-   "status": "no current report submitted",
-   "handled": "2026-11-19 00:22",
+   "status": "branch missing",
+   "handled": null,
    "expected": "2026-12-22 00:20"
   },
   "daily": {
-   "status": "no current report submitted",
-   "handled": "2026-11-18 15:26",
+   "status": "branch missing",
+   "handled": null,
    "expected": "2026-12-21 15:30"
   },
   "weekly": {
-   "status": "no current report submitted",
-   "handled": "2026-11-01 03:58",
+   "status": "branch missing",
+   "handled": null,
    "expected": "2026-12-20 02:00"
   }
  },
+ "briefing_risk": "no veto",
  "issues": {
-  "Claude briefing": {
-   "note": "no current report submitted",
-   "since": "2026-12-22 09:13"
+  "ChatGPT briefing": {
+   "note": "branch missing",
+   "since": "2026-12-22 15:12"
   },
-  "Claude daily": {
-   "note": "no current report submitted",
-   "since": "2026-12-22 09:13"
+  "ChatGPT daily": {
+   "note": "branch missing",
+   "since": "2026-12-22 15:12"
   },
-  "Claude weekly": {
-   "note": "no current report submitted",
-   "since": "2026-12-22 09:13"
-  },
-  "PC": {
-   "note": "update or restart watcher, then wait for heartbeat",
-   "since": "2026-12-22 09:13"
+  "ChatGPT weekly": {
+   "note": "branch missing",
+   "since": "2026-12-22 15:12"
   },
   "forward": {
    "note": "verify daily coverage with /forward",
@@ -73,6 +66,41 @@
    "utc": "2026-12-22 09:13",
    "component": "forward",
    "note": "verify daily coverage with /forward"
+  },
+  {
+   "utc": "2026-12-22 15:12",
+   "component": "ChatGPT briefing",
+   "note": "branch missing"
+  },
+  {
+   "utc": "2026-12-22 15:12",
+   "component": "ChatGPT daily",
+   "note": "branch missing"
+  },
+  {
+   "utc": "2026-12-22 15:12",
+   "component": "ChatGPT weekly",
+   "note": "branch missing"
+  },
+  {
+   "utc": "2026-12-22 15:12",
+   "component": "Claude briefing",
+   "note": "provider retired"
+  },
+  {
+   "utc": "2026-12-22 15:12",
+   "component": "Claude daily",
+   "note": "provider retired"
+  },
+  {
+   "utc": "2026-12-22 15:12",
+   "component": "Claude weekly",
+   "note": "provider retired"
+  },
+  {
+   "utc": "2026-12-22 15:12",
+   "component": "PC",
+   "note": "recovered"
   }
  ],
  "trials": [
@@ -98,9 +126,9 @@
    "status": "waiting"
   }
  ],
- "scan": "2026-12-22 14:11",
+ "scan": "2026-12-22 15:11",
  "research": "2026-12-22 01:16",
- "watcher": "2026-12-22 13:35",
+ "watcher": "2026-12-22 15:03",
  "records": 109,
  "pending": 0,
  "days": 60,
