@@ -1139,7 +1139,9 @@ def main():
         from engine import robustness
         selected = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M")
         audit = robustness.publish(sc.REPORTS, args.offline, selected, now_txt, per, audit_offsets,
-                                   confirm_keys, all_cells, len(trial_rows), alpha, logdf)
+                                   confirm_keys, all_cells, len(trial_rows), alpha, logdf,
+                                   context=dict(fingerprints=fps, sources=sources, costs=cfg["costs"],
+                                                trade_plan=cfg["trade_plan"], confirmation=cfg.get("confirm_5m")))
         log(f"Robustness audit: {len(audit['locked'])} selections locked for forward review")
     except Exception as exc:
         log(f"Robustness report unavailable ({type(exc).__name__}: {exc})")

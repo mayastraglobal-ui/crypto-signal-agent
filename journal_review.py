@@ -1,17 +1,12 @@
 #!/usr/bin/env python3
 """
-Journal sync, GitHub side (operator request 2026-10-06): read the operator's journal from the branch `journal`
-(uploaded by the live watcher, live_watcher.py JournalSync) and write the facts the agent learns from:
-
-  reports/journal_review.json   numbers (the weekly email's "Your own trades" part)
-  reports/journal_review.md     the same as text (Claude's fact sheet, brain_pack.py)
-
+Publish weekly review decisions, shocks and watcher health only. Personal review runs locally with --file.
   reports/shocks_review.json    ⚡ the shock alarm's week (journal/shocks.csv on the branch `journal`): how many shocks,
                                 kept going or reversed 4 hours later, followed by a strategy alert or not
   reports/watcher_health.json   is the live watcher running? (its hourly heartbeat on the branch watcher-heartbeat;
                                 notify.py system emails an ALERT when it is silent for 2 hours, FIXED when it is back)
-  python journal_review.py              fetch the branch, write both files (run by the hourly scan)
-  python journal_review.py --file X     use a local my_trades.csv instead (a test)
+  python journal_review.py              fetch operational data (run by the hourly scan)
+  python journal_review.py --file X     write private review files under journal/
 
 No branch yet (journal sync not set up) -> nothing is written. Report only: never changes a gate, cost or strategy.
 """
@@ -27,12 +22,13 @@ import time
 from collections import Counter
 
 from engine import journal as jr
+from engine.reconciliation import reconcile
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT_JSON = os.path.join(ROOT, "reports", "journal_review.json")
 OUT_MD = os.path.join(ROOT, "reports", "journal_review.md")
 BRANCH = "journal"
-PATH = "journal/my_trades.csv"
+LOCAL = os.path.join(ROOT, "journal", "journal_review")
 DECISIONS = "journal/decisions.csv"      # PR 3: the operator's taps under the weekly review (promote / unpromote)
 SHOCKS = "journal/shocks.csv"            # ⚡ the shock alarm's log (2026-10-10)
 SHOCKS_JSON = os.path.join(ROOT, "reports", "shocks_review.json")
@@ -41,7 +37,7 @@ HB_BRANCH, HB_FILE = "watcher-heartbeat", "heartbeat.json"
 SILENT_AFTER_MIN = 120                   # no heartbeat for 2 hours = the watcher (PC) is off, asleep or offline
 
 
-def fetch(root=ROOT, path=PATH, branch=BRANCH):
+def fetch(root=ROOT, path=DECISIONS, branch=BRANCH):
     """The file's text from origin/<branch>, or None when the branch or the file is not there."""
     git = lambda *a: subprocess.run(["git", "-C", root, *a], capture_output=True, text=True)  # noqa: E731
     if git("fetch", "--quiet", "--depth", "1", "origin", branch).returncode != 0:
@@ -93,63 +89,6 @@ def write_health(h, path=HEALTH_JSON):
         json.dump(h, f, indent=1)
 
 
-def reconcile(rows, signals):
-    """Match only unambiguous LIVE pairs. Scanner minutes label the end of the signal candle."""
-    def minute(value):
-        try:
-            return dt.datetime.strptime(value, "%Y-%m-%d %H:%M")
-        except (TypeError, ValueError):
-            return None
-
-    def key(r):
-        return (r.get("coin"), r.get("strategy"), r.get("version"), r.get("tf"), r.get("side") or r.get("direction"))
-
-    alerts = {r["alert_id"]: r for r in rows if r.get("label") == "LIVE" and r["event"] == "alert"}
-    plans = {r["alert_id"]: r for r in rows if r["event"] in ("plan", "plan not filled")}
-    actual = {r["alert_id"]: r.get("result_r") for r in rows if r["event"] == "your result"}
-    scans = [r for r in signals if r.get("stage") == "APPROVED"]
-    matches = {}
-    for i, s in enumerate(scans):
-        stamp = minute(s.get("confirm_5m_utc") or s.get("signal_time_utc"))
-        if stamp is None:
-            continue
-        for aid, alert in alerts.items():
-            sent = minute(alert.get("time_utc"))
-            if sent and key(s) == key(alert) and stamp <= sent <= stamp + dt.timedelta(minutes=5):
-                matches.setdefault(aid, []).append(i)
-    used = set()
-    result = []
-
-    def comparison(s, a, state):
-        aid = a.get("alert_id")
-        plan = plans.get(aid, {})
-        sid = s.get("id")
-        trade_id = f"scan:{sid}" if sid else f"alert:{aid}" if aid else None
-        return dict(match=state, trade_id=trade_id, signal_id=sid, coin=(s or a).get("coin"), strategy=(s or a).get("strategy"),
-                    version=(s or a).get("version"), tf=(s or a).get("tf"), side=s.get("direction") or a.get("side"),
-                    signal_utc=s.get("signal_time_utc"), sent_utc=a.get("time_utc"), alert_id=aid,
-                    scanner_entry=s.get("entry"), watcher_entry=a.get("entry"),
-                    scanner_status=s.get("status"), risk_blocks=s.get("risk_blocks"),
-                    scanner_exit=s.get("closed_time_utc"), scanner_reason=s.get("close_reason"),
-                    watcher_exit=plan.get("time_utc"), watcher_status=plan.get("event"),
-                    scanner_net_r=s.get("result_r"), watcher_plan_r=plan.get("result_r"), reported_r=actual.get(aid))
-
-    candidates = Counter(i for ids in matches.values() for i in ids)
-    for aid, a in alerts.items():
-        ids = matches.get(aid, [])
-        if len(ids) == 1 and candidates[ids[0]] == 1:
-            i = ids[0]
-            used.add(i)
-            state = "blocked by scanner" if scans[i].get("status") == "NO_TRADE" else "paired"
-            result.append(comparison(scans[i], a, state))
-        else:
-            result.append(comparison({}, a, "ambiguous" if ids else "watcher only"))
-    for i, s in enumerate(scans):
-        if i not in used:
-            result.append(comparison(s, {}, "ambiguous" if i in candidates else "scanner only"))
-    return sorted(result, key=lambda x: x["sent_utc"] or x["signal_utc"] or "", reverse=True)
-
-
 def comparison_lines(rv):
     if "live_comparison" not in rv:
         return []
@@ -176,15 +115,15 @@ def comparison_lines(rv):
     return lines
 
 
-def write(rv, out_json=OUT_JSON, out_md=OUT_MD):
+def write(rv, out_json=LOCAL + ".json", out_md=LOCAL + ".md"):
     os.makedirs(os.path.dirname(out_json), exist_ok=True)
     with open(out_json, "w") as f:
         json.dump(rv, f, indent=1)
     with open(out_md, "w") as f:
-        f.write("# Your own trades (journal sync)\n\n"
-                "From journal/my_trades.csv on the branch `journal` (the live watcher's Telegram buttons, the plan "
-                "result of every alert and your /result replies). Plan = the backtest rules followed on 5m candles, "
-                "before fees. Report only: nothing here changes a strategy, a gate or a cost.\n\n"
+        if rv.get("local_only"):
+            f.write("# Weekly review decisions\n\nPersonal results stay on the watcher PC. Use /profit there.\n")
+            return
+        f.write("# Your own trades (local)\n\nReport only. Plan results are before fees. Reported results are manual.\n\n"
                 + "\n".join(jr.lines(rv) + comparison_lines(rv)) + "\n")
 
 
@@ -196,7 +135,7 @@ def main():
         with open(args.file, encoding="utf-8") as f:
             text = f.read()
     else:
-        text = fetch()
+        decisions = fetch(path=DECISIONS)
         h = health(fetch(path=HB_FILE, branch=HB_BRANCH), int(time.time() * 1000))
         write_health(h)
         print(h["text"])
@@ -204,12 +143,14 @@ def main():
         if sv is not None:
             write_health(sv, SHOCKS_JSON)
             print(f"shock log: {sv['n']} shock(s) in the last 7 days")
-    if text is None:
-        print("No journal on GitHub yet (journal sync not set up) - nothing written.")
+        if decisions is not None:
+            rv = jr.review([], int(time.time() * 1000))
+            rv.update(decisions=jr.read_decisions(decisions), local_only=True)
+            write(rv, OUT_JSON, OUT_MD)
         return 0
     rows = jr.read(text)
     rv = jr.review(rows, int(time.time() * 1000))
-    rv["decisions"] = jr.read_decisions(None if args.file else fetch(path=DECISIONS))
+    rv["decisions"] = []
     try:
         with open(os.path.join(ROOT, "reports", "signals_log.csv"), encoding="utf-8", newline="") as stream:
             rv["live_comparison"] = reconcile(rows, csv.DictReader(stream))

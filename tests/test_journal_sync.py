@@ -1,4 +1,4 @@
-"""Journal sync (operator request 2026-10-06): every alert's plan result, the operator's /result, the upload to the
+"""Journal sync (operator request 2026-10-06): every alert's plan result, the operator's /result, weekly decision uploads to the
 branch `journal`, and the review the hourly scan writes. Offline: Telegram and GitHub are mocked."""
 import base64
 import json
@@ -130,7 +130,7 @@ class Review(unittest.TestCase):
                 try:
                     self.assertEqual(JRV.main(), 0)
                 finally:
-                    JRV.write.__defaults__ = (JRV.OUT_JSON, JRV.OUT_MD)
+                    JRV.write.__defaults__ = (JRV.LOCAL + ".json", JRV.LOCAL + ".md")
             self.assertEqual(json.load(open(out_j))["all"]["took"], 1)
             self.assertIn("report only", open(out_m).read().lower())
 
@@ -165,7 +165,7 @@ class FakeGitHub:
             r.status_code, body = 201, {}
         elif method == "GET" and path.startswith("contents/"):
             r.status_code, body = (200, dict(sha=self.sha)) if self.file else (404, {})
-        elif method == "PUT" and path == "contents/journal/my_trades.csv":
+        elif method == "PUT" and path == "contents/journal/decisions.csv":
             assert json["branch"] == "journal"
             if self.fail_put:
                 self.fail_put -= 1
@@ -185,9 +185,9 @@ class FakeGitHub:
 class Sync(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
-        self.path = os.path.join(self.tmp.name, "my_trades.csv")
+        self.path = os.path.join(self.tmp.name, "decisions.csv")
         with open(self.path, "w") as f:
-            f.write(",".join(jr.COLS) + "\n1,a,alert\n")
+            f.write(",".join(jr.DECISION_COLS) + "\n1,a,promote,S,ETH\n")
 
     def tearDown(self):
         self.tmp.cleanup()
@@ -195,7 +195,7 @@ class Sync(unittest.TestCase):
     def test_off_without_a_token(self):
         gh = FakeGitHub()
         with mock.patch.dict(os.environ, {"JOURNAL_GITHUB_TOKEN": ""}):
-            s = LW.JournalSync(self.path, http=gh)
+            s = LW.JournalSync(self.path, remote="journal/decisions.csv", http=gh)
             self.assertEqual(s.push(T0), (False, "off"))
             self.assertIn("off", s.status(T0))
         self.assertEqual(gh.calls, [])
@@ -203,17 +203,17 @@ class Sync(unittest.TestCase):
     def test_creates_the_branch_uploads_and_only_again_when_changed(self):
         gh = FakeGitHub()
         with mock.patch.dict(os.environ, {"JOURNAL_GITHUB_TOKEN": "github_pat_x"}):
-            s = LW.JournalSync(self.path, http=gh)
+            s = LW.JournalSync(self.path, remote="journal/decisions.csv", http=gh)
             self.assertEqual(s.push(T0), (True, "1 rows"))
             self.assertTrue(gh.branch)
-            self.assertIn(b"1,a,alert", gh.file)
+            self.assertIn(b"1,a,promote,S,ETH", gh.file)
             n = len(gh.calls)
             self.assertEqual(s.push(T0), (True, "unchanged"))
             self.assertEqual(len(gh.calls), n)                                 # nothing new: no call
             with open(self.path, "a") as f:
-                f.write("2,a,took\n")
+                f.write("2,a,unpromote,S,ETH\n")
             self.assertTrue(s.push(T0 + M5)[0])
-            self.assertIn(b"2,a,took", gh.file)
+            self.assertIn(b"2,a,unpromote,S,ETH", gh.file)
             self.assertIn("uploaded", s.status(T0 + M5))
         self.assertTrue(all(auth == "Bearer github_pat_x" for _, _, auth in gh.calls))
         self.assertFalse(any("main" in p for _, p, _ in gh.calls))           # main is never touched
@@ -221,24 +221,24 @@ class Sync(unittest.TestCase):
     def test_retries_once_when_the_copy_changed_and_reports_failures(self):
         gh = FakeGitHub(branch=True, fail_put=1)
         with mock.patch.dict(os.environ, {"JOURNAL_GITHUB_TOKEN": "t"}):
-            self.assertTrue(LW.JournalSync(self.path, http=gh).push(T0)[0])
-            bad = LW.JournalSync(self.path, http=lambda *a, **k: mock.Mock(status_code=401, json=lambda: {}))
+            self.assertTrue(LW.JournalSync(self.path, remote="journal/decisions.csv", http=gh).push(T0)[0])
+            bad = LW.JournalSync(self.path, remote="journal/decisions.csv", http=lambda *a, **k: mock.Mock(status_code=401, json=lambda: {}))
             ok, note = bad.push(T0)
             self.assertIn("failing", bad.status(T0))
         self.assertFalse(ok)
         self.assertIn("401", note)
 
-    def test_setup_saves_the_token_only_when_the_upload_works(self):
+    def test_setup_saves_the_token_only_after_access_check(self):
         env = os.path.join(self.tmp.name, "telegram.env")
         with open(env, "w") as f:
             f.write("TELEGRAM_BOT_TOKEN=1:x\nTELEGRAM_CHAT_ID=42\n")
         with mock.patch.dict(os.environ, {}, clear=False), mock.patch("builtins.print"):
             os.environ.pop("JOURNAL_GITHUB_TOKEN", None)
-            failing = mock.Mock(push=mock.Mock(return_value=(False, "HTTP 403")))
+            failing = mock.Mock(check=mock.Mock(return_value=(False, "HTTP 403")))
             self.assertFalse(LW.setup_github(env, ask=lambda _: "bad", sync=failing))
             self.assertNotIn("JOURNAL_GITHUB_TOKEN", open(env).read())
             self.assertNotIn("JOURNAL_GITHUB_TOKEN", os.environ)
-            working = mock.Mock(push=mock.Mock(return_value=(True, "0 rows")))
+            working = mock.Mock(check=mock.Mock(return_value=(True, "0 rows")))
             self.assertTrue(LW.setup_github(env, ask=lambda _: "github_pat_ok", sync=working))
         text = open(env).read()
         self.assertIn("TELEGRAM_CHAT_ID=42", text)                            # the Telegram settings are kept

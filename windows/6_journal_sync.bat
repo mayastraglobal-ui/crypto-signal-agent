@@ -4,7 +4,7 @@ chcp 65001 >nul
 set "PYTHONUTF8=1"
 cd /d "%~dp0.."
 title Crypto Signal Agent - journal sync setup
-rem Optional: a GitHub token so your Telegram button choices and results reach the research (docs\WINDOWS_WATCHER.md, Journal sync).
+rem Optional GitHub access for weekly decisions, shocks, heartbeat and recovery. Personal trades stay local.
 if not exist ".venv\Scripts\python.exe" (
   echo Run 1_setup.bat first.
   pause

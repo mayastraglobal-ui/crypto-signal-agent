@@ -194,7 +194,8 @@ def _settle(audit, logdf):
                 locked=audit["locked"], results=results)
 
 
-def build(now, run, per, offsets, confirmed, cells, trials, alpha, logdf, previous=None):
+def build(now, run, per, offsets, confirmed, cells, trials, alpha, logdf, previous=None, context=None):
+    from engine import forward_audit
     stamp = pd.Timestamp(now, tz="UTC")
     if previous is not None:
         if previous["version"] != VERSION or pd.Timestamp(previous["utc"], tz="UTC") > stamp:
@@ -204,21 +205,29 @@ def build(now, run, per, offsets, confirmed, cells, trials, alpha, logdf, previo
         dates = [_date(first_day + pd.Timedelta(days=n)) for n in (0, 30, 37)]
         if locked != previous["locked"] or dates != [previous[k] for k in ("start", "end", "release")]:
             raise ValueError("inconsistent locked selection or audit dates")
-        if locked and stamp < pd.Timestamp(previous["release"], tz="UTC"):
-            return dict(previous, utc=now)
+        if locked and pd.Timestamp(run, tz="UTC") < pd.Timestamp(previous["release"], tz="UTC"):
+            current = dict(previous, utc=now)
+            if context is not None:
+                current["shadow"], _ = forward_audit.update(previous, run, per, offsets, confirmed, context)
+            return current
     last = previous and previous.get("last")
     if previous and previous["locked"]:
         last = _settle(previous, logdf)
+        if context is not None:
+            _, last["shadow"] = forward_audit.update(previous, run, per, offsets, confirmed, context, closing=True)
     trials = max(trials, len(per), 1)
     panels = select(per, offsets, confirmed, cells, trials)
     start = stamp.normalize() + pd.Timedelta(days=1)
     cutoff = pd.Timestamp(run, tz="UTC").normalize()
     live = sorted(key for key, cell in cells.items() if cell["status"] == "APPROVED")
     locked = sorted(p["leader"] for p in panels.values() if p["leader"])
-    return dict(version=VERSION, utc=now, selected=now, trials=trials, alpha=alpha, panels=panels, live=live,
+    result = dict(version=VERSION, utc=now, selected=now, trials=trials, alpha=alpha, panels=panels, live=live,
                 history=_date(cutoff - pd.Timedelta(days=DAYS)), cutoff=_date(cutoff),
                 start=_date(start), end=_date(start + pd.Timedelta(days=30)),
                 release=_date(start + pd.Timedelta(days=37)), locked=locked, last=last)
+    if locked and context is not None:
+        result["shadow"], _ = forward_audit.update(result, run, per, offsets, confirmed, context)
+    return result
 
 
 def _pct(x):
@@ -249,7 +258,14 @@ def lines(r, view=""):
     if view == "forward":
         if r["locked"]:
             out += [f"Locked from {r['start']} to before {r['end']} UTC · results due {r['release']}",
-                    *r["locked"], "No interim results. Seven extra days for closes."]
+                    "No interim results. Seven extra days for closes."]
+            for key in r["locked"]:
+                out.append(key)
+                check = r.get("shadow", {}).get(key)
+                if check:
+                    out.append(f"Shadow · verified UTC days {check['verified']}/{check['due']} due · {check['state']}")
+                else:
+                    out.append("Shadow coverage pending daily research.")
         else:
             out.append("No unique positive leader with enough splits to lock.")
         last = r["last"]
@@ -257,6 +273,13 @@ def lines(r, view=""):
             out.append(f"Completed · {last['start']} to before {last['end']} UTC")
             for key in last["locked"]:
                 out.append(key)
+                for x in last.get("shadow", []):
+                    if x["key"] == key:
+                        if x["verified"] < 37:
+                            out.append(f"Shadow incomplete · verified days {x['verified']}/37 · {x['state']}")
+                        else:
+                            avg = "insufficient" if x["avg_r"] is None else f"{x['avg_r']:+.3f}R per minute"
+                            out.append(f"Shadow · closes {x['n']} · minutes {x['minutes']} · days {x['days']} · {avg}")
                 matches = [x for x in last["results"] if x["key"] == key]
                 if not matches:
                     out.append("No eligible scanner closes.")
@@ -265,7 +288,7 @@ def lines(r, view=""):
                     out.append(f"{x['stage']} · trigger minutes {x['minutes']} · days {x['days']} · {avg}")
         else:
             out.append("No completed forward period yet.")
-        out.append("Only costed scanner closes by the deadline. Unresolved setups are excluded.")
+        out.append("Shadow uses costed research simulations. Scanner stages are separate. Late closes excluded.")
     else:
         out.append("PBO = how often the split winner ranked at or below median on the other half. Lower is better.")
         for tf in sorted(r["panels"], key=TF_MS.get):
@@ -325,7 +348,7 @@ def telegram(report, arg, now_ms):
     return "\n".join(message)
 
 
-def publish(folder, offline, *args):
+def publish(folder, offline, *args, context=None):
     suffix = "_offline" if offline else ""
     path = os.path.join(folder, "robustness" + suffix)
     previous = None
@@ -334,7 +357,7 @@ def publish(folder, offline, *args):
             previous = json.load(f)
         if not isinstance(previous, dict):
             raise ValueError("invalid audit state")
-    r = build(*args, previous=previous)
+    r = build(*args, previous=previous, context=context)
     sections = [lines(r), live_lines(r), lines(r, "forward")]
     body = "\n\n".join("## " + title + "\n\n" + "\n".join("- " + x.strip() for x in rest)
                         for title, *rest in sections)

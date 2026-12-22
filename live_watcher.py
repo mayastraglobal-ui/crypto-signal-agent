@@ -88,7 +88,7 @@ LOG_FILE = os.path.join(ROOT, "logs", "live_watcher.log")           # local only
 JOURNAL = os.path.join(ROOT, "journal", "my_trades.csv")            # local only (.gitignore): took / skipped / results
 JOURNAL_COLS = ["time_utc", "alert_id", "event", "label", "coin", "side", "tf", "strategy", "version", "entry", "stop",
                 "tp1", "tp2", "tp3", "price", "result_r"]
-JOURNAL_BRANCH = "journal"           # journal sync: the GitHub branch that holds a copy of journal/my_trades.csv
+JOURNAL_BRANCH = "journal"           # operational logs only (decisions and shocks)
 DECISIONS = os.path.join(ROOT, "journal", "decisions.csv")   # PR 3: the operator's taps under the weekly review
 SHOCKS = os.path.join(ROOT, "journal", "shocks.csv")         # ⚡ the shock alarm's log (with the 1h / 4h outcome)
 SHADOW_DAYS = 14                     # a silent plan follow-up still open after 14 days is dropped
@@ -105,7 +105,7 @@ SYNC_FILES = [("main", "config.yaml"), ("main", "events.yaml"), ("main", "strate
               ("main", "reports/universe.json"), ("main", "reports/regime_fit.json"),
               ("main", "reports/market_weather.json"), ("main", "reports/program.json"),
               ("main", "reports/library_tests.json"), ("main", "reports/track_record.json"),
-              ("main", "reports/risk_state.json"),
+              ("main", "reports/risk_state.json"), ("main", "reports/signals_log.csv"),
               ("main", "reports/intelligence.json"), ("main", "reports/robustness.json"),
               ("main", "reports/learning_memory.json"), ("main", "reports/challengers.json"),
               ("main", "reports/weekly_review.json"), ("main", "reports/promotions_state.json"),
@@ -114,6 +114,7 @@ SYNC_FILES = [("main", "config.yaml"), ("main", "events.yaml"), ("main", "strate
 CODE_FILES = ["live_watcher.py", "engine/risk.py", "scanner.py", "engine/live.py", "engine/follow.py", "engine/scalp_playbook.py",
               "engine/manage.py", "engine/flow_history.py", "engine/trend4h.py", "engine/regime_fit.py",
               "engine/regime_monitor.py", "engine/intelligence.py", "engine/robustness.py",
+              "engine/reconciliation.py", "engine/forward_audit.py",
               "engine/journal.py", "engine/fill_journal.py", "engine/sessions.py", "engine/strategy_spec.py",
               "engine/lifecycle.py", "engine/signal_center.py", "engine/signal_rank.py", "engine/weather.py",
               "engine/learning_memory.py", "engine/research_loop.py", "engine/memory.py",
@@ -423,14 +424,10 @@ def find_chat_ids(token=None):
 
 # ---------------------------------------------------------------- the watcher
 class JournalSync:
-    """Journal sync (operator request 2026-10-06): a copy of journal/my_trades.csv on the GitHub branch `journal`, so the
-    hourly scan can learn from the operator's own trades (journal_review.py). Needs JOURNAL_GITHUB_TOKEN in
-    telegram.env: a fine-grained token for this repository only, permission Contents: read and write
-    (python live_watcher.py --setup-github). Without it nothing is uploaded and the watcher works as before.
-    Only this one file is ever written, on its own branch; main is never touched."""
+    """Optional GitHub transport. Only weekly decisions and shock logs may use CSV sync."""
     API = "https://api.github.com"
 
-    def __init__(self, path=None, repo=REPO, http=None, remote="journal/my_trades.csv"):
+    def __init__(self, path=None, repo=REPO, http=None, remote=None):
         self.path, self.repo, self.remote = path, repo, remote
         self.http = http or (lambda method, url, **kw: requests.request(method, url, timeout=30, **kw))
         self.sent = None          # the bytes last uploaded
@@ -458,8 +455,7 @@ class JournalSync:
             return
         if code != 404:
             raise RuntimeError(f"GitHub answered HTTP {code} (check the token)")
-        readme = ("# journal\n\nThe operator's own trade journal (journal/my_trades.csv), uploaded by the live "
-                  "watcher's journal sync.\nThe hourly scan reads it (journal_review.py). Nothing else is kept here.\n")
+        readme = "# Operational logs\n\nWeekly review decisions and shock events.\n"
         code, tree = self._call("POST", "/git/trees", json=dict(tree=[dict(path="README.md", mode="100644",
                                                                              type="blob", content=readme)]))
         if code != 201:
@@ -472,17 +468,31 @@ class JournalSync:
         if code not in (201, 422):                       # 422: created meanwhile by another copy
             raise RuntimeError(f"branch not created: HTTP {code} {ref.get('message', '')}")
 
+    def check(self):
+        """Read repository metadata without sending any file during setup."""
+        try:
+            code, data = self._call("GET", "")
+            if code == 200 and data.get("permissions", {}).get("push"):
+                return True, "repository visible, account has push access"
+            return False, f"HTTP {code}, check repository access"
+        except Exception:
+            return False, "GitHub unavailable"
+
     def push(self, now_ms, force=False):
-        """Upload the journal when it changed since the last upload. Returns (ok, note); never raises."""
+        """Never upload the personal journal, even during setup or a forced retry."""
         if not self.token():
             return False, "off"
+        allowed = {"journal/decisions.csv": jr.DECISION_COLS, "journal/shocks.csv": shk.COLS}
+        if self.remote not in allowed or not self.path or os.path.basename(self.path) != self.remote.split("/")[-1]:
+            return False, "local only"
         try:
             with open(self.path, "rb") as f:
                 data = f.read()
         except OSError:
-            data = ",".join(jr.COLS if self.remote.endswith("my_trades.csv") else jr.DECISION_COLS).encode() + b"\n" \
-                if force else None
-        if data is None or (data == self.sent and not force):
+            return True, "unchanged"
+        if not data or data.splitlines()[0] != ",".join(allowed[self.remote]).encode():
+            return False, "unexpected header"
+        if data == self.sent and not force:
             return True, "unchanged"
         try:
             self._branch()
@@ -690,7 +700,6 @@ class Watcher:
         self.code_old = []        # watcher code files that differ from GitHub main
         self._poll_err = None
         self.last_poll_ms, self.poll_fail_ms, self.poll_warned = None, None, False   # Telegram commands health
-        self.jsync = JournalSync(JOURNAL)
         self.dsync = JournalSync(DECISIONS, remote="journal/decisions.csv")     # PR 3: promote taps
         self.hb = Heartbeat()                                                 # "I am running" for GitHub
         self.kick = ScanKick()                                                # starts a late GitHub scan
@@ -1401,7 +1410,8 @@ class Watcher:
         if int(m.get("date") or 0) * 1000 < now_ms - 10 * 60_000:  # sent while the watcher was off: too old
             return
         cmd, arg = lv.parse_command(m.get("text"))
-        if cmd == "execution" and m["chat"].get("type") != "private":
+        if (cmd in {"execution", "fill", "fills", "result", "profit", "profitability", "reconcile", "forward"}
+                and m["chat"].get("type") != "private"):
             return self.say("Execution reports are available only in a configured private chat.")
         self.say(self.command(cmd, arg, now_ms))
 
@@ -1418,7 +1428,16 @@ class Watcher:
             except Exception as exc:
                 log(f"Overlap report unavailable ({type(exc).__name__})")
                 return "Overlap report unavailable. Signal rules are unchanged."
-        if cmd == "robustness":
+        if cmd in ("profit", "profitability", "reconcile"):
+            try:
+                from engine import reconciliation
+                return reconciliation.command(cmd, arg, now_ms, JOURNAL, self.track)
+            except Exception as exc:
+                log(f"Private report unavailable ({type(exc).__name__})")
+                return "Private report unavailable. Check the local journal and fill database."
+        if cmd in ("robustness", "forward"):
+            if cmd == "forward":
+                arg = "forward"
             try:
                 from engine import robustness
                 return robustness.telegram(self._json(robustness.PATH), arg, now_ms)
@@ -1795,7 +1814,7 @@ class Watcher:
             drift_paused=sorted(f"{k.split('@')[0]} {k.split('|')[1]} {c}" for k, c in self.drift_paused),
             mom_max=self.MN["max_per_day"],
             tests_max=self.SC["max_per_day"],
-            refresh=self.last_refresh, code_old=self.code_old, journal_sync=self.jsync.status(now_ms),
+            refresh=self.last_refresh, code_old=self.code_old, journal_sync="off for personal trades (PC only)",
             heartbeat=self.hb.status(now_ms), scan_kick=self.kick.status(now_ms)))
 
     def trades_text(self, now_ms):
@@ -2386,18 +2405,6 @@ class Watcher:
         return ok, note
 
     # ---- forever ----
-    def sync_journal(self, now_ms, force=False):
-        """Journal sync: upload journal/my_trades.csv to the GitHub branch `journal` when it changed (token needed)."""
-        ok, note = self.jsync.push(now_ms, force)
-        if note in ("off", "unchanged"):
-            return ok, note
-        if ok:
-            log(f"journal uploaded to GitHub ({note})")
-        elif note != getattr(self, "_jsync_err", None):
-            log(f"journal sync failed: {note}")
-        self._jsync_err = None if ok else note
-        return ok, note
-
     POLL_WARN_MS = 15 * 60_000            # Telegram commands failing this long -> one ⚠️ note in Telegram
 
     def commands_health(self, now_ms):
@@ -2417,7 +2424,7 @@ class Watcher:
                     last_check_utc=dt.datetime.fromtimestamp(lt[0] / 1000, dt.timezone.utc).strftime("%Y-%m-%d %H:%M")
                     if lt else None, last_check_ok=bool(lt[1]) if lt else None, fails=self.fails,
                     watching={lab: sum(1 for _, _, x in self.watch if x == lab) for lab in ("LIVE", "PAPER", "TEST")},
-                    open_trades=len(self.state.get("trades") or {}), paused=bool(self.paused(now_ms)),
+                    paused=bool(self.paused(now_ms)),
                     tests_on=bool(self.state.get("tests_on", True)), code_old=bool(self.code_old),
                     shock_on=bool(self.shock_ok() and self.state.get("shock_on", True)),
                     commands=self.commands_health(now_ms))
@@ -2455,7 +2462,6 @@ class Watcher:
         for note in windows_guard():
             log(note)
         self.refresh_repo()                          # start from GitHub's newest decisions (a ZIP may be days old)
-        self.sync_journal(self.now_fn())
         ok, err = telegram(f"▶️ Live watcher started on {self.feed.name}. Watching {len(self.watch)} strategy "
                            f"timeframe(s) on {', '.join(self.coins)}. Send /help for the commands.") \
             if self.send else (True, "")
@@ -2468,7 +2474,6 @@ class Watcher:
                 if self.now_fn() - self.reloaded_ms >= int(self.S["refresh_minutes"]) * 60_000:
                     self.refresh_repo()
                 self.tick()
-                self.sync_journal(self.now_fn())
                 self.sync_shocks(self.now_fn())
                 self.last_tick = (self.now_fn(), True, "")
                 self.beat(self.now_fn())
@@ -2773,12 +2778,12 @@ def setup_telegram(path=SETTINGS_FILE, ask=input, wait_s=180):
 
 
 def setup_github(path=SETTINGS_FILE, ask=input, sync=None):
-    """Interactive: a fine-grained GitHub token for the journal sync -> checked by a real upload -> telegram.env."""
-    print("\nJOURNAL SYNC SETUP (optional) - your Telegram button choices and results go to GitHub, so the agent can\n"
-          "learn from your own trades. Guide: docs/WINDOWS_WATCHER.md, 'Journal sync'.\n"
+    """Check GitHub access without uploading any operator data."""
+    print("\nOPTIONAL GITHUB SETUP - weekly review decisions, shocks, heartbeat and recovery.\n"
+          "Personal alerts, decisions on individual trades, results and fills stay on this PC.\n"
           "1. Open https://github.com/settings/personal-access-tokens/new (signed in to GitHub).\n"
           "2. Name: crypto journal · Expiration: 1 year · Repository access: Only select repositories -> "
-          f"{REPO}\n3. Permissions -> Repository permissions -> Contents: Read and write. Nothing else.\n"
+          f"{REPO}\n3. Permissions -> Repository permissions -> Contents: Read and write. For recovery, Actions: Read and write.\n"
           "4. Generate token, copy it (it starts with github_pat_).\n")
     token = ask("Paste the token here and press Enter: ").strip()
     if not token:
@@ -2786,13 +2791,13 @@ def setup_github(path=SETTINGS_FILE, ask=input, sync=None):
         return False
     old = os.environ.get("JOURNAL_GITHUB_TOKEN")
     os.environ["JOURNAL_GITHUB_TOKEN"] = token
-    ok, note = (sync or JournalSync(JOURNAL)).push(int(time.time() * 1000), force=True)
+    ok, note = (sync or JournalSync()).check()
     if not ok:
         if old is None:
             os.environ.pop("JOURNAL_GITHUB_TOKEN", None)
         else:
             os.environ["JOURNAL_GITHUB_TOKEN"] = old
-        print(f"\nThe upload did not work: {note}\nCheck the repository and the Contents: Read and write permission, "
+        print(f"\nThe access check failed: {note}\nCheck the repository and the Contents: Read and write permission, "
               "then run this again. Nothing was saved.")
         return False
     try:
@@ -2802,7 +2807,7 @@ def setup_github(path=SETTINGS_FILE, ask=input, sync=None):
         keep = []
     with open(path, "w", encoding="utf-8") as f:
         f.write("\n".join(keep + [f"JOURNAL_GITHUB_TOKEN={token}"]) + "\n")
-    print(f"\nWorks: your journal is on GitHub (branch '{JOURNAL_BRANCH}', {note}). Token saved in telegram.env "
+    print(f"\nAccess checked ({note}). Write permissions are untested. Token saved in telegram.env "
           "(private, never uploaded).\nRestart the watcher (2_start_watcher.bat) so it uses it.")
     return True
 
@@ -2821,7 +2826,7 @@ def main():
     ap.add_argument("--find-chat-id", action="store_true", help="show your Telegram chat id (message the bot first)")
     ap.add_argument("--setup-telegram", action="store_true", help="interactive Telegram setup (writes telegram.env)")
     ap.add_argument("--setup-github", action="store_true",
-                    help="journal sync: save a GitHub token so your trades reach the research (optional)")
+                    help="optional GitHub access for weekly decisions, shocks, heartbeat and recovery")
     ap.add_argument("--sync", action="store_true", help="download GitHub's newest decision files now (no git)")
     ap.add_argument("--status", action="store_true", help="show which strategies may alert, then stop")
     ap.add_argument("--offline", action="store_true", help="synthetic prices (code test, no internet)")

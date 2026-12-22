@@ -75,6 +75,10 @@ Send these to your bot in Telegram (or type `/` and pick one). The bot only answ
 | `/challengers` · `/challengers 1` | List competing strategies or inspect the numbered comparison. |
 | `/adaptive` · `/adaptive BTC` | Check whether strategy results in current conditions have repeated on later scanner signals. |
 | `/regime` · `/regime BTC` | Review 4H market changes across coins or inspect one coin's closed candles and historical LIVE strategy results. |
+| `/forward` | Show locked strategies, verified dates and the next release. |
+| `/profit` | Net USDT and R from manually entered closed LIVE fills. |
+| `/reconcile` · `/reconcile ID` | Match LIVE Telegram alerts to scanner records and local fills. |
+| `/profitability` | Compare the fill sample with separate simulated results for each scanner stage. |
 | `/robustness` · `/robustness live` · `/robustness forward` | Check overfitting risk, LIVE evidence and the next locked review date. |
 | `/intelligence` · `/intelligence check` · `/intelligence replay` | Review scanner forecasts, forward results and the separate historical comparison. |
 | `/rank` · `/rank check` | Review recent alerts by experimental score, then check past errors and ordering. |
@@ -405,7 +409,18 @@ The audit freezes its comparison and starts a 30-day window at the next UTC midn
 waits seven more days for closes before reading outcomes. The regular scanner and existing
 research continue independently. The lock applies to this review only.
 
-Only unique, costed scanner results triggered in the window and closed before the release
+The daily research run also replays the locked rules in **shadow** mode, even when a
+strategy cannot send alerts. This simulation uses research candles, modeled execution costs
+and the original coin panel. It never places orders, sends signals or approves a strategy.
+Each day the report stores a checksum for the preceding UTC day's closed trades, including
+empty days. It compares earlier checksums with the latest replay. The first complete run
+pins the strategy fingerprint, feed selection, cost settings, confirmation and trade plan.
+A missing daily check, incomplete coin history or a changed replay can leave the result
+inconclusive. Missed days cannot be filled in retrospectively. The existing lock dates remain
+in force after upgrading. Use `/forward` to check coverage. Scores stay hidden until release.
+
+The regular scanner has a separate result. Only unique, costed scanner results triggered
+in the window and closed before the release
 deadline count. Unfilled, unresolved and late outcomes are excluded, which can bias results.
 The review separates stages at trigger time. Simultaneous results share one minute's weight.
 Fewer than ten trigger minutes or five UTC dates gives insufficient evidence. A strategy that
@@ -505,7 +520,7 @@ For the example above with a long alert at 100 and a stop at 99, net profit is 5
 Once the watcher records the plan outcome, `/fills ID` also shows the gap to the pre-fee plan.
 Use the same ID to correct a record. These manual figures travel through your Telegram chat and are stored in
 `journal/actual_fills.sqlite3` on the PC, outside the GitHub journal sync. Back up that file with
-`journal/my_trades.csv`. The existing `/result` command still feeds the synced journal and weekly review.
+`journal/my_trades.csv`. The `/result` command records a separate manual estimate locally.
 
 ### Review your execution
 
@@ -531,21 +546,36 @@ retrieves your balance, sends fills to GitHub, or places orders.
 The report excludes PAPER, TEST, skipped alerts and standalone `/result` estimates.
 Review it alongside your exchange records. The numbers depend on what you entered.
 
-## Journal sync (optional, 5 minutes): let the agent learn from your own trades
+## Private profit and reconciliation
 
-Your button presses stay on the PC unless you switch this on. With it, the watcher uploads
-`journal\my_trades.csv` to GitHub (its own branch, `journal`) after every 5-minute check when something changed,
-and the hourly scan turns it into **"Your own trades"** in the Sunday weekly email and in Claude's daily and weekly
-fact sheets (`reports/journal_review.md`):
+After merging, run `windows\4_update.bat` on each watcher PC and restart the watcher.
+Check `/status` for personal trade sync being off. Use the configured private Telegram chat.
+Telegram receives commands and responses. The watcher keeps its CSV and fill database on the PC.
 
-- **Every alert gets a plan result**, also the ones you skip or don't answer: the watcher follows each alert
-  silently with the backtest's rules. So the agent can tell whether your skips help or hurt.
-- **Your real result** (`/result 1.2` after a trade; the bot asks for it) vs the plan for the same trade: the gap
-  is your fees, slippage, late entries and early exits - the part of the backtest you don't get.
-- **Closing early**: what it cost or saved you, per trade.
+- `/profit` counts unique LIVE alerts marked **Took it** with usable `/fill` records.
+  Prices already reflect slippage. Fees and funding are deducted once. A missing fill leaves
+  a gap in coverage. The sample cannot establish total account profit.
+- `/profitability` adds scanner simulations for each stage. For both sources, outcomes
+  in one UTC minute share one observation in the minute mean. The best day is the day with
+  the highest sum of R. The report also shows the sum left after dropping that day.
+  Dates use alert time for fills and signal time for models. Different minutes can still be correlated.
+- `/reconcile` lists recent LIVE alert IDs. Send `/reconcile ID` to see a scanner block,
+  modeled net R, the watcher's pre-fee plan, any `/result` estimate and the manual fill separately.
+  A match requires the same coin, strategy version, timeframe and direction and a send within
+  five minutes after the confirmation or signal minute. Ambiguous matches stay unresolved.
+  Merged alerts and differences between feeds can leave records unmatched. The scanner
+  comparison needs an hourly log consistent with a track record at most three hours old.
 
-It only reports. It never changes a strategy, a gate, a cost or an approval - a finding like "your real costs look
-higher than the backtest's" is for you to decide on.
+## Journal sync (optional)
+
+The current watcher uploads only weekly review decisions and shock logs to the public
+`journal` branch. Heartbeats and late-run recovery use the same token. No new token is
+required if these already work. The hourly scan no longer reads the trade CSV for personal
+reports. To produce a local review, use `python journal_review.py --file journal/my_trades.csv`.
+The resulting JSON and Markdown stay under the ignored `journal` directory.
+
+**Existing copies** of trade records on public branches and in Git history remain accessible.
+Updating code does not erase them. Older watcher installations can continue uploading until updated.
 
 **Set it up (once):**
 1. On GitHub (signed in), open https://github.com/settings/personal-access-tokens/new
@@ -554,9 +584,9 @@ higher than the backtest's" is for you to decide on.
 3. **Permissions** → Repository permissions → **Contents: Read and write** and **Actions: Read and write**
    (since 2026-10-26: the watcher starts a late GitHub scan - see "Late-scan kick" below). Nothing else.
 4. **Generate token** and copy it (it starts with `github_pat_`).
-5. On the PC, double-click **`windows\6_journal_sync.bat`**, paste the token, press Enter. It uploads your journal
-   once to check the token, saves it in `telegram.env` (private, never uploaded) and restarts the watcher.
-6. `/status` in Telegram now shows **Journal sync to GitHub: uploaded …**.
+5. On the PC, double-click **`windows\6_journal_sync.bat`**, paste the token, press Enter. It checks repository
+   access without sending a file, saves the token in `telegram.env` and restarts the watcher.
+6. Check the heartbeat and recovery status. Setup checks access only. Write permissions still need to work at runtime.
 
 **Late-scan kick (since 2026-10-26).** GitHub sometimes starts the "hourly" scan only every 3-5 hours (24-26 Oct:
 every run that started worked - the schedule itself was late). With the token above the watcher checks every **5
@@ -578,9 +608,7 @@ https://github.com/settings/personal-access-tokens, click the token → **Edit**
 **Actions: Read and write** → **Update** (the token itself stays the same; nothing to paste again). Without it the
 watcher says "the token needs Actions: Read and write" and everything else works as before.
 
-Good to know: the repository is public, so the `journal` branch is too - it holds your alerts, choices and results
-in R (no account, balance or keys). The token can only write files of this one repository; keep `telegram.env`
-private. When the token expires, `/status` shows "failing": make a new one and run `6_journal_sync.bat` again.
+Keep `telegram.env` private. If the token expires, repeat setup with a new token.
 
 **The "PC is off" alarm (2026-10-10, uses the same token):** every hour the watcher also tells GitHub it is
 running (a small `heartbeat.json` on its own branch `watcher-heartbeat`, one commit replaced each time). When the
@@ -598,7 +626,7 @@ it ran all week. Without the token there is no heartbeat (and no alarm).
 | `3_stop_watcher.bat` | Stop the watcher |
 | `4_update.bat` | Download the newest version from GitHub (keeps your Telegram settings). Telegram tells you when an update is available |
 | `5_remove_autostart.bat` | Stop it from starting with Windows |
-| `6_journal_sync.bat` | Optional: send your journal to GitHub so the agent learns from your trades (see Journal sync) |
+| `6_journal_sync.bat` | Optional GitHub access for weekly decisions, shock logs, heartbeat and recovery |
 | `7_replay_test_alerts.bat` | Safety check of the 🔵 TEST alerts: the last 14 days replayed with their rules on real candles - every alert it would have sent and how it ended. Sends nothing |
 | `8_replay_shocks.bat` | Check of the ⚡ shock alarm: the last 14 days replayed minute by minute - every note it would have sent and what price did 1 and 4 hours later. Sends nothing |
 | `run_watcher.bat` | The watcher itself (the start button and auto-start use it) |
@@ -682,14 +710,14 @@ Candle closed 10:30 UTC (18:30 Beijing) · sent 10:35 UTC
 - **4H with vs without the 5m check** (2026-10-13; since 15 Oct for 4H and 1H, which no longer wait): every 4H / 1H
   setup still runs the 5m check silently, and a twin entered at the candle close records whether the check would
   have passed or rejected it. Nothing extra is sent and the alerts do not change. Your journal
-  records the twin's plan result and whether the 5m check passed or rejected that setup. The Sunday review
-  ("With vs without the 5m check") then compares, on the same setups:
+  records the twin's plan result and whether the 5m check passed or rejected that setup. The local review
+  compares the same setups across three groups.
   - the ones the check passed;
   - the ones it rejected;
   - the alerts actually sent.
 
   Once both groups have 10+ results it says whether the check helps or hurts on 4H. Switching it off stays your
-  decision. Needs journal sync; `config.yaml` → `confirm_5m.compare_tfs`.
+  decision. See `config.yaml` → `confirm_5m.compare_tfs`.
 - **⭐** = another timeframe or strategy gave the same coin and direction in the last 4 hours. Versions and
   timeframes of one strategy are merged into one alert.
 - At most **10 TEST alerts a day** (Beijing day), the strongest backtest first; one per coin + direction + strategy
