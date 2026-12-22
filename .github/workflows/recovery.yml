@@ -1,0 +1,29 @@
+name: Scheduled recovery
+on:
+  schedule:
+    - cron: "34 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  group: scheduled-recovery
+  cancel-in-progress: false
+
+jobs:
+  check:
+    if: github.ref == 'refs/heads/main' && github.repository == 'mayastraglobal-ui/crypto-signal-agent'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+          sparse-checkout: maintenance.py
+          sparse-checkout-cone-mode: false
+      - name: Check existing workflow runs (manual runs only preview)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -I maintenance.py ${{ github.event_name == 'schedule' && '--recover' || '' }}

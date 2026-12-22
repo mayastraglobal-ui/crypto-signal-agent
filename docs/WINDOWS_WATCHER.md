@@ -75,6 +75,7 @@ Send these to your bot in Telegram (or type `/` and pick one). The bot only answ
 | `/challengers` · `/challengers 1` | List competing strategies or inspect the numbered comparison. |
 | `/adaptive` · `/adaptive BTC` | Check whether strategy results in current conditions have repeated on later scanner signals. |
 | `/regime` · `/regime BTC` | Review 4H market changes across coins or inspect one coin's closed candles and historical LIVE strategy results. |
+| `/autonomy` | Research and health summary. Add `health`, `research` or `history` for details. |
 | `/forward` | Show locked strategies, verified dates and the next release. |
 | `/profit` | Net USDT and R from manually entered closed LIVE fills. |
 | `/reconcile` · `/reconcile ID` | Match LIVE Telegram alerts to scanner records and local fills. |
@@ -545,6 +546,72 @@ retrieves your balance, sends fills to GitHub, or places orders.
 
 The report excludes PAPER, TEST, skipped alerts and standalone `/result` estimates.
 Review it alongside your exchange records. The numbers depend on what you entered.
+
+## Priority 16 maintenance and research
+
+After merge, run `windows\4_update.bat` on each watcher PC. Let it restart. Allow an hourly
+heartbeat, a scan and a PC refresh. In the configured private Telegram chat, use
+`/autonomy health` to verify the PC version and each Claude delivery. The watcher sends
+one brief note on health changes. A stale monitor does not provide an all-clear.
+
+### Operating unattended
+
+The hourly scan publishes [the monitor](../reports/autonomy.md) and its JSON snapshot.
+It checks scanner, risk and forecast freshness, PC heartbeat and command failures, daily
+research and memory, and the locked forward check. The health view shows persistent cases
+after two hours. The history view shows the last 25 transitions. JSON retains up to 500
+changes over 90 days and carries daily research counts forward as the source rotates.
+Run supervised for 14 days first. Verify the PC starts after a restart and the credentials
+will remain valid through the absence. Check changes manually when returning.
+
+The separate Scheduled recovery job checks GitHub at minute 34 every hour, even when the
+PC is off. It can dispatch only the existing research, scan and Brain workflows on main.
+Manual runs preview only. Research can start from 02:00 UTC, at most twice per UTC day,
+with 45 minutes after a failed attempt. Scan and Brain need a two-hour gap in successful
+runs. Each has a maximum of two fallback dispatches per rolling day, counting recent PC
+and operator dispatches too. Existing schedules and PC kicks operate independently.
+The job checks the queue again before sending one request. Simultaneous starts remain
+possible. Disable Scheduled recovery under Actions to stop the cloud fallback.
+It has no write access to repository contents. No new PC token or AI API key is required.
+
+GitHub cannot recover its own platform outage, expired credentials or a powered-off PC.
+The PC watcher still handles Telegram, private fills and five-minute monitoring.
+`/pause` controls watcher alerts only. No change to LIVE approvals, sizing or trading.
+
+### Claude delivery and optional code review
+
+Compare each branch tip with `reports/claude/state.json`. A pending submission needs a Brain
+run. A refusal needs the check failures resolved. If the last accepted commit is still the
+branch tip and the current report is missing, inspect [Claude Scheduled tasks](https://claude.ai/code/routines).
+Check each task's enabled state, run history, connected repository and environment. Use the
+project's existing task files. Expected times are 08:20 and 23:30 Beijing daily and 10:00
+on Sundays. The monitor allows one hour after each deadline. After a new run, verify its
+report path and accepted commit. Restarting Brain alone cannot generate a Claude submission.
+
+[Optional AI maintenance review](../tasks/maintenance.md) needs a separately authorized AI
+runner. The repository does not start a paid model. The runner can diagnose a monitor defect,
+test a small patch in isolation and request a draft PR. Run `proposal_guard.py` from trusted
+main with current remote refs. It checks one commit, file paths, size, syntax and a new test.
+It cannot prove correctness, restrict other clients or replace human review. Keep branch
+protections and independent CI. No automatic merge, installation or deployment.
+
+### Prospective experiments
+
+`/autonomy research` screens the latest 90 days of completed TEST and PAPER scanner models
+separately. It compares skipping or keeping expansion, trend, weekend, high volatility and
+below-baseline forecasts. Forecasts must match the original model and predate its close.
+An ineligible or missing feature stays out of both arms. The baseline uses the same rows.
+Each UTC signal minute has equal weight and skipped risk earns zero. Historical screening
+needs five minutes and three dates in both groups, positive filtered mean and an improvement
+of at least 0.10R per minute that remains positive after removing the best improvement day.
+
+At most one question per seven days is frozen. The same condition and stage cannot re-enter
+the search. Each question uses 30 new UTC signal dates plus seven days for exits. Only
+closed, costed outcomes count. Missing or late closes can bias comparisons. No interim
+verdict. Both groups need ten trigger minutes on five dates at release. Only a positive
+filtered mean and positive improvement surviving removal of the best day earn review.
+This is exploratory. Pooled strategies can change over time and repeated searches can find
+chance patterns. A review never promotes a strategy or changes the original forward lock.
 
 ## Private profit and reconciliation
 
