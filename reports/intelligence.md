@@ -1,6 +1,6 @@
 # Scanner intelligence
 
-## Scanner intelligence · 7 days · report 2026-12-22 18:13 UTC
+## Scanner intelligence · 7 days · report 2026-12-22 19:09 UTC
 
 - Experimental net R and chance of positive R if filled. Ranked within a trigger minute.
 - Research only. These are scanner models and may have expired or closed.
@@ -16,7 +16,7 @@
 - Small samples can mislead. No change to signals, orders or approvals.
 - /intelligence check · /intelligence replay
 
-## Forward check · report 2026-12-22 18:13 UTC
+## Forward check · report 2026-12-22 19:09 UTC
 
 - Lower errors are better. Calibration counts are filled models.
 - Linear = ridge and logistic. Tree and blend are research only.
@@ -30,7 +30,7 @@
 - No scored outcomes yet.
 - Small samples can mislead. No change to signals, orders or approvals.
 
-## Historical replay · frozen 2026-12-21 17:12 UTC · report 2026-12-22 18:13 UTC
+## Historical replay · frozen 2026-12-21 17:12 UTC · report 2026-12-22 19:09 UTC
 
 - Lower errors are better. Calibration counts are filled models.
 - Linear = ridge and logistic. Tree and blend are research only.
