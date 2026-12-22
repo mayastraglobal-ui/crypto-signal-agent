@@ -238,7 +238,7 @@ class GuardOnGit(unittest.TestCase):
 
     def guard(self):
         out = os.path.join(self.tmp, "result.json")
-        p = subprocess.run([sys.executable, "brain_guard.py", "--out", out], cwd=self.main, capture_output=True,
+        p = subprocess.run([sys.executable, "brain_guard.py", "--legacy", "--out", out], cwd=self.main, capture_output=True,
                            text=True)
         self.assertEqual(p.returncode, 0, p.stderr)
         return json.loads(read(out))
@@ -535,16 +535,16 @@ class NotifyModes(unittest.TestCase):
         with open(os.path.join(self.tmp, p), "w") as f:
             f.write("# BTC holds its range\n## Summary\nquiet\n" + EMAIL["briefings"]
                     + "\n**Research signal. Not financial advice.**\n")
-        res = [dict(branch="claude/brain-briefing", sha="a" * 40, subject="Briefing", status="applied", problems=[],
+        res = [dict(branch="chatgpt/brain-briefing", sha="a" * 40, subject="Briefing", status="applied", problems=[],
                     applied=[p, "memory/research_sources.md"], skipped=[]),
-               dict(branch="claude/brain-daily", sha="b" * 40, subject="Daily", status="rejected",
+               dict(branch="chatgpt/brain-daily", sha="b" * 40, subject="Daily", status="rejected",
                     problems=["config.yaml: not allowed"], applied=[], skipped=[])]
         path = os.path.join(self.tmp, "r.json")
         dump(res, path)
         notify.brain_email(path)
         notify.brain_email(path)
         self.assertEqual([s for s, _ in self.sent], ["08:20 · No trade · BTC mixed",
-                                                     "! Claude daily review refused · nothing reached main"])
+                                                     "! ChatGPT daily review refused · nothing reached main"])
         body = self.sent[0][1]
         self.assertIn("Quiet.", body)
         self.assertIn("https://o.github.io/r/claude/briefings/2026-09-25-0820.html", body)
@@ -733,7 +733,8 @@ class Workflows(unittest.TestCase):
         # the guard checks lab strategy cards with the engine's card checker (numpy / pandas): full requirements
         self.assertIn("pip install -r requirements.txt",
                       next(s for s in steps if s.get("name", "").startswith("Install"))["run"])
-        self.assertIn("strategies_lab.yaml", save)
+        self.assertNotIn("strategies_lab.yaml", save)
+        self.assertIn("reports/claude", save)
         tmp = tempfile.mkdtemp()
         self.addCleanup(shutil.rmtree, tmp, True)
         origin, work = os.path.join(tmp, "o.git"), os.path.join(tmp, "w")
@@ -742,7 +743,8 @@ class Workflows(unittest.TestCase):
         for c in (["config", "user.email", "t@t"], ["config", "user.name", "t"]):
             git(work, *c)
         os.makedirs(os.path.join(work, "memory"))
-        with open(os.path.join(work, "memory", "lessons.md"), "w") as f:
+        os.makedirs(os.path.join(work, "reports"))
+        with open(os.path.join(work, "reports", "brain_sent.json"), "w") as f:
             f.write("x\n")
         for f in ("memory_guard.py", "append_merge.py", ".gitattributes"):         # what the Save step runs
             shutil.copy(os.path.join(ROOT, f), os.path.join(work, f))
@@ -755,7 +757,7 @@ class Workflows(unittest.TestCase):
         p = run()
         self.assertEqual(p.returncode, 0, p.stdout + p.stderr)                       # nothing new: still green
         self.assertIn("Nothing new", p.stdout)
-        with open(os.path.join(work, "memory", "lessons.md"), "a") as f:
+        with open(os.path.join(work, "reports", "brain_sent.json"), "a") as f:
             f.write("y\n")
         p = run()
         self.assertEqual(p.returncode, 0, p.stdout + p.stderr)                       # a change: committed + pushed

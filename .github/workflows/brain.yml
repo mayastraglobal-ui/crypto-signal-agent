@@ -1,28 +1,20 @@
-name: Brain (apply Claude's task work)
+name: Brain (check ChatGPT research)
 
-# Phase 14 (AGENT_PROMPT.md sections 2, 17, 19). Claude's scheduled tasks (tasks/*.md) never write to main:
-# each pushes to its own branch (claude/brain-briefing, claude/brain-daily, claude/brain-weekly). This workflow
-# runs FROM MAIN on a schedule (so a task branch can never change the rules that check it), picks up new pushes,
-# lets brain_guard.py refuse anything that is not allowed, copies the rest onto main and sends the [BRIEFING]
-# emails. A refused push gives one [SYSTEM] email and changes nothing.
-
+# Run the guard from main. Each ChatGPT branch is an inbox for new public Markdown reports only.
 on:
   schedule:
-    - cron: "47 * * * *"    # once an hour at minute 47 (2026-10-13: was every 15 minutes - 96 runs a day, most found
-                            # nothing). Claude's tasks push at about :30-:45 (briefings 00:20 / 06:20 / 13:20 UTC,
-                            # daily review 15:30 UTC), so their work still lands within minutes
-    - cron: "17 * * * *"    # 2026-10-31: GitHub started only about 1 in 5 hourly runs - a second chance an hour, so the
-                            # watchdog's late email (40 minutes after a task's time) does not wait hours
-  push:                      # 2026-10-24: GitHub delayed the hourly runs by up to 5 hours, so Claude's review was
-    branches:                # emailed hours late. A task push now starts this workflow at once; it still checks
-      - claude/brain-briefing    # out MAIN and runs main's guard (the task branch is rebuilt from main every run)
-      - claude/brain-daily
-      - claude/brain-weekly
-  workflow_dispatch:         # lets you press "Run workflow" by hand
+    - cron: "47 * * * *"
+    - cron: "17 * * * *"
+  push:
+    branches:
+      - chatgpt/brain-briefing
+      - chatgpt/brain-daily
+      - chatgpt/brain-weekly
+  workflow_dispatch:
 
 permissions:
   actions: read              # notify.py reads the previous runs: one failure = silent retry, 2 in a row = one email
-  contents: write            # needed to save Claude's checked work onto main
+  contents: write            # needed to save ChatGPT's checked work onto main
   pull-requests: read        # the daily email lists the merged pull requests (BUILT)
 
 concurrency:
@@ -52,8 +44,8 @@ jobs:
       - name: Install (the guard checks lab strategy cards with the engine's own card checker)
         run: pip install -r requirements.txt
 
-      - name: Check and apply Claude's work (brain_guard.py)
-        run: python brain_guard.py --out "$RUNNER_TEMP/brain_result.json"
+      - name: Check and apply ChatGPT's work (brain_guard.py)
+        run: python brain_guard.py --chatgpt --out "$RUNNER_TEMP/brain_result.json"
 
       - name: Memory guard (append-only files may only grow - section 17)
         run: python memory_guard.py
@@ -67,7 +59,7 @@ jobs:
           if python -c "import json,sys; sys.exit(0 if any(r['status'] == 'applied' for r in json.load(open(sys.argv[1]))) else 1)" "$RUNNER_TEMP/brain_result.json"; then
             python build_dashboard.py --publish
           else
-            echo "No new Claude work - dashboard unchanged"
+            echo "No new ChatGPT work - dashboard unchanged"
           fi
 
       - name: Email new briefings / daily reviews (BRIEFING, DAILY) and refused pushes (ALERT)
@@ -76,7 +68,7 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}   # merged pull requests and the test runs, for the daily email
         run: python notify.py brain "$RUNNER_TEMP/brain_result.json"
 
-      - name: Watchdog - the engine's briefing / daily review when Claude's is 40 min late; ALERT when no scan for 2 h or a Claude task is 60 min late (FIXED when back)
+      - name: Watchdog - the engine's briefing / daily review when ChatGPT's is 40 min late; ALERT when no scan for 2 h or a ChatGPT task is 60 min late (FIXED when back)
         continue-on-error: true
         run: python notify.py watchdog
 
@@ -91,13 +83,13 @@ jobs:
           git config user.email "signal-bot@users.noreply.github.com"
           git config merge.append.name "append-only files: keep both additions whole"
           git config merge.append.driver "python3 append_merge.py %O %A %B"   # .gitattributes: merge=append
-          for p in reports/claude memory events.yaml strategies_lab.yaml reports/brain_sent.json reports/curriculum_sent.json \
+          for p in reports/claude reports/brain_sent.json reports/curriculum_sent.json \
                    reports/alerts_brain.json reports/briefing_snapshot_brain.json reports/paper_listed.json \
                    reports/email_failed_brain.json; do   # only paths that exist yet (the Brain's own state files)
             if [ -e "$p" ]; then git add "$p"; fi
           done
           if git diff --cached --quiet; then echo "Nothing new"; exit 0; fi
-          git commit -m "Brain: Claude task work $(date -u +'%Y-%m-%d %H:%M') UTC"
+          git commit -m "Brain: ChatGPT task work $(date -u +'%Y-%m-%d %H:%M') UTC"
           for i in 1 2 3 4; do
             git pull --rebase && python3 memory_guard.py --after-sync && git push && exit 0
             sleep $((i * 5))

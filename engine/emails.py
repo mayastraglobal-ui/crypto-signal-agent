@@ -7,7 +7,7 @@ is a valid action) -> numbers (plan table or tiles) -> at most 3 reasons or 1 le
 footer. Subjects start with the type: "LIVE ...", "PAPER ...", "! ..." (alert), "✓ Fixed ...", "08:20 ...",
 "Daily ...", "Week nn ...".
 
-Numbers come only from the engine's files (the callers read them); a missing value is shown as "–". Claude's
+Numbers come only from the engine's files (the callers read them); a missing value is shown as "–". ChatGPT's
 sentences (headline, do / don't, lesson ...) come from the '## Email summary' block of its report (summary.py),
 which the Brain guard checked. Nothing here changes a signal, a fee, a risk limit, a gate or an approval.
 
@@ -632,7 +632,7 @@ def briefing(b):
                        f"{nxt.get('type') or short_event(nxt.get('name'))} {bj(nxt.get('start_utc'), '%a %H:%M')}"
                        if nxt else None])
     head = s.get("headline") or ("Nothing to trade. Wait." if not n_sig else "A LIVE signal – see its entry email.")
-    sub = s.get("sub") or ("Claude's summary is missing – engine numbers only." if not s else "")
+    sub = s.get("sub") or ("ChatGPT's summary is missing – engine numbers only." if not s else "")
     tr = btc.get("trend") or {}
     fg = b.get("fear_greed") or {}
     rows, tones = [], []

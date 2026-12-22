@@ -142,7 +142,7 @@ class Monitor(unittest.TestCase):
         self.assertEqual(monitor.due("weekly", NOW).date().isoformat(), "2026-12-20")
         self.assertEqual(monitor.due("daily", NOW).date().isoformat(), "2026-12-21")
         self.assertEqual(monitor.due("briefing", monitor.utc("2026-12-22 01:19")).day, 21)
-        branch = "claude/brain-briefing"
+        branch = "chatgpt/brain-briefing"
         heads = {branch: "x"}
         record = dict(sha="x", when="2026-12-22 00:22", status="applied",
                       applied=["reports/claude/briefings/2026-12-22-0820.md"])
@@ -173,7 +173,7 @@ class Monitor(unittest.TestCase):
             self.assertEqual(len(later["events"]), len(data["events"]) + 1)
             self.assertIn("stale", monitor.telegram(data, "", MS + 4 * 3600000))
             self.assertIn("stale", monitor.telegram(data, "", MS - 60000))
-            self.assertIn("Claude", monitor.telegram(data, "health", MS))
+            self.assertIn("ChatGPT", monitor.telegram(data, "health", MS))
             with self.assertRaises(ValueError):
                 monitor.snapshot(p, NOW, None, later)
 
@@ -207,9 +207,9 @@ class Monitor(unittest.TestCase):
             self.assertEqual((final["days"], final["new_cards"]), (1, 1))
 
     def test_branch_query_has_no_checkout_and_is_bounded(self):
-        data = "abc\trefs/heads/claude/brain-daily\nxyz\trefs/heads/unrelated\n"
+        data = "abc\trefs/heads/chatgpt/brain-daily\nxyz\trefs/heads/unrelated\n"
         with patch.object(subprocess, "run", return_value=Mock(stdout=data)) as process:
-            self.assertEqual(monitor.tips(ROOT), {"claude/brain-daily": "abc"})
+            self.assertEqual(monitor.tips(ROOT), {"chatgpt/brain-daily": "abc"})
             self.assertEqual(process.call_args.args[0][:2], ["git", "ls-remote"])
             self.assertEqual(process.call_args.kwargs["timeout"], 12)
         with patch.object(subprocess, "run", side_effect=OSError):
