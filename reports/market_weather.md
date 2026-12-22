@@ -2,16 +2,16 @@
 
 What kind of day it is, from the hourly scan's own numbers (engine/weather.py). Explains the market only: it never creates a signal or changes a rule.
 
-- verdict (2026-12-22 17:09 UTC): **Range day** - No trend: price moves sideways between levels on 4H and 1H.
+- verdict (2026-12-22 18:12 UTC): **Range day** - No trend: price moves sideways between levels on 4H and 1H.
 - coins: BTC downtrend on the daily chart (not confirmed), ETH turning down (not confirmed), SOL trend down, XRP trend down, ZEC trend down
 - fits: waiting - the trend strategies don't trade a range · avoid: breakout trades without a retest; trend trades
-- BTC: daily price trend DOWN · -25.2% in 30 days; 1D WEAK_BEAR / 4H RANGE / 1H RANGE (timeframes disagree (1D WEAK_BEAR, 4H RANGE, 1H RANGE)); volatility high (higher than 88% of the last year); usual 24h move ±1.5%, 8 of 10 similar days within ±3.5%; crowding neutral (funding +0.0065%/8h, OI +0.2% 24h)
-- ETH: daily price trend SIDEWAYS · -11.8% in 30 days; 1D WEAK_BEAR / 4H UNCLEAR / 1H UNCLEAR (timeframes disagree (1D WEAK_BEAR, 4H UNCLEAR, 1H UNCLEAR)); volatility normal (higher than 79% of the last year); usual 24h move ±1.9%, 8 of 10 similar days within ±4.1%; crowding neutral (funding +0.0006%/8h, OI -1.5% 24h)
-- SOL: daily price trend DOWN · -17.5% in 30 days; 1D WEAK_BEAR / 4H WEAK_BEAR / 1H UNCLEAR (1D/4H bearish, 1W TRANSITION); volatility normal (higher than 64% of the last year); usual 24h move ±2.2%, 8 of 10 similar days within ±4.6%; crowding neutral (funding +0.0020%/8h, OI -0.3% 24h)
-- XRP: daily price trend DOWN · -19.1% in 30 days; 1D WEAK_BEAR / 4H UNCLEAR / 1H WEAK_BEAR (1D/1H bearish, 1W EXPANSION); volatility normal (higher than 51% of the last year); usual 24h move ±1.6%, 8 of 10 similar days within ±3.5%; crowding neutral (funding +0.0010%/8h, OI -2.7% 24h)
-- ZEC: daily price trend DOWN · -21.8% in 30 days; 1D WEAK_BEAR / 4H RANGE / 1H WEAK_BEAR (1D/1H bearish, 1W TRANSITION); volatility normal (higher than 48% of the last year); usual 24h move ±3.4%, 8 of 10 similar days within ±7.3%; crowding neutral (funding -0.0055%/8h, OI +5.1% 24h)
-- altcoins vs BTC (24h, median): -1.7%
-- BTC dominance (CoinGecko): 53.34%, 24h +0.27 pt, 7d -0.22 pt - BTC up + BTC.D up: BTC leads, altcoins lag
+- BTC: daily price trend DOWN · -25.2% in 30 days; 1D WEAK_BEAR / 4H RANGE / 1H RANGE (timeframes disagree (1D WEAK_BEAR, 4H RANGE, 1H RANGE)); volatility high (higher than 88% of the last year); usual 24h move ±1.5%, 8 of 10 similar days within ±3.5%; crowding neutral (funding +0.0065%/8h, OI -0.4% 24h)
+- ETH: daily price trend SIDEWAYS · -11.8% in 30 days; 1D WEAK_BEAR / 4H UNCLEAR / 1H UNCLEAR (timeframes disagree (1D WEAK_BEAR, 4H UNCLEAR, 1H UNCLEAR)); volatility normal (higher than 79% of the last year); usual 24h move ±1.9%, 8 of 10 similar days within ±4.1%; crowding neutral (funding +0.0006%/8h, OI -1.8% 24h)
+- SOL: daily price trend DOWN · -17.5% in 30 days; 1D WEAK_BEAR / 4H WEAK_BEAR / 1H UNCLEAR (1D/4H bearish, 1W TRANSITION); volatility normal (higher than 64% of the last year); usual 24h move ±2.2%, 8 of 10 similar days within ±4.6%; crowding neutral (funding +0.0020%/8h, OI +0.5% 24h)
+- XRP: daily price trend DOWN · -19.1% in 30 days; 1D WEAK_BEAR / 4H UNCLEAR / 1H STRONG_BEAR (1D/1H bearish, 1W EXPANSION); volatility normal (higher than 51% of the last year); usual 24h move ±1.6%, 8 of 10 similar days within ±3.5%; crowding neutral (funding +0.0010%/8h, OI -5.4% 24h)
+- ZEC: daily price trend DOWN · -21.8% in 30 days; 1D WEAK_BEAR / 4H RANGE / 1H WEAK_BEAR (1D/1H bearish, 1W TRANSITION); volatility normal (higher than 48% of the last year); usual 24h move ±3.4%, 8 of 10 similar days within ±7.3%; crowding neutral (funding -0.0055%/8h, OI +4.7% 24h)
+- altcoins vs BTC (24h, median): -2.1%
+- BTC dominance (CoinGecko): 53.27%, 24h +0.35 pt, 7d -0.28 pt - BTC up + BTC.D up: BTC leads, altcoins lag
 - event: US GDP (Third Estimate), 3rd Quarter 2026 2026-12-23 13:30 UTC
 - event: US PCE / Personal Income and Outlays (Nov data) 2026-12-23 13:30 UTC
 - warning: High-impact event within 24 hours: no new trades from 1 hour before to 1 hour after.
