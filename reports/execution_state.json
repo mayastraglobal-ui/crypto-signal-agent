@@ -1,5 +1,9 @@
 {
- "issues": {},
- "since": {},
+ "issues": {
+  "data|HOME|1d": "HOME 1d data: DEGRADED: volume 89x normal on candle 12-21 00:00 UTC (possible bad data)"
+ },
+ "since": {
+  "data|HOME|1d": "2026-12-22 00:11 UTC"
+ },
  "fees": "{\"long\": {\"funding_pct_per_8h\": 0.01, \"funding_real_x\": 1.0, \"maker_fee_pct\": 0.02, \"market\": \"futures\", \"slippage_pct\": 0.05, \"taker_fee_pct\": 0.05}, \"short\": {\"funding_pct_per_8h\": 0.01, \"funding_real_x\": 1.0, \"maker_fee_pct\": 0.02, \"slippage_pct\": 0.05, \"taker_fee_pct\": 0.05}}"
 }
