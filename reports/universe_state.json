@@ -11,7 +11,7 @@
  "suspended": {
   "HOME": "2026-12-22"
  },
- "runs": 1947,
+ "runs": 1948,
  "last_eligibility": {
   "BTC": [],
   "ETH": [],
@@ -228,7 +228,9 @@
   ]
  },
  "last_flags": {
-  "BTC": [],
+  "BTC": [
+   "wash_volume"
+  ],
   "ETH": [],
   "ZEC": [],
   "XRP": [],

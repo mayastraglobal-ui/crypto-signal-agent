@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-22 20:11",
+ "utc": "2026-12-22 21:11",
  "performance": {
   "by_stage": {
    "APPROVED": {
@@ -64,23 +64,23 @@
    },
    "TEST": {
     "label": "TEST",
-    "logged": 378,
+    "logged": 379,
     "blocked": 0,
     "unfilled": 26,
-    "pending": 0,
-    "open": 2,
+    "pending": 1,
+    "open": 1,
     "unresolved": 0,
-    "n": 350,
+    "n": 351,
     "wins": 128,
-    "win_rate": 36.6,
-    "avg_r": 0.098,
-    "total_r": 34.32,
+    "win_rate": 36.5,
+    "avg_r": 0.095,
+    "total_r": 33.19,
     "max_dd_r": 47.91,
-    "cur_loss_run": 5,
+    "cur_loss_run": 6,
     "max_loss_run": 20,
     "sd": 1.495,
-    "fees_known": 350,
-    "fees_r": 16.454
+    "fees_known": 351,
+    "fees_r": 16.541
    }
   },
   "approved_cells": {
@@ -93,11 +93,11 @@
     "avg_r": 2.481
    }
   },
-  "rows": 645,
+  "rows": 646,
   "duplicates": 0,
   "conflicts": 0,
   "unknown": 0,
-  "closed": 577
+  "closed": 578
  },
  "loss_review": {
   "excluded_times": 0,
@@ -170,11 +170,11 @@
     "patterns": []
    },
    "TEST": {
-    "closed": 350,
-    "losses": 222,
-    "times": 162,
-    "streak": 5,
-    "streak_times": 2,
+    "closed": 351,
+    "losses": 223,
+    "times": 163,
+    "streak": 6,
+    "streak_times": 3,
     "largest_utc": "2026-12-16 15:59",
     "largest_count": 4,
     "coins": [
@@ -184,10 +184,12 @@
     ],
     "entry": {
      "overextended_entry": 5,
-     "no_displacement": 3
+     "no_displacement": 4,
+     "range_market": 1
     },
     "outcomes": {
-     "false_breakout": 4,
+     "false_breakout": 5,
+     "volatility_spike": 1,
      "regime_mismatch": 1
     },
     "patterns": [
@@ -205,9 +207,9 @@
        "without_r": -0.40980000000000005
       },
       "later": {
-       "n_with": 7,
+       "n_with": 8,
        "n_without": 7,
-       "with_r": 0.5877142857142859,
+       "with_r": 0.37312500000000004,
        "without_r": 0.9634285714285714
       },
       "status": "not repeated"
@@ -227,9 +229,9 @@
       },
       "later": {
        "n_with": 1,
-       "n_without": 1,
+       "n_without": 2,
        "with_r": -0.97,
-       "without_r": 1.216
+       "without_r": 0.04349999999999998
       },
       "status": "collecting"
      },
@@ -451,7 +453,7 @@
    }
   },
   "TEST": {
-   "eligible": 350,
+   "eligible": 351,
    "repeated": {
     "pair": [
      "P01-BREAKOUT-V2 v1.0 30m",
@@ -459,7 +461,7 @@
     ],
     "batches": 14
    },
-   "recorded": 0,
+   "recorded": 1,
    "coin": {
     "batches": 78,
     "models": 203,
@@ -2003,6 +2005,26 @@
      },
      "frozen_utc": "2026-12-21 16:11",
      "forward": {
+      "n": 1,
+      "days": 1,
+      "avg_r": -1.129,
+      "sign": 0,
+      "recent_r": -1.129,
+      "last_utc": "2026-12-22 16:59"
+     },
+     "status": "checking"
+    },
+    "normal volatility": {
+     "base": {
+      "n": 1,
+      "days": 1,
+      "avg_r": -1.129,
+      "sign": 0,
+      "recent_r": -1.129,
+      "last_utc": "2026-12-22 16:59"
+     },
+     "frozen_utc": null,
+     "forward": {
       "n": 0,
       "days": 0,
       "avg_r": null,
@@ -2010,7 +2032,7 @@
       "recent_r": null,
       "last_utc": null
      },
-     "status": "checking"
+     "status": "collecting"
     }
    },
    "P05-RANGE-REVERSAL-V4@1.0|4h": {
@@ -2555,13 +2577,13 @@
   "curve_points": 60
  },
  "total": {
-  "n": 543,
+  "n": 544,
   "wins": 214,
-  "win_rate": 39.4,
-  "avg_r": 0.141,
-  "total_r": 76.49,
+  "win_rate": 39.3,
+  "avg_r": 0.139,
+  "total_r": 75.36,
   "max_dd_r": 59.47,
-  "cur_loss_run": 22,
+  "cur_loss_run": 23,
   "max_loss_run": 30,
   "sd": 1.467
  },
@@ -2577,27 +2599,27 @@
   "sd": 1.437
  },
  "silent": {
-  "n": 287,
+  "n": 288,
   "wins": 102,
-  "win_rate": 35.5,
-  "avg_r": 0.042,
-  "total_r": 12.02,
+  "win_rate": 35.4,
+  "avg_r": 0.038,
+  "total_r": 10.89,
   "max_dd_r": 42.06,
-  "cur_loss_run": 2,
+  "cur_loss_run": 3,
   "max_loss_run": 17,
-  "sd": 1.481
+  "sd": 1.48
  },
  "alerts_known": true,
  "by_stage": {
   "TEST": {
    "label": "\ud83d\udd35 TEST",
-   "n": 350,
+   "n": 351,
    "wins": 128,
-   "win_rate": 36.6,
-   "avg_r": 0.098,
-   "total_r": 34.32,
+   "win_rate": 36.5,
+   "avg_r": 0.095,
+   "total_r": 33.19,
    "max_dd_r": 47.91,
-   "cur_loss_run": 5,
+   "cur_loss_run": 6,
    "max_loss_run": 20,
    "sd": 1.495
   },
@@ -3303,15 +3325,15 @@
    "stage": "TEST",
    "label": "\ud83d\udd35 TEST",
    "live": {
-    "n": 20,
+    "n": 21,
     "wins": 8,
-    "win_rate": 40.0,
-    "avg_r": 0.197,
-    "total_r": 3.93,
+    "win_rate": 38.1,
+    "avg_r": 0.133,
+    "total_r": 2.8,
     "max_dd_r": 5.69,
-    "cur_loss_run": 0,
+    "cur_loss_run": 1,
     "max_loss_run": 4,
-    "sd": 1.593
+    "sd": 1.579
    },
    "backtest": {
     "n": 505,
@@ -3320,7 +3342,7 @@
    },
    "verdict": "ok",
    "why": [],
-   "last_utc": "2026-12-16 22:59",
+   "last_utc": "2026-12-22 20:29",
    "sent": false
   },
   {
@@ -6198,8 +6220,8 @@
    "r": 78.58
   },
   {
-   "t": "2026-12-19 11:59",
-   "r": 76.49
+   "t": "2026-12-22 20:29",
+   "r": 75.36
   }
  ],
  "note": "The drift monitor covers TEST, PAPER and LIVE. VALIDATION is tracked separately. 'Your alerts' = the setups that could reach your Telegram (versions of one setup counted once); the silent research records are the other positive program pairs GitHub keeps for the research. The alerts actually sent and your \u2705 / \u274c are in the journal review."

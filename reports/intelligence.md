@@ -1,6 +1,6 @@
 # Scanner intelligence
 
-## Scanner intelligence · 7 days · report 2026-12-22 20:12 UTC
+## Scanner intelligence · 7 days · report 2026-12-22 21:12 UTC
 
 - Experimental net R and chance of positive R if filled. Ranked within a trigger minute.
 - Research only. These are scanner models and may have expired or closed.
@@ -10,13 +10,14 @@
 - No new forecasts.
 - VALIDATION · 20 training minutes / 13 days · training minimum met
 - No new forecasts.
-- TEST · 162 training minutes / 48 days · training minimum met
+- TEST · 163 training minutes / 49 days · training minimum met
 - Latest tree comparison · shadow
-- 12-22 16:59 · XRP SHORT P04-MACD-SUPERTREND-V5@1.0 30m · +0.54R · 51% · OPEN
+- 12-22 20:59 · ZEC LONG P12-LEADER-V3@1.0 1h · -2.60R · 6% · OPEN
+- 12-22 16:59 · XRP SHORT P04-MACD-SUPERTREND-V5@1.0 30m · +0.54R · 51% · SL
 - Small samples can mislead. No change to signals, orders or approvals.
 - /intelligence check · /intelligence replay
 
-## Forward check · report 2026-12-22 20:12 UTC
+## Forward check · report 2026-12-22 21:12 UTC
 
 - Lower errors are better. Calibration counts are filled models.
 - Linear = ridge and logistic. Tree and blend are research only.
@@ -26,11 +27,22 @@
 - No scored outcomes yet.
 - VALIDATION · 20 training minutes / 13 days · training minimum met
 - No scored outcomes yet.
-- TEST · 162 training minutes / 48 days · training minimum met
-- No scored outcomes yet.
+- TEST · 163 training minutes / 49 days · training minimum met
+- linear vs average · 1 models / 1 minutes
+- MAE 1.664 vs 1.263R · Brier 0.256 vs 0.141
+- Ordering · no comparable pairs
+- Predicted → observed · 51% → 0% (1)
+- tree vs linear · 1 models / 1 minutes
+- MAE 1.657 vs 1.664R · Brier 0.252 vs 0.256
+- Ordering · no comparable pairs
+- Predicted → observed · 50% → 0% (1)
+- blend vs linear · 1 models / 1 minutes
+- MAE 1.661 vs 1.664R · Brier 0.254 vs 0.256
+- Ordering · no comparable pairs
+- Predicted → observed · 50% → 0% (1)
 - Small samples can mislead. No change to signals, orders or approvals.
 
-## Historical replay · frozen 2026-12-21 17:12 UTC · report 2026-12-22 20:12 UTC
+## Historical replay · frozen 2026-12-21 17:12 UTC · report 2026-12-22 21:12 UTC
 
 - Lower errors are better. Calibration counts are filled models.
 - Linear = ridge and logistic. Tree and blend are research only.
@@ -46,7 +58,7 @@
 - VALIDATION · 20 training minutes / 13 days · training minimum met
 - Holdout from 2026-12-06 11:59 UTC · tree learning
 - No scored outcomes yet.
-- TEST · 162 training minutes / 48 days · training minimum met
+- TEST · 163 training minutes / 49 days · training minimum met
 - Holdout from 2026-12-04 05:59 UTC · tree shadow
 - blend vs linear · 67 models / 33 minutes
 - MAE 1.563 vs 1.603R · Brier 0.280 vs 0.291

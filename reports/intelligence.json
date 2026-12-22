@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-22 20:12",
+ "utc": "2026-12-22 21:12",
  "replay_utc": "2026-12-21 17:12",
  "stages": {
   "LIVE": {
@@ -101,16 +101,27 @@
   },
   "TEST": {
    "training": {
-    "minutes": 162,
-    "days": 48,
+    "minutes": 163,
+    "days": 49,
     "ready": true,
     "tree": "eligible"
    },
    "recent": [
     {
+     "time": "2026-12-22 20:59",
+     "name": "ZEC LONG P12-LEADER-V3@1.0 1h",
+     "status": "OPEN",
+     "score": [
+      -2.59721,
+      0.06129
+     ],
+     "tree": "shadow",
+     "minutes": 163
+    },
+    {
      "time": "2026-12-22 16:59",
      "name": "XRP SHORT P04-MACD-SUPERTREND-V5@1.0 30m",
-     "status": "OPEN",
+     "status": "SL",
      "score": [
       0.53531,
       0.50561
@@ -119,7 +130,101 @@
      "minutes": 162
     }
    ],
-   "check": {},
+   "check": {
+    "linear": {
+     "n": 1,
+     "minutes": 1,
+     "reference": "average",
+     "model": {
+      "mae": 1.6643,
+      "brier": 0.2556,
+      "calibration": [
+       {
+        "n": 1,
+        "predicted": 0.5056,
+        "observed": 0.0
+       }
+      ],
+      "ranked_minutes": 0,
+      "ordering": null
+     },
+     "baseline": {
+      "mae": 1.2626,
+      "brier": 0.1405,
+      "calibration": [
+       {
+        "n": 1,
+        "predicted": 0.3748,
+        "observed": 0.0
+       }
+      ],
+      "ranked_minutes": 0,
+      "ordering": null
+     }
+    },
+    "tree": {
+     "n": 1,
+     "minutes": 1,
+     "reference": "linear",
+     "model": {
+      "mae": 1.6571,
+      "brier": 0.2516,
+      "calibration": [
+       {
+        "n": 1,
+        "predicted": 0.5016,
+        "observed": 0.0
+       }
+      ],
+      "ranked_minutes": 0,
+      "ordering": null
+     },
+     "baseline": {
+      "mae": 1.6643,
+      "brier": 0.2556,
+      "calibration": [
+       {
+        "n": 1,
+        "predicted": 0.5056,
+        "observed": 0.0
+       }
+      ],
+      "ranked_minutes": 0,
+      "ordering": null
+     }
+    },
+    "blend": {
+     "n": 1,
+     "minutes": 1,
+     "reference": "linear",
+     "model": {
+      "mae": 1.6607,
+      "brier": 0.2536,
+      "calibration": [
+       {
+        "n": 1,
+        "predicted": 0.5036,
+        "observed": 0.0
+       }
+      ],
+      "ranked_minutes": 0,
+      "ordering": null
+     },
+     "baseline": {
+      "mae": 1.6643,
+      "brier": 0.2556,
+      "calibration": [
+       {
+        "n": 1,
+        "predicted": 0.5056,
+        "observed": 0.0
+       }
+      ],
+      "ranked_minutes": 0,
+      "ordering": null
+     }
+    }
+   },
    "replay": {
     "cutoff": "2026-12-04 05:59",
     "metrics": {

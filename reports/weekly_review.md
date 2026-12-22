@@ -1,20 +1,20 @@
 # Weekly review · 2026-W52
 
-Made 2026-12-22 20:11 UTC by the hourly scan (engine/weekly_review.py). Forward Test Program only. Weekly totals cover 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
+Made 2026-12-22 21:11 UTC by the hourly scan (engine/weekly_review.py). Forward Test Program only. Weekly totals cover 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
 
 ## System check
 
 - ✅ nightly research ran on 7 of the last 7 days (last 2026-12-22 01:16 UTC)
-- ✅ hourly scan: last run 2026-12-22 20:11 UTC
+- ✅ hourly scan: last run 2026-12-22 21:11 UTC
 - ✅ program rotation: 93 of 93 strategy / timeframe tests re-tested in the last 7 days
-- ✅ live watcher: last heartbeat 2026-12-22 18:10 UTC (59 min ago)
-- ✅ TEST setups closed this week (GitHub record): 15
+- ✅ live watcher: last heartbeat 2026-12-22 19:15 UTC (57 min ago)
+- ✅ TEST setups closed this week (GitHub record): 16
 
 ## Totals
 
 - **Your alerts** (setups that could reach your Telegram): 78 closed since the start, +0.33R a trade; this week 6 (-6.29R)
-- Silent research records (strategies NOT sent to you, kept to check the research): 287 closed, +0.04R a trade; this week 12 (-0.31R)
-- TEST: 350 closed setups since the start, +0.10R a trade; this week 15 (-3.42R) (both groups)
+- Silent research records (strategies NOT sent to you, kept to check the research): 288 closed, +0.04R a trade; this week 13 (-1.44R)
+- TEST: 351 closed setups since the start, +0.10R a trade; this week 16 (-4.55R) (both groups)
 - PAPER: 15 closed signals, +0.24R a trade; this week 3 (-3.18R)
 
 ## Promote to 🟡 PAPER (your tap)
@@ -29,7 +29,7 @@ None this week (each needs 10+ closed live TEST setups, positive after fees, and
 ## With vs without the 5m check (before fees)
 
 - watcher alerts (5m-confirmed): 0 plan results, - a trade
-- every TEST setup (GitHub, no 5m check - your alerts and the silent records): 350, +0.14R a trade
+- every TEST setup (GitHub, no 5m check - your alerts and the silent records): 351, +0.14R a trade
 - the same setups side by side (live watcher twins, `confirm_5m.compare_tfs`):
   - none yet (each 4H setup that waits for its 5m candle adds one)
 
@@ -38,12 +38,12 @@ None this week (each needs 10+ closed live TEST setups, positive after fees, and
 - LIVE · all history · 2 closed · +0.97R average · +1.95R net after modeled costs
 - PAPER · all history · 191 closed · +0.21R average · +40.23R net after modeled costs
 - VALIDATION · all history · 34 closed · +0.07R average · +2.50R net after modeled costs
-- TEST · all history · 350 closed · +0.10R average · +34.32R net after modeled costs
+- TEST · all history · 351 closed · +0.10R average · +33.19R net after modeled costs
 
 Alert eligibility combines TEST, PAPER and LIVE with overlapping versions counted once.
 
 - **your alerts**: 77 closed, +0.33R a trade, +25.71R, worst drawdown 10.48R (after fees)
-- silent research records: 287 closed, +0.04R a trade
+- silent research records: 288 closed, +0.04R a trade
 - paused by the drift monitor: nothing
 - the full table: reports/track_record.md
 
@@ -78,7 +78,7 @@ Alert eligibility combines TEST, PAPER and LIVE with overlapping versions counte
 
 - at a zone or edge that fits the direction: 8 setup(s), +0.18R a trade after fees, 3 won
 - middle of the 4H range: 7 setup(s), -0.27R a trade after fees, 2 won
-- at a zone or edge against the direction: 191 setup(s), +0.29R a trade after fees, 89 won
+- at a zone or edge against the direction: 192 setup(s), +0.28R a trade after fees, 89 won
 - outside the 4H range (breakout): 332 setup(s), +0.07R a trade after fees, 119 won
 - a difference counts only with 30+ setups in a group; then it is tested on 5 years before any rule
 
@@ -109,7 +109,7 @@ Alert eligibility combines TEST, PAPER and LIVE with overlapping versions counte
 | P07-SQUEEZE-RETEST-V3 | 4h | XRP | TEST | ✅ yes | 1 | 100 | +2.47R | +2.50R | 0 (+0.0R) | +0.18R | +2.47R over 1 trade: too early to say anything |
 | P07-SQUEEZE-RETEST-V4 | 4h | BNB | TEST | ✅ yes | 1 | 100 | +2.07R | +2.14R | 0 (+0.0R) | +0.15R | +2.07R over 1 trade: too early to say anything |
 | P07-SQUEEZE-RETEST-V4 | 4h | BTC | TEST | ✅ yes | 1 | 0 | -1.11R | -1.03R | 0 (+0.0R) | +0.43R | -1.11R over 1 trade: too early to say anything |
-| P04-MACD-SUPERTREND-V5 | 30m | XRP | TEST | silent | 20 | 40 | +0.20R | +0.27R | 1 (+1.2R) | +0.03R | +0.20R over 20 trades: still uncertain - could be luck |
+| P04-MACD-SUPERTREND-V5 | 30m | XRP | TEST | silent | 21 | 38 | +0.13R | +0.21R | 2 (+0.1R) | +0.03R | +0.13R over 21 trades: still uncertain - could be luck |
 | TRD-H4-BREAKOUT-S3 | 1h | XRP | TEST | silent | 18 | 56 | +0.83R | +0.85R | 0 (+0.0R) | +0.31R | +0.83R over 18 trades: strong so far (live results can still change) |
 | P01-BREAKOUT-V2 | 15m | BTC | TEST | silent | 17 | 35 | -0.15R | -0.06R | 2 (-2.0R) | +0.11R | -0.15R over 17 trades: not working so far |
 | TRD-H4-BREAKOUT-S3 | 1h | BTC | TEST | silent | 15 | 47 | +0.48R | +0.52R | 0 (+0.0R) | +0.34R | +0.48R over 15 trades: promising, not proven |
@@ -230,10 +230,10 @@ Net per close +0.178R · Mean across days +0.275R · Without best day -0.037R ·
 
 ### TEST · P04-MACD-SUPERTREND-V5@1.0 / 30m XRP
 
-**Challenge** · 20 closes across 14 UTC signal days.
+**Challenge** · 21 closes across 15 UTC signal days.
 Recent third at or below zero · Model 10th percentile at or below zero
 
-Net per close +0.197R · Mean across days +0.264R · Without best day +0.094R · Recent third -0.001R · Extra 0.05R cost +0.214R · Model 10th percentile -0.298R · Unseen backtest +0.089R
+Net per close +0.133R · Mean across days +0.171R · Without best day +0.007R · Recent third -0.019R · Extra 0.05R cost +0.121R · Model 10th percentile -0.350R · Unseen backtest +0.089R
 
 ### TEST · TRD-H4-BREAKOUT-S3@1.0 / 1h BTC
 
