@@ -1,7 +1,13 @@
 {
  "version": 1,
- "utc": "2026-12-22 10:13",
- "cases": {},
+ "utc": "2026-12-22 11:13",
+ "cases": {
+  "Claude briefing": "Inspect scheduled task history, environment and repository connection. Recheck the task branch.",
+  "Claude daily": "Inspect scheduled task history, environment and repository connection. Recheck the task branch.",
+  "Claude weekly": "Inspect scheduled task history, environment and repository connection. Recheck the task branch.",
+  "PC": "Check power, watcher version and heartbeat access on the PC.",
+  "forward": "Check frozen panel coverage. Never backfill a missing day."
+ },
  "started": "2026-12-22 09:13",
  "tasks": {
   "briefing": {
@@ -92,9 +98,9 @@
    "status": "waiting"
   }
  ],
- "scan": "2026-12-22 10:11",
+ "scan": "2026-12-22 11:11",
  "research": "2026-12-22 01:16",
- "watcher": "2026-12-22 09:15",
+ "watcher": "2026-12-22 10:20",
  "records": 109,
  "pending": 0,
  "days": 60,
