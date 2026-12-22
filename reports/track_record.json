@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-22 22:11",
+ "utc": "2026-12-22 23:11",
  "performance": {
   "by_stage": {
    "APPROVED": {
@@ -68,19 +68,19 @@
     "blocked": 0,
     "unfilled": 26,
     "pending": 0,
-    "open": 2,
+    "open": 1,
     "unresolved": 0,
-    "n": 351,
-    "wins": 128,
-    "win_rate": 36.5,
-    "avg_r": 0.095,
-    "total_r": 33.19,
+    "n": 352,
+    "wins": 129,
+    "win_rate": 36.6,
+    "avg_r": 0.1,
+    "total_r": 35.18,
     "max_dd_r": 47.91,
-    "cur_loss_run": 6,
+    "cur_loss_run": 0,
     "max_loss_run": 20,
-    "sd": 1.495,
-    "fees_known": 351,
-    "fees_r": 16.541
+    "sd": 1.496,
+    "fees_known": 352,
+    "fees_r": 16.552
    }
   },
   "approved_cells": {
@@ -97,7 +97,7 @@
   "duplicates": 0,
   "conflicts": 0,
   "unknown": 0,
-  "closed": 578
+  "closed": 579
  },
  "loss_review": {
   "excluded_times": 0,
@@ -170,28 +170,16 @@
     "patterns": []
    },
    "TEST": {
-    "closed": 351,
+    "closed": 352,
     "losses": 223,
-    "times": 163,
-    "streak": 6,
-    "streak_times": 3,
-    "largest_utc": "2026-12-16 15:59",
-    "largest_count": 4,
-    "coins": [
-     "BTC",
-     "ETH",
-     "XRP"
-    ],
-    "entry": {
-     "overextended_entry": 5,
-     "no_displacement": 4,
-     "range_market": 1
-    },
-    "outcomes": {
-     "false_breakout": 5,
-     "volatility_spike": 1,
-     "regime_mismatch": 1
-    },
+    "times": 164,
+    "streak": 0,
+    "streak_times": 0,
+    "largest_utc": null,
+    "largest_count": 0,
+    "coins": [],
+    "entry": {},
+    "outcomes": {},
     "patterns": [
      {
       "strategy": "P04-MACD-SUPERTREND-V5",
@@ -453,7 +441,7 @@
    }
   },
   "TEST": {
-   "eligible": 351,
+   "eligible": 352,
    "repeated": {
     "pair": [
      "P01-BREAKOUT-V2 v1.0 30m",
@@ -461,7 +449,7 @@
     ],
     "batches": 14
    },
-   "recorded": 1,
+   "recorded": 2,
    "coin": {
     "batches": 78,
     "models": 203,
@@ -2442,6 +2430,66 @@
      },
      "status": "collecting"
     },
+    "expansion": {
+     "base": {
+      "n": 1,
+      "days": 1,
+      "avg_r": 1.989,
+      "sign": 0,
+      "recent_r": 1.989,
+      "last_utc": "2026-12-22 20:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    },
+    "high volatility": {
+     "base": {
+      "n": 1,
+      "days": 1,
+      "avg_r": 1.989,
+      "sign": 0,
+      "recent_r": 1.989,
+      "last_utc": "2026-12-22 20:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    },
+    "liquidity shock proxy": {
+     "base": {
+      "n": 1,
+      "days": 1,
+      "avg_r": 1.989,
+      "sign": 0,
+      "recent_r": 1.989,
+      "last_utc": "2026-12-22 20:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    },
     "range": {
      "base": {
       "n": 1,
@@ -2577,15 +2625,15 @@
   "curve_points": 60
  },
  "total": {
-  "n": 544,
-  "wins": 214,
-  "win_rate": 39.3,
-  "avg_r": 0.139,
-  "total_r": 75.36,
+  "n": 545,
+  "wins": 215,
+  "win_rate": 39.4,
+  "avg_r": 0.142,
+  "total_r": 77.35,
   "max_dd_r": 59.47,
-  "cur_loss_run": 23,
+  "cur_loss_run": 0,
   "max_loss_run": 30,
-  "sd": 1.467
+  "sd": 1.468
  },
  "yours": {
   "n": 77,
@@ -2599,29 +2647,29 @@
   "sd": 1.437
  },
  "silent": {
-  "n": 288,
-  "wins": 102,
-  "win_rate": 35.4,
-  "avg_r": 0.038,
-  "total_r": 10.89,
+  "n": 289,
+  "wins": 103,
+  "win_rate": 35.6,
+  "avg_r": 0.045,
+  "total_r": 12.88,
   "max_dd_r": 42.06,
-  "cur_loss_run": 3,
+  "cur_loss_run": 0,
   "max_loss_run": 17,
-  "sd": 1.48
+  "sd": 1.482
  },
  "alerts_known": true,
  "by_stage": {
   "TEST": {
    "label": "\ud83d\udd35 TEST",
-   "n": 351,
-   "wins": 128,
-   "win_rate": 36.5,
-   "avg_r": 0.095,
-   "total_r": 33.19,
+   "n": 352,
+   "wins": 129,
+   "win_rate": 36.6,
+   "avg_r": 0.1,
+   "total_r": 35.18,
    "max_dd_r": 47.91,
-   "cur_loss_run": 6,
+   "cur_loss_run": 0,
    "max_loss_run": 20,
-   "sd": 1.495
+   "sd": 1.496
   },
   "PAPER_TRADING": {
    "label": "\ud83d\udfe1 PAPER",
@@ -2983,34 +3031,6 @@
     "5 losses in a row - in its backtest (33% won) a run that long shows up in 13% of 5-trade periods"
    ],
    "last_utc": "2026-12-06 03:59",
-   "sent": false
-  },
-  {
-   "key": "P12-LEADER-V3@1.0|1h",
-   "coin": "ZEC",
-   "stage": "TEST",
-   "label": "\ud83d\udd35 TEST",
-   "live": {
-    "n": 5,
-    "wins": 0,
-    "win_rate": 0.0,
-    "avg_r": -1.043,
-    "total_r": -5.22,
-    "max_dd_r": 5.22,
-    "cur_loss_run": 5,
-    "max_loss_run": 5,
-    "sd": 0.009
-   },
-   "backtest": {
-    "n": 180,
-    "avg_r": 0.265,
-    "win_rate": 45.0
-   },
-   "verdict": "watch",
-   "why": [
-    "5 losses in a row - in its backtest (45% won) a run that long shows up in 5% of 5-trade periods"
-   ],
-   "last_utc": "2026-12-12 23:59",
    "sent": false
   },
   {
@@ -3838,6 +3858,32 @@
    "why": [],
    "last_utc": "2026-11-17 11:59",
    "sent": true
+  },
+  {
+   "key": "P12-LEADER-V3@1.0|1h",
+   "coin": "ZEC",
+   "stage": "TEST",
+   "label": "\ud83d\udd35 TEST",
+   "live": {
+    "n": 6,
+    "wins": 1,
+    "win_rate": 16.7,
+    "avg_r": -0.538,
+    "total_r": -3.23,
+    "max_dd_r": 5.22,
+    "cur_loss_run": 0,
+    "max_loss_run": 5,
+    "sd": 1.238
+   },
+   "backtest": {
+    "n": 180,
+    "avg_r": 0.265,
+    "win_rate": 45.0
+   },
+   "verdict": "ok",
+   "why": [],
+   "last_utc": "2026-12-22 22:59",
+   "sent": false
   },
   {
    "key": "P04-MACD-SUPERTREND-V2@1.0|30m",
@@ -6220,8 +6266,8 @@
    "r": 78.58
   },
   {
-   "t": "2026-12-22 20:29",
-   "r": 75.36
+   "t": "2026-12-22 22:59",
+   "r": 77.35
   }
  ],
  "note": "The drift monitor covers TEST, PAPER and LIVE. VALIDATION is tracked separately. 'Your alerts' = the setups that could reach your Telegram (versions of one setup counted once); the silent research records are the other positive program pairs GitHub keeps for the research. The alerts actually sent and your \u2705 / \u274c are in the journal review."

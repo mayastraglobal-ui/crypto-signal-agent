@@ -2078,3 +2078,6 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 - **FLAG** ETH - possible wash volume: 24h volume is 1,139x the 1% order-book depth (flag only, not excluded)
 - **EXCLUDED** ZEC - 24h move +28.6% is beyond ±25% - suspended for the rest of the UTC day
 - **LEAVE** ZEC - not eligible: 24h move +28.6% is beyond ±25% - suspended for the rest of the UTC day
+
+## 2026-12-22 23:11 UTC
+- **FLAG** ZEC - possible wash volume: 24h volume is 1,014x the 1% order-book depth (flag only, not excluded)

@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-22 22:11",
+ "utc": "2026-12-22 23:11",
  "verdict": {
   "code": "DOWNTREND_WAIT",
   "icon": "\ud83c\udf27",
@@ -37,7 +37,7 @@
    "adx": {
     "1d": 44.0,
     "4h": 13.0,
-    "1h": 20.0
+    "1h": 24.0
    },
    "vol": {
     "atr_pct": 5.26,
@@ -66,10 +66,10 @@
    },
    "crowd": {
     "funding_pct": 0.0065,
-    "oi_24h_pct": 3.0,
+    "oi_24h_pct": 4.3,
     "label": "neutral"
    },
-   "change_24h": 7.44
+   "change_24h": 7.45
   },
   {
    "coin": "ETH",
@@ -86,7 +86,7 @@
    "adx": {
     "1d": 35.0,
     "4h": 23.0,
-    "1h": 22.0
+    "1h": 25.0
    },
    "vol": {
     "atr_pct": 5.82,
@@ -115,10 +115,10 @@
    },
    "crowd": {
     "funding_pct": 0.0006,
-    "oi_24h_pct": -0.9,
+    "oi_24h_pct": 0.3,
     "label": "neutral"
    },
-   "change_24h": 5.59
+   "change_24h": 5.11
   },
   {
    "coin": "SOL",
@@ -130,12 +130,12 @@
     "1w": "TRANSITION",
     "1d": "WEAK_BEAR",
     "4h": "WEAK_BEAR",
-    "1h": "TRANSITION"
+    "1h": "EXPANSION"
    },
    "adx": {
     "1d": 35.0,
     "4h": 21.0,
-    "1h": 25.0
+    "1h": 28.0
    },
    "vol": {
     "atr_pct": 5.49,
@@ -164,10 +164,10 @@
    },
    "crowd": {
     "funding_pct": 0.002,
-    "oi_24h_pct": 2.3,
+    "oi_24h_pct": 4.0,
     "label": "neutral"
    },
-   "change_24h": 6.89
+   "change_24h": 5.4
   },
   {
    "coin": "XRP",
@@ -184,7 +184,7 @@
    "adx": {
     "1d": 35.0,
     "4h": 25.0,
-    "1h": 26.0
+    "1h": 28.0
    },
    "vol": {
     "atr_pct": 4.69,
@@ -213,35 +213,35 @@
    },
    "crowd": {
     "funding_pct": 0.001,
-    "oi_24h_pct": -3.0,
+    "oi_24h_pct": -4.1,
     "label": "neutral"
    },
-   "change_24h": 4.96
+   "change_24h": 3.88
   }
  ],
- "alts_vs_btc_24h": -1.85,
+ "alts_vs_btc_24h": -2.34,
  "fear_greed": {
   "value": 12,
   "label": "Extreme Fear",
   "yesterday": 14
  },
  "btc_dominance": {
-  "pct": 54.035,
-  "utc": "2026-12-22 22:11",
-  "ch24": 0.98,
-  "ch7": 0.46,
+  "pct": 54.156,
+  "utc": "2026-12-22 23:11",
+  "ch24": 1.09,
+  "ch7": 0.58,
   "read": "BTC up + BTC.D up: BTC leads, altcoins lag"
  },
  "events": [
   {
    "start_utc": "2026-12-23 13:30",
    "name": "US GDP (Third Estimate), 3rd Quarter 2026",
-   "hours": 15.3
+   "hours": 14.3
   },
   {
    "start_utc": "2026-12-23 13:30",
    "name": "US PCE / Personal Income and Outlays (Nov data)",
-   "hours": 15.3
+   "hours": 14.3
   }
  ],
  "blackout_now": [],
@@ -257,5 +257,5 @@
   "min_similar": 30
  },
  "note": "Explains the market. It never creates a signal and never changes a rule, a size or an approval.",
- "telegram": "\ud83c\udf27 <b>Market weather \u00b7 12-23 06:11 Beijing</b>\nVerdict: <b>Downtrend - the strategies wait for a clean 4H / 1H</b>\nBTC is falling on the daily chart (the price trend line below). The strategy filter is stricter: it trades a SHORT only when 4H and 1H both show a clean downtrend, because a grinding fall with bounces stops out early shorts. A SHORT alert comes once they agree.\n\nBTC price trend (daily chart): <b>DOWN \u00b7 -25.2% in 30 days</b>\nStrategy alerts (need 4H and 1H to agree): 1D WEAK_BEAR \u00b7 4H RANGE \u00b7 1H EXPANSION\nVolatility: high (daily range 5.3%, higher than 88% of the last year)\nUsual range: BTC usually moves \u00b11.5% in 24h; on 8 of 10 similar days it closed within \u00b13.5% (43,491 \u2013 46,604) - measured from the past, not a forecast\nCrowding: neutral (funding +0.0065%/8h, open interest +3.0% in 24h)\nAltcoins vs BTC (24h): -1.9%\nBTC dominance: 54.0% \u00b7 24h +0.98 pt \u00b7 7d +0.46 pt\n   BTC up + BTC.D up: BTC leads, altcoins lag\nMood (Fear & Greed): Extreme Fear 12\n\n<b>Coins</b>\n\u2198\ufe0f BTC: bounce in a downtrend (daily)\n\ud83d\udd34 ETH: trend down\n\ud83d\udd34 SOL: trend down\n\u2198\ufe0f XRP: downtrend on the daily chart (not confirmed)\n\n<b>Events</b>\n\u2022 US GDP (Third Estimate), 3rd Quarter 2026 12-23 21:30 Beijing\n\u2022 US PCE / Personal Income and Outlays (Nov data) 12-23 21:30 Beijing\n\n\u26a0\ufe0f High-impact event within 24 hours: no new trades from 1 hour before to 1 hour after.\n\u26a0\ufe0f BTC&#x27;s daily range is high (top 12% of the year): stops need room - the alerts&#x27; size at your fixed % risk already gets smaller when the stop is wider.\n\nFits today: no longs, no buying the dip; checking the stop of any open long; waiting for a SHORT alert - it often comes after a bounce fails\nAvoid: buying the dip (catching a falling knife); shorting by hand right after a big red candle, at the lows\n\n<i>Explains the market only - it never creates a signal or changes your risk rules.</i>"
+ "telegram": "\ud83c\udf27 <b>Market weather \u00b7 12-23 07:11 Beijing</b>\nVerdict: <b>Downtrend - the strategies wait for a clean 4H / 1H</b>\nBTC is falling on the daily chart (the price trend line below). The strategy filter is stricter: it trades a SHORT only when 4H and 1H both show a clean downtrend, because a grinding fall with bounces stops out early shorts. A SHORT alert comes once they agree.\n\nBTC price trend (daily chart): <b>DOWN \u00b7 -25.2% in 30 days</b>\nStrategy alerts (need 4H and 1H to agree): 1D WEAK_BEAR \u00b7 4H RANGE \u00b7 1H EXPANSION\nVolatility: high (daily range 5.3%, higher than 88% of the last year)\nUsual range: BTC usually moves \u00b11.5% in 24h; on 8 of 10 similar days it closed within \u00b13.5% (43,491 \u2013 46,604) - measured from the past, not a forecast\nCrowding: neutral (funding +0.0065%/8h, open interest +4.3% in 24h)\nAltcoins vs BTC (24h): -2.3%\nBTC dominance: 54.2% \u00b7 24h +1.09 pt \u00b7 7d +0.58 pt\n   BTC up + BTC.D up: BTC leads, altcoins lag\nMood (Fear & Greed): Extreme Fear 12\n\n<b>Coins</b>\n\u2198\ufe0f BTC: bounce in a downtrend (daily)\n\ud83d\udd34 ETH: trend down\n\ud83d\udd34 SOL: trend down\n\u2198\ufe0f XRP: downtrend on the daily chart (not confirmed)\n\n<b>Events</b>\n\u2022 US GDP (Third Estimate), 3rd Quarter 2026 12-23 21:30 Beijing\n\u2022 US PCE / Personal Income and Outlays (Nov data) 12-23 21:30 Beijing\n\n\u26a0\ufe0f High-impact event within 24 hours: no new trades from 1 hour before to 1 hour after.\n\u26a0\ufe0f BTC&#x27;s daily range is high (top 12% of the year): stops need room - the alerts&#x27; size at your fixed % risk already gets smaller when the stop is wider.\n\nFits today: no longs, no buying the dip; checking the stop of any open long; waiting for a SHORT alert - it often comes after a bounce fails\nAvoid: buying the dip (catching a falling knife); shorting by hand right after a big red candle, at the lows\n\n<i>Explains the market only - it never creates a signal or changes your risk rules.</i>"
 }
