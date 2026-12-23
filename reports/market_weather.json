@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-23 19:17",
+ "utc": "2026-12-23 20:12",
  "verdict": {
   "code": "CHOPPY",
   "icon": "\ud83c\udf2b",
@@ -35,7 +35,7 @@
    "adx": {
     "1d": 42.0,
     "4h": 22.0,
-    "1h": 21.0
+    "1h": 20.0
    },
    "vol": {
     "atr_pct": 5.37,
@@ -64,10 +64,10 @@
    },
    "crowd": {
     "funding_pct": 0.01,
-    "oi_24h_pct": 5.4,
+    "oi_24h_pct": 5.7,
     "label": "neutral"
    },
-   "change_24h": 3.92
+   "change_24h": 3.48
   },
   {
    "coin": "ETH",
@@ -83,8 +83,8 @@
    },
    "adx": {
     "1d": 33.0,
-    "4h": 22.0,
-    "1h": 18.0
+    "4h": 21.0,
+    "1h": 16.0
    },
    "vol": {
     "atr_pct": 5.95,
@@ -116,7 +116,7 @@
     "oi_24h_pct": -1.0,
     "label": "neutral"
    },
-   "change_24h": 2.79
+   "change_24h": 2.34
   },
   {
    "coin": "SOL",
@@ -162,10 +162,10 @@
    },
    "crowd": {
     "funding_pct": 0.0047,
-    "oi_24h_pct": 1.9,
+    "oi_24h_pct": 1.3,
     "label": "neutral"
    },
-   "change_24h": 3.45
+   "change_24h": 1.94
   },
   {
    "coin": "XRP",
@@ -181,7 +181,7 @@
    },
    "adx": {
     "1d": 33.0,
-    "4h": 25.0,
+    "4h": 24.0,
     "1h": 21.0
    },
    "vol": {
@@ -211,23 +211,23 @@
    },
    "crowd": {
     "funding_pct": 0.01,
-    "oi_24h_pct": 1.9,
+    "oi_24h_pct": 1.2,
     "label": "neutral"
    },
-   "change_24h": 3.88
+   "change_24h": 3.05
   }
  ],
- "alts_vs_btc_24h": -0.47,
+ "alts_vs_btc_24h": -1.14,
  "fear_greed": {
   "value": 10,
   "label": "Extreme Fear",
   "yesterday": 12
  },
  "btc_dominance": {
-  "pct": 53.741,
-  "utc": "2026-12-23 19:17",
-  "ch24": 0.45,
-  "ch7": 0.75,
+  "pct": 53.768,
+  "utc": "2026-12-23 20:12",
+  "ch24": 0.48,
+  "ch7": 0.63,
   "read": "BTC up + BTC.D up: BTC leads, altcoins lag"
  },
  "events": [],
@@ -243,5 +243,5 @@
   "min_similar": 30
  },
  "note": "Explains the market. It never creates a signal and never changes a rule, a size or an approval.",
- "telegram": "\ud83c\udf2b <b>Market weather \u00b7 12-24 03:17 Beijing</b>\nVerdict: <b>Choppy - stay out</b>\nThe timeframes disagree (for example 1D up, 1H down). Longs and shorts both get stopped out.\n\nBTC price trend (daily chart): <b>SIDEWAYS \u00b7 -21.6% in 30 days</b>\nStrategy alerts (need 4H and 1H to agree): 1D WEAK_BEAR \u00b7 4H UNCLEAR \u00b7 1H UNCLEAR\nVolatility: high (daily range 5.4%, higher than 89% of the last year)\nUsual range: BTC usually moves \u00b11.5% in 24h; on 8 of 10 similar days it closed within \u00b13.3% (46,456 \u2013 49,612) - measured from the past, not a forecast\nCrowding: neutral (funding +0.0100%/8h, open interest +5.4% in 24h)\nAltcoins vs BTC (24h): -0.5%\nBTC dominance: 53.7% \u00b7 24h +0.45 pt \u00b7 7d +0.75 pt\n   BTC up + BTC.D up: BTC leads, altcoins lag\nMood (Fear & Greed): Extreme Fear 10\n\n<b>Coins</b>\n\u26aa BTC: choppy\n\u26aa ETH: choppy\n\u26aa SOL: choppy\n\u26aa XRP: choppy\n\n\u26a0\ufe0f BTC&#x27;s daily range is high (top 11% of the year): stops need room - the alerts&#x27; size at your fixed % risk already gets smaller when the stop is wider.\n\nFits today: waiting until 1D, 4H and 1H agree - no trade is the right trade\nAvoid: any trade; trading on feeling or headlines\n\n<i>Explains the market only - it never creates a signal or changes your risk rules.</i>"
+ "telegram": "\ud83c\udf2b <b>Market weather \u00b7 12-24 04:12 Beijing</b>\nVerdict: <b>Choppy - stay out</b>\nThe timeframes disagree (for example 1D up, 1H down). Longs and shorts both get stopped out.\n\nBTC price trend (daily chart): <b>SIDEWAYS \u00b7 -21.6% in 30 days</b>\nStrategy alerts (need 4H and 1H to agree): 1D WEAK_BEAR \u00b7 4H UNCLEAR \u00b7 1H UNCLEAR\nVolatility: high (daily range 5.4%, higher than 89% of the last year)\nUsual range: BTC usually moves \u00b11.5% in 24h; on 8 of 10 similar days it closed within \u00b13.3% (46,456 \u2013 49,612) - measured from the past, not a forecast\nCrowding: neutral (funding +0.0100%/8h, open interest +5.7% in 24h)\nAltcoins vs BTC (24h): -1.1%\nBTC dominance: 53.8% \u00b7 24h +0.48 pt \u00b7 7d +0.63 pt\n   BTC up + BTC.D up: BTC leads, altcoins lag\nMood (Fear & Greed): Extreme Fear 10\n\n<b>Coins</b>\n\u26aa BTC: choppy\n\u26aa ETH: choppy\n\u26aa SOL: choppy\n\u26aa XRP: choppy\n\n\u26a0\ufe0f BTC&#x27;s daily range is high (top 11% of the year): stops need room - the alerts&#x27; size at your fixed % risk already gets smaller when the stop is wider.\n\nFits today: waiting until 1D, 4H and 1H agree - no trade is the right trade\nAvoid: any trade; trading on feeling or headlines\n\n<i>Explains the market only - it never creates a signal or changes your risk rules.</i>"
 }
