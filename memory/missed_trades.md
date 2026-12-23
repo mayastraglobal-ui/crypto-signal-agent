@@ -4399,3 +4399,115 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
   - TRD-H4-PULLBACK-noT4 v1.0 5m: blocked by the permission gate
   - liquidity_sweep_reversal v1.0 5m: blocked by the permission gate
   - trend_pullback v1.0 30m: blocked by the regime gate
+
+### BTC up +8.2% (9.1x ATR), 2026-12-22 17:00 -> 2026-12-22 23:00
+- timestamp: 2026-12-23 01:16 UTC · source: engine: daily research run · evidence: FACT: move of 9.1x the 1H ATR within 12 hours; 294 strategy / timeframe tests checked · confidence: measured on closed candles · strategy: all · asset: BTC · timeframe: 1h · regime: RANGE · review: 2026-12-30
+  - verdict: a setup existed but was filtered out (see which gate) - do NOT change a rule because of one move
+  - P03-FIB-PULLBACK-V2 v1.0 15m: blocked by the permission gate
+  - P03-FIB-PULLBACK-V5 v1.0 15m: blocked by the permission gate
+  - P03-FIB-PULLBACK-V5-S2 v1.0 15m: blocked by the permission gate
+  - P04-MACD-SUPERTREND-V2 v1.0 15m: blocked by the permission gate
+  - P04-MACD-SUPERTREND-V5 v1.0 15m: blocked by the permission gate
+  - P07-SQUEEZE-RETEST-V1-S2 v1.0 4h: blocked by the regime gate
+  - P07-SQUEEZE-RETEST-V4-S2 v1.0 4h: blocked by the regime gate
+  - TRD-H4-BREAKOUT-noT4 v1.0 5m: blocked by the permission gate
+  - TRD-H4-PULLBACK-noT4 v1.0 15m: blocked by the permission gate
+  - TRD-H4-PULLBACK-noT4 v1.0 1h: blocked by the permission gate
+  - TRD-H4-PULLBACK-noT4 v1.0 30m: blocked by the permission gate
+  - TRD-H4-PULLBACK-noT4 v1.0 5m: blocked by the permission gate
+  - ema_9_21_cross v1.0 5m: blocked by the permission gate
+
+### ETH up +7.1% (6.7x ATR), 2026-12-22 17:00 -> 2026-12-22 23:00
+- timestamp: 2026-12-23 01:16 UTC · source: engine: daily research run · evidence: FACT: move of 6.7x the 1H ATR within 12 hours; 294 strategy / timeframe tests checked · confidence: measured on closed candles · strategy: all · asset: ETH · timeframe: 1h · regime: UNCLEAR · review: 2026-12-30
+  - verdict: a setup existed but was filtered out (see which gate) - do NOT change a rule because of one move
+  - TRD-H4-BREAKOUT-noT4 v1.0 5m: blocked by the permission gate
+  - TRD-H4-PULLBACK-noT4 v1.0 15m: blocked by the permission gate
+  - TRD-H4-PULLBACK-noT4 v1.0 30m: blocked by the regime gate
+  - TRD-H4-PULLBACK-noT4 v1.0 5m: blocked by the permission gate
+  - ema_9_21_cross v1.0 5m: blocked by the regime gate
+  - liquidity_sweep_reversal v1.0 5m: blocked by the regime gate
+
+### SOL up +8.4% (8.0x ATR), 2026-12-22 17:00 -> 2026-12-22 23:00
+- timestamp: 2026-12-23 01:16 UTC · source: engine: daily research run · evidence: FACT: move of 8.0x the 1H ATR within 12 hours; 294 strategy / timeframe tests checked · confidence: measured on closed candles · strategy: all · asset: SOL · timeframe: 1h · regime: UNCLEAR · review: 2026-12-30
+  - verdict: a setup existed but was filtered out (see which gate) - do NOT change a rule because of one move
+  - P01-BREAKOUT-V4-S1 v1.0 4h: blocked by the permission gate
+  - P03-FIB-PULLBACK-V1 v1.0 4h: blocked by the permission gate
+  - P03-FIB-PULLBACK-V4 v1.0 4h: blocked by the permission gate
+  - P03-FIB-PULLBACK-V4-S2 v1.0 4h: blocked by the permission gate
+  - P03-FIB-PULLBACK-V4-S2-S1 v1.0 4h: blocked by the permission gate
+  - P07-SQUEEZE-RETEST-V1-S2 v1.0 4h: blocked by the permission gate
+  - P07-SQUEEZE-RETEST-V4-S2 v1.0 4h: blocked by the permission gate
+  - S5-SWEEP-MSS-FVG-noSMC v1.0 15m: blocked by the permission gate
+  - TRD-H4-PULLBACK-noT4 v1.0 15m: blocked by the permission gate
+  - TRD-H4-PULLBACK-noT4 v1.0 1h: blocked by the permission gate
+  - TRD-H4-PULLBACK-noT4 v1.0 30m: blocked by the permission gate
+  - TRD-H4-PULLBACK-noT4 v1.0 5m: blocked by the permission gate
+  - ema_9_21_cross v1.0 5m: blocked by the permission gate
+
+### XRP up +7.1% (8.5x ATR), 2026-12-22 17:00 -> 2026-12-22 23:00
+- timestamp: 2026-12-23 01:16 UTC · source: engine: daily research run · evidence: FACT: move of 8.5x the 1H ATR within 12 hours; 294 strategy / timeframe tests checked · confidence: measured on closed candles · strategy: all · asset: XRP · timeframe: 1h · regime: WEAK_BEAR · review: 2026-12-30
+  - verdict: a setup existed but was filtered out (see which gate) - do NOT change a rule because of one move
+  - P01-BREAKOUT-V4-S1 v1.0 4h: blocked by the regime gate
+  - PB-B-GRADED v1.0 15m: no valid stop / target
+  - PB-B-GRADED v1.0 5m: no valid stop / target
+  - S5-SWEEP-MSS-FVG-noSMC v1.0 15m: blocked by the permission gate
+  - S5-SWEEP-MSS-FVG-noSMC v1.0 30m: blocked by the permission gate
+  - S6-OB-FVG v1.0 15m: blocked by the permission gate
+  - S6-OB-FVG-5M v1.0 15m: blocked by the permission gate
+  - S6-OB-FVG-noSMC v1.0 15m: blocked by the permission gate
+  - S8-PDH-PDL-SWEEP-noSMC v1.0 30m: blocked by the permission gate
+  - TRD-H4-BREAKOUT-noT4 v1.0 5m: blocked by the permission gate
+  - TRD-H4-PULLBACK-noT4 v1.0 15m: blocked by the permission gate
+  - TRD-H4-PULLBACK-noT4 v1.0 30m: blocked by the permission gate
+  - TRD-H4-PULLBACK-noT4 v1.0 5m: blocked by the permission gate
+  - liquidity_sweep_reversal v1.0 5m: blocked by the permission gate
+
+### BNB up +6.0% (7.9x ATR), 2026-12-22 17:00 -> 2026-12-22 23:00
+- timestamp: 2026-12-23 01:16 UTC · source: engine: daily research run · evidence: FACT: move of 7.9x the 1H ATR within 12 hours; 294 strategy / timeframe tests checked · confidence: measured on closed candles · strategy: all · asset: BNB · timeframe: 1h · regime: RANGE · review: 2026-12-30
+  - verdict: a setup existed but was filtered out (see which gate) - do NOT change a rule because of one move (research-only coin)
+  - P03-FIB-PULLBACK-V2 v1.0 15m: blocked by the regime gate
+  - P03-FIB-PULLBACK-V5 v1.0 15m: blocked by the regime gate
+  - P03-FIB-PULLBACK-V5-S2 v1.0 15m: blocked by the regime gate
+  - P03-FIB-PULLBACK-V5-S2 v1.0 30m: blocked by the permission gate
+  - P04-MACD-SUPERTREND-V2 v1.0 15m: blocked by the regime gate
+  - P04-MACD-SUPERTREND-V5 v1.0 15m: blocked by the regime gate
+  - P07-SQUEEZE-RETEST-V1-S2 v1.0 4h: blocked by the regime gate
+  - P07-SQUEEZE-RETEST-V4-S2 v1.0 4h: blocked by the regime gate
+  - S5-SWEEP-MSS-FVG-noSMC v1.0 15m: blocked by the permission gate
+  - S7-SILVER-BULLET v1.0 15m: blocked by the permission gate
+  - S7-SILVER-BULLET-5M v1.0 15m: blocked by the permission gate
+  - S7-SILVER-BULLET-noSMC v1.0 15m: blocked by the permission gate
+  - TRD-H4-PULLBACK-noT4 v1.0 15m: blocked by the permission gate
+  - TRD-H4-PULLBACK-noT4 v1.0 1h: blocked by the permission gate
+  - TRD-H4-PULLBACK-noT4 v1.0 30m: blocked by the permission gate
+  - TRD-H4-PULLBACK-noT4 v1.0 5m: blocked by the permission gate
+  - ema_9_21_cross v1.0 5m: blocked by the permission gate
+
+### ZEC up +33.0% (20.8x ATR), 2026-12-22 13:00 -> 2026-12-22 23:00
+- timestamp: 2026-12-23 01:16 UTC · source: engine: daily research run · evidence: FACT: move of 20.8x the 1H ATR within 12 hours; 294 strategy / timeframe tests checked · confidence: measured on closed candles · strategy: all · asset: ZEC · timeframe: 1h · regime: WEAK_BEAR · review: 2026-12-30
+  - verdict: identifiable: at least one strategy had a valid signal before the move (research-only coin)
+  - P05-RANGE-REVERSAL-V4-S1 v1.0 4h: signal
+  - P07-SQUEEZE-RETEST-V1-S2 v1.0 4h: blocked by the regime gate
+  - P07-SQUEEZE-RETEST-V4-S2 v1.0 4h: blocked by the regime gate
+  - PB-B-GRADED v1.0 5m: no valid stop / target
+  - RANGE-BAND-REENTRY v1.0 4h: signal
+  - RANGE-CHANNEL-RECLAIM v1.0 4h: signal
+  - TRD-H4-BREAKOUT-noT4 v1.0 5m: blocked by the permission gate
+  - TRD-H4-PULLBACK-noT4 v1.0 1h: blocked by the permission gate
+  - TRD-H4-PULLBACK-noT4 v1.0 30m: blocked by the permission gate
+  - TRD-H4-PULLBACK-noT4 v1.0 5m: blocked by the permission gate
+  - ema_9_21_cross v1.0 5m: blocked by the permission gate
+
+### SUI up +7.6% (7.3x ATR), 2026-12-22 17:00 -> 2026-12-22 23:00
+- timestamp: 2026-12-23 01:16 UTC · source: engine: daily research run · evidence: FACT: move of 7.3x the 1H ATR within 12 hours; 294 strategy / timeframe tests checked · confidence: measured on closed candles · strategy: all · asset: SUI · timeframe: 1h · regime: STRONG_BEAR · review: 2026-12-30
+  - verdict: a setup existed but was filtered out (see which gate) - do NOT change a rule because of one move (research-only coin)
+  - PB-B-APLUS v1.0 15m: no valid stop / target
+  - PB-B-APLUS v1.0 5m: no valid stop / target
+  - PB-B-GRADED v1.0 15m: no valid stop / target
+  - PB-B-GRADED v1.0 5m: no valid stop / target
+  - PB-B-SWEEP v1.0 5m: no valid stop / target
+  - PB-B-SWEEP-15M v1.0 15m: no valid stop / target
+  - PB-B-SWEEP-LIMIT v1.0 5m: no valid stop / target
+  - TRD-H4-PULLBACK-noT4 v1.0 15m: blocked by the permission gate
+  - TRD-H4-PULLBACK-noT4 v1.0 5m: blocked by the permission gate
+  - liquidity_sweep_reversal v1.0 5m: blocked by the permission gate

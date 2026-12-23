@@ -2062,3 +2062,23 @@ Append-only count of every strategy version ever tested (AGENT_PROMPT.md section
   - result: 4h FAILED, 165 trades, mean +0.242R, held-out -0.059R, cost stress +0.220R (vs parent, overall +0.155R, held-out +0.137R)
   - teaches: 4h exceeded the parent on both averages. 4h nonpositive held-out. Historical comparisons only.
   - next: stop this line
+
+| # | First tested (UTC) | Strategy | Family | Timeframes | Hypothesis |
+|---|---|---|---|---|---|
+| EXP-0179 | 2026-12-23 01:16 | P01-BREAKOUT-V3-FDISP@1.0 | breakout | 4h | P01-BREAKOUT-V3@1.0 loses on false_breakout (-0.13R a trade with it, +0.67R without). One change - a strong candle (displacement) in the trade direction within the last 3 candles - should remove part of those losses and keep the rest. |
+
+### Feedback: P01-BREAKOUT-V3-FDISP@1.0
+- timestamp: 2026-12-23 02:16 UTC · source: engine automatic review · evidence: BACKTEST_EVIDENCE: registry 2026-12-23 01:16 UTC, 1 timeframe(s) · confidence: descriptive · strategy: P01-BREAKOUT-V3-FDISP@1.0 · asset: - · timeframe: 4h · regime: - · review: 2026-12-30
+  - parent: result: P01-BREAKOUT-V3@1.0 4h
+  - hypothesis: P01-BREAKOUT-V3@1.0 loses on false_breakout (-0.13R a trade with it, +0.67R without). One change - a strong candle (displacement) in the trade direction within the last 3 candles - should remove part of those losses and keep the rest.
+  - result: 4h VALIDATION, 281 trades, mean +0.289R, held-out +0.258R, cost stress +0.269R (vs parent, overall +0.070R, held-out +0.029R)
+  - teaches: 4h exceeded the parent on both averages. Positive across all three historical checks on 4h. Historical comparisons only.
+  - next: Test for positive net R on later signal days for 4h. Separate market regimes and count simultaneous signals once.
+
+### Feedback: donchian_breakout-VEXIT-FDISP@1.0
+- timestamp: 2026-12-23 02:16 UTC · source: engine automatic review · evidence: BACKTEST_EVIDENCE: registry 2026-12-23 01:16 UTC, 3 timeframe(s) · confidence: descriptive · strategy: donchian_breakout-VEXIT-FDISP@1.0 · asset: - · timeframe: 1h, 30m, 4h · regime: - · review: 2026-12-30
+  - parent: result: donchian_breakout-VEXIT@1.0 30m
+  - hypothesis: donchian_breakout-VEXIT@1.0 loses on false_breakout (-0.36R a trade with it, +0.43R without). One change - a strong candle (displacement) in the trade direction within the last 3 candles - should remove part of those losses and keep the rest.
+  - result: 1h FAILED, 1737 trades, mean +0.008R, held-out -0.012R, cost stress -0.036R / 30m FAILED, 1166 trades, mean -0.000R, held-out +0.124R, cost stress -0.066R (vs parent, overall +0.043R, held-out +0.066R) / 4h APPROVED, 646 trades, mean +0.267R, held-out +0.226R, cost stress +0.231R / Scanner after 2026-12-20 16:11 UTC, net mean per minute: no eligible closes
+  - teaches: 30m exceeded the parent on both averages. 1h nonpositive held-out and cost stress. 30m nonpositive mean and cost stress. Positive across all three historical checks on 4h. Historical comparisons only.
+  - next: Test for positive net R on later signal days for 4h. Separate market regimes and count simultaneous signals once.

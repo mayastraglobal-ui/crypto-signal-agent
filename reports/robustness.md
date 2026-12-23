@@ -48,11 +48,15 @@
 
 - 2026-08-24 to before 2026-12-22 · 710 trials · alpha 5.0%
 - Locked from 2026-12-23 to before 2027-01-22 UTC · results due 2027-01-29
-- RANGE-BAND-REENTRY@1.0|4h
-- TRD-H4-BREAKOUT-FDISP@1.0|30m
-- TRD-H4-PULLBACK-S4-S2@1.0|1h
-- TRD-H4-PULLBACK-noT4@1.0|15m
 - No interim results. Seven extra days for closes.
+- RANGE-BAND-REENTRY@1.0|4h
+- Shadow · verified UTC days 0/0 due · ready
+- TRD-H4-BREAKOUT-FDISP@1.0|30m
+- Shadow · verified UTC days 0/0 due · ready
+- TRD-H4-PULLBACK-S4-S2@1.0|1h
+- Shadow · verified UTC days 0/0 due · ready
+- TRD-H4-PULLBACK-noT4@1.0|15m
+- Shadow · verified UTC days 0/0 due · ready
 - No completed forward period yet.
-- Only costed scanner closes by the deadline. Unresolved setups are excluded.
+- Shadow uses costed research simulations. Scanner stages are separate. Late closes excluded.
 - Review only. LIVE signals, approvals and risk limits are unchanged.

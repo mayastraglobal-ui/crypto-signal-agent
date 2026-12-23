@@ -708,3 +708,7 @@ BACKTESTING = tested, not good enough yet · VALIDATION = passed the backtest ga
 
 ## 2026-12-22 01:16 UTC
 - **P04-MACD-SUPERTREND-V1-FRETEST-FNOTEXT@1.0 4h**: FORMALIZED → **FAILED** (Monte Carlo 95% worst drawdown per 100 trades 18.5R - limit 17R; not profitable in BOTH train and unseen test)
+
+## 2026-12-23 01:16 UTC
+- **P01-BREAKOUT-V3-FDISP@1.0 4h**: FORMALIZED → **VALIDATION** (multiple-testing bar: t-statistic 3.18 of the average trade, needs 3.81 after 712 trials)
+- **donchian_breakout-VEXIT-FDISP@1.0 30m**: BACKTESTING → **FAILED** (avg -0.00R/trade (needs +0.10R); profit factor 1.00; recovery factor -0.00 (net -0.0R / max drawdown 75.5R) - needs 3; Monte Carlo 95% worst drawdown per 100 trades 29.0R - limit 17R; longest drawdown 1656 days = 92% of the tested period (limit 55%); not profitable in BOTH train and unseen test)
