@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-23 01:11",
+ "utc": "2026-12-23 02:18",
  "performance": {
   "by_stage": {
    "APPROVED": {
@@ -3356,8 +3356,8 @@
     "sd": 1.579
    },
    "backtest": {
-    "n": 505,
-    "avg_r": 0.028,
+    "n": 506,
+    "avg_r": 0.025,
     "win_rate": 36.8
    },
    "verdict": "ok",
@@ -3720,9 +3720,9 @@
     "sd": 1.701
    },
    "backtest": {
-    "n": 359,
-    "avg_r": 0.028,
-    "win_rate": 38.2
+    "n": 360,
+    "avg_r": 0.031,
+    "win_rate": 38.3
    },
    "verdict": "ok",
    "why": [],
@@ -3876,9 +3876,9 @@
     "sd": 1.238
    },
    "backtest": {
-    "n": 180,
-    "avg_r": 0.265,
-    "win_rate": 45.0
+    "n": 181,
+    "avg_r": 0.274,
+    "win_rate": 45.3
    },
    "verdict": "ok",
    "why": [],
@@ -5098,8 +5098,8 @@
     "sd": null
    },
    "backtest": {
-    "n": 711,
-    "avg_r": 0.019,
+    "n": 712,
+    "avg_r": 0.018,
     "win_rate": 34.7
    },
    "verdict": "ok",
