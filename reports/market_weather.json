@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-23 06:16",
+ "utc": "2026-12-23 07:04",
  "verdict": {
   "code": "TURNING_UP",
   "icon": "\ud83c\udf24",
@@ -26,12 +26,12 @@
    "verdict": "CHOPPY",
    "permission": "NO TRADE",
    "turning": "up",
-   "why": "timeframes disagree (1D WEAK_BEAR, 4H RANGE, 1H WEAK_BULL)",
+   "why": "timeframes disagree (1D WEAK_BEAR, 4H RANGE, 1H STRONG_BULL)",
    "labels": {
     "1w": "EXPANSION",
     "1d": "WEAK_BEAR",
     "4h": "RANGE",
-    "1h": "WEAK_BULL"
+    "1h": "STRONG_BULL"
    },
    "adx": {
     "1d": 42.0,
@@ -68,7 +68,7 @@
     "oi_24h_pct": 4.2,
     "label": "neutral"
    },
-   "change_24h": 4.85
+   "change_24h": 5.72
   },
   {
    "coin": "ETH",
@@ -117,24 +117,24 @@
     "oi_24h_pct": 0.8,
     "label": "neutral"
    },
-   "change_24h": 3.76
+   "change_24h": 5.16
   },
   {
    "coin": "SOL",
    "verdict": "CHOPPY",
    "permission": "NO TRADE",
-   "turning": null,
-   "why": "timeframes disagree (1D WEAK_BEAR, 4H UNCLEAR, 1H UNCLEAR)",
+   "turning": "up",
+   "why": "timeframes disagree (1D WEAK_BEAR, 4H UNCLEAR, 1H WEAK_BULL)",
    "labels": {
     "1w": "TRANSITION",
     "1d": "WEAK_BEAR",
     "4h": "UNCLEAR",
-    "1h": "UNCLEAR"
+    "1h": "WEAK_BULL"
    },
    "adx": {
     "1d": 33.0,
     "4h": 22.0,
-    "1h": 23.0
+    "1h": 22.0
    },
    "vol": {
     "atr_pct": 5.68,
@@ -166,7 +166,7 @@
     "oi_24h_pct": 4.8,
     "label": "neutral"
    },
-   "change_24h": 2.51
+   "change_24h": 3.71
   },
   {
    "coin": "XRP",
@@ -215,32 +215,32 @@
     "oi_24h_pct": -5.6,
     "label": "neutral"
    },
-   "change_24h": 2.86
+   "change_24h": 3.94
   }
  ],
- "alts_vs_btc_24h": -1.99,
+ "alts_vs_btc_24h": -1.78,
  "fear_greed": {
   "value": 10,
   "label": "Extreme Fear",
   "yesterday": 12
  },
  "btc_dominance": {
-  "pct": 53.874,
-  "utc": "2026-12-23 06:16",
-  "ch24": 0.76,
-  "ch7": 0.68,
+  "pct": 53.931,
+  "utc": "2026-12-23 07:04",
+  "ch24": 0.75,
+  "ch7": 0.74,
   "read": "BTC up + BTC.D up: BTC leads, altcoins lag"
  },
  "events": [
   {
    "start_utc": "2026-12-23 13:30",
    "name": "US GDP (Third Estimate), 3rd Quarter 2026",
-   "hours": 7.2
+   "hours": 6.4
   },
   {
    "start_utc": "2026-12-23 13:30",
    "name": "US PCE / Personal Income and Outlays (Nov data)",
-   "hours": 7.2
+   "hours": 6.4
   }
  ],
  "blackout_now": [],
@@ -256,5 +256,5 @@
   "min_similar": 30
  },
  "note": "Explains the market. It never creates a signal and never changes a rule, a size or an approval.",
- "telegram": "\ud83c\udf24 <b>Market weather \u00b7 12-23 14:16 Beijing</b>\nVerdict: <b>Turning up - not confirmed</b>\nPrices are rising on the 1H chart (and on 15m / 30m), but the bigger trend (4H / 1D) has not turned yet. The trend strategies wait: a LONG alert comes only once 1H and 4H both point up.\n\nBTC price trend (daily chart): <b>SIDEWAYS \u00b7 -21.6% in 30 days</b>\nStrategy alerts (need 4H and 1H to agree): 1D WEAK_BEAR \u00b7 4H RANGE \u00b7 1H WEAK_BULL\nVolatility: high (daily range 5.4%, higher than 89% of the last year)\nUsual range: BTC usually moves \u00b11.5% in 24h; on 8 of 10 similar days it closed within \u00b13.3% (46,456 \u2013 49,612) - measured from the past, not a forecast\nCrowding: neutral (funding +0.0100%/8h, open interest +4.2% in 24h)\nAltcoins vs BTC (24h): -2.0%\nBTC dominance: 53.9% \u00b7 24h +0.76 pt \u00b7 7d +0.68 pt\n   BTC up + BTC.D up: BTC leads, altcoins lag\nMood (Fear & Greed): Extreme Fear 10\n\n<b>Coins</b>\n\u2197\ufe0f BTC: turning up (not confirmed)\n\u2197\ufe0f ETH: turning up (not confirmed)\n\u26aa SOL: choppy\n\u26aa XRP: choppy\n\n<b>Events</b>\n\u2022 US GDP (Third Estimate), 3rd Quarter 2026 12-23 21:30 Beijing\n\u2022 US PCE / Personal Income and Outlays (Nov data) 12-23 21:30 Beijing\n\n\u26a0\ufe0f High-impact event within 24 hours: no new trades from 1 hour before to 1 hour after.\n\u26a0\ufe0f BTC&#x27;s daily range is high (top 11% of the year): stops need room - the alerts&#x27; size at your fixed % risk already gets smaller when the stop is wider.\n\nFits today: waiting for the confirmation - the LONG alerts then come by themselves; checking the stop of any open short\nAvoid: chasing the rally by hand before the confirmation; shorting into the rise\n\n<i>Explains the market only - it never creates a signal or changes your risk rules.</i>"
+ "telegram": "\ud83c\udf24 <b>Market weather \u00b7 12-23 15:04 Beijing</b>\nVerdict: <b>Turning up - not confirmed</b>\nPrices are rising on the 1H chart (and on 15m / 30m), but the bigger trend (4H / 1D) has not turned yet. The trend strategies wait: a LONG alert comes only once 1H and 4H both point up.\n\nBTC price trend (daily chart): <b>SIDEWAYS \u00b7 -21.6% in 30 days</b>\nStrategy alerts (need 4H and 1H to agree): 1D WEAK_BEAR \u00b7 4H RANGE \u00b7 1H STRONG_BULL\nVolatility: high (daily range 5.4%, higher than 89% of the last year)\nUsual range: BTC usually moves \u00b11.5% in 24h; on 8 of 10 similar days it closed within \u00b13.3% (46,456 \u2013 49,612) - measured from the past, not a forecast\nCrowding: neutral (funding +0.0100%/8h, open interest +4.2% in 24h)\nAltcoins vs BTC (24h): -1.8%\nBTC dominance: 53.9% \u00b7 24h +0.75 pt \u00b7 7d +0.74 pt\n   BTC up + BTC.D up: BTC leads, altcoins lag\nMood (Fear & Greed): Extreme Fear 10\n\n<b>Coins</b>\n\u2197\ufe0f BTC: turning up (not confirmed)\n\u2197\ufe0f ETH: turning up (not confirmed)\n\u2197\ufe0f SOL: turning up (not confirmed)\n\u26aa XRP: choppy\n\n<b>Events</b>\n\u2022 US GDP (Third Estimate), 3rd Quarter 2026 12-23 21:30 Beijing\n\u2022 US PCE / Personal Income and Outlays (Nov data) 12-23 21:30 Beijing\n\n\u26a0\ufe0f High-impact event within 24 hours: no new trades from 1 hour before to 1 hour after.\n\u26a0\ufe0f BTC&#x27;s daily range is high (top 11% of the year): stops need room - the alerts&#x27; size at your fixed % risk already gets smaller when the stop is wider.\n\nFits today: waiting for the confirmation - the LONG alerts then come by themselves; checking the stop of any open short\nAvoid: chasing the rally by hand before the confirmation; shorting into the rise\n\n<i>Explains the market only - it never creates a signal or changes your risk rules.</i>"
 }
