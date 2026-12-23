@@ -57624,3 +57624,22 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-23 14:45,SOL,15m,SWEEP,bull,58.19,,,0.348,NY AM,1h,RANGE,sell-side liquidity swept (swing low),smc-1.0,Binance
 2026-12-23 15:00,XRP,1h,FVG,bear,,0.7618,0.7654,0.467,NY AM,4h,TRANSITION,,smc-1.0,Binance
 2026-12-23 14:15,XRP,15m,FVG_RETRACE,bear,,0.7605,0.7621,,NY AM,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-23 16:00,BTC,4h,FVG_RETRACE,bull,,45666.0,46698.36,,,1d,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-23 16:00,BTC,1h,BREAKER_RETEST,bull,,45775.0,46135.89,,Silver Bullet,4h,UNCLEAR,failed order block retested from the other side,smc-1.0,Binance
+2026-12-23 15:30,BTC,30m,BREAKER_RETEST,bull,,45877.6,46135.89,,Silver Bullet,1h,TRANSITION,failed order block retested from the other side,smc-1.0,Binance
+2026-12-23 15:15,BTC,15m,FVG_RETRACE,bear,,46792.5,46874.77,,Silver Bullet,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-23 15:15,BTC,15m,FVG_FILLED,bear,,46792.5,46874.77,,Silver Bullet,1h,TRANSITION,,smc-1.0,Binance
+2026-12-23 15:30,BTC,15m,BREAKER_RETEST,bull,,45877.6,46210.36,,Silver Bullet,1h,TRANSITION,failed order block retested from the other side,smc-1.0,Binance
+2026-12-23 16:00,ETH,4h,FVG_RETRACE,bull,,1490.94,1503.28,,,1d,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-23 16:00,ETH,4h,FVG_FILLED,bull,,1490.94,1503.28,,,1d,TRANSITION,,smc-1.0,Binance
+2026-12-23 15:15,ETH,15m,FVG_RETRACE,bear,,1503.91,1507.13,,Silver Bullet,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-23 15:15,ETH,15m,FVG_FILLED,bear,,1503.91,1507.13,,Silver Bullet,1h,RANGE,,smc-1.0,Binance
+2026-12-23 15:30,ETH,15m,FVG_FILLED,bull,,1484.7,1498.25,,Silver Bullet,1h,RANGE,,smc-1.0,Binance
+2026-12-23 16:00,SOL,1h,SWEEP,bull,58.05,,,0.142,Silver Bullet,4h,UNCLEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-23 16:00,SOL,1h,FVG_RETRACE,bear,,58.86,59.04,,Silver Bullet,4h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-23 15:30,SOL,30m,SWEEP,bull,58.05,,,0.215,Silver Bullet,1h,RANGE,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-23 15:30,SOL,15m,SWEEP,bull,58.05,,,0.303,Silver Bullet,1h,RANGE,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-23 16:00,XRP,4h,BREAKER_RETEST,bull,,0.7494,0.7584,,,1d,WEAK_BEAR,failed order block retested from the other side,smc-1.0,Binance
+2026-12-23 16:00,XRP,4h,FVG_RETRACE,bull,,0.7476,0.7588,,,1d,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-23 16:00,XRP,1h,FVG_RETRACE,bear,,0.7618,0.7654,,Silver Bullet,4h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-23 16:00,XRP,15m,FVG_FILLED,bear,,0.7605,0.7621,,Silver Bullet,1h,UNCLEAR,,smc-1.0,Binance
