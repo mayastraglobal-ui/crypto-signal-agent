@@ -1,6 +1,6 @@
 {
  "version": 1,
- "utc": "2026-12-23 12:13",
+ "utc": "2026-12-23 13:13",
  "cases": {
   "ChatGPT briefing": "Inspect scheduled task history, environment and repository connection. Recheck the task branch.",
   "ChatGPT daily": "Inspect scheduled task history, environment and repository connection. Recheck the task branch.",
@@ -24,7 +24,7 @@
    "expected": "2026-12-20 02:00"
   }
  },
- "briefing_risk": "no veto",
+ "briefing_risk": "VETO - event",
  "issues": {
   "ChatGPT briefing": {
    "note": "submission refused",
@@ -139,9 +139,9 @@
    "status": "waiting"
   }
  ],
- "scan": "2026-12-23 12:11",
+ "scan": "2026-12-23 13:12",
  "research": "2026-12-23 01:16",
- "watcher": "2026-12-23 11:31",
+ "watcher": "2026-12-23 12:37",
  "records": 111,
  "pending": 0,
  "days": 61,
