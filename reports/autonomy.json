@@ -1,6 +1,6 @@
 {
  "version": 1,
- "utc": "2026-12-23 16:03",
+ "utc": "2026-12-23 17:18",
  "cases": {
   "ChatGPT briefing": "Inspect scheduled task history, environment and repository connection. Recheck the task branch.",
   "ChatGPT weekly": "Inspect scheduled task history, environment and repository connection. Recheck the task branch."
@@ -15,7 +15,7 @@
   "daily": {
    "status": "current",
    "handled": "2026-12-23 15:33",
-   "expected": "2026-12-22 15:30"
+   "expected": "2026-12-23 15:30"
   },
   "weekly": {
    "status": "branch missing",
@@ -139,9 +139,9 @@
    "status": "waiting"
   }
  ],
- "scan": "2026-12-23 16:02",
+ "scan": "2026-12-23 17:17",
  "research": "2026-12-23 01:16",
- "watcher": "2026-12-23 15:51",
+ "watcher": "2026-12-23 16:56",
  "records": 111,
  "pending": 0,
  "days": 61,
