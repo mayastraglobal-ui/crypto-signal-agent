@@ -57569,3 +57569,33 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-23 12:30,XRP,15m,FVG_RETRACE,bear,,0.769,0.7712,,NY AM,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
 2026-12-23 12:30,XRP,15m,FVG_RETRACE,bear,,0.768,0.7688,,NY AM,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
 2026-12-23 12:30,XRP,15m,FVG_FILLED,bear,,0.768,0.7688,,NY AM,1h,TRANSITION,,smc-1.0,Binance
+2026-12-23 14:00,BTC,30m,CHOCH,bear,47034.02,,,0.523,NY AM,1h,TRANSITION,with displacement,smc-1.0,Binance
+2026-12-23 14:00,BTC,30m,ORDER_BLOCK,bear,,47153.34,47346.53,,NY AM,1h,TRANSITION,last bullish candle before the displacement,smc-1.0,Binance
+2026-12-23 13:45,BTC,15m,CHOCH,bear,47108.43,,,1.414,NY AM,1h,TRANSITION,with displacement,smc-1.0,Binance
+2026-12-23 13:45,BTC,15m,ORDER_BLOCK,bear,,47153.34,47315.13,,NY AM,1h,TRANSITION,last bullish candle before the displacement,smc-1.0,Binance
+2026-12-23 14:00,BTC,15m,FVG,bear,,46970.2,47153.34,1.058,NY AM,1h,TRANSITION,,smc-1.0,Binance
+2026-12-23 13:30,ETH,30m,SWEEP,bull,1513.38,,,0.126,NY AM,1h,UNCLEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-23 14:00,ETH,30m,BOS,bear,1513.38,,,0.491,NY AM,1h,UNCLEAR,with displacement,smc-1.0,Binance
+2026-12-23 14:00,ETH,30m,ORDER_BLOCK,bear,,1518.6,1527.82,,NY AM,1h,UNCLEAR,last bullish candle before the displacement,smc-1.0,Binance
+2026-12-23 13:15,ETH,15m,FVG_FILLED,bull,,1521.72,1523.33,,NY AM,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-23 13:30,ETH,15m,SWEEP,bull,1513.38,,,0.224,NY AM,1h,UNCLEAR,sell-side liquidity swept (equal lows),smc-1.0,Binance
+2026-12-23 13:45,ETH,15m,BOS,bear,1513.92,,,1.329,NY AM,1h,UNCLEAR,with displacement,smc-1.0,Binance
+2026-12-23 13:45,ETH,15m,ORDER_BLOCK,bear,,1523.33,1527.82,,NY AM,1h,UNCLEAR,last bullish candle before the displacement,smc-1.0,Binance
+2026-12-23 14:00,ETH,15m,FVG,bear,,1510.56,1512.23,0.274,NY AM,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-23 14:00,SOL,1h,FVG_FILLED,bull,,58.67,58.98,,NY AM,4h,UNCLEAR,,smc-1.0,Binance
+2026-12-23 14:00,SOL,30m,BOS,bear,58.77,,,0.433,NY AM,1h,RANGE,with displacement,smc-1.0,Binance
+2026-12-23 14:00,SOL,30m,ORDER_BLOCK,bear,,59.04,59.43,,NY AM,1h,RANGE,last bullish candle before the displacement,smc-1.0,Binance
+2026-12-23 14:00,SOL,30m,FVG_FILLED,bull,,58.64,58.78,,NY AM,1h,RANGE,,smc-1.0,Binance
+2026-12-23 13:45,SOL,15m,BOS,bear,58.77,,,0.955,NY AM,1h,RANGE,with displacement,smc-1.0,Binance
+2026-12-23 13:45,SOL,15m,ORDER_BLOCK,bear,,58.86,59.16,,NY AM,1h,RANGE,last bullish candle before the displacement,smc-1.0,Binance
+2026-12-23 14:00,SOL,15m,FVG,bear,,58.62,58.86,0.84,NY AM,1h,RANGE,,smc-1.0,Binance
+2026-12-23 14:00,XRP,1h,WEAK_BREAK,bear,0.7588,,,0.054,NY AM,4h,TRANSITION,no displacement,smc-1.0,Binance
+2026-12-23 14:00,XRP,1h,BREAKER_RETEST,bull,,0.7535,0.7584,,NY AM,4h,TRANSITION,failed order block retested from the other side,smc-1.0,Binance
+2026-12-23 14:00,XRP,30m,CHOCH,bear,0.7588,,,0.08,NY AM,1h,TRANSITION,with displacement,smc-1.0,Binance
+2026-12-23 14:00,XRP,30m,ORDER_BLOCK,bear,,0.7654,0.7698,,NY AM,1h,TRANSITION,last bullish candle before the displacement,smc-1.0,Binance
+2026-12-23 14:00,XRP,30m,FVG_RETRACE,bull,,0.7476,0.7579,,NY AM,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-23 13:30,XRP,15m,SWEEP,bull,0.7641,,,0.719,NY AM,1h,TRANSITION,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-23 13:45,XRP,15m,BOS,bear,0.7641,,,1.422,NY AM,1h,TRANSITION,with displacement,smc-1.0,Binance
+2026-12-23 13:45,XRP,15m,ORDER_BLOCK,bear,,0.7669,0.7698,,NY AM,1h,TRANSITION,last bullish candle before the displacement,smc-1.0,Binance
+2026-12-23 14:00,XRP,15m,FVG_RETRACE,bull,,0.7484,0.7579,,NY AM,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-23 14:00,XRP,15m,FVG,bear,,0.7605,0.7621,0.508,NY AM,1h,TRANSITION,,smc-1.0,Binance

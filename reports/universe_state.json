@@ -10,12 +10,13 @@
  "suspended": {
   "ZEC": "2026-12-23"
  },
- "runs": 1966,
+ "runs": 1967,
  "last_eligibility": {
   "BTC": [],
   "ETH": [],
   "ZEC": [
-   "big_move"
+   "big_move",
+   "volume_spike"
   ],
   "XRP": [],
   "SOL": [],
@@ -233,7 +234,9 @@
    "wash_volume"
   ],
   "ETH": [],
-  "ZEC": [],
+  "ZEC": [
+   "wash_volume"
+  ],
   "XRP": [],
   "SOL": [],
   "PROVE": [
