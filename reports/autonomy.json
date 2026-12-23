@@ -1,10 +1,9 @@
 {
  "version": 1,
- "utc": "2026-12-23 02:19",
+ "utc": "2026-12-23 02:29",
  "cases": {
   "ChatGPT daily": "Inspect scheduled task history, environment and repository connection. Recheck the task branch.",
-  "ChatGPT weekly": "Inspect scheduled task history, environment and repository connection. Recheck the task branch.",
-  "forward": "Check frozen panel coverage. Never backfill a missing day."
+  "ChatGPT weekly": "Inspect scheduled task history, environment and repository connection. Recheck the task branch."
  },
  "started": "2026-12-22 09:13",
  "tasks": {
@@ -37,10 +36,6 @@
   "ChatGPT weekly": {
    "note": "branch missing",
    "since": "2026-12-22 15:12"
-  },
-  "forward": {
-   "note": "verify daily coverage with /forward",
-   "since": "2026-12-22 09:13"
   }
  },
  "events": [
@@ -113,6 +108,11 @@
    "utc": "2026-12-23 01:13",
    "component": "ChatGPT briefing",
    "note": "submission refused"
+  },
+  {
+   "utc": "2026-12-23 02:29",
+   "component": "forward",
+   "note": "recovered"
   }
  ],
  "trials": [
@@ -138,12 +138,12 @@
    "status": "waiting"
   }
  ],
- "scan": "2026-12-23 02:18",
- "research": "2026-12-22 01:16",
+ "scan": "2026-12-23 02:27",
+ "research": "2026-12-23 01:16",
  "watcher": "2026-12-23 01:45",
- "records": 109,
+ "records": 111,
  "pending": 0,
- "days": 60,
+ "days": 61,
  "daily": {
   "2026-10-23": 0,
   "2026-10-24": 1,
@@ -204,7 +204,8 @@
   "2026-12-19": 1,
   "2026-12-20": 3,
   "2026-12-21": 1,
-  "2026-12-22": 1
+  "2026-12-22": 1,
+  "2026-12-23": 0
  },
  "new_cards": 58
 }

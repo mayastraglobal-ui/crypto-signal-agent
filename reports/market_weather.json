@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-23 02:18",
+ "utc": "2026-12-23 02:27",
  "verdict": {
   "code": "TURNING_UP",
   "icon": "\ud83c\udf24",
@@ -68,7 +68,7 @@
     "oi_24h_pct": 1.2,
     "label": "neutral"
    },
-   "change_24h": 4.17
+   "change_24h": 3.43
   },
   {
    "coin": "ETH",
@@ -117,7 +117,7 @@
     "oi_24h_pct": -1.3,
     "label": "neutral"
    },
-   "change_24h": 1.81
+   "change_24h": 1.1
   },
   {
    "coin": "SOL",
@@ -166,7 +166,7 @@
     "oi_24h_pct": 1.4,
     "label": "neutral"
    },
-   "change_24h": 1.75
+   "change_24h": 0.99
   },
   {
    "coin": "XRP",
@@ -215,32 +215,32 @@
     "oi_24h_pct": -7.2,
     "label": "neutral"
    },
-   "change_24h": 1.7
+   "change_24h": 1.11
   }
  ],
- "alts_vs_btc_24h": -2.42,
+ "alts_vs_btc_24h": -2.33,
  "fear_greed": {
   "value": 10,
   "label": "Extreme Fear",
   "yesterday": 12
  },
  "btc_dominance": {
-  "pct": 53.747,
-  "utc": "2026-12-23 02:18",
-  "ch24": 0.58,
-  "ch7": 0.44,
+  "pct": 53.787,
+  "utc": "2026-12-23 02:27",
+  "ch24": 0.62,
+  "ch7": 0.48,
   "read": "BTC up + BTC.D up: BTC leads, altcoins lag"
  },
  "events": [
   {
    "start_utc": "2026-12-23 13:30",
    "name": "US GDP (Third Estimate), 3rd Quarter 2026",
-   "hours": 11.2
+   "hours": 11.0
   },
   {
    "start_utc": "2026-12-23 13:30",
    "name": "US PCE / Personal Income and Outlays (Nov data)",
-   "hours": 11.2
+   "hours": 11.0
   }
  ],
  "blackout_now": [],
@@ -256,5 +256,5 @@
   "min_similar": 30
  },
  "note": "Explains the market. It never creates a signal and never changes a rule, a size or an approval.",
- "telegram": "\ud83c\udf24 <b>Market weather \u00b7 12-23 10:18 Beijing</b>\nVerdict: <b>Turning up - not confirmed</b>\nPrices are rising on the 1H chart (and on 15m / 30m), but the bigger trend (4H / 1D) has not turned yet. The trend strategies wait: a LONG alert comes only once 1H and 4H both point up.\n\nBTC price trend (daily chart): <b>SIDEWAYS \u00b7 -21.6% in 30 days</b>\nStrategy alerts (need 4H and 1H to agree): 1D WEAK_BEAR \u00b7 4H RANGE \u00b7 1H TRANSITION\nVolatility: high (daily range 5.4%, higher than 89% of the last year)\nUsual range: BTC usually moves \u00b11.5% in 24h; on 8 of 10 similar days it closed within \u00b13.3% (46,456 \u2013 49,612) - measured from the past, not a forecast\nCrowding: neutral (funding +0.0100%/8h, open interest +1.2% in 24h)\nAltcoins vs BTC (24h): -2.4%\nBTC dominance: 53.7% \u00b7 24h +0.58 pt \u00b7 7d +0.44 pt\n   BTC up + BTC.D up: BTC leads, altcoins lag\nMood (Fear & Greed): Extreme Fear 10\n\n<b>Coins</b>\n\u2197\ufe0f BTC: turning up (not confirmed)\n\u2197\ufe0f ETH: turning up (not confirmed)\n\ud83d\udd34 SOL: trend down\n\u2197\ufe0f XRP: turning up (not confirmed)\n\n<b>Events</b>\n\u2022 US GDP (Third Estimate), 3rd Quarter 2026 12-23 21:30 Beijing\n\u2022 US PCE / Personal Income and Outlays (Nov data) 12-23 21:30 Beijing\n\n\u26a0\ufe0f High-impact event within 24 hours: no new trades from 1 hour before to 1 hour after.\n\u26a0\ufe0f BTC&#x27;s daily range is high (top 11% of the year): stops need room - the alerts&#x27; size at your fixed % risk already gets smaller when the stop is wider.\n\nFits today: waiting for the confirmation - the LONG alerts then come by themselves; checking the stop of any open short\nAvoid: chasing the rally by hand before the confirmation; shorting into the rise\n\n<i>Explains the market only - it never creates a signal or changes your risk rules.</i>"
+ "telegram": "\ud83c\udf24 <b>Market weather \u00b7 12-23 10:27 Beijing</b>\nVerdict: <b>Turning up - not confirmed</b>\nPrices are rising on the 1H chart (and on 15m / 30m), but the bigger trend (4H / 1D) has not turned yet. The trend strategies wait: a LONG alert comes only once 1H and 4H both point up.\n\nBTC price trend (daily chart): <b>SIDEWAYS \u00b7 -21.6% in 30 days</b>\nStrategy alerts (need 4H and 1H to agree): 1D WEAK_BEAR \u00b7 4H RANGE \u00b7 1H TRANSITION\nVolatility: high (daily range 5.4%, higher than 89% of the last year)\nUsual range: BTC usually moves \u00b11.5% in 24h; on 8 of 10 similar days it closed within \u00b13.3% (46,456 \u2013 49,612) - measured from the past, not a forecast\nCrowding: neutral (funding +0.0100%/8h, open interest +1.2% in 24h)\nAltcoins vs BTC (24h): -2.3%\nBTC dominance: 53.8% \u00b7 24h +0.62 pt \u00b7 7d +0.48 pt\n   BTC up + BTC.D up: BTC leads, altcoins lag\nMood (Fear & Greed): Extreme Fear 10\n\n<b>Coins</b>\n\u2197\ufe0f BTC: turning up (not confirmed)\n\u2197\ufe0f ETH: turning up (not confirmed)\n\ud83d\udd34 SOL: trend down\n\u2197\ufe0f XRP: turning up (not confirmed)\n\n<b>Events</b>\n\u2022 US GDP (Third Estimate), 3rd Quarter 2026 12-23 21:30 Beijing\n\u2022 US PCE / Personal Income and Outlays (Nov data) 12-23 21:30 Beijing\n\n\u26a0\ufe0f High-impact event within 24 hours: no new trades from 1 hour before to 1 hour after.\n\u26a0\ufe0f BTC&#x27;s daily range is high (top 11% of the year): stops need room - the alerts&#x27; size at your fixed % risk already gets smaller when the stop is wider.\n\nFits today: waiting for the confirmation - the LONG alerts then come by themselves; checking the stop of any open short\nAvoid: chasing the rally by hand before the confirmation; shorting into the rise\n\n<i>Explains the market only - it never creates a signal or changes your risk rules.</i>"
 }
