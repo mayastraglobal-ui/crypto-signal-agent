@@ -1,14 +1,15 @@
 # Research monitor
 
-- Research monitor · 2026-12-23 03:12 UTC
-- Scanner 2026-12-23 03:11 · research 2026-12-23 01:16 UTC
-- PC heartbeat 2026-12-23 02:51 UTC
+- Research monitor · 2026-12-23 04:12 UTC
+- Scanner 2026-12-23 04:11 · research 2026-12-23 01:16 UTC
+- PC heartbeat 2026-12-23 03:55 UTC
 - ChatGPT briefing · submission refused since 2026-12-23 01:13
 - ChatGPT daily · submission refused since 2026-12-22 16:12
 - ChatGPT weekly · branch missing since 2026-12-22 15:12
 - ChatGPT briefing · last handled 2026-12-23 00:17 · due 2026-12-23 00:20 UTC
 - ChatGPT daily · last handled 2026-12-22 15:28 · due 2026-12-22 15:30 UTC
 - ChatGPT weekly · last handled unknown · due 2026-12-20 02:00 UTC
+- ChatGPT briefing · Inspect scheduled task history, environment and repository connection. Recheck the task branch.
 - ChatGPT daily · Inspect scheduled task history, environment and repository connection. Recheck the task branch.
 - ChatGPT weekly · Inspect scheduled task history, environment and repository connection. Recheck the task branch.
 - Check ChatGPT tasks for missing submissions and Brain runs for pending work.
