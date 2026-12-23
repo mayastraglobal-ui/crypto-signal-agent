@@ -1,16 +1,15 @@
 # Research monitor
 
-- Research monitor · 2026-12-23 00:12 UTC
-- Scanner 2026-12-23 00:11 · research 2026-12-22 01:16 UTC
-- PC heartbeat 2026-12-22 23:35 UTC
-- ChatGPT briefing · branch missing since 2026-12-22 15:12
+- Research monitor · 2026-12-23 01:13 UTC
+- Scanner 2026-12-23 01:11 · research 2026-12-22 01:16 UTC
+- PC heartbeat 2026-12-23 00:40 UTC
+- ChatGPT briefing · submission refused since 2026-12-23 01:13
 - ChatGPT daily · submission refused since 2026-12-22 16:12
 - ChatGPT weekly · branch missing since 2026-12-22 15:12
 - forward · verify daily coverage with /forward since 2026-12-22 09:13
-- ChatGPT briefing · last handled unknown · due 2026-12-22 00:20 UTC
+- ChatGPT briefing · last handled 2026-12-23 00:17 · due 2026-12-22 00:20 UTC
 - ChatGPT daily · last handled 2026-12-22 15:28 · due 2026-12-22 15:30 UTC
 - ChatGPT weekly · last handled unknown · due 2026-12-20 02:00 UTC
-- ChatGPT briefing · Inspect scheduled task history, environment and repository connection. Recheck the task branch.
 - ChatGPT daily · Inspect scheduled task history, environment and repository connection. Recheck the task branch.
 - ChatGPT weekly · Inspect scheduled task history, environment and repository connection. Recheck the task branch.
 - forward · Check frozen panel coverage. Never backfill a missing day.
@@ -24,6 +23,7 @@
 ## Recent changes
 
 - Recent changes since 2026-12-22 09:13 UTC (up to 90 days)
+- 2026-12-23 01:13 · ChatGPT briefing · submission refused
 - 2026-12-22 16:12 · ChatGPT daily · submission refused
 - 2026-12-22 15:12 · PC · recovered
 - 2026-12-22 15:12 · Claude weekly · provider retired

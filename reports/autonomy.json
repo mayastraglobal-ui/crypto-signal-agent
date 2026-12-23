@@ -1,8 +1,7 @@
 {
  "version": 1,
- "utc": "2026-12-23 00:12",
+ "utc": "2026-12-23 01:13",
  "cases": {
-  "ChatGPT briefing": "Inspect scheduled task history, environment and repository connection. Recheck the task branch.",
   "ChatGPT daily": "Inspect scheduled task history, environment and repository connection. Recheck the task branch.",
   "ChatGPT weekly": "Inspect scheduled task history, environment and repository connection. Recheck the task branch.",
   "forward": "Check frozen panel coverage. Never backfill a missing day."
@@ -10,8 +9,8 @@
  "started": "2026-12-22 09:13",
  "tasks": {
   "briefing": {
-   "status": "branch missing",
-   "handled": null,
+   "status": "submission refused",
+   "handled": "2026-12-23 00:17",
    "expected": "2026-12-22 00:20"
   },
   "daily": {
@@ -28,8 +27,8 @@
  "briefing_risk": "no veto",
  "issues": {
   "ChatGPT briefing": {
-   "note": "branch missing",
-   "since": "2026-12-22 15:12"
+   "note": "submission refused",
+   "since": "2026-12-23 01:13"
   },
   "ChatGPT daily": {
    "note": "submission refused",
@@ -109,6 +108,11 @@
    "utc": "2026-12-22 16:12",
    "component": "ChatGPT daily",
    "note": "submission refused"
+  },
+  {
+   "utc": "2026-12-23 01:13",
+   "component": "ChatGPT briefing",
+   "note": "submission refused"
   }
  ],
  "trials": [
@@ -134,9 +138,9 @@
    "status": "waiting"
   }
  ],
- "scan": "2026-12-23 00:11",
+ "scan": "2026-12-23 01:11",
  "research": "2026-12-22 01:16",
- "watcher": "2026-12-22 23:35",
+ "watcher": "2026-12-23 00:40",
  "records": 109,
  "pending": 0,
  "days": 60,
