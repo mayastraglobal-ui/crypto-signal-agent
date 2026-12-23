@@ -2103,3 +2103,6 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 
 ## 2026-12-23 18:10 UTC
 - **FLAG** ZEC - possible wash volume: 24h volume is 1,126x the 1% order-book depth (flag only, not excluded)
+
+## 2026-12-23 21:11 UTC
+- **EXCLUDED** ZEC - suspended for the rest of the UTC day (moved more than ±25% earlier today)
