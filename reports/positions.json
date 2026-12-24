@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-24 16:11",
+ "generated_utc": "2026-12-24 17:11",
  "book": {
-  "utc": "2026-12-24 16:11",
-  "beijing": "2026-12-25 00:11",
+  "utc": "2026-12-24 17:11",
+  "beijing": "2026-12-25 01:11",
   "active": [],
   "awaiting": [],
   "paper": [
@@ -38,7 +38,7 @@
   "empty": false
  },
  "text": [
-  "POSITION BOOK \u2014 2026-12-24 16:11 UTC / 2026-12-25 00:11 Beijing",
+  "POSITION BOOK \u2014 2026-12-24 17:11 UTC / 2026-12-25 01:11 Beijing",
   "Active:    none",
   "Awaiting:  none",
   "Paper:     ZEC \u00b7 LONG \u00b7 4h \u00b7 P12-LEADER-V2 v1.0 \u00b7 entry 768.7000 \u00b7 stop 715.7349 \u00b7 open +0.00R \u00b7 HOLD (VALIDATION)",
@@ -134,6 +134,17 @@
    "state": "SETUP_FORMING",
    "rules_true": "2/3",
    "missing": "lead_rank(3) == 1"
+  },
+  {
+   "coin": "ZEC",
+   "tf": "1h",
+   "strategy": "P03-FIB-PULLBACK-V5",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "LONG",
+   "state": "SETUP_FORMING",
+   "rules_true": "4/5",
+   "missing": "low <= fib_500"
   },
   {
    "coin": "BTC",
@@ -528,7 +539,7 @@
    "stage": "PAPER_TRADING",
    "direction": "LONG",
    "state": "WATCH",
-   "rules_true": "3/5",
+   "rules_true": "2/5",
    "missing": null
   },
   {
@@ -651,17 +662,6 @@
    "state": "WATCH",
    "rules_true": "0/1",
    "missing": "close < 0"
-  },
-  {
-   "coin": "ZEC",
-   "tf": "1h",
-   "strategy": "P03-FIB-PULLBACK-V5",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "LONG",
-   "state": "WATCH",
-   "rules_true": "3/5",
-   "missing": null
   },
   {
    "coin": "ZEC",
@@ -785,45 +785,5 @@
    "missing": "close < 0"
   }
  ],
- "events_this_run": [
-  {
-   "time_utc": "2026-12-24 16:11",
-   "id": "ZEC-4h-P12-LEADER-V1-2026-12-24 15:59",
-   "coin": "ZEC",
-   "tf": "4h",
-   "strategy": "P12-LEADER-V1",
-   "version": "1.0",
-   "stage": "TEST",
-   "from_state": "",
-   "to_state": "AWAITING_FILL",
-   "price": 759.8724753822537,
-   "note": "4h signal closed - limit order placed"
-  },
-  {
-   "time_utc": "2026-12-24 16:11",
-   "id": "ZEC-4h-P12-LEADER-V2-2026-12-24 15:59",
-   "coin": "ZEC",
-   "tf": "4h",
-   "strategy": "P12-LEADER-V2",
-   "version": "1.0",
-   "stage": "VALIDATION",
-   "from_state": "",
-   "to_state": "ENTRY_TRIGGERED",
-   "price": 768.7,
-   "note": "4h signal candle closed"
-  },
-  {
-   "time_utc": "2026-12-24 16:11",
-   "id": "ZEC-4h-P12-LEADER-V2-2026-12-24 15:59",
-   "coin": "ZEC",
-   "tf": "4h",
-   "strategy": "P12-LEADER-V2",
-   "version": "1.0",
-   "stage": "VALIDATION",
-   "from_state": "ENTRY_TRIGGERED",
-   "to_state": "POSITION_ACTIVE",
-   "price": 768.7,
-   "note": ""
-  }
- ]
+ "events_this_run": []
 }
