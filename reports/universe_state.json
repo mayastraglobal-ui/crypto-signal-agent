@@ -5,18 +5,16 @@
   "SOL",
   "XRP"
  ],
- "in_streak": {},
- "out_streak": {},
- "suspended": {
-  "ZEC": "2026-12-23"
+ "in_streak": {
+  "ZEC": 1
  },
- "runs": 1976,
+ "out_streak": {},
+ "suspended": {},
+ "runs": 1977,
  "last_eligibility": {
   "BTC": [],
   "ETH": [],
-  "ZEC": [
-   "big_move"
-  ],
+  "ZEC": [],
   "XRP": [],
   "SOL": [],
   "PROVE": [
@@ -171,8 +169,7 @@
    "volume_7d"
   ],
   "U": [
-   "stablecoin",
-   "volume_7d"
+   "stablecoin"
   ],
   "INTCB": [
    "big_move",

@@ -2106,3 +2106,7 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 
 ## 2026-12-23 21:11 UTC
 - **EXCLUDED** ZEC - suspended for the rest of the UTC day (moved more than ±25% earlier today)
+
+## 2026-12-24 00:11 UTC
+- **ELIGIBLE** ZEC - passes every rule again
+- **EXCLUDED** U - behaves like a stablecoin (price stayed within ±0.06% for 30 days)

@@ -1,12 +1,12 @@
 {
  "version": 1,
- "day_ms": 1797897600000,
- "day": "2026-12-22",
- "updated_utc": "2026-12-23 00:12",
+ "day_ms": 1797984000000,
+ "day": "2026-12-23",
+ "updated_utc": "2026-12-24 00:13",
  "started": "2026-10-28",
  "start_capital": 1000.0,
- "equity": 954.48,
- "invested_usd": 121.2,
+ "equity": 950.26,
+ "invested_usd": 90.5,
  "weights": {
   "BNB": 0.2222,
   "BTC": 0.1111,
@@ -14,27 +14,27 @@
   "SOL": 0.1111,
   "SUI": 0.0,
   "XRP": 0.0,
-  "ZEC": 0.2222
+  "ZEC": 0.0
  },
  "coins": {
   "BNB": {
    "on": 2,
    "n": 9,
    "weight": 0.2222,
-   "yesterday": 0.1111,
-   "price": 461.2,
-   "usd": 30.3,
-   "change_usd": 15.15,
+   "yesterday": 0.2222,
+   "price": 454.0,
+   "usd": 30.17,
+   "change_usd": 0.0,
    "longest_on": 10
   },
   "BTC": {
    "on": 1,
    "n": 9,
    "weight": 0.1111,
-   "yesterday": 0.0,
-   "price": 48033.77,
-   "usd": 15.15,
-   "change_usd": 15.15,
+   "yesterday": 0.1111,
+   "price": 47067.71,
+   "usd": 15.08,
+   "change_usd": 0.0,
    "longest_on": 5
   },
   "ETH": {
@@ -42,8 +42,8 @@
    "n": 9,
    "weight": 0.2222,
    "yesterday": 0.2222,
-   "price": 1546.79,
-   "usd": 30.3,
+   "price": 1526.26,
+   "usd": 30.17,
    "change_usd": 0.0,
    "longest_on": 10
   },
@@ -52,8 +52,8 @@
    "n": 9,
    "weight": 0.1111,
    "yesterday": 0.1111,
-   "price": 60.41,
-   "usd": 15.15,
+   "price": 59.24,
+   "usd": 15.08,
    "change_usd": 0.0,
    "longest_on": 5
   },
@@ -62,7 +62,7 @@
    "n": 9,
    "weight": 0.0,
    "yesterday": 0.0,
-   "price": 0.5779,
+   "price": 0.5735,
    "usd": 0.0,
    "change_usd": 0.0,
    "longest_on": 0
@@ -72,20 +72,20 @@
    "n": 9,
    "weight": 0.0,
    "yesterday": 0.0,
-   "price": 0.7795,
+   "price": 0.7752,
    "usd": 0.0,
    "change_usd": 0.0,
    "longest_on": 0
   },
   "ZEC": {
-   "on": 2,
+   "on": 0,
    "n": 9,
-   "weight": 0.2222,
-   "yesterday": 0.0,
-   "price": 782.1,
-   "usd": 30.3,
-   "change_usd": 30.3,
-   "longest_on": 10
+   "weight": 0.0,
+   "yesterday": 0.2222,
+   "price": 712.8,
+   "usd": 0.0,
+   "change_usd": -30.17,
+   "longest_on": 0
   }
  },
  "history": [
@@ -872,6 +872,20 @@
     "XRP": 0.0,
     "ZEC": 0.2222
    }
+  },
+  {
+   "day": "2026-12-23",
+   "equity": 950.26,
+   "ret_pct": -0.443,
+   "weights": {
+    "BNB": 0.2222,
+    "BTC": 0.1111,
+    "ETH": 0.2222,
+    "SOL": 0.1111,
+    "SUI": 0.0,
+    "XRP": 0.0,
+    "ZEC": 0.0
+   }
   }
  ],
  "lookbacks": [
@@ -886,16 +900,16 @@
   360
  ],
  "backtest": {
-  "since": "2024-03-29",
+  "since": "2024-03-30",
   "days": 999,
   "portfolio": {
-   "cagr_pct": 24.3,
+   "cagr_pct": 24.2,
    "sharpe": 1.22,
    "max_dd_pct": 17.2
   },
   "hold": {
-   "cagr_pct": 12.6,
-   "sharpe": 0.5,
+   "cagr_pct": 11.9,
+   "sharpe": 0.49,
    "max_dd_pct": 55.6
   }
  },
