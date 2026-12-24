@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-24 15:13",
+ "utc": "2026-12-24 16:12",
  "replay_utc": "2026-12-21 17:12",
  "stages": {
   "LIVE": {
@@ -86,7 +86,19 @@
     "ready": true,
     "tree": "learning"
    },
-   "recent": [],
+   "recent": [
+    {
+     "time": "2026-12-24 15:59",
+     "name": "ZEC LONG P12-LEADER-V2@1.0 4h",
+     "status": "OPEN",
+     "score": [
+      -0.55687,
+      0.38049
+     ],
+     "tree": "learning",
+     "minutes": 20
+    }
+   ],
    "check": {},
    "replay": {
     "cutoff": "2026-12-06 11:59",
@@ -107,6 +119,17 @@
     "tree": "eligible"
    },
    "recent": [
+    {
+     "time": "2026-12-24 15:59",
+     "name": "ZEC LONG P12-LEADER-V1@1.0 4h",
+     "status": "OPEN",
+     "score": [
+      1.05919,
+      0.52103
+     ],
+     "tree": "shadow",
+     "minutes": 164
+    },
     {
      "time": "2026-12-24 14:59",
      "name": "XRP LONG P04-MACD-SUPERTREND-V5@1.0 30m",
