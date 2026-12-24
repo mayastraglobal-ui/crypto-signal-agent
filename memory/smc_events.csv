@@ -57961,3 +57961,19 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-24 09:00,ZEC,30m,SWEEP,bear,735.3,,,0.133,London,1h,UNCLEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
 2026-12-24 08:30,ZEC,15m,BOS,bull,728.9,,,0.08,London,1h,UNCLEAR,no displacement,smc-1.0,Binance
 2026-12-24 08:45,ZEC,15m,SWEEP,bear,735.3,,,0.219,London,1h,UNCLEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-24 10:00,BTC,1h,FVG,bull,,47889.99,48048.39,0.412,London,4h,UNCLEAR,,smc-1.0,Binance
+2026-12-24 09:45,BTC,15m,SWEEP,bear,48282.4,,,0.428,London,1h,RANGE,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-24 10:00,ETH,1h,FVG,bull,,1555.58,1565.75,0.734,London,4h,UNCLEAR,,smc-1.0,Binance
+2026-12-24 10:00,SOL,1h,SWEEP,bear,60.52,,,0.216,London,4h,UNCLEAR,buy-side liquidity swept (PDH),smc-1.0,Binance
+2026-12-24 10:00,SOL,1h,FVG_RETRACE,bear,,60.52,60.89,,London,4h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-24 10:00,SOL,1h,FVG,bull,,59.86,60.08,0.395,London,4h,UNCLEAR,,smc-1.0,Binance
+2026-12-24 09:30,SOL,30m,FVG_RETRACE,bull,,59.86,60.09,,London,1h,WEAK_BULL,first retrace into the gap,smc-1.0,Binance
+2026-12-24 10:00,SOL,30m,SWEEP,bear,60.52,,,0.326,London,1h,WEAK_BULL,buy-side liquidity swept (PDH),smc-1.0,Binance
+2026-12-24 09:45,SOL,15m,SWEEP,bear,60.52,,,0.492,London,1h,WEAK_BULL,buy-side liquidity swept (PDH),smc-1.0,Binance
+2026-12-24 10:00,ZEC,1h,BOS,bull,735.3,,,1.943,London,4h,TRANSITION,with displacement,smc-1.0,Binance
+2026-12-24 10:00,ZEC,1h,ORDER_BLOCK,bull,,719.4,728.9,,London,4h,TRANSITION,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-24 10:00,ZEC,1h,FVG_RETRACE,bear,,761.1,776.5,,London,4h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-24 10:00,ZEC,30m,OB_INVALID,bear,,724.1,736.6,,London,1h,UNCLEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-24 09:45,ZEC,15m,BOS,bull,736.4,,,0.909,London,1h,UNCLEAR,with displacement,smc-1.0,Binance
+2026-12-24 09:45,ZEC,15m,ORDER_BLOCK,bull,,726.4,731.3,,London,1h,UNCLEAR,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-24 10:00,ZEC,15m,FVG,bull,,730.9,740.5,1.311,London,1h,UNCLEAR,,smc-1.0,Binance
