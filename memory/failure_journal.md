@@ -2826,3 +2826,11 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
   - at entry: session outside killzones, conditions: range_market, no_displacement, wrong_session
   - what happened: volatility_spike, false_breakout
   - root cause / fix: (review)
+
+### XRP LONG 30m P04-MACD-SUPERTREND-V5 v1.0 - SL -1.11R
+- timestamp: 2026-12-24 19:11 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: TEST result -1.11R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P04-MACD-SUPERTREND-V5 v1.0 · asset: XRP · timeframe: 30m · regime: STRONG_BULL · review: 2026-12-31
+  - signal 2026-12-24 14:59 UTC, closed 2026-12-24 18:59 UTC, stage TEST
+  - MAE -1.15R / MFE +1.19R
+  - at entry: session NY AM, conditions: overextended_entry, late_entry
+  - what happened: false_breakout
+  - root cause / fix: (review)
