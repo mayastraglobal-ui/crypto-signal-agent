@@ -4511,3 +4511,42 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
   - TRD-H4-PULLBACK-noT4 v1.0 15m: blocked by the permission gate
   - TRD-H4-PULLBACK-noT4 v1.0 5m: blocked by the permission gate
   - liquidity_sweep_reversal v1.0 5m: blocked by the permission gate
+
+### BTC up +5.3% (5.9x ATR), 2026-12-22 17:00 -> 2026-12-23 03:00
+- timestamp: 2026-12-24 01:16 UTC · source: engine: daily research run · evidence: FACT: move of 5.9x the 1H ATR within 12 hours; 293 strategy / timeframe tests checked · confidence: measured on closed candles · strategy: all · asset: BTC · timeframe: 1h · regime: RANGE · review: 2026-12-31
+  - verdict: a setup existed but was filtered out (see which gate) - do NOT change a rule because of one move
+  - P03-FIB-PULLBACK-V2 v1.0 15m: blocked by the permission gate
+  - P03-FIB-PULLBACK-V5 v1.0 15m: blocked by the permission gate
+  - P03-FIB-PULLBACK-V5-S2 v1.0 15m: blocked by the permission gate
+  - P07-SQUEEZE-RETEST-V1-S2 v1.0 4h: blocked by the regime gate
+  - P07-SQUEEZE-RETEST-V4-S2 v1.0 4h: blocked by the regime gate
+  - TRD-H4-BREAKOUT-noT4 v1.0 5m: blocked by the permission gate
+  - TRD-H4-PULLBACK-noT4 v1.0 15m: blocked by the permission gate
+  - TRD-H4-PULLBACK-noT4 v1.0 1h: blocked by the permission gate
+  - TRD-H4-PULLBACK-noT4 v1.0 30m: blocked by the permission gate
+  - TRD-H4-PULLBACK-noT4 v1.0 5m: blocked by the permission gate
+  - ema_9_21_cross v1.0 5m: blocked by the permission gate
+
+### ZEC up +22.9% (13.3x ATR), 2026-12-22 17:00 -> 2026-12-23 03:00
+- timestamp: 2026-12-24 01:16 UTC · source: engine: daily research run · evidence: FACT: move of 13.3x the 1H ATR within 12 hours; 293 strategy / timeframe tests checked · confidence: measured on closed candles · strategy: all · asset: ZEC · timeframe: 1h · regime: WEAK_BEAR · review: 2026-12-31
+  - verdict: identifiable: at least one strategy had a valid signal before the move
+  - P01-BREAKOUT-V2-FDISP-FRETEST-S1 v1.0 15m: blocked by the permission gate
+  - P01-BREAKOUT-V2-FDISP-S1 v1.0 15m: blocked by the permission gate
+  - PB-B-APLUS v1.0 15m: no valid stop / target
+  - PB-B-APLUS v1.0 5m: no valid stop / target
+  - PB-B-GRADED v1.0 15m: no valid stop / target
+  - PB-B-GRADED v1.0 5m: no valid stop / target
+  - PB-B-SWEEP v1.0 5m: signal
+  - PB-B-SWEEP-15M v1.0 15m: no valid stop / target
+  - PB-B-SWEEP-LIMIT v1.0 5m: no valid stop / target
+  - PB-B-SWEEP-noCVD v1.0 5m: signal
+  - S5-SWEEP-MSS-FVG-noSMC v1.0 15m: blocked by the permission gate
+  - S7-SILVER-BULLET v1.0 15m: blocked by the permission gate
+  - S7-SILVER-BULLET-5M v1.0 15m: blocked by the permission gate
+  - S7-SILVER-BULLET-noSMC v1.0 15m: blocked by the permission gate
+  - S8-PDH-PDL-SWEEP-noSMC v1.0 1h: blocked by the permission gate
+  - S8-PDH-PDL-SWEEP-noSMC v1.0 30m: blocked by the permission gate
+  - TRD-H4-PULLBACK-noT4 v1.0 15m: blocked by the permission gate
+  - TRD-H4-PULLBACK-noT4 v1.0 5m: blocked by the permission gate
+  - liquidity_sweep_reversal v1.0 15m: blocked by the permission gate
+  - liquidity_sweep_reversal v1.0 5m: blocked by the permission gate
