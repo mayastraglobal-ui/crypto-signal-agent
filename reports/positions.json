@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-24 12:16",
+ "generated_utc": "2026-12-24 13:12",
  "book": {
-  "utc": "2026-12-24 12:16",
-  "beijing": "2026-12-24 20:16",
+  "utc": "2026-12-24 13:12",
+  "beijing": "2026-12-24 21:12",
   "active": [],
   "awaiting": [],
   "paper": [],
@@ -20,7 +20,7 @@
   "empty": true
  },
  "text": [
-  "POSITION BOOK \u2014 2026-12-24 12:16 UTC / 2026-12-24 20:16 Beijing",
+  "POSITION BOOK \u2014 2026-12-24 13:12 UTC / 2026-12-24 21:12 Beijing",
   "No open or pending positions.",
   "Day: +0.00R (limit -3R) \u00b7 Week: +0.00R (limit -6R) \u00b7 Heat: 0/3",
   "Risk:      no halt \u00b7 risk per trade 0.5%"
@@ -60,7 +60,7 @@
  },
  "watching": [
   {
-   "coin": "XRP",
+   "coin": "ETH",
    "tf": "1h",
    "strategy": "P03-FIB-PULLBACK-V5",
    "version": "1.0",
@@ -226,17 +226,6 @@
   },
   {
    "coin": "ETH",
-   "tf": "1h",
-   "strategy": "P03-FIB-PULLBACK-V5",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "LONG",
-   "state": "WATCH",
-   "rules_true": "3/5",
-   "missing": null
-  },
-  {
-   "coin": "ETH",
    "tf": "4h",
    "strategy": "P13-TURTLE-V3-S2",
    "version": "1.0",
@@ -509,6 +498,17 @@
    "state": "WATCH",
    "rules_true": "0/1",
    "missing": "close < 0"
+  },
+  {
+   "coin": "XRP",
+   "tf": "1h",
+   "strategy": "P03-FIB-PULLBACK-V5",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "LONG",
+   "state": "WATCH",
+   "rules_true": "3/5",
+   "missing": null
   },
   {
    "coin": "XRP",
