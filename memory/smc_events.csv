@@ -58008,3 +58008,19 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-24 13:00,SOL,30m,BOS,bull,60.64,,,0.059,NY AM,1h,WEAK_BULL,no displacement,smc-1.0,Binance
 2026-12-24 12:30,SOL,15m,SWEEP,bear,60.64,,,0.168,NY AM,1h,WEAK_BULL,buy-side liquidity swept (swing high),smc-1.0,Binance
 2026-12-24 13:00,SOL,15m,BOS,bull,60.64,,,0.089,NY AM,1h,WEAK_BULL,no displacement,smc-1.0,Binance
+2026-12-24 14:00,ETH,1h,SWEEP,bear,1576.26,,,0.165,NY AM,4h,UNCLEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-24 13:30,ETH,30m,SWEEP,bear,1576.26,,,0.249,NY AM,1h,WEAK_BULL,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-24 13:15,ETH,15m,SWEEP,bear,1576.26,,,0.363,NY AM,1h,WEAK_BULL,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-24 14:00,SOL,1h,FVG_FILLED,bear,,60.52,60.89,,NY AM,4h,UNCLEAR,,smc-1.0,Binance
+2026-12-24 13:15,SOL,15m,FVG_RETRACE,bear,,60.82,61.07,,NY AM,1h,WEAK_BULL,first retrace into the gap,smc-1.0,Binance
+2026-12-24 14:00,XRP,1h,SWEEP,bear,0.7942,,,0.137,NY AM,4h,TRANSITION,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-24 14:00,XRP,30m,SWEEP,bear,0.7942,,,0.194,NY AM,1h,WEAK_BULL,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-24 14:00,XRP,30m,FVG,bull,,0.7884,0.7903,0.457,NY AM,1h,WEAK_BULL,,smc-1.0,Binance
+2026-12-24 13:15,XRP,15m,SWEEP,bear,0.7909,,,0.87,NY AM,1h,WEAK_BULL,buy-side liquidity swept (equal highs),smc-1.0,Binance
+2026-12-24 13:30,XRP,15m,BOS,bull,0.7909,,,0.375,NY AM,1h,WEAK_BULL,no displacement,smc-1.0,Binance
+2026-12-24 13:30,XRP,15m,FVG,bull,,0.7884,0.7901,0.574,NY AM,1h,WEAK_BULL,,smc-1.0,Binance
+2026-12-24 13:45,XRP,15m,SWEEP,bear,0.7942,,,0.27,NY AM,1h,WEAK_BULL,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-24 13:15,ZEC,15m,SWEEP,bear,756.4,,,0.162,NY AM,1h,TRANSITION,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-24 13:30,ZEC,15m,BOS,bull,756.4,,,0.32,NY AM,1h,TRANSITION,with displacement,smc-1.0,Binance
+2026-12-24 13:30,ZEC,15m,ORDER_BLOCK,bull,,748.8,757.6,,NY AM,1h,TRANSITION,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-24 13:45,ZEC,15m,OB_RETEST,bull,,748.8,757.6,,NY AM,1h,TRANSITION,first return into the order block,smc-1.0,Binance
