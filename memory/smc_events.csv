@@ -58102,3 +58102,14 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-24 16:00,ZEC,15m,OB_RETEST,bull,,753.3,760.5,,Silver Bullet,1h,STRONG_BULL,first return into the order block,smc-1.0,Binance
 2026-12-24 17:00,BTC,1h,FVG,bull,,49146.67,49348.62,0.437,,4h,TRANSITION,,smc-1.0,Binance
 2026-12-24 16:30,BTC,15m,SWEEP,bear,49907.81,,,0.17,,1h,WEAK_BULL,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-24 18:00,ETH,15m,SWEEP,bull,1567.58,,,0.234,,1h,STRONG_BULL,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-24 18:00,ETH,15m,OB_RETEST,bull,,1557.39,1567.46,,,1h,STRONG_BULL,first return into the order block,smc-1.0,Binance
+2026-12-24 18:00,ETH,15m,FVG_FILLED,bull,,1567.46,1574.3,,,1h,STRONG_BULL,,smc-1.0,Binance
+2026-12-24 18:00,SOL,15m,SWEEP,bull,60.95,,,0.31,,1h,STRONG_BULL,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-24 18:00,XRP,1h,FVG_RETRACE,bull,,0.795,0.8103,,,4h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-24 18:00,XRP,30m,FVG_RETRACE,bull,,0.7997,0.8103,,,1h,STRONG_BULL,first retrace into the gap,smc-1.0,Binance
+2026-12-24 17:45,XRP,15m,FVG_RETRACE,bull,,0.7993,0.8103,,,1h,STRONG_BULL,first retrace into the gap,smc-1.0,Binance
+2026-12-24 18:00,ZEC,1h,SWEEP,bear,784.5,,,0.84,,4h,TRANSITION,buy-side liquidity swept (PDH),smc-1.0,Binance
+2026-12-24 18:00,ZEC,30m,SWEEP,bear,784.5,,,1.163,,1h,STRONG_BULL,"buy-side liquidity swept (PDH, swing high)",smc-1.0,Binance
+2026-12-24 17:45,ZEC,15m,BOS,bull,783.8,,,0.957,,1h,STRONG_BULL,with displacement,smc-1.0,Binance
+2026-12-24 17:45,ZEC,15m,ORDER_BLOCK,bull,,770.5,775.7,,,1h,STRONG_BULL,last bearish candle before the displacement,smc-1.0,Binance
