@@ -1,6 +1,6 @@
 # Champion and challenger tests
 
-Updated 2026-12-24 02:27 UTC. Research only. LIVE simulations include blocked plans. Forward comparisons use matched triggers. No replacement or trade is authorized.
+Updated 2026-12-24 03:11 UTC. Research only. LIVE simulations include blocked plans. Forward comparisons use matched triggers. No replacement or trade is authorized.
 
 LIVE · donchian_breakout@1.0|4h has no direct PAPER challenger.
 
@@ -36,7 +36,7 @@ LIVE · donchian_breakout@1.0|4h has no direct PAPER challenger.
 - Historical results after costs
 - History from 2017-10-09 → 2017-10-09
 - Net per trade · +0.260R → +0.268R
-- Held out · +0.233R → +0.192R
+- Held out · +0.231R → +0.189R
 - Cost stress · +0.230R → +0.251R
 - Max drawdown (loss) · 19.80R → 24.30R
 - All costed challenger PAPER fills · -0.261R average (16)
@@ -59,7 +59,7 @@ LIVE · donchian_breakout@1.0|4h has no direct PAPER challenger.
 - Historical results after costs
 - History from 2017-11-02 → 2017-11-02
 - Net per trade · +0.239R → +0.232R
-- Held out · +0.218R → +0.220R
+- Held out · +0.214R → +0.217R
 - Cost stress · +0.224R → +0.216R
 - Max drawdown (loss) · 19.10R → 20.50R
 - All costed challenger PAPER fills · — average (0)
@@ -82,7 +82,7 @@ LIVE · donchian_breakout@1.0|4h has no direct PAPER challenger.
 - Historical results after costs
 - History from 2017-11-02 → 2017-10-09
 - Net per trade · +0.239R → +0.248R
-- Held out · +0.218R → +0.162R
+- Held out · +0.214R → +0.159R
 - Cost stress · +0.224R → +0.230R
 - Max drawdown (loss) · 19.10R → 29.10R
 - All costed challenger PAPER fills · -1.031R average (3)
@@ -105,7 +105,7 @@ LIVE · donchian_breakout@1.0|4h has no direct PAPER challenger.
 - Historical results after costs
 - History from 2017-11-02 → 2017-11-02
 - Net per trade · +0.239R → +0.239R
-- Held out · +0.245R → +0.218R
+- Held out · +0.241R → +0.214R
 - Cost stress · +0.211R → +0.224R
 - Max drawdown (loss) · 16.00R → 19.10R
 - All costed challenger PAPER fills · — average (0)

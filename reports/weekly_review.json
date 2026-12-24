@@ -94,32 +94,32 @@
    "sd": 1.468
   },
   "yours": {
-   "n": 77,
+   "n": 76,
    "wins": 38,
-   "win_rate": 49.4,
-   "avg_r": 0.334,
-   "total_r": 25.71,
+   "win_rate": 50.0,
+   "avg_r": 0.352,
+   "total_r": 26.76,
    "max_dd_r": 10.48,
    "cur_loss_run": 11,
    "max_loss_run": 11,
-   "sd": 1.437
+   "sd": 1.438
   },
   "silent": {
-   "n": 289,
-   "wins": 103,
-   "win_rate": 35.6,
-   "avg_r": 0.045,
-   "total_r": 12.88,
-   "max_dd_r": 42.06,
+   "n": 297,
+   "wins": 105,
+   "win_rate": 35.4,
+   "avg_r": 0.034,
+   "total_r": 10.1,
+   "max_dd_r": 43.1,
    "cur_loss_run": 0,
    "max_loss_run": 17,
-   "sd": 1.482
+   "sd": 1.477
   },
   "alerts_known": true,
   "paused": []
  },
  "week": "2026-W52",
- "utc": "2026-12-24 02:27",
+ "utc": "2026-12-24 03:11",
  "final": false,
  "rows": [
   {
@@ -272,7 +272,7 @@
     "win_rate": 39.9
    },
    "confidence": "-0.35R over 8 trades: too early to say anything",
-   "sent": true
+   "sent": false
   },
   {
    "key": "P01-BREAKOUT-V1@1.0|4h",
@@ -3433,9 +3433,9 @@
     }
    },
    "backtest": {
-    "n": 117,
-    "avg_r": 0.398,
-    "win_rate": 50.4
+    "n": 118,
+    "avg_r": 0.386,
+    "win_rate": 50.0
    },
    "confidence": "-1.02R over 2 trades: too early to say anything",
    "sent": true
@@ -3906,7 +3906,7 @@
   },
   {
    "ok": true,
-   "text": "hourly scan: last run 2026-12-24 02:27 UTC"
+   "text": "hourly scan: last run 2026-12-24 03:11 UTC"
   },
   {
    "ok": true,
@@ -3914,7 +3914,7 @@
   },
   {
    "ok": true,
-   "text": "live watcher: last heartbeat 2026-12-24 00:35 UTC (37 min ago)"
+   "text": "live watcher: last heartbeat 2026-12-24 01:40 UTC (48 min ago)"
   },
   {
    "ok": true,
@@ -3937,18 +3937,18 @@
    "week_total_r": 0.0
   },
   "YOURS": {
-   "n": 78,
-   "total_r": 25.86,
-   "avg_r": 0.332,
-   "week_n": 3,
-   "week_total_r": -3.11
+   "n": 70,
+   "total_r": 28.63,
+   "avg_r": 0.409,
+   "week_n": 2,
+   "week_total_r": -2.08
   },
   "SILENT": {
-   "n": 289,
-   "total_r": 12.89,
-   "avg_r": 0.045,
-   "week_n": 4,
-   "week_total_r": -1.2
+   "n": 297,
+   "total_r": 10.12,
+   "avg_r": 0.034,
+   "week_n": 5,
+   "week_total_r": -2.23
   },
   "known": true
  },
@@ -3960,11 +3960,11 @@
   "new": 0,
   "retired": [],
   "lines": [
-   "P01-BREAKOUT-V1-FRETEST@1.0 4h (RETEST for false_breakout): +0.23R vs parent +0.19R, unseen +0.13R vs +0.13R - passed",
-   "P01-BREAKOUT-V2-FDISP-FNOTEXT@1.0 30m (NOTEXT for overextended_entry): +0.27R vs parent +0.05R, unseen +0.44R vs +0.19R - helped",
-   "P01-BREAKOUT-V2-FDISP-FRETEST@1.0 30m (RETEST for overextended_entry): +0.14R vs parent +0.05R, unseen +0.30R vs +0.19R - helped",
-   "P01-BREAKOUT-V2-FDISP@1.0 30m (DISP for false_breakout): +0.05R vs parent +0.01R, unseen +0.19R vs +0.13R - helped",
-   "P01-BREAKOUT-V2-FRETEST@1.0 30m (RETEST for false_breakout): +0.07R vs parent +0.01R, unseen +0.17R vs +0.13R - helped",
+   "P01-BREAKOUT-V1-FRETEST@1.0 4h (RETEST for false_breakout): +0.23R vs parent +0.19R, unseen +0.12R vs +0.13R - passed",
+   "P01-BREAKOUT-V2-FDISP-FNOTEXT@1.0 30m (NOTEXT for overextended_entry): +0.27R vs parent +0.05R, unseen +0.44R vs +0.20R - helped",
+   "P01-BREAKOUT-V2-FDISP-FRETEST@1.0 30m (RETEST for overextended_entry): +0.14R vs parent +0.05R, unseen +0.30R vs +0.20R - helped",
+   "P01-BREAKOUT-V2-FDISP@1.0 30m (DISP for false_breakout): +0.05R vs parent +0.01R, unseen +0.20R vs +0.13R - helped",
+   "P01-BREAKOUT-V2-FRETEST@1.0 30m (RETEST for false_breakout): +0.07R vs parent +0.01R, unseen +0.18R vs +0.13R - helped",
    "repair record: RETEST helped 13 of 16, DISP helped 7 of 10, NOTEXT helped 6 of 6, HTF helped 0 of 1"
   ]
  },
@@ -3972,21 +3972,21 @@
   "n": 55,
   "sent": 35,
   "done": 55,
-  "kept": 24,
-  "reversed": 31,
-  "avg_after_4h": 0.45,
+  "kept": 25,
+  "reversed": 30,
+  "avg_after_4h": 0.46,
   "caught": 1,
   "by_coin": {
-   "BTC": 11,
-   "ETH": 10,
+   "ETH": 11,
    "SOL": 11,
    "XRP": 10,
-   "ZEC": 13
+   "ZEC": 13,
+   "BTC": 10
   },
   "by_kind": {
-   "sweep_high": 8,
    "move": 30,
-   "volume": 31,
+   "volume": 32,
+   "sweep_high": 7,
    "sweep_low": 3
   },
   "biggest": [
@@ -4031,12 +4031,12 @@
     "caught": false
    }
   ],
-  "checked_utc": "2026-12-24 01:12",
+  "checked_utc": "2026-12-24 02:28",
   "lines": [
    "55 shock(s) this week, 35 sent to Telegram (the rest: over the daily cap, paused or /shock off)",
-   "by kind: fast move 30, broke yesterday's high 8, broke yesterday's low 3, volume spike 31",
-   "by coin: ZEC 13, BTC 11, SOL 11, ETH 10, XRP 10",
-   "4 hours later: 24 kept going, 31 reversed (average +0.45% in the shock's direction)",
+   "by kind: fast move 30, broke yesterday's high 7, broke yesterday's low 3, volume spike 32",
+   "by coin: ZEC 13, ETH 11, SOL 11, XRP 10, BTC 10",
+   "4 hours later: 25 kept going, 30 reversed (average +0.46% in the shock's direction)",
    "followed by a strategy alert in the same direction within 4h: 1 of 55 - the strategies missed most shocks: material for the research (a reversal or sweep version)",
    "  2026-12-22 20:08 UTC ZEC UP +13.5% -> 4h later +12.6% (no strategy alert)",
    "  2026-12-22 19:54 UTC ZEC UP +6.5% -> 4h later +22.8% (no strategy alert)",
@@ -4391,7 +4391,7 @@
      "Recent third": null,
      "Extra 0.05R cost": -1.0806666666666667,
      "Model 10th percentile": null,
-     "Unseen backtest": 0.127,
+     "Unseen backtest": 0.124,
      "Cost stress backtest": 0.209
     }
    },
@@ -4414,7 +4414,7 @@
      "Recent third": null,
      "Extra 0.05R cost": -1.079,
      "Model 10th percentile": null,
-     "Unseen backtest": 0.128,
+     "Unseen backtest": 0.131,
      "Cost stress backtest": -0.057
     }
    },
@@ -4460,7 +4460,7 @@
      "Recent third": null,
      "Extra 0.05R cost": null,
      "Model 10th percentile": null,
-     "Unseen backtest": 0.17,
+     "Unseen backtest": 0.19,
      "Cost stress backtest": 0.2
     }
    },
@@ -4482,7 +4482,7 @@
      "Recent third": -0.06608333333333334,
      "Extra 0.05R cost": 0.11489285714285723,
      "Model 10th percentile": null,
-     "Unseen backtest": 0.29,
+     "Unseen backtest": 0.294,
      "Cost stress backtest": 0.14
     }
    },
@@ -4570,7 +4570,7 @@
      "Recent third": -1.0233333333333334,
      "Extra 0.05R cost": -0.18638888888888888,
      "Model 10th percentile": null,
-     "Unseen backtest": 0.192,
+     "Unseen backtest": 0.189,
      "Cost stress backtest": 0.251
     }
    },
@@ -4614,7 +4614,7 @@
      "Recent third": null,
      "Extra 0.05R cost": null,
      "Model 10th percentile": null,
-     "Unseen backtest": 0.22,
+     "Unseen backtest": 0.217,
      "Cost stress backtest": 0.216
     }
    },
@@ -4636,7 +4636,7 @@
      "Recent third": null,
      "Extra 0.05R cost": -1.0806666666666667,
      "Model 10th percentile": null,
-     "Unseen backtest": 0.162,
+     "Unseen backtest": 0.159,
      "Cost stress backtest": 0.23
     }
    },
@@ -4658,7 +4658,7 @@
      "Recent third": null,
      "Extra 0.05R cost": null,
      "Model 10th percentile": null,
-     "Unseen backtest": 0.218,
+     "Unseen backtest": 0.214,
      "Cost stress backtest": 0.224
     }
    },
@@ -4680,7 +4680,7 @@
      "Recent third": 0.8683333333333333,
      "Extra 0.05R cost": 1.0917777777777777,
      "Model 10th percentile": null,
-     "Unseen backtest": 0.245,
+     "Unseen backtest": 0.241,
      "Cost stress backtest": 0.211
     }
    },
@@ -4702,7 +4702,7 @@
      "Recent third": null,
      "Extra 0.05R cost": -0.5830000000000001,
      "Model 10th percentile": null,
-     "Unseen backtest": 0.233,
+     "Unseen backtest": 0.231,
      "Cost stress backtest": 0.23
     }
    },
@@ -4724,11 +4724,11 @@
      "Recent third": null,
      "Extra 0.05R cost": null,
      "Model 10th percentile": null,
-     "Unseen backtest": 0.144,
+     "Unseen backtest": 0.14,
      "Cost stress backtest": 0.128
     }
    }
   ]
  },
- "telegram": "\ud83d\udcca <b>Weekly review \u00b7 2026-W52</b>\nForward Test Program only\n\ud83d\udd35 <b>Your TEST alerts</b>: 3 closed this week (-3.1R) \u00b7 78 since the start (+0.33R a trade, after fees)\nSilent research records (not sent to you): 4 this week (-1.2R)\n\ud83d\udfe1 PAPER: 0 this week (+0.0R)\n\nNothing ready for PAPER yet: each needs 10+ live TEST setups, positive after fees.\n\nSystem check: \u2705 all parts ran\n\n\ud83d\udca1 1 idea(s) for new versions - in the weekly email and reports/weekly_review.md\n\n\ud83d\udd27 Failure Lab: 33 repair(s) judged - 26 beat their parent, 7 reached VALIDATION; 0 waiting for a test\n\n\u26a1 Shocks: 55 this week (35 sent) \u00b7 4h later 24 kept going, 31 reversed \u00b7 a strategy alert followed 1\n\nScanner models \u00b7 all history \u00b7 closed after costs\nLIVE 2 (+1.95R) \u00b7 PAPER 191 (+40.23R) \u00b7 VALIDATION 34 (+2.50R) \u00b7 TEST 352 (+35.18R)\n\n\ud83d\udcc8 Track record (your alerts, after fees): 77 closed \u00b7 +0.33R a trade \u00b7 +25.7R \u00b7 worst drawdown 10.5R (/track)\n\n\ud83e\udded By 4H location: good 8 (+0.18R) \u00b7 middle 7 (-0.27R) \u00b7 against 192 (+0.28R) \u00b7 outside 333 (+0.08R)\n\n<i>PAPER is practice. Real-money (LIVE) signals still need 20 good paper signals and your approval.</i>"
+ "telegram": "\ud83d\udcca <b>Weekly review \u00b7 2026-W52</b>\nForward Test Program only\n\ud83d\udd35 <b>Your TEST alerts</b>: 2 closed this week (-2.1R) \u00b7 70 since the start (+0.41R a trade, after fees)\nSilent research records (not sent to you): 5 this week (-2.2R)\n\ud83d\udfe1 PAPER: 0 this week (+0.0R)\n\nNothing ready for PAPER yet: each needs 10+ live TEST setups, positive after fees.\n\nSystem check: \u2705 all parts ran\n\n\ud83d\udca1 1 idea(s) for new versions - in the weekly email and reports/weekly_review.md\n\n\ud83d\udd27 Failure Lab: 33 repair(s) judged - 26 beat their parent, 7 reached VALIDATION; 0 waiting for a test\n\n\u26a1 Shocks: 55 this week (35 sent) \u00b7 4h later 25 kept going, 30 reversed \u00b7 a strategy alert followed 1\n\nScanner models \u00b7 all history \u00b7 closed after costs\nLIVE 2 (+1.95R) \u00b7 PAPER 191 (+40.23R) \u00b7 VALIDATION 34 (+2.50R) \u00b7 TEST 352 (+35.18R)\n\n\ud83d\udcc8 Track record (your alerts, after fees): 76 closed \u00b7 +0.35R a trade \u00b7 +26.8R \u00b7 worst drawdown 10.5R (/track)\n\n\ud83e\udded By 4H location: good 8 (+0.18R) \u00b7 middle 7 (-0.27R) \u00b7 against 192 (+0.28R) \u00b7 outside 333 (+0.08R)\n\n<i>PAPER is practice. Real-money (LIVE) signals still need 20 good paper signals and your approval.</i>"
 }

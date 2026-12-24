@@ -1,6 +1,6 @@
 # 📈 Signal performance
 
-Updated 2026-12-24 02:27 UTC by the hourly scan.
+Updated 2026-12-24 03:11 UTC by the hourly scan.
 
 **Scanner models · all history**. LIVE counts approved signals at entry. These results do not establish account profit. See the journal for Telegram records and /fills on your PC.
 
@@ -221,8 +221,8 @@ The drift monitor covers TEST, PAPER and LIVE. VALIDATION is tracked separately.
 
 | Scope | Closed | Win % | Average | Total | Worst drawdown | Longest losing run |
 |---|---:|---:|---:|---:|---:|---:|
-| **Your alerts** (could reach your Telegram) | 77 | 49 | +0.33R | +25.71R | 10.48R | 11 |
-| Silent research records (never sent to you) | 289 | 36 | +0.04R | +12.88R | 42.06R | 17 |
+| **Your alerts** (could reach your Telegram) | 76 | 50 | +0.35R | +26.76R | 10.48R | 11 |
+| Silent research records (never sent to you) | 297 | 35 | +0.03R | +10.10R | 43.10R | 17 |
 | Monitor universe (excludes VALIDATION) | 545 | 39 | +0.14R | +77.35R | 59.47R | 30 |
 
 ## 🚨 Drift monitor
@@ -273,7 +273,6 @@ Warning signs (no pause yet):
 | P01-BREAKOUT-V1 | 4h | BTC | 🔵 TEST | ✅ yes | 12 | 50 | +0.69R | +0.38R | +8.24R | 2.51R | ✅ |
 | donchian_breakout-VEXIT | 4h | XRP | 🟡 PAPER | ✅ yes | 10 | 70 | +0.96R | +0.13R | +9.57R | 1.03R | ✅ |
 | donchian_breakout | 4h | BTC | 🟡 PAPER | ✅ yes | 9 | 78 | +0.64R | +0.27R | +5.78R | 1.08R | ✅ |
-| P01-BREAKOUT-V1 | 4h | ETH | 🔵 TEST | ✅ yes | 8 | 25 | -0.35R | +0.23R | -2.77R | 4.18R | ✅ |
 | P01-BREAKOUT-V3 | 4h | XRP | 🔵 TEST | ✅ yes | 8 | 62 | +1.17R | +0.25R | +9.39R | 1.02R | ✅ |
 | donchian_breakout-VEXIT | 4h | ETH | 🟡 PAPER | ✅ yes | 8 | 50 | +0.52R | +0.31R | +4.14R | 3.10R | ✅ |
 | donchian_breakout | 4h | ETH | 🟡 PAPER | ✅ yes | 8 | 62 | +0.18R | +0.18R | +1.42R | 2.06R | ✅ |
@@ -344,6 +343,7 @@ Warning signs (no pause yet):
 | P03-FIB-PULLBACK-V5 | 1h | SOL | 🔵 TEST | silent | 10 | 40 | +0.13R | +0.03R | +1.30R | 3.63R | ✅ |
 | P04-MACD-SUPERTREND-V2 | 15m | ETH | 🔵 TEST | silent | 10 | 40 | +0.18R | +0.04R | +1.78R | 4.43R | ✅ |
 | TRD-H4-BREAKOUT-S3 | 1h | SOL | 🔵 TEST | silent | 9 | 33 | -0.04R | +0.19R | -0.32R | 2.15R | ✅ |
+| P01-BREAKOUT-V1 | 4h | ETH | 🔵 TEST | silent | 8 | 25 | -0.35R | +0.23R | -2.77R | 4.18R | ✅ |
 | P01-BREAKOUT-V5 | 1h | SUI | 🔵 TEST | silent | 7 | 14 | -0.57R | +0.06R | -4.01R | 5.05R | ✅ |
 | P03-FIB-PULLBACK-V5 | 1h | SUI | 🔵 TEST | silent | 7 | 43 | +0.23R | +0.03R | +1.57R | 4.31R | ✅ |
 | P12-LEADER-V3 | 1h | ZEC | 🔵 TEST | silent | 6 | 17 | -0.54R | +0.27R | -3.23R | 5.22R | ✅ |
