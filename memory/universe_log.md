@@ -2113,3 +2113,6 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 
 ## 2026-12-24 01:11 UTC
 - **JOIN** ZEC - on your coin list and passes every rule (2 runs in a row)
+
+## 2026-12-24 02:27 UTC
+- **FLAG** BTC - possible wash volume: 24h volume is 1,277x the 1% order-book depth (flag only, not excluded)

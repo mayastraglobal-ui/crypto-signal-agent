@@ -1,6 +1,6 @@
 # 📈 Signal performance
 
-Updated 2026-12-24 01:11 UTC by the hourly scan.
+Updated 2026-12-24 02:27 UTC by the hourly scan.
 
 **Scanner models · all history**. LIVE counts approved signals at entry. These results do not establish account profit. See the journal for Telegram records and /fills on your PC.
 
@@ -296,7 +296,7 @@ Warning signs (no pause yet):
 | P01-BREAKOUT-V1 | 4h | SOL | 🔵 TEST | ✅ yes | 2 | 50 | -0.09R | +0.32R | -0.18R | 0.65R | ✅ |
 | P01-BREAKOUT-V4 | 4h | SOL | 🔵 TEST | ✅ yes | 2 | 50 | +0.23R | +0.33R | +0.47R | 1.03R | ✅ |
 | P07-SQUEEZE-RETEST-V3 | 4h | BTC | 🔵 TEST | ✅ yes | 2 | 100 | +2.47R | +0.46R | +4.94R | 0.00R | ✅ |
-| P12-LEADER-V1 | 4h | ZEC | 🔵 TEST | ✅ yes | 2 | 0 | -1.02R | +0.40R | -2.05R | 2.05R | ✅ |
+| P12-LEADER-V1 | 4h | ZEC | 🔵 TEST | ✅ yes | 2 | 0 | -1.02R | +0.39R | -2.05R | 2.05R | ✅ |
 | donchian_breakout-VEXIT-FDISP-FRETEST | 4h | BTC | 🟡 PAPER | ✅ yes | 2 | 50 | +0.73R | +0.68R | +1.46R | 1.03R | ✅ |
 | donchian_breakout-VEXIT-FDISP-FRETEST | 4h | ETH | 🟡 PAPER | ✅ yes | 2 | 0 | -1.02R | +0.56R | -2.04R | 2.04R | ✅ |
 | donchian_breakout-VEXIT-FDISP-S2 | 4h | BNB | 🟡 PAPER | ✅ yes | 2 | 0 | -0.60R | +0.10R | -1.19R | 1.19R | ✅ |

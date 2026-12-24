@@ -8,8 +8,8 @@
    "status": "PAPER_TRADING",
    "trades": 980,
    "avg_r": 0.163,
-   "test_avg_r": 0.29,
-   "tested_utc": "2026-12-23 01:16",
+   "test_avg_r": 0.294,
+   "tested_utc": "2026-12-24 01:16",
    "library": true,
    "coins": {
     "BTC": {
@@ -44,14 +44,6 @@
      "test_avg_r": null,
      "positive": true
     },
-    "BNB": {
-     "n": 147,
-     "avg_r": 0.192,
-     "win_rate": 40.1,
-     "test_n": 0,
-     "test_avg_r": null,
-     "positive": true
-    },
     "ZEC": {
      "n": 132,
      "avg_r": -0.036,
@@ -59,6 +51,14 @@
      "test_n": 0,
      "test_avg_r": null,
      "positive": false
+    },
+    "BNB": {
+     "n": 147,
+     "avg_r": 0.192,
+     "win_rate": 40.1,
+     "test_n": 0,
+     "test_avg_r": null,
+     "positive": true
     },
     "SUI": {
      "n": 58,
