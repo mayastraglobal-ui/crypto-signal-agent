@@ -1,14 +1,12 @@
 # Research monitor
 
-- Research monitor · 2026-12-24 00:13 UTC
-- Scanner 2026-12-24 00:11 · research 2026-12-23 01:16 UTC
-- PC heartbeat 2026-12-23 23:26 UTC
-- ChatGPT briefing · submission refused since 2026-12-23 01:13
+- Research monitor · 2026-12-24 01:12 UTC
+- Scanner 2026-12-24 01:11 · research 2026-12-23 01:16 UTC
+- PC heartbeat 2026-12-24 00:35 UTC
 - ChatGPT weekly · branch missing since 2026-12-22 15:12
-- ChatGPT briefing · last handled 2026-12-23 00:17 · due 2026-12-23 00:20 UTC
+- ChatGPT briefing · last handled 2026-12-24 00:21 · due 2026-12-23 00:20 UTC
 - ChatGPT daily · last handled 2026-12-23 15:33 · due 2026-12-23 15:30 UTC
 - ChatGPT weekly · last handled unknown · due 2026-12-20 02:00 UTC
-- ChatGPT briefing · Inspect scheduled task history, environment and repository connection. Recheck the task branch.
 - ChatGPT weekly · Inspect scheduled task history, environment and repository connection. Recheck the task branch.
 - Check ChatGPT tasks for missing submissions and Brain runs for pending work.
 - Last 90 days · 61 research dates · 58 new cards
@@ -20,6 +18,7 @@
 ## Recent changes
 
 - Recent changes since 2026-12-22 09:13 UTC (up to 90 days)
+- 2026-12-24 01:12 · ChatGPT briefing · recovered
 - 2026-12-23 16:03 · ChatGPT daily · recovered
 - 2026-12-23 02:29 · forward · recovered
 - 2026-12-23 01:13 · ChatGPT briefing · submission refused

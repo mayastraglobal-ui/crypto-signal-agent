@@ -2110,3 +2110,6 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 ## 2026-12-24 00:11 UTC
 - **ELIGIBLE** ZEC - passes every rule again
 - **EXCLUDED** U - behaves like a stablecoin (price stayed within ±0.06% for 30 days)
+
+## 2026-12-24 01:11 UTC
+- **JOIN** ZEC - on your coin list and passes every rule (2 runs in a row)
