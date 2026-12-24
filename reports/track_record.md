@@ -1,6 +1,6 @@
 # 📈 Signal performance
 
-Updated 2026-12-24 19:11 UTC by the hourly scan.
+Updated 2026-12-24 20:11 UTC by the hourly scan.
 
 **Scanner models · all history**. LIVE counts approved signals at entry. These results do not establish account profit. See the journal for Telegram records and /fills on your PC.
 
@@ -9,7 +9,7 @@ Updated 2026-12-24 19:11 UTC by the hourly scan.
 | LIVE | 34 | 0 | 0 | 32 | 0 | 0 | 2 | 50.0% | +0.97R | +1.95R | 0.53R |
 | PAPER | 199 | 0 | 0 | 0 | 8 | 0 | 191 | 44.5% | +0.21R | +40.23R | 36.59R |
 | VALIDATION | 35 | 1 | 0 | 0 | 0 | 0 | 34 | 41.2% | +0.07R | +2.50R | 6.93R |
-| TEST | 383 | 3 | 1 | 0 | 26 | 0 | 353 | 36.5% | +0.10R | +34.07R | 47.91R |
+| TEST | 383 | 4 | 0 | 0 | 26 | 0 | 353 | 36.5% | +0.10R | +34.07R | 47.91R |
 
 651 raw rows · 580 closed across stages · 0 duplicate rows · 0 conflicting rows · 0 unknown stage rows. The last three groups are excluded.
 Only closed results count. Net R includes modeled costs. Drawdown uses close order within each stage.
