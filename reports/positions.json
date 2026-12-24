@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-24 06:16",
+ "generated_utc": "2026-12-24 07:21",
  "book": {
-  "utc": "2026-12-24 06:16",
-  "beijing": "2026-12-24 14:16",
+  "utc": "2026-12-24 07:21",
+  "beijing": "2026-12-24 15:21",
   "active": [],
   "awaiting": [],
   "paper": [],
@@ -20,7 +20,7 @@
   "empty": true
  },
  "text": [
-  "POSITION BOOK \u2014 2026-12-24 06:16 UTC / 2026-12-24 14:16 Beijing",
+  "POSITION BOOK \u2014 2026-12-24 07:21 UTC / 2026-12-24 15:21 Beijing",
   "No open or pending positions.",
   "Day: +0.00R (limit -3R) \u00b7 Week: +0.00R (limit -6R) \u00b7 Heat: 0/3",
   "Risk:      no halt \u00b7 risk per trade 0.5%"
@@ -59,17 +59,6 @@
   }
  },
  "watching": [
-  {
-   "coin": "SOL",
-   "tf": "1h",
-   "strategy": "P03-FIB-PULLBACK-V5",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "LONG",
-   "state": "SETUP_FORMING",
-   "rules_true": "4/5",
-   "missing": "fib_dir > 0"
-  },
   {
    "coin": "XRP",
    "tf": "4h",
@@ -344,6 +333,17 @@
    "state": "WATCH",
    "rules_true": "0/1",
    "missing": "close < 0"
+  },
+  {
+   "coin": "SOL",
+   "tf": "1h",
+   "strategy": "P03-FIB-PULLBACK-V5",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "LONG",
+   "state": "WATCH",
+   "rules_true": "2/5",
+   "missing": null
   },
   {
    "coin": "SOL",
