@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-25 10:12",
+ "generated_utc": "2026-12-25 11:12",
  "book": {
-  "utc": "2026-12-25 10:12",
-  "beijing": "2026-12-25 18:12",
+  "utc": "2026-12-25 11:12",
+  "beijing": "2026-12-25 19:12",
   "active": [],
   "awaiting": [],
   "paper": [
@@ -55,7 +55,7 @@
   "empty": false
  },
  "text": [
-  "POSITION BOOK \u2014 2026-12-25 10:12 UTC / 2026-12-25 18:12 Beijing",
+  "POSITION BOOK \u2014 2026-12-25 11:12 UTC / 2026-12-25 19:12 Beijing",
   "Active:    none",
   "Awaiting:  none",
   "Paper:     ZEC \u00b7 LONG \u00b7 4h \u00b7 P12-LEADER-V2 v1.0 \u00b7 entry 768.7000 \u00b7 stop 715.7349 \u00b7 open +0.89R \u00b7 HOLD (VALIDATION) | ZEC \u00b7 LONG \u00b7 4h \u00b7 P12-LEADER-V2 v1.0 \u00b7 entry 815.8000 \u00b7 stop 760.3007 \u00b7 open +0.00R \u00b7 HOLD (VALIDATION)",
@@ -140,6 +140,17 @@
    "state": "SETUP_FORMING",
    "rules_true": "2/3",
    "missing": "lead_rank(3) == 1"
+  },
+  {
+   "coin": "ZEC",
+   "tf": "1h",
+   "strategy": "P03-FIB-PULLBACK-V5",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "LONG",
+   "state": "SETUP_FORMING",
+   "rules_true": "4/5",
+   "missing": "fib_dir > 0"
   },
   {
    "coin": "BTC",
@@ -657,17 +668,6 @@
    "state": "WATCH",
    "rules_true": "0/1",
    "missing": "close < 0"
-  },
-  {
-   "coin": "ZEC",
-   "tf": "1h",
-   "strategy": "P03-FIB-PULLBACK-V5",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "LONG",
-   "state": "WATCH",
-   "rules_true": "3/5",
-   "missing": null
   },
   {
    "coin": "ZEC",
