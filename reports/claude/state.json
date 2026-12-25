@@ -46,13 +46,13 @@
   ]
  },
  "chatgpt/brain-briefing": {
-  "sha": "bdaebb83cc7782a0cab129846adc0fc79222b501",
+  "sha": "a756ee1cf58b830a5d5cc7253874164fc728b71d",
   "subject": "ChatGPT briefing",
-  "when": "2026-12-24 00:21",
-  "status": "applied",
-  "problems": [],
-  "applied": [
-   "reports/claude/briefings/2026-12-24-0820.md"
-  ]
+  "when": "2026-12-25 00:18",
+  "status": "rejected",
+  "problems": [
+   "Only one new report for this slot is allowed"
+  ],
+  "applied": []
  }
 }
