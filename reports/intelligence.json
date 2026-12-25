@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-25 15:08",
+ "utc": "2026-12-25 16:12",
  "replay_utc": "2026-12-21 17:12",
  "stages": {
   "LIVE": {
@@ -124,8 +124,8 @@
   },
   "TEST": {
    "training": {
-    "minutes": 167,
-    "days": 51,
+    "minutes": 170,
+    "days": 52,
     "ready": true,
     "tree": "eligible"
    },
@@ -133,7 +133,7 @@
     {
      "time": "2026-12-25 07:59",
      "name": "XRP LONG P04-MACD-SUPERTREND-V5@1.0 30m",
-     "status": "OPEN",
+     "status": "exit-rule",
      "score": [
       -0.24349,
       0.40683
@@ -144,7 +144,7 @@
     {
      "time": "2026-12-25 06:29",
      "name": "XRP LONG P04-MACD-SUPERTREND-V5@1.0 30m",
-     "status": "OPEN",
+     "status": "exit-rule",
      "score": [
       0.46667,
       0.52685
@@ -166,7 +166,7 @@
     {
      "time": "2026-12-25 01:59",
      "name": "XRP LONG P04-MACD-SUPERTREND-V2@1.0 30m",
-     "status": "OPEN",
+     "status": "exit-rule",
      "score": [
       0.02411,
       0.33386
@@ -177,7 +177,7 @@
     {
      "time": "2026-12-25 01:59",
      "name": "XRP LONG P04-MACD-SUPERTREND-V5@1.0 30m",
-     "status": "OPEN",
+     "status": "exit-rule",
      "score": [
       -0.49535,
       0.27067
@@ -243,35 +243,35 @@
    ],
    "check": {
     "linear": {
-     "n": 5,
-     "minutes": 5,
+     "n": 9,
+     "minutes": 8,
      "reference": "average",
      "model": {
-      "mae": 2.2403,
-      "brier": 0.4256,
+      "mae": 1.7099,
+      "brier": 0.3329,
       "calibration": [
        {
-        "n": 2,
-        "predicted": 0.1828,
-        "observed": 1.0
+        "n": 3,
+        "predicted": 0.2004,
+        "observed": 0.8
        },
        {
-        "n": 3,
-        "predicted": 0.4217,
-        "observed": 0.3333
+        "n": 6,
+        "predicted": 0.4301,
+        "observed": 0.1818
        }
       ],
       "ranked_minutes": 0,
       "ordering": null
      },
      "baseline": {
-      "mae": 1.6135,
-      "brier": 0.2908,
+      "mae": 1.3752,
+      "brier": 0.236,
       "calibration": [
        {
-        "n": 5,
-        "predicted": 0.3753,
-        "observed": 0.6
+        "n": 9,
+        "predicted": 0.3772,
+        "observed": 0.375
        }
       ],
       "ranked_minutes": 0,
@@ -279,40 +279,40 @@
      }
     },
     "tree": {
-     "n": 5,
-     "minutes": 5,
+     "n": 9,
+     "minutes": 8,
      "reference": "linear",
      "model": {
-      "mae": 1.7612,
-      "brier": 0.3585,
+      "mae": 1.3901,
+      "brier": 0.2826,
       "calibration": [
        {
-        "n": 3,
-        "predicted": 0.3015,
-        "observed": 0.6667
+        "n": 5,
+        "predicted": 0.3021,
+        "observed": 0.5
        },
        {
-        "n": 2,
-        "predicted": 0.4252,
-        "observed": 0.5
+        "n": 4,
+        "predicted": 0.4293,
+        "observed": 0.25
        }
       ],
       "ranked_minutes": 0,
       "ordering": null
      },
      "baseline": {
-      "mae": 2.2403,
-      "brier": 0.4256,
+      "mae": 1.7099,
+      "brier": 0.3329,
       "calibration": [
        {
-        "n": 2,
-        "predicted": 0.1828,
-        "observed": 1.0
+        "n": 3,
+        "predicted": 0.2004,
+        "observed": 0.8
        },
        {
-        "n": 3,
-        "predicted": 0.4217,
-        "observed": 0.3333
+        "n": 6,
+        "predicted": 0.4301,
+        "observed": 0.1818
        }
       ],
       "ranked_minutes": 0,
@@ -320,40 +320,40 @@
      }
     },
     "blend": {
-     "n": 5,
-     "minutes": 5,
+     "n": 9,
+     "minutes": 8,
      "reference": "linear",
      "model": {
-      "mae": 2.0007,
-      "brier": 0.3898,
+      "mae": 1.55,
+      "brier": 0.306,
       "calibration": [
        {
-        "n": 2,
-        "predicted": 0.2361,
-        "observed": 1.0
+        "n": 4,
+        "predicted": 0.2585,
+        "observed": 0.6667
        },
        {
-        "n": 3,
-        "predicted": 0.4068,
-        "observed": 0.3333
+        "n": 5,
+        "predicted": 0.4241,
+        "observed": 0.2
        }
       ],
       "ranked_minutes": 0,
       "ordering": null
      },
      "baseline": {
-      "mae": 2.2403,
-      "brier": 0.4256,
+      "mae": 1.7099,
+      "brier": 0.3329,
       "calibration": [
        {
-        "n": 2,
-        "predicted": 0.1828,
-        "observed": 1.0
+        "n": 3,
+        "predicted": 0.2004,
+        "observed": 0.8
        },
        {
-        "n": 3,
-        "predicted": 0.4217,
-        "observed": 0.3333
+        "n": 6,
+        "predicted": 0.4301,
+        "observed": 0.1818
        }
       ],
       "ranked_minutes": 0,

@@ -2842,3 +2842,35 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
   - at entry: session -, conditions: overextended_entry, late_entry
   - what happened: regime_mismatch
   - root cause / fix: (review)
+
+### XRP LONG 30m P04-MACD-SUPERTREND-V2 v1.0 - exit-rule -0.62R
+- timestamp: 2026-12-25 16:11 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: TEST result -0.62R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P04-MACD-SUPERTREND-V2 v1.0 · asset: XRP · timeframe: 30m · regime: STRONG_BULL · review: 2027-01-01
+  - signal 2026-12-25 01:59 UTC, closed 2026-12-25 15:29 UTC, stage TEST
+  - MAE -0.63R / MFE +1.24R
+  - at entry: session Asia, conditions: low_relative_volume, no_displacement, wrong_session
+  - what happened: -
+  - root cause / fix: (review)
+
+### XRP LONG 30m P04-MACD-SUPERTREND-V5 v1.0 - exit-rule -0.62R
+- timestamp: 2026-12-25 16:11 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: TEST result -0.62R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P04-MACD-SUPERTREND-V5 v1.0 · asset: XRP · timeframe: 30m · regime: STRONG_BULL · review: 2027-01-01
+  - signal 2026-12-25 01:59 UTC, closed 2026-12-25 15:29 UTC, stage TEST
+  - MAE -0.63R / MFE +1.24R
+  - at entry: session Asia, conditions: low_relative_volume, no_displacement, wrong_session
+  - what happened: -
+  - root cause / fix: (review)
+
+### XRP LONG 30m P04-MACD-SUPERTREND-V5 v1.0 - exit-rule -0.93R
+- timestamp: 2026-12-25 16:11 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: TEST result -0.93R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P04-MACD-SUPERTREND-V5 v1.0 · asset: XRP · timeframe: 30m · regime: STRONG_BULL · review: 2027-01-01
+  - signal 2026-12-25 06:29 UTC, closed 2026-12-25 15:29 UTC, stage TEST
+  - MAE -0.94R / MFE +1.34R
+  - at entry: session outside killzones, conditions: no_displacement, wrong_session
+  - what happened: -
+  - root cause / fix: (review)
+
+### XRP LONG 30m P04-MACD-SUPERTREND-V5 v1.0 - exit-rule -0.94R
+- timestamp: 2026-12-25 16:11 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: TEST result -0.94R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P04-MACD-SUPERTREND-V5 v1.0 · asset: XRP · timeframe: 30m · regime: STRONG_BULL · review: 2027-01-01
+  - signal 2026-12-25 07:59 UTC, closed 2026-12-25 15:29 UTC, stage TEST
+  - MAE -0.95R / MFE +1.26R
+  - at entry: session London, conditions: no_displacement
+  - what happened: -
+  - root cause / fix: (review)
