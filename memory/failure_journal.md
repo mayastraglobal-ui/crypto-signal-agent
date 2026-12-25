@@ -2834,3 +2834,11 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
   - at entry: session NY AM, conditions: overextended_entry, late_entry
   - what happened: false_breakout
   - root cause / fix: (review)
+
+### BNB SHORT 4h P01-BREAKOUT-V4 v1.0 - time -0.85R
+- timestamp: 2026-12-25 04:17 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: TEST result -0.85R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P01-BREAKOUT-V4 v1.0 · asset: BNB · timeframe: 4h · regime: EXPANSION · review: 2027-01-01
+  - signal 2026-12-04 23:59 UTC, closed 2026-12-25 03:59 UTC, stage TEST
+  - MAE -0.94R / MFE +0.80R
+  - at entry: session -, conditions: overextended_entry, late_entry
+  - what happened: regime_mismatch
+  - root cause / fix: (review)
