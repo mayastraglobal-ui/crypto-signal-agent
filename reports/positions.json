@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-25 20:11",
+ "generated_utc": "2026-12-25 21:17",
  "book": {
-  "utc": "2026-12-25 20:11",
-  "beijing": "2026-12-26 04:11",
+  "utc": "2026-12-25 21:17",
+  "beijing": "2026-12-26 05:17",
   "active": [],
   "awaiting": [],
   "paper": [
@@ -55,7 +55,7 @@
   "empty": false
  },
  "text": [
-  "POSITION BOOK \u2014 2026-12-25 20:11 UTC / 2026-12-26 04:11 Beijing",
+  "POSITION BOOK \u2014 2026-12-25 21:17 UTC / 2026-12-26 05:17 Beijing",
   "Active:    none",
   "Awaiting:  none",
   "Paper:     ZEC \u00b7 LONG \u00b7 4h \u00b7 P12-LEADER-V2 v1.0 \u00b7 entry 768.7000 \u00b7 stop 715.7349 \u00b7 open +0.64R \u00b7 HOLD \u00b7 watch: regime changed TRANSITION -> WEAK_BULL (VALIDATION) | ZEC \u00b7 LONG \u00b7 4h \u00b7 P12-LEADER-V2 v1.0 \u00b7 entry 815.8000 \u00b7 stop 760.3007 \u00b7 open -0.24R \u00b7 HOLD \u00b7 watch: regime changed TRANSITION -> WEAK_BULL (VALIDATION)",
@@ -259,7 +259,7 @@
    "stage": "PAPER_TRADING",
    "direction": "LONG",
    "state": "WATCH",
-   "rules_true": "3/5",
+   "rules_true": "2/5",
    "missing": null
   },
   {
@@ -545,7 +545,7 @@
    "stage": "PAPER_TRADING",
    "direction": "LONG",
    "state": "WATCH",
-   "rules_true": "3/5",
+   "rules_true": "2/5",
    "missing": null
   },
   {
@@ -908,7 +908,7 @@
    "stage": "PAPER_TRADING",
    "direction": "LONG",
    "state": "WATCH",
-   "rules_true": "2/5",
+   "rules_true": "3/5",
    "missing": null
   },
   {
