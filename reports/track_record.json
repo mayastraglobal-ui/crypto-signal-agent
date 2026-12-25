@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-25 01:11",
+ "utc": "2026-12-25 02:12",
  "performance": {
   "by_stage": {
    "APPROVED": {
@@ -64,11 +64,11 @@
    },
    "TEST": {
     "label": "TEST",
-    "logged": 385,
+    "logged": 388,
     "blocked": 0,
     "unfilled": 26,
-    "pending": 2,
-    "open": 3,
+    "pending": 3,
+    "open": 5,
     "unresolved": 0,
     "n": 354,
     "wins": 130,
@@ -93,7 +93,7 @@
     "avg_r": 2.481
    }
   },
-  "rows": 653,
+  "rows": 656,
   "duplicates": 0,
   "conflicts": 0,
   "unknown": 0,
@@ -3500,9 +3500,9 @@
     "sd": 1.712
    },
    "backtest": {
-    "n": 656,
-    "avg_r": 0.034,
-    "win_rate": 36.4
+    "n": 657,
+    "avg_r": 0.038,
+    "win_rate": 36.5
    },
    "verdict": "ok",
    "why": [],
@@ -3786,9 +3786,9 @@
     "sd": 1.478
    },
    "backtest": {
-    "n": 181,
-    "avg_r": 0.274,
-    "win_rate": 45.3
+    "n": 182,
+    "avg_r": 0.283,
+    "win_rate": 45.6
    },
    "verdict": "ok",
    "why": [],
