@@ -2874,3 +2874,11 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
   - at entry: session London, conditions: no_displacement
   - what happened: -
   - root cause / fix: (review)
+
+### XRP LONG 1h P04-MACD-SUPERTREND-V2 v1.0 - exit-rule -0.68R
+- timestamp: 2026-12-26 04:11 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: TEST result -0.68R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P04-MACD-SUPERTREND-V2 v1.0 · asset: XRP · timeframe: 1h · regime: STRONG_BULL · review: 2027-01-02
+  - signal 2026-12-25 01:59 UTC, closed 2026-12-26 03:59 UTC, stage TEST
+  - MAE -0.71R / MFE +1.07R
+  - at entry: session Asia, conditions: low_relative_volume, no_displacement, wrong_session
+  - what happened: regime_mismatch
+  - root cause / fix: (review)
