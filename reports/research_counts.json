@@ -1,33 +1,5 @@
 [
  {
-  "date": "2026-10-26",
-  "run_utc": "2026-10-26 05:13",
-  "backtests": 1092,
-  "per_coin": {
-   "BNB": 156,
-   "BTC": 156,
-   "ETH": 156,
-   "SOL": 156,
-   "SUI": 156,
-   "XRP": 156,
-   "ZEC": 156
-  },
-  "strategies": 74,
-  "tests": 156,
-  "tests_per_coin": 156,
-  "coins": 7,
-  "best_avg_r": 0.387,
-  "best_cell": "TRD-H4-BREAKOUT-S3-FDISP-FNOTEXT v1.0 30m",
-  "cells_testing": 84,
-  "cells_failed": 137,
-  "cells_paper": 4,
-  "lab_cards": 26,
-  "sources": 48,
-  "near_duplicates": 26,
-  "ideas": 63,
-  "new_cards": 1
- },
- {
   "date": "2026-10-27",
   "run_utc": "2026-10-27 05:31",
   "backtests": 1106,
@@ -1685,5 +1657,33 @@
   "near_duplicates": 62,
   "ideas": 119,
   "new_cards": 0
+ },
+ {
+  "date": "2026-12-26",
+  "run_utc": "2026-12-26 01:17",
+  "backtests": 2023,
+  "per_coin": {
+   "BNB": 289,
+   "BTC": 289,
+   "ETH": 289,
+   "SOL": 289,
+   "SUI": 289,
+   "XRP": 289,
+   "ZEC": 289
+  },
+  "strategies": 142,
+  "tests": 289,
+  "tests_per_coin": 289,
+  "coins": 7,
+  "best_avg_r": 1.999,
+  "best_cell": "P13-TURTLE-V2 v1.0 4h",
+  "cells_testing": 150,
+  "cells_failed": 178,
+  "cells_paper": 13,
+  "lab_cards": 80,
+  "sources": 58,
+  "near_duplicates": 61,
+  "ideas": 120,
+  "new_cards": 1
  }
 ]
