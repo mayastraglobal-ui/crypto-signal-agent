@@ -1,0 +1,891 @@
+{
+ "checked_utc": "2026-12-26 14:11",
+ "data_source": "Binance",
+ "note": "Regimes now gate every strategy: each trades only in its allowed regimes and with timeframe permission (strategy spec v3).",
+ "settings": {
+  "timeframes": [
+   "1w",
+   "1d",
+   "4h",
+   "1h"
+  ],
+  "ema": [
+   50,
+   200
+  ],
+  "ema_by_tf": {
+   "1w": [
+    10,
+    40
+   ]
+  },
+  "slope_bars": 10,
+  "slope_atr": 1.0,
+  "adx_n": 14,
+  "adx_strong": 25,
+  "adx_weak": 20,
+  "adx_borderline": 2,
+  "bb_n": 20,
+  "bb_k": 2.0,
+  "bb_rank_n": 100,
+  "expansion_bb_pct": 0.9,
+  "expansion_range_atr": 1.5,
+  "compression_bb_pct": 0.1,
+  "compression_atr_x": 0.8,
+  "high_vol_atr_x": 1.3,
+  "low_vol_atr_x": 0.8,
+  "recent_bars": 3,
+  "low_volume_x": 0.7
+ },
+ "coins": {
+  "BTC": {
+   "timeframes": {
+    "1w": {
+     "label": "EXPANSION",
+     "expansion_dir": "down",
+     "confidence": "moderate",
+     "supporting": [
+      "close below EMA-fast below EMA-slow",
+      "EMA-fast falling (-2.5 ATR in 10 candles)",
+      "ADX 32 = strong trend",
+      "candle size 0.89x normal, Bollinger width above 97% of the last 100 candles",
+      "volume 2.05x normal",
+      "range expansion + displacement / breakout down in the last 3 candles"
+     ],
+     "contradicting": [
+      "swing structure up (HH/HL)"
+     ],
+     "states": {
+      "volatility": "normal",
+      "momentum": "down",
+      "structure": "up"
+     },
+     "values": {
+      "adx": 32.21111541654537,
+      "atr_ratio": 0.8902927377580927,
+      "bb_pct": 0.97,
+      "slope_atr": -2.4587865941534415,
+      "rsi": 27.246855648389925,
+      "rel_vol5": 2.046729943260796,
+      "score": -1
+     }
+    },
+    "1d": {
+     "label": "WEAK_BEAR",
+     "expansion_dir": null,
+     "confidence": "weak",
+     "supporting": [
+      "close below EMA-fast below EMA-slow",
+      "EMA-fast falling (-1.5 ATR in 10 candles)",
+      "ADX 35 = strong trend",
+      "candle size 1.20x normal, Bollinger width above 46% of the last 100 candles"
+     ],
+     "contradicting": [
+      "swing structure mixed (neutral)",
+      "volume only 0.65x normal (weak participation)"
+     ],
+     "states": {
+      "volatility": "normal",
+      "momentum": "neutral",
+      "structure": "mixed"
+     },
+     "values": {
+      "adx": 35.07378243976554,
+      "atr_ratio": 1.1980526568732528,
+      "bb_pct": 0.46,
+      "slope_atr": -1.528578541620281,
+      "rsi": 49.13581286891808,
+      "rel_vol5": 0.6475574411236125,
+      "score": -2
+     }
+    },
+    "4h": {
+     "label": "TRANSITION",
+     "expansion_dir": null,
+     "confidence": "weak",
+     "supporting": [
+      "swing structure up (HH/HL)",
+      "ADX 41 = strong trend",
+      "candle size 0.94x normal, Bollinger width above 56% of the last 100 candles"
+     ],
+     "contradicting": [
+      "EMAs not lined up",
+      "EMA-fast flat (+1.0 ATR in 10 candles)"
+     ],
+     "states": {
+      "volatility": "normal",
+      "momentum": "up",
+      "structure": "up"
+     },
+     "values": {
+      "adx": 40.966211868464924,
+      "atr_ratio": 0.940988105599695,
+      "bb_pct": 0.56,
+      "slope_atr": 0.9622616684598635,
+      "rsi": 57.97483185369153,
+      "rel_vol5": 0.6180589059797073,
+      "score": 1
+     }
+    },
+    "1h": {
+     "label": "RANGE",
+     "expansion_dir": null,
+     "confidence": "weak",
+     "supporting": [
+      "EMA-fast flat (+0.1 ATR in 10 candles)",
+      "ADX 16 = weak trend / ranging",
+      "candle size 0.85x normal, Bollinger width above 31% of the last 100 candles"
+     ],
+     "contradicting": [
+      "close above EMA-fast above EMA-slow",
+      "swing structure down (LH/LL)"
+     ],
+     "states": {
+      "volatility": "normal",
+      "momentum": "neutral",
+      "structure": "down"
+     },
+     "values": {
+      "adx": 16.06473478798562,
+      "atr_ratio": 0.8540384711006135,
+      "bb_pct": 0.31,
+      "slope_atr": 0.09668827576690824,
+      "rsi": 52.265816471978916,
+      "rel_vol5": 0.6910028801869688,
+      "score": 0
+     }
+    }
+   },
+   "permission": "NO TRADE",
+   "permission_reason": "timeframes disagree (1D WEAK_BEAR, 4H TRANSITION, 1H RANGE)"
+  },
+  "ETH": {
+   "timeframes": {
+    "1w": {
+     "label": "WEAK_BEAR",
+     "expansion_dir": null,
+     "confidence": "moderate",
+     "supporting": [
+      "close below EMA-fast below EMA-slow",
+      "EMA-fast falling (-2.3 ATR in 10 candles)",
+      "ADX 28 = strong trend",
+      "candle size 0.66x normal, Bollinger width above 63% of the last 100 candles",
+      "volume 1.61x normal"
+     ],
+     "contradicting": [
+      "swing structure mixed (neutral)"
+     ],
+     "states": {
+      "volatility": "low",
+      "momentum": "down",
+      "structure": "mixed"
+     },
+     "values": {
+      "adx": 28.051913031436488,
+      "atr_ratio": 0.6598194633461101,
+      "bb_pct": 0.63,
+      "slope_atr": -2.291329548420107,
+      "rsi": 33.79399714893698,
+      "rel_vol5": 1.6117455585011584,
+      "score": -2
+     }
+    },
+    "1d": {
+     "label": "TRANSITION",
+     "expansion_dir": null,
+     "confidence": "moderate",
+     "supporting": [
+      "close below EMA-fast below EMA-slow",
+      "swing structure up (HH/HL)",
+      "ADX 27 = strong trend",
+      "candle size 0.98x normal, Bollinger width above 46% of the last 100 candles"
+     ],
+     "contradicting": [
+      "EMA-fast flat (-0.8 ATR in 10 candles)"
+     ],
+     "states": {
+      "volatility": "normal",
+      "momentum": "neutral",
+      "structure": "up"
+     },
+     "values": {
+      "adx": 27.264529521029484,
+      "atr_ratio": 0.9824417037755012,
+      "bb_pct": 0.46,
+      "slope_atr": -0.8449963164866875,
+      "rsi": 53.275785653691806,
+      "rel_vol5": 0.73519890423921,
+      "score": 0
+     }
+    },
+    "4h": {
+     "label": "TRANSITION",
+     "expansion_dir": null,
+     "confidence": "weak",
+     "supporting": [
+      "swing structure up (HH/HL)",
+      "ADX 27 = strong trend",
+      "candle size 0.91x normal, Bollinger width above 19% of the last 100 candles"
+     ],
+     "contradicting": [
+      "EMAs not lined up",
+      "EMA-fast flat (+0.7 ATR in 10 candles)",
+      "ADX 27 is close to a threshold"
+     ],
+     "states": {
+      "volatility": "normal",
+      "momentum": "up",
+      "structure": "up"
+     },
+     "values": {
+      "adx": 26.96789839494742,
+      "atr_ratio": 0.9135524081790333,
+      "bb_pct": 0.19,
+      "slope_atr": 0.7091725377359835,
+      "rsi": 55.50661438217082,
+      "rel_vol5": 0.6431554520357136,
+      "score": 1
+     }
+    },
+    "1h": {
+     "label": "COMPRESSION",
+     "expansion_dir": null,
+     "confidence": "moderate",
+     "supporting": [
+      "EMA-fast flat (+0.0 ATR in 10 candles)",
+      "swing structure mixed",
+      "ADX 13 = weak trend / ranging",
+      "candle size 0.80x normal, Bollinger width above 10% of the last 100 candles"
+     ],
+     "contradicting": [
+      "close above EMA-fast above EMA-slow"
+     ],
+     "states": {
+      "volatility": "low",
+      "momentum": "neutral",
+      "structure": "mixed"
+     },
+     "values": {
+      "adx": 13.420694768971618,
+      "atr_ratio": 0.7951014140544082,
+      "bb_pct": 0.1,
+      "slope_atr": 0.03194773484406703,
+      "rsi": 54.002772639294534,
+      "rel_vol5": 0.7133328746441346,
+      "score": 1
+     }
+    }
+   },
+   "permission": "NO TRADE",
+   "permission_reason": "timeframes disagree (1D TRANSITION, 4H TRANSITION, 1H COMPRESSION)"
+  },
+  "SOL": {
+   "timeframes": {
+    "1w": {
+     "label": "TRANSITION",
+     "expansion_dir": null,
+     "confidence": "moderate",
+     "supporting": [
+      "close below EMA-fast below EMA-slow",
+      "EMA-fast falling (-2.3 ATR in 10 candles)",
+      "swing structure up (HH/HL)",
+      "ADX 27 = strong trend",
+      "candle size 0.48x normal, Bollinger width above 80% of the last 100 candles"
+     ],
+     "contradicting": [
+      "ADX 27 is close to a threshold"
+     ],
+     "states": {
+      "volatility": "low",
+      "momentum": "down",
+      "structure": "up"
+     },
+     "values": {
+      "adx": 26.84226147793164,
+      "atr_ratio": 0.48430296369989945,
+      "bb_pct": 0.8,
+      "slope_atr": -2.3460829363191626,
+      "rsi": 33.35787077345263,
+      "rel_vol5": 1.5822322237744224,
+      "score": -1
+     }
+    },
+    "1d": {
+     "label": "WEAK_BEAR",
+     "expansion_dir": null,
+     "confidence": "moderate",
+     "supporting": [
+      "close below EMA-fast below EMA-slow",
+      "EMA-fast falling (-1.2 ATR in 10 candles)",
+      "ADX 27 = strong trend",
+      "candle size 0.81x normal, Bollinger width above 20% of the last 100 candles",
+      "volume 0.75x normal"
+     ],
+     "contradicting": [
+      "swing structure mixed (neutral)"
+     ],
+     "states": {
+      "volatility": "normal",
+      "momentum": "neutral",
+      "structure": "mixed"
+     },
+     "values": {
+      "adx": 27.408985590605862,
+      "atr_ratio": 0.8143073548427244,
+      "bb_pct": 0.2,
+      "slope_atr": -1.2444324294370224,
+      "rsi": 48.23231112631358,
+      "rel_vol5": 0.7549143580391918,
+      "score": -2
+     }
+    },
+    "4h": {
+     "label": "TRANSITION",
+     "expansion_dir": null,
+     "confidence": "weak",
+     "supporting": [
+      "swing structure up (HH/HL)",
+      "ADX 27 = strong trend",
+      "candle size 0.93x normal, Bollinger width above 21% of the last 100 candles"
+     ],
+     "contradicting": [
+      "EMAs not lined up",
+      "EMA-fast flat (+0.6 ATR in 10 candles)"
+     ],
+     "states": {
+      "volatility": "normal",
+      "momentum": "neutral",
+      "structure": "up"
+     },
+     "values": {
+      "adx": 27.478072608445846,
+      "atr_ratio": 0.931821076240606,
+      "bb_pct": 0.21,
+      "slope_atr": 0.6040948881005561,
+      "rsi": 50.02951749359042,
+      "rel_vol5": 0.6449025491715835,
+      "score": 1
+     }
+    },
+    "1h": {
+     "label": "UNCLEAR",
+     "expansion_dir": null,
+     "confidence": "weak",
+     "supporting": [
+      "candle size 0.76x normal, Bollinger width above 54% of the last 100 candles"
+     ],
+     "contradicting": [
+      "EMAs not lined up",
+      "EMA-fast flat (-0.6 ATR in 10 candles)",
+      "swing structure mixed",
+      "ADX 23 = in between (20-25)",
+      "ADX 23 is close to a threshold",
+      "signals are mixed and trend strength is in between"
+     ],
+     "states": {
+      "volatility": "low",
+      "momentum": "neutral",
+      "structure": "mixed"
+     },
+     "values": {
+      "adx": 23.127893613926933,
+      "atr_ratio": 0.7597922481101068,
+      "bb_pct": 0.54,
+      "slope_atr": -0.5771016568637947,
+      "rsi": 45.05971384874142,
+      "rel_vol5": 0.6081061084624377,
+      "score": 0
+     }
+    }
+   },
+   "permission": "NO TRADE",
+   "permission_reason": "timeframes disagree (1D WEAK_BEAR, 4H TRANSITION, 1H UNCLEAR)"
+  },
+  "XRP": {
+   "timeframes": {
+    "1w": {
+     "label": "EXPANSION",
+     "expansion_dir": "down",
+     "confidence": "weak",
+     "supporting": [
+      "close below EMA-fast below EMA-slow",
+      "EMA-fast falling (-2.2 ATR in 10 candles)",
+      "ADX 25 = strong trend",
+      "candle size 0.48x normal, Bollinger width above 90% of the last 100 candles",
+      "volume 1.14x normal",
+      "range expansion + displacement / breakout down in the last 3 candles"
+     ],
+     "contradicting": [
+      "swing structure mixed (neutral)",
+      "ADX 25 is close to a threshold"
+     ],
+     "states": {
+      "volatility": "low",
+      "momentum": "down",
+      "structure": "mixed"
+     },
+     "values": {
+      "adx": 25.481520580062305,
+      "atr_ratio": 0.4772837928548843,
+      "bb_pct": 0.9,
+      "slope_atr": -2.2345940612323245,
+      "rsi": 31.04738332189895,
+      "rel_vol5": 1.1384932064081403,
+      "score": -2
+     }
+    },
+    "1d": {
+     "label": "WEAK_BEAR",
+     "expansion_dir": null,
+     "confidence": "moderate",
+     "supporting": [
+      "close below EMA-fast below EMA-slow",
+      "EMA-fast falling (-1.3 ATR in 10 candles)",
+      "ADX 28 = strong trend",
+      "candle size 0.74x normal, Bollinger width above 11% of the last 100 candles",
+      "volume 0.81x normal"
+     ],
+     "contradicting": [
+      "swing structure mixed (neutral)"
+     ],
+     "states": {
+      "volatility": "low",
+      "momentum": "neutral",
+      "structure": "mixed"
+     },
+     "values": {
+      "adx": 27.971855700502395,
+      "atr_ratio": 0.7414469521246292,
+      "bb_pct": 0.11,
+      "slope_atr": -1.3459238911290323,
+      "rsi": 49.777895088171896,
+      "rel_vol5": 0.8117882538300251,
+      "score": -2
+     }
+    },
+    "4h": {
+     "label": "TRANSITION",
+     "expansion_dir": null,
+     "confidence": "weak",
+     "supporting": [
+      "swing structure up (HH/HL)",
+      "ADX 35 = strong trend",
+      "candle size 1.02x normal, Bollinger width above 79% of the last 100 candles"
+     ],
+     "contradicting": [
+      "EMAs not lined up",
+      "EMA-fast flat (+0.8 ATR in 10 candles)"
+     ],
+     "states": {
+      "volatility": "normal",
+      "momentum": "neutral",
+      "structure": "up"
+     },
+     "values": {
+      "adx": 35.143780621219,
+      "atr_ratio": 1.0235315328479933,
+      "bb_pct": 0.79,
+      "slope_atr": 0.8269842623130869,
+      "rsi": 54.30317124934371,
+      "rel_vol5": 0.4866410428459892,
+      "score": 1
+     }
+    },
+    "1h": {
+     "label": "UNCLEAR",
+     "expansion_dir": null,
+     "confidence": "weak",
+     "supporting": [
+      "candle size 0.81x normal, Bollinger width above 34% of the last 100 candles"
+     ],
+     "contradicting": [
+      "close above EMA-fast above EMA-slow",
+      "EMA-fast flat (-0.1 ATR in 10 candles)",
+      "swing structure down (LH/LL)",
+      "ADX 23 = in between (20-25)",
+      "signals are mixed and trend strength is in between"
+     ],
+     "states": {
+      "volatility": "normal",
+      "momentum": "neutral",
+      "structure": "down"
+     },
+     "values": {
+      "adx": 22.877605835594437,
+      "atr_ratio": 0.8069188846580199,
+      "bb_pct": 0.34,
+      "slope_atr": -0.08335577040773022,
+      "rsi": 49.64840633908155,
+      "rel_vol5": 0.7334634956322715,
+      "score": 0
+     }
+    }
+   },
+   "permission": "NO TRADE",
+   "permission_reason": "timeframes disagree (1D WEAK_BEAR, 4H TRANSITION, 1H UNCLEAR)"
+  },
+  "ZEC": {
+   "timeframes": {
+    "1w": {
+     "label": "TRANSITION",
+     "expansion_dir": null,
+     "confidence": "weak",
+     "supporting": [
+      "EMA-fast falling (-1.1 ATR in 10 candles)",
+      "ADX 26 = strong trend",
+      "candle size 2.41x normal, Bollinger width above 46% of the last 100 candles"
+     ],
+     "contradicting": [
+      "EMAs not lined up",
+      "swing structure mixed",
+      "ADX 26 is close to a threshold"
+     ],
+     "states": {
+      "volatility": "high",
+      "momentum": "down",
+      "structure": "mixed"
+     },
+     "values": {
+      "adx": 25.89694628855376,
+      "atr_ratio": 2.4068702557103925,
+      "bb_pct": 0.46,
+      "slope_atr": -1.0688710140365374,
+      "rsi": 43.399030414830115,
+      "rel_vol5": 1.1420582744698542,
+      "score": -1
+     }
+    },
+    "1d": {
+     "label": "WEAK_BEAR",
+     "expansion_dir": null,
+     "confidence": "weak",
+     "supporting": [
+      "close below EMA-fast below EMA-slow",
+      "swing structure down (LH/LL)",
+      "candle size 0.78x normal, Bollinger width above 40% of the last 100 candles",
+      "volume 1.12x normal"
+     ],
+     "contradicting": [
+      "EMA-fast flat (-0.6 ATR in 10 candles) (neutral)",
+      "ADX 21 = in between (20-25)",
+      "ADX 21 is close to a threshold"
+     ],
+     "states": {
+      "volatility": "low",
+      "momentum": "neutral",
+      "structure": "down"
+     },
+     "values": {
+      "adx": 21.20154409430907,
+      "atr_ratio": 0.7832743104669928,
+      "bb_pct": 0.4,
+      "slope_atr": -0.6448533856005216,
+      "rsi": 54.44968875385694,
+      "rel_vol5": 1.1214655929820485,
+      "score": -2
+     }
+    },
+    "4h": {
+     "label": "TRANSITION",
+     "expansion_dir": null,
+     "confidence": "weak",
+     "supporting": [
+      "EMA-fast rising (+1.3 ATR in 10 candles)",
+      "ADX 47 = strong trend",
+      "candle size 1.18x normal, Bollinger width above 70% of the last 100 candles"
+     ],
+     "contradicting": [
+      "EMAs not lined up",
+      "swing structure mixed"
+     ],
+     "states": {
+      "volatility": "normal",
+      "momentum": "up",
+      "structure": "mixed"
+     },
+     "values": {
+      "adx": 46.662253161105475,
+      "atr_ratio": 1.1800913004456919,
+      "bb_pct": 0.7,
+      "slope_atr": 1.2815612819988313,
+      "rsi": 62.68394401051134,
+      "rel_vol5": 0.33926314089775306,
+      "score": 1
+     }
+    },
+    "1h": {
+     "label": "COMPRESSION",
+     "expansion_dir": null,
+     "confidence": "weak",
+     "supporting": [
+      "EMA-fast flat (+0.6 ATR in 10 candles)",
+      "swing structure mixed",
+      "ADX 19 = weak trend / ranging",
+      "candle size 0.69x normal, Bollinger width above 2% of the last 100 candles"
+     ],
+     "contradicting": [
+      "close above EMA-fast above EMA-slow",
+      "ADX 19 is close to a threshold"
+     ],
+     "states": {
+      "volatility": "low",
+      "momentum": "up",
+      "structure": "mixed"
+     },
+     "values": {
+      "adx": 19.347281615788006,
+      "atr_ratio": 0.6850289967785321,
+      "bb_pct": 0.02,
+      "slope_atr": 0.5613070360785026,
+      "rsi": 58.07358591960865,
+      "rel_vol5": 0.5894453869757597,
+      "score": 1
+     }
+    }
+   },
+   "permission": "NO TRADE",
+   "permission_reason": "timeframes disagree (1D WEAK_BEAR, 4H TRANSITION, 1H COMPRESSION)"
+  },
+  "BNB": {
+   "timeframes": {
+    "1w": {
+     "label": "WEAK_BEAR",
+     "expansion_dir": null,
+     "confidence": "moderate",
+     "supporting": [
+      "close below EMA-fast below EMA-slow",
+      "EMA-fast falling (-2.3 ATR in 10 candles)",
+      "ADX 30 = strong trend",
+      "candle size 0.94x normal, Bollinger width above 82% of the last 100 candles",
+      "volume 1.24x normal"
+     ],
+     "contradicting": [
+      "swing structure mixed (neutral)"
+     ],
+     "states": {
+      "volatility": "normal",
+      "momentum": "down",
+      "structure": "mixed"
+     },
+     "values": {
+      "adx": 29.569837701321894,
+      "atr_ratio": 0.9380763654631729,
+      "bb_pct": 0.82,
+      "slope_atr": -2.3201783157621056,
+      "rsi": 29.49501163814044,
+      "rel_vol5": 1.2353820907734532,
+      "score": -2
+     }
+    },
+    "1d": {
+     "label": "WEAK_BEAR",
+     "expansion_dir": null,
+     "confidence": "weak",
+     "supporting": [
+      "close below EMA-fast below EMA-slow",
+      "EMA-fast falling (-1.5 ATR in 10 candles)",
+      "ADX 39 = strong trend",
+      "candle size 0.95x normal, Bollinger width above 19% of the last 100 candles"
+     ],
+     "contradicting": [
+      "swing structure mixed (neutral)",
+      "volume only 0.59x normal (weak participation)"
+     ],
+     "states": {
+      "volatility": "normal",
+      "momentum": "neutral",
+      "structure": "mixed"
+     },
+     "values": {
+      "adx": 38.56761379896561,
+      "atr_ratio": 0.9509775253610322,
+      "bb_pct": 0.19,
+      "slope_atr": -1.5274986271489421,
+      "rsi": 46.610019936152774,
+      "rel_vol5": 0.5913269516065931,
+      "score": -2
+     }
+    },
+    "4h": {
+     "label": "TRANSITION",
+     "expansion_dir": null,
+     "confidence": "weak",
+     "supporting": [
+      "swing structure up (HH/HL)",
+      "ADX 31 = strong trend",
+      "candle size 0.92x normal, Bollinger width above 42% of the last 100 candles"
+     ],
+     "contradicting": [
+      "EMAs not lined up",
+      "EMA-fast flat (+0.7 ATR in 10 candles)"
+     ],
+     "states": {
+      "volatility": "normal",
+      "momentum": "up",
+      "structure": "up"
+     },
+     "values": {
+      "adx": 31.063547752916087,
+      "atr_ratio": 0.9223823996492679,
+      "bb_pct": 0.42,
+      "slope_atr": 0.7420105463839491,
+      "rsi": 57.219494090862284,
+      "rel_vol5": 0.58141678372466,
+      "score": 1
+     }
+    },
+    "1h": {
+     "label": "COMPRESSION",
+     "expansion_dir": null,
+     "confidence": "moderate",
+     "supporting": [
+      "EMA-fast flat (+0.1 ATR in 10 candles)",
+      "swing structure mixed",
+      "ADX 12 = weak trend / ranging",
+      "candle size 0.80x normal, Bollinger width above 9% of the last 100 candles"
+     ],
+     "contradicting": [
+      "close above EMA-fast above EMA-slow"
+     ],
+     "states": {
+      "volatility": "low",
+      "momentum": "up",
+      "structure": "mixed"
+     },
+     "values": {
+      "adx": 11.668427952400732,
+      "atr_ratio": 0.7997714282895565,
+      "bb_pct": 0.09,
+      "slope_atr": 0.130045972067293,
+      "rsi": 55.31558508593337,
+      "rel_vol5": 0.7805807259101043,
+      "score": 1
+     }
+    }
+   },
+   "permission": "NO TRADE",
+   "permission_reason": "timeframes disagree (1D WEAK_BEAR, 4H TRANSITION, 1H COMPRESSION)"
+  },
+  "SUI": {
+   "timeframes": {
+    "1w": {
+     "label": "RANGE",
+     "expansion_dir": null,
+     "confidence": "weak",
+     "supporting": [
+      "ADX 19 = weak trend / ranging",
+      "candle size 0.30x normal, Bollinger width above 57% of the last 100 candles"
+     ],
+     "contradicting": [
+      "close below EMA-fast below EMA-slow",
+      "EMA-fast falling (-1.5 ATR in 10 candles)",
+      "swing structure up (HH/HL)",
+      "ADX 19 is close to a threshold"
+     ],
+     "states": {
+      "volatility": "low",
+      "momentum": "down",
+      "structure": "up"
+     },
+     "values": {
+      "adx": 19.306095732098434,
+      "atr_ratio": 0.3024721145318515,
+      "bb_pct": 0.57,
+      "slope_atr": -1.5021270706425587,
+      "rsi": 37.86949367042835,
+      "rel_vol5": 0.671253906168544,
+      "score": -1
+     }
+    },
+    "1d": {
+     "label": "TRANSITION",
+     "expansion_dir": null,
+     "confidence": "strong",
+     "supporting": [
+      "close below EMA-fast below EMA-slow",
+      "EMA-fast falling (-1.1 ATR in 10 candles)",
+      "swing structure up (HH/HL)",
+      "ADX 29 = strong trend",
+      "candle size 0.64x normal, Bollinger width above 0% of the last 100 candles"
+     ],
+     "contradicting": [],
+     "states": {
+      "volatility": "low",
+      "momentum": "neutral",
+      "structure": "up"
+     },
+     "values": {
+      "adx": 29.306180410246597,
+      "atr_ratio": 0.6404070829873804,
+      "bb_pct": 0.0,
+      "slope_atr": -1.073771841855281,
+      "rsi": 46.39932283182772,
+      "rel_vol5": 0.6543813795239382,
+      "score": -1
+     }
+    },
+    "4h": {
+     "label": "TRANSITION",
+     "expansion_dir": null,
+     "confidence": "weak",
+     "supporting": [
+      "close below EMA-fast below EMA-slow",
+      "swing structure up (HH/HL)",
+      "ADX 27 = strong trend",
+      "candle size 0.93x normal, Bollinger width above 23% of the last 100 candles"
+     ],
+     "contradicting": [
+      "EMA-fast flat (+0.3 ATR in 10 candles)",
+      "ADX 27 is close to a threshold"
+     ],
+     "states": {
+      "volatility": "normal",
+      "momentum": "neutral",
+      "structure": "up"
+     },
+     "values": {
+      "adx": 26.601937322418085,
+      "atr_ratio": 0.9295571923364896,
+      "bb_pct": 0.23,
+      "slope_atr": 0.25677619434779697,
+      "rsi": 46.84971522081234,
+      "rel_vol5": 0.8435187438601058,
+      "score": 0
+     }
+    },
+    "1h": {
+     "label": "UNCLEAR",
+     "expansion_dir": null,
+     "confidence": "weak",
+     "supporting": [
+      "candle size 0.86x normal, Bollinger width above 48% of the last 100 candles"
+     ],
+     "contradicting": [
+      "EMAs not lined up",
+      "EMA-fast flat (-0.5 ATR in 10 candles)",
+      "swing structure down (LH/LL)",
+      "ADX 23 = in between (20-25)",
+      "ADX 23 is close to a threshold",
+      "signals are mixed and trend strength is in between"
+     ],
+     "states": {
+      "volatility": "normal",
+      "momentum": "down",
+      "structure": "down"
+     },
+     "values": {
+      "adx": 23.302348151598835,
+      "atr_ratio": 0.8607148108129161,
+      "bb_pct": 0.48,
+      "slope_atr": -0.5468894990960468,
+      "rsi": 36.11481397000401,
+      "rel_vol5": 2.5633271489215037,
+      "score": -1
+     }
+    }
+   },
+   "permission": "NO TRADE",
+   "permission_reason": "timeframes disagree (1D TRANSITION, 4H TRANSITION, 1H UNCLEAR)"
+  }
+ }
+}
