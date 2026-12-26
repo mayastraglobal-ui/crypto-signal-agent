@@ -58914,3 +58914,11 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-26 14:30,ZEC,15m,FVG_RETRACE,bull,,808.2,810.3,,NY AM,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
 2026-12-26 14:45,ZEC,15m,OB_RETEST,bull,,806.2,808.2,,NY AM,1h,COMPRESSION,first return into the order block,smc-1.0,Binance
 2026-12-26 14:45,ZEC,15m,FVG_FILLED,bull,,808.2,810.3,,NY AM,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-26 15:45,ETH,15m,FVG_FILLED,bull,,1574.22,1576.01,,Silver Bullet,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-26 16:00,ETH,15m,FVG,bear,,1575.81,1577.99,0.498,Silver Bullet,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-26 16:00,SOL,30m,FVG_FILLED,bull,,60.02,60.15,,Silver Bullet,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-26 15:45,SOL,15m,FVG_FILLED,bull,,60.02,60.13,,Silver Bullet,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-26 16:00,SOL,15m,FVG,bear,,60.09,60.16,0.451,Silver Bullet,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-26 16:00,XRP,4h,FVG_RETRACE,bear,,0.8072,0.8119,,,1d,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-26 15:45,ZEC,15m,OB_INVALID,bull,,806.2,808.2,,Silver Bullet,1h,COMPRESSION,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-26 16:00,ZEC,15m,FVG,bear,,806.1,808.4,0.56,Silver Bullet,1h,COMPRESSION,,smc-1.0,Binance
