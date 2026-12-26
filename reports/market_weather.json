@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-26 11:11",
+ "utc": "2026-12-26 12:16",
  "verdict": {
   "code": "CHOPPY",
   "icon": "\ud83c\udf2b",
@@ -14,10 +14,10 @@
   ]
  },
  "breadth": {
-  "UP": 1,
+  "UP": 0,
   "DOWN": 0,
   "RANGE": 0,
-  "CHOPPY": 4
+  "CHOPPY": 5
  },
  "coins": [
   {
@@ -35,7 +35,7 @@
    "adx": {
     "1d": 35.0,
     "4h": 41.0,
-    "1h": 19.0
+    "1h": 18.0
    },
    "vol": {
     "atr_pct": 4.73,
@@ -64,10 +64,10 @@
    },
    "crowd": {
     "funding_pct": -0.0011,
-    "oi_24h_pct": -1.4,
+    "oi_24h_pct": -2.0,
     "label": "neutral"
    },
-   "change_24h": -1.54
+   "change_24h": -1.96
   },
   {
    "coin": "ETH",
@@ -84,7 +84,7 @@
    "adx": {
     "1d": 27.0,
     "4h": 27.0,
-    "1h": 16.0
+    "1h": 15.0
    },
    "vol": {
     "atr_pct": 5.57,
@@ -113,10 +113,10 @@
    },
    "crowd": {
     "funding_pct": 0.0001,
-    "oi_24h_pct": -4.9,
+    "oi_24h_pct": -5.6,
     "label": "neutral"
    },
-   "change_24h": -1.89
+   "change_24h": -2.21
   },
   {
    "coin": "SOL",
@@ -132,7 +132,7 @@
    },
    "adx": {
     "1d": 27.0,
-    "4h": 28.0,
+    "4h": 27.0,
     "1h": 24.0
    },
    "vol": {
@@ -162,16 +162,16 @@
    },
    "crowd": {
     "funding_pct": -0.0021,
-    "oi_24h_pct": -4.4,
+    "oi_24h_pct": -4.8,
     "label": "neutral"
    },
-   "change_24h": -3.26
+   "change_24h": -3.74
   },
   {
    "coin": "XRP",
    "verdict": "CHOPPY",
    "permission": "NO TRADE",
-   "turning": null,
+   "turning": "down",
    "why": "timeframes disagree (1D WEAK_BEAR, 4H TRANSITION, 1H UNCLEAR)",
    "labels": {
     "1w": "EXPANSION",
@@ -181,7 +181,7 @@
    },
    "adx": {
     "1d": 28.0,
-    "4h": 36.0,
+    "4h": 35.0,
     "1h": 22.0
    },
    "vol": {
@@ -211,22 +211,22 @@
    },
    "crowd": {
     "funding_pct": 0.005,
-    "oi_24h_pct": -3.7,
+    "oi_24h_pct": -4.5,
     "label": "neutral"
    },
-   "change_24h": -2.16
+   "change_24h": -3.06
   },
   {
    "coin": "ZEC",
-   "verdict": "UP",
-   "permission": "LONG allowed",
+   "verdict": "CHOPPY",
+   "permission": "NO TRADE",
    "turning": null,
-   "why": "4H/1H bullish, 1W TRANSITION",
+   "why": "timeframes disagree (1D WEAK_BEAR, 4H TRANSITION, 1H COMPRESSION)",
    "labels": {
     "1w": "TRANSITION",
     "1d": "WEAK_BEAR",
-    "4h": "WEAK_BULL",
-    "1h": "WEAK_BULL"
+    "4h": "TRANSITION",
+    "1h": "COMPRESSION"
    },
    "adx": {
     "1d": 21.0,
@@ -260,24 +260,24 @@
    },
    "crowd": {
     "funding_pct": 0.0074,
-    "oi_24h_pct": -2.3,
+    "oi_24h_pct": -4.3,
     "label": "neutral"
    },
-   "change_24h": -1.05
+   "change_24h": -1.78
   }
  ],
- "alts_vs_btc_24h": -0.48,
+ "alts_vs_btc_24h": -0.67,
  "fear_greed": {
   "value": 15,
   "label": "Extreme Fear",
   "yesterday": 15
  },
  "btc_dominance": {
-  "pct": 55.33,
-  "utc": "2026-12-26 11:11",
-  "ch24": 0.74,
-  "ch7": 1.9,
-  "read": "BTC down + BTC.D up: flight to BTC - careful with altcoin longs"
+  "pct": 55.311,
+  "utc": "2026-12-26 12:16",
+  "ch24": -0.19,
+  "ch7": 1.87,
+  "read": "BTC.D flat - no clear rotation between BTC and the altcoins"
  },
  "events": [],
  "blackout_now": [],
@@ -292,5 +292,5 @@
   "min_similar": 30
  },
  "note": "Explains the market. It never creates a signal and never changes a rule, a size or an approval.",
- "telegram": "\ud83c\udf2b <b>Market weather \u00b7 12-26 19:11 Beijing</b>\nVerdict: <b>Choppy - stay out</b>\nThe timeframes disagree (for example 1D up, 1H down). Longs and shorts both get stopped out.\n\nBTC price trend (daily chart): <b>SIDEWAYS \u00b7 -17.5% in 30 days</b>\nStrategy alerts (need 4H and 1H to agree): 1D WEAK_BEAR \u00b7 4H TRANSITION \u00b7 1H RANGE\nVolatility: high (daily range 4.7%, higher than 83% of the last year)\nUsual range: BTC usually moves \u00b11.5% in 24h; on 8 of 10 similar days it closed within \u00b13.4% (48,223 \u2013 51,591) - measured from the past, not a forecast\nCrowding: neutral (funding -0.0011%/8h, open interest -1.4% in 24h)\nAltcoins vs BTC (24h): -0.5%\nBTC dominance: 55.3% \u00b7 24h +0.74 pt \u00b7 7d +1.90 pt\n   BTC down + BTC.D up: flight to BTC - careful with altcoin longs\nMood (Fear & Greed): Extreme Fear 15\n\n<b>Coins</b>\n\u26aa BTC: choppy\n\u26aa ETH: choppy\n\u2198\ufe0f SOL: turning down (not confirmed)\n\u26aa XRP: choppy\n\ud83d\udfe2 ZEC: trend up\n\n\u26a0\ufe0f BTC&#x27;s daily range is high (top 17% of the year): stops need room - the alerts&#x27; size at your fixed % risk already gets smaller when the stop is wider.\n\nFits today: waiting until 1D, 4H and 1H agree - no trade is the right trade\nAvoid: any trade; trading on feeling or headlines\n\n<i>Explains the market only - it never creates a signal or changes your risk rules.</i>"
+ "telegram": "\ud83c\udf2b <b>Market weather \u00b7 12-26 20:16 Beijing</b>\nVerdict: <b>Choppy - stay out</b>\nThe timeframes disagree (for example 1D up, 1H down). Longs and shorts both get stopped out.\n\nBTC price trend (daily chart): <b>SIDEWAYS \u00b7 -17.5% in 30 days</b>\nStrategy alerts (need 4H and 1H to agree): 1D WEAK_BEAR \u00b7 4H TRANSITION \u00b7 1H RANGE\nVolatility: high (daily range 4.7%, higher than 83% of the last year)\nUsual range: BTC usually moves \u00b11.5% in 24h; on 8 of 10 similar days it closed within \u00b13.4% (48,223 \u2013 51,591) - measured from the past, not a forecast\nCrowding: neutral (funding -0.0011%/8h, open interest -2.0% in 24h)\nAltcoins vs BTC (24h): -0.7%\nBTC dominance: 55.3% \u00b7 24h -0.19 pt \u00b7 7d +1.87 pt\n   BTC.D flat - no clear rotation between BTC and the altcoins\nMood (Fear & Greed): Extreme Fear 15\n\n<b>Coins</b>\n\u26aa BTC: choppy\n\u26aa ETH: choppy\n\u2198\ufe0f SOL: turning down (not confirmed)\n\u2198\ufe0f XRP: turning down (not confirmed)\n\u26aa ZEC: choppy\n\n\u26a0\ufe0f BTC&#x27;s daily range is high (top 17% of the year): stops need room - the alerts&#x27; size at your fixed % risk already gets smaller when the stop is wider.\n\nFits today: waiting until 1D, 4H and 1H agree - no trade is the right trade\nAvoid: any trade; trading on feeling or headlines\n\n<i>Explains the market only - it never creates a signal or changes your risk rules.</i>"
 }
