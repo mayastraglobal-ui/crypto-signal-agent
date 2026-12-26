@@ -1,6 +1,6 @@
 {
  "version": 1,
- "utc": "2026-12-26 16:13",
+ "utc": "2026-12-26 17:13",
  "cases": {
   "ChatGPT weekly": "Inspect scheduled task history, environment and repository connection. Recheck the task branch."
  },
@@ -14,7 +14,7 @@
   "daily": {
    "status": "current",
    "handled": "2026-12-26 15:32",
-   "expected": "2026-12-25 15:30"
+   "expected": "2026-12-26 15:30"
   },
   "weekly": {
    "status": "branch missing",
@@ -149,9 +149,9 @@
    "status": "waiting"
   }
  ],
- "scan": "2026-12-26 16:11",
+ "scan": "2026-12-26 17:11",
  "research": "2026-12-26 01:17",
- "watcher": "2026-12-26 15:21",
+ "watcher": "2026-12-26 16:26",
  "records": 111,
  "pending": 0,
  "days": 64,
