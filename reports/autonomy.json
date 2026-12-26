@@ -1,15 +1,14 @@
 {
  "version": 1,
- "utc": "2026-12-26 00:13",
+ "utc": "2026-12-26 01:12",
  "cases": {
-  "ChatGPT briefing": "Inspect scheduled task history, environment and repository connection. Recheck the task branch.",
   "ChatGPT weekly": "Inspect scheduled task history, environment and repository connection. Recheck the task branch."
  },
  "started": "2026-12-22 09:13",
  "tasks": {
   "briefing": {
-   "status": "submission refused",
-   "handled": "2026-12-25 00:18",
+   "status": "current",
+   "handled": "2026-12-26 00:25",
    "expected": "2026-12-25 00:20"
   },
   "daily": {
@@ -25,10 +24,6 @@
  },
  "briefing_risk": "no veto",
  "issues": {
-  "ChatGPT briefing": {
-   "note": "submission refused",
-   "since": "2026-12-25 01:12"
-  },
   "ChatGPT weekly": {
    "note": "branch missing",
    "since": "2026-12-22 15:12"
@@ -124,6 +119,11 @@
    "utc": "2026-12-25 01:12",
    "component": "ChatGPT briefing",
    "note": "submission refused"
+  },
+  {
+   "utc": "2026-12-26 01:12",
+   "component": "ChatGPT briefing",
+   "note": "recovered"
   }
  ],
  "trials": [
@@ -149,7 +149,7 @@
    "status": "waiting"
   }
  ],
- "scan": "2026-12-26 00:12",
+ "scan": "2026-12-26 01:11",
  "research": "2026-12-25 01:16",
  "watcher": "2026-12-26 00:10",
  "records": 111,
