@@ -1,8 +1,8 @@
 # Research monitor
 
-- Research monitor · 2026-12-25 23:06 UTC
-- Scanner 2026-12-25 23:05 · research 2026-12-25 01:16 UTC
-- PC heartbeat 2026-12-25 22:01 UTC
+- Research monitor · 2026-12-26 00:13 UTC
+- Scanner 2026-12-26 00:12 · research 2026-12-25 01:16 UTC
+- PC heartbeat 2026-12-26 00:10 UTC
 - ChatGPT briefing · submission refused since 2026-12-25 01:12
 - ChatGPT weekly · branch missing since 2026-12-22 15:12
 - ChatGPT briefing · last handled 2026-12-25 00:18 · due 2026-12-25 00:20 UTC
