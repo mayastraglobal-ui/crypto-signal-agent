@@ -1,15 +1,15 @@
 # Research monitor
 
-- Research monitor · 2026-12-27 02:29 UTC
-- Scanner 2026-12-27 02:28 · research 2026-12-26 01:17 UTC
+- Research monitor · 2026-12-27 03:12 UTC
+- Scanner 2026-12-27 03:11 · research 2026-12-27 01:26 UTC
 - PC heartbeat 2026-12-27 02:10 UTC
 - All checks current.
 - ChatGPT briefing · last handled 2026-12-27 00:20 · due 2026-12-27 00:20 UTC
 - ChatGPT daily · last handled 2026-12-26 15:32 · due 2026-12-26 15:30 UTC
-- ChatGPT weekly · last handled 2026-12-27 02:00 · due 2026-12-20 02:00 UTC
+- ChatGPT weekly · last handled 2026-12-27 02:00 · due 2026-12-27 02:00 UTC
 - Check ChatGPT tasks for missing submissions and Brain runs for pending work.
-- Last 90 days · 64 research dates · 59 new cards
-- Learning memory · 111 reviews · 0 pending
+- Last 90 days · 65 research dates · 62 new cards
+- Learning memory · 112 reviews · 0 pending
 - TEST · keep only trend · waiting · 2026-12-23 to before 2027-01-22 UTC · review 2027-01-29
 - Shadow comparisons only. No changes to LIVE, approvals, risk or orders.
 - /autonomy health · /autonomy research · /autonomy history
