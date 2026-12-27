@@ -59371,3 +59371,11 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-27 14:30,ZEC,15m,BREAKER_RETEST,bull,,805.4,807.8,,NY AM,1h,WEAK_BULL,failed order block retested from the other side,smc-1.0,Binance
 2026-12-27 14:30,ZEC,15m,FVG,bull,,804.3,805.5,0.26,NY AM,1h,WEAK_BULL,,smc-1.0,Binance
 2026-12-27 14:45,ZEC,15m,SWEEP,bear,811.8,,,1.04,NY AM,1h,WEAK_BULL,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-27 16:00,SOL,4h,FVG_FILLED,bear,,59.99,60.75,,,1d,WEAK_BEAR,,smc-1.0,Binance
+2026-12-27 16:00,SOL,30m,WEAK_BREAK,bull,60.73,,,0.125,Silver Bullet,1h,RANGE,no displacement,smc-1.0,Binance
+2026-12-27 15:30,SOL,15m,OB_INVALID,bear,,60.46,60.59,,Silver Bullet,1h,RANGE,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-27 16:00,XRP,4h,SWEEP,bull,0.7982,,,0.379,,1d,WEAK_BEAR,"sell-side liquidity swept (PDL, swing low)",smc-1.0,Binance
+2026-12-27 15:15,XRP,15m,FVG_RETRACE,bull,,0.8007,0.8017,,Silver Bullet,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-27 15:30,ZEC,30m,CHOCH,bull,811.8,,,0.032,Silver Bullet,1h,WEAK_BULL,with displacement,smc-1.0,Binance
+2026-12-27 15:30,ZEC,30m,ORDER_BLOCK,bull,,794.5,805.9,,Silver Bullet,1h,WEAK_BULL,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-27 15:30,ZEC,30m,FVG_RETRACE,bull,,805.9,808.9,,Silver Bullet,1h,WEAK_BULL,first retrace into the gap,smc-1.0,Binance
