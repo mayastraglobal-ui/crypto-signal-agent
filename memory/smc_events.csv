@@ -59243,3 +59243,8 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-27 09:30,SOL,15m,SWEEP,bear,60.6,,,0.116,London,1h,UNCLEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
 2026-12-27 10:00,SOL,15m,FVG_FILLED,bull,,60.33,60.42,,London,1h,RANGE,,smc-1.0,Binance
 2026-12-27 09:30,ZEC,15m,OB_RETEST,bull,,807.9,812.0,,London,1h,COMPRESSION,first return into the order block,smc-1.0,Binance
+2026-12-27 10:30,ETH,30m,BREAKER_RETEST,bull,,1585.15,1592.64,,,1h,COMPRESSION,failed order block retested from the other side,smc-1.0,Binance
+2026-12-27 10:15,ZEC,15m,SWEEP,bull,807.9,,,0.452,,1h,COMPRESSION,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-27 10:45,ZEC,15m,SWEEP,bull,806.1,,,0.263,,1h,COMPRESSION,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-27 10:45,ZEC,15m,WEAK_BREAK,bear,807.9,,,0.395,,1h,COMPRESSION,no displacement,smc-1.0,Binance
+2026-12-27 10:45,ZEC,15m,OB_INVALID,bull,,807.9,812.0,,,1h,COMPRESSION,closed through the order block - it becomes a breaker,smc-1.0,Binance
