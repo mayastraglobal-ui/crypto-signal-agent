@@ -10,6 +10,8 @@ ChatGPT scheduled tasks read public scan results and submit reports. The agent t
 | Daily 23:30 | chatgpt/brain-daily | daily/YYYY-MM-DD.md | lesson, tomorrow, sub |
 | Sunday 10:00 | chatgpt/brain-weekly | weekly/YYYY-MM-DD.md | headline, sub, next, improvement |
 
+The guard accepts a report when it checks the submission from five minutes before the scheduled time through three hours after it. Both limits are inclusive. In Beijing time, the earliest checks are 08:15 for the briefing, 23:25 for the daily review and 09:55 on Sunday for weekly research. The scan must still be no more than two hours old at the actual check time. Future scan timestamps are invalid.
+
 The old archive path preserves dashboard links and duplicate protection. The date is the scheduled Beijing date. The afternoon and evening engine briefings are unchanged.
 
 1. Read the latest main scan, stage totals, training readiness and research monitor. If the monitor and track record disagree or the scan is over two hours old, send a private status only.
