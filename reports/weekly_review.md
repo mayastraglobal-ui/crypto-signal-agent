@@ -1,13 +1,13 @@
 # Weekly review · 2026-W52
 
-Made 2026-12-27 07:00 UTC by the hourly scan (engine/weekly_review.py). Forward Test Program only. Weekly totals cover 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
+Made 2026-12-27 08:11 UTC by the hourly scan (engine/weekly_review.py). Forward Test Program only. Weekly totals cover 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
 
 ## System check
 
 - ✅ nightly research ran on 7 of the last 7 days (last 2026-12-27 01:26 UTC)
-- ✅ hourly scan: last run 2026-12-27 07:00 UTC
+- ✅ hourly scan: last run 2026-12-27 08:11 UTC
 - ✅ program rotation: 93 of 93 strategy / timeframe tests re-tested in the last 7 days
-- ✅ live watcher: last heartbeat 2026-12-27 05:26 UTC (46 min ago)
+- ✅ live watcher: last heartbeat 2026-12-27 06:31 UTC (30 min ago)
 - ✅ TEST setups closed this week (GitHub record): 12
 
 ## Totals
@@ -37,7 +37,7 @@ None this week (each needs 10+ closed live TEST setups, positive after fees, and
 
 - LIVE · all history · 2 closed · +0.97R average · +1.95R net after modeled costs
 - PAPER · all history · 191 closed · +0.21R average · +40.23R net after modeled costs
-- VALIDATION · all history · 35 closed · +0.09R average · +3.16R net after modeled costs
+- VALIDATION · all history · 36 closed · +0.09R average · +3.06R net after modeled costs
 - TEST · all history · 362 closed · +0.10R average · +34.24R net after modeled costs
 
 Alert eligibility combines TEST, PAPER and LIVE with overlapping versions counted once.
@@ -63,11 +63,11 @@ Alert eligibility combines TEST, PAPER and LIVE with overlapping versions counte
 
 ## ⚡ Shock alarm (sudden moves between candle closes, information only)
 
-- 49 shock(s) this week, 33 sent to Telegram (the rest: over the daily cap, paused or /shock off)
-- by kind: fast move 24, broke yesterday's high 7, broke yesterday's low 6, volume spike 29
-- by coin: ZEC 12, SOL 11, ETH 10, BTC 8, XRP 8
-- 4 hours later: 17 kept going, 32 reversed (average +0.13% in the shock's direction)
-- followed by a strategy alert in the same direction within 4h: 0 of 49 - the strategies missed most shocks: material for the research (a reversal or sweep version)
+- 50 shock(s) this week, 34 sent to Telegram (the rest: over the daily cap, paused or /shock off)
+- by kind: fast move 24, broke yesterday's high 7, broke yesterday's low 7, volume spike 29
+- by coin: SOL 12, ZEC 12, ETH 10, BTC 8, XRP 8
+- 4 hours later: 17 kept going, 33 reversed (average +0.11% in the shock's direction)
+- followed by a strategy alert in the same direction within 4h: 0 of 50 - the strategies missed most shocks: material for the research (a reversal or sweep version)
 -   2026-12-22 20:08 UTC ZEC UP +13.5% -> 4h later +12.6% (no strategy alert)
 -   2026-12-22 19:54 UTC ZEC UP +6.5% -> 4h later +22.8% (no strategy alert)
 -   2026-12-22 20:39 UTC ZEC UP +5.4% -> 4h later +6.7% (no strategy alert)

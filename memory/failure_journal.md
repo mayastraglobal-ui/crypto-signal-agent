@@ -2882,3 +2882,11 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
   - at entry: session Asia, conditions: low_relative_volume, no_displacement, wrong_session
   - what happened: regime_mismatch
   - root cause / fix: (review)
+
+### ZEC LONG 4h P12-LEADER-V2 v1.0 - time -0.10R
+- timestamp: 2026-12-27 08:11 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: VALIDATION result -0.10R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P12-LEADER-V2 v1.0 · asset: ZEC · timeframe: 4h · regime: TRANSITION · review: 2027-01-03
+  - signal 2026-12-25 07:59 UTC, closed 2026-12-27 07:59 UTC, stage VALIDATION
+  - MAE -0.52R / MFE +0.38R
+  - at entry: session -, conditions: low_relative_volume, overextended_entry, late_entry, no_displacement
+  - what happened: -
+  - root cause / fix: (review)

@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-27 07:01",
+ "utc": "2026-12-27 08:12",
  "replay_utc": "2026-12-21 17:12",
  "stages": {
   "LIVE": {
@@ -81,8 +81,8 @@
   },
   "VALIDATION": {
    "training": {
-    "minutes": 21,
-    "days": 14,
+    "minutes": 22,
+    "days": 15,
     "ready": true,
     "tree": "learning"
    },
@@ -90,7 +90,7 @@
     {
      "time": "2026-12-25 07:59",
      "name": "ZEC LONG P12-LEADER-V2@1.0 4h",
-     "status": "OPEN",
+     "status": "time",
      "score": [
       -0.20048,
       0.45748
@@ -112,30 +112,30 @@
    ],
    "check": {
     "linear": {
-     "n": 1,
-     "minutes": 1,
+     "n": 2,
+     "minutes": 2,
      "reference": "average",
      "model": {
-      "mae": 1.2149,
-      "brier": 0.3838,
+      "mae": 0.6572,
+      "brier": 0.2965,
       "calibration": [
        {
-        "n": 1,
-        "predicted": 0.3805,
-        "observed": 1.0
+        "n": 2,
+        "predicted": 0.419,
+        "observed": 0.5
        }
       ],
       "ranked_minutes": 0,
       "ordering": null
      },
      "baseline": {
-      "mae": 0.4786,
-      "brier": 0.2669,
+      "mae": 0.3795,
+      "brier": 0.2503,
       "calibration": [
        {
-        "n": 1,
+        "n": 2,
         "predicted": 0.4833,
-        "observed": 1.0
+        "observed": 0.5
        }
       ],
       "ranked_minutes": 0,
