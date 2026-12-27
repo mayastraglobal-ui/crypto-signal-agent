@@ -1,9 +1,20 @@
 {
- "utc": "2026-12-26 02:01",
- "registry_utc": "2026-12-26 01:17",
+ "utc": "2026-12-27 02:26",
+ "registry_utc": "2026-12-27 01:26",
  "pending": [],
- "records": 111,
+ "records": 112,
  "items": [
+  {
+   "timestamp": "2026-12-27 02:26",
+   "parent": "result: TRD-H4-PULLBACK-S3@1.0 1h",
+   "hypothesis": "The rule 'low <= ema(close,20) / high >= ema(close,20)' adds nothing to TRD-H4-PULLBACK-S3@1.0: the simpler card without it should do at least as well on new data (fewer rules = less room for overfitting).",
+   "result": "15m BACKTESTING, 3261 trades, mean +0.029R, held-out +0.103R, cost stress -0.018R / 1h BACKTESTING, 1740 trades, mean +0.147R, held-out +0.210R, cost stress +0.124R (vs parent, overall +0.108R, held-out +0.170R) / 30m BACKTESTING, 1857 trades, mean +0.075R, held-out +0.174R, cost stress +0.046R / 5m FAILED, 3479 trades, mean -0.019R, held-out +0.020R, cost stress -0.051R",
+   "teaches": "1h exceeded the parent on both averages. 15m nonpositive cost stress. 5m nonpositive mean and cost stress. Positive across all three historical checks on 1h, 30m. Historical comparisons only.",
+   "next": "Test for positive net R on later signal days for 1h, 30m. Separate market regimes and count simultaneous signals once.",
+   "key": "TRD-H4-PULLBACK-S3-S2@1.0",
+   "reviews": 1,
+   "forward": []
+  },
   {
    "timestamp": "2026-12-23 02:16",
    "parent": "result: P01-BREAKOUT-V3@1.0 4h",

@@ -712,3 +712,9 @@ BACKTESTING = tested, not good enough yet · VALIDATION = passed the backtest ga
 ## 2026-12-23 01:16 UTC
 - **P01-BREAKOUT-V3-FDISP@1.0 4h**: FORMALIZED → **VALIDATION** (multiple-testing bar: t-statistic 3.18 of the average trade, needs 3.81 after 712 trials)
 - **donchian_breakout-VEXIT-FDISP@1.0 30m**: BACKTESTING → **FAILED** (avg -0.00R/trade (needs +0.10R); profit factor 1.00; recovery factor -0.00 (net -0.0R / max drawdown 75.5R) - needs 3; Monte Carlo 95% worst drawdown per 100 trades 29.0R - limit 17R; longest drawdown 1656 days = 92% of the tested period (limit 55%); not profitable in BOTH train and unseen test)
+
+## 2026-12-27 01:26 UTC
+- **TRD-H4-PULLBACK-S3-S2@1.0 15m**: FORMALIZED → **BACKTESTING** (avg +0.03R/trade (needs +0.10R); profit factor 1.05; recovery factor 1.32 (net +93.8R / max drawdown 71.0R) - needs 3; Monte Carlo 95% worst drawdown per 100 trades 26.9R - limit 17R; longest drawdown 1473 days = 81% of the tested period (limit 55%); not profitable in BOTH train and unseen test)
+- **TRD-H4-PULLBACK-S3-S2@1.0 1h**: FORMALIZED → **BACKTESTING** (Monte Carlo 95% worst drawdown per 100 trades 20.7R - limit 17R)
+- **TRD-H4-PULLBACK-S3-S2@1.0 30m**: FORMALIZED → **BACKTESTING** (avg +0.08R/trade (needs +0.10R); profit factor 1.13; Monte Carlo 95% worst drawdown per 100 trades 23.5R - limit 17R)
+- **TRD-H4-PULLBACK-S3-S2@1.0 5m**: FORMALIZED → **FAILED** (avg -0.02R/trade (needs +0.10R); profit factor 0.97; recovery factor -0.37 (net -67.8R / max drawdown 182.8R) - needs 3; Monte Carlo 95% worst drawdown per 100 trades 31.6R - limit 17R; longest drawdown 682 days = 96% of the tested period (limit 55%); not profitable in BOTH train and unseen test)

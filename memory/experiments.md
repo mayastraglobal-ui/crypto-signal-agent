@@ -2082,3 +2082,15 @@ Append-only count of every strategy version ever tested (AGENT_PROMPT.md section
   - result: 1h FAILED, 1737 trades, mean +0.008R, held-out -0.012R, cost stress -0.036R / 30m FAILED, 1166 trades, mean -0.000R, held-out +0.124R, cost stress -0.066R (vs parent, overall +0.043R, held-out +0.066R) / 4h APPROVED, 646 trades, mean +0.267R, held-out +0.226R, cost stress +0.231R / Scanner after 2026-12-20 16:11 UTC, net mean per minute: no eligible closes
   - teaches: 30m exceeded the parent on both averages. 1h nonpositive held-out and cost stress. 30m nonpositive mean and cost stress. Positive across all three historical checks on 4h. Historical comparisons only.
   - next: Test for positive net R on later signal days for 4h. Separate market regimes and count simultaneous signals once.
+
+| # | First tested (UTC) | Strategy | Family | Timeframes | Hypothesis |
+|---|---|---|---|---|---|
+| EXP-0180 | 2026-12-27 01:26 | TRD-H4-PULLBACK-S3-S2@1.0 | mtf_pullback | 1h, 30m, 15m, 5m | The rule 'low <= ema(close,20) / high >= ema(close,20)' adds nothing to TRD-H4-PULLBACK-S3@1.0: the simpler card without it should do at least as well on new data (fewer rules = less room for overfitting). |
+
+### Feedback: TRD-H4-PULLBACK-S3-S2@1.0
+- timestamp: 2026-12-27 02:26 UTC · source: engine automatic review · evidence: BACKTEST_EVIDENCE: registry 2026-12-27 01:26 UTC, 4 timeframe(s) · confidence: descriptive · strategy: TRD-H4-PULLBACK-S3-S2@1.0 · asset: - · timeframe: 15m, 1h, 30m, 5m · regime: - · review: 2027-01-03
+  - parent: result: TRD-H4-PULLBACK-S3@1.0 1h
+  - hypothesis: The rule 'low <= ema(close,20) / high >= ema(close,20)' adds nothing to TRD-H4-PULLBACK-S3@1.0: the simpler card without it should do at least as well on new data (fewer rules = less room for overfitting).
+  - result: 15m BACKTESTING, 3261 trades, mean +0.029R, held-out +0.103R, cost stress -0.018R / 1h BACKTESTING, 1740 trades, mean +0.147R, held-out +0.210R, cost stress +0.124R (vs parent, overall +0.108R, held-out +0.170R) / 30m BACKTESTING, 1857 trades, mean +0.075R, held-out +0.174R, cost stress +0.046R / 5m FAILED, 3479 trades, mean -0.019R, held-out +0.020R, cost stress -0.051R
+  - teaches: 1h exceeded the parent on both averages. 15m nonpositive cost stress. 5m nonpositive mean and cost stress. Positive across all three historical checks on 1h, 30m. Historical comparisons only.
+  - next: Test for positive net R on later signal days for 1h, 30m. Separate market regimes and count simultaneous signals once.
