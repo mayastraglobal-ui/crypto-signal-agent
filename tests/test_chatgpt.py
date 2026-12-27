@@ -38,6 +38,36 @@ class Contract(unittest.TestCase):
         self.assertIsNone(guard.report_path("weekly", monitor.utc("2026-12-21 02:02")))
         self.assertIsNone(guard.report_path("daily", monitor.utc("2026-12-22 14:00")))
 
+    def test_early_reports_keep_the_scheduled_date_and_filename(self):
+        for kind, clock, path in (
+            ("daily", "2026-12-22 15:28", "daily/2026-12-22.md"),
+            ("briefing", "2026-12-23 00:17", "briefings/2026-12-23-0820.md"),
+            ("briefing", "2026-12-25 00:18", "briefings/2026-12-25-0820.md"),
+            ("weekly", "2026-12-27 01:55", "weekly/2026-12-27.md"),
+        ):
+            with self.subTest(kind=kind, clock=clock):
+                applied, problems, _ = self.check(kind, clock)
+                self.assertFalse(problems)
+                self.assertEqual([a["path"] for a in applied], ["reports/claude/" + path])
+
+    def test_delivery_window_boundaries_in_utc(self):
+        for kind, before, first, last, after in (
+            ("briefing", "00:14", "00:15", "03:20", "03:21"),
+            ("daily", "15:24", "15:25", "18:30", "18:31"),
+            ("weekly", "01:54", "01:55", "05:00", "05:01"),
+        ):
+            with self.subTest(kind=kind):
+                for clock in (before, after):
+                    self.assertIsNone(guard.report_path(kind, monitor.utc("2026-12-27 " + clock)))
+                for clock in (first, last):
+                    self.assertIsNotNone(guard.report_path(kind, monitor.utc("2026-12-27 " + clock)))
+        self.assertIsNone(guard.report_path("weekly", monitor.utc("2026-12-26 01:55")))
+
+    def test_early_delivery_does_not_move_the_scan_clock(self):
+        for scan in ("2026-12-22 22:14", "2026-12-23 00:16"):
+            _, problems, _ = self.check("briefing", scan, clock="2026-12-23 00:15")
+            self.assertIn("Stale or inconsistent scanner evidence", problems)
+
     def test_stale_future_and_mismatched_evidence(self):
         for stamp in ("2026-12-21 22:00", "2026-12-22 00:30"):
             self.assertTrue(self.check("briefing", stamp, clock="2026-12-22 00:25")[1])

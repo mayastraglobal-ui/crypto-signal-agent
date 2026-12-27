@@ -60,12 +60,13 @@ def factory_quota():
 
 
 def report_path(kind, now):
+    """Accept reports from five minutes early through three hours late, using UTC."""
     from engine.autonomy import TASKS
     hour, minute = TASKS[kind]
     slot = now.replace(hour=hour, minute=minute, second=0, microsecond=0)
-    if slot > now:
-        slot -= dt.timedelta(days=1)
-    if now - slot > dt.timedelta(hours=3) or (kind == "weekly" and slot.weekday() != 6):
+    if not slot - dt.timedelta(minutes=5) <= now <= slot + dt.timedelta(hours=3):
+        return None
+    if kind == "weekly" and slot.weekday() != 6:
         return None
     name = "briefings" if kind == "briefing" else kind
     suffix = "-0820" if kind == "briefing" else ""
