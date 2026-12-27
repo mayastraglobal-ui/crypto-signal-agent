@@ -1,6 +1,6 @@
 # 📈 Signal performance
 
-Updated 2026-12-27 01:16 UTC by the hourly scan.
+Updated 2026-12-27 02:28 UTC by the hourly scan.
 
 **Scanner models · all history**. LIVE counts approved signals at entry. These results do not establish account profit. See the journal for Telegram records and /fills on your PC.
 
@@ -337,7 +337,7 @@ Warning signs (no pause yet):
 | donchian_breakout-VEXIT | 4h | ZEC | 🟡 PAPER | ✅ yes | 1 | 0 | -1.01R | +0.06R | -1.01R | 1.01R | ✅ |
 | donchian_breakout | 4h | BNB | 🟡 PAPER | ✅ yes | 1 | 100 | +1.24R | +0.21R | +1.24R | 0.00R | ✅ |
 | P01-BREAKOUT-V5 | 30m | SUI | 🔵 TEST | silent | 8 | 0 | -0.98R | +0.01R | -7.86R | 7.86R | 🚨 paused |
-| P04-MACD-SUPERTREND-V5 | 30m | XRP | 🔵 TEST | silent | 25 | 32 | -0.03R | +0.03R | -0.79R | 5.69R | ⚠️ watch |
+| P04-MACD-SUPERTREND-V5 | 30m | XRP | 🔵 TEST | silent | 25 | 32 | -0.03R | +0.02R | -0.79R | 5.69R | ⚠️ watch |
 | P01-BREAKOUT-V2 | 15m | BTC | 🔵 TEST | silent | 17 | 35 | -0.15R | +0.11R | -2.54R | 7.88R | ⚠️ watch |
 | TRD-H4-BREAKOUT-S3 | 1h | ETH | 🔵 TEST | silent | 15 | 33 | +0.11R | +0.06R | +1.61R | 3.17R | ⚠️ watch |
 | P01-BREAKOUT-V2 | 1h | BTC | 🔵 TEST | silent | 12 | 33 | -0.18R | +0.11R | -2.21R | 4.24R | ⚠️ watch |
@@ -385,7 +385,7 @@ Warning signs (no pause yet):
 | P07-SQUEEZE-RETEST-V1 | 4h | ETH | 🔵 TEST | silent | 1 | 100 | +2.48R | +0.09R | +2.48R | 0.00R | ✅ |
 | P07-SQUEEZE-RETEST-V2 | 1h | BTC | 🔵 TEST | silent | 1 | 0 | -1.05R | +0.06R | -1.05R | 1.05R | ✅ |
 | P07-SQUEEZE-RETEST-V2 | 1h | XRP | 🔵 TEST | silent | 1 | 0 | -1.05R | +0.04R | -1.05R | 1.05R | ✅ |
-| P07-SQUEEZE-RETEST-V5 | 1h | ZEC | 🔵 TEST | silent | 1 | 0 | -0.49R | +0.01R | -0.49R | 0.49R | ✅ |
+| P07-SQUEEZE-RETEST-V5 | 1h | ZEC | 🔵 TEST | silent | 1 | 0 | -0.49R | +0.02R | -0.49R | 0.49R | ✅ |
 | P08-SESSION-BREAKOUT-V2 | 15m | SUI | 🔵 TEST | silent | 1 | 0 | -1.06R | +0.06R | -1.06R | 1.06R | ✅ |
 | P08-SESSION-BREAKOUT-V2 | 30m | XRP | 🔵 TEST | silent | 1 | 100 | +2.44R | +0.07R | +2.44R | 0.00R | ✅ |
 | P08-SESSION-BREAKOUT-V3 | 1h | SOL | 🔵 TEST | silent | 1 | 100 | +1.53R | +0.17R | +1.53R | 0.00R | ✅ |
