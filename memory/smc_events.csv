@@ -59140,3 +59140,17 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-27 04:00,XRP,30m,FVG,bull,,0.8001,0.8014,0.382,Asia,1h,UNCLEAR,,smc-1.0,Binance
 2026-12-27 04:00,XRP,15m,FVG,bull,,0.8019,0.8027,0.359,Asia,1h,UNCLEAR,,smc-1.0,Binance
 2026-12-27 04:00,ZEC,15m,WEAK_BREAK,bull,805.9,,,0.251,Asia,1h,COMPRESSION,no displacement,smc-1.0,Binance
+2026-12-27 04:15,SOL,15m,SWEEP,bear,60.02,,,0.333,Asia,1h,UNCLEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-27 04:30,XRP,30m,SWEEP,bear,0.8049,,,0.47,Asia,1h,UNCLEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-27 05:00,XRP,30m,FVG_RETRACE,bull,,0.8001,0.8014,,Asia,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-27 04:15,XRP,15m,SWEEP,bear,0.8062,,,0.135,Asia,1h,UNCLEAR,"buy-side liquidity swept (equal highs, swing high)",smc-1.0,Binance
+2026-12-27 04:15,XRP,15m,CHOCH,bull,0.8049,,,0.269,Asia,1h,UNCLEAR,with displacement,smc-1.0,Binance
+2026-12-27 04:15,XRP,15m,ORDER_BLOCK,bull,,0.7988,0.8001,,Asia,1h,UNCLEAR,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-27 04:15,XRP,15m,AMD,bull,,,,,Asia,1h,UNCLEAR,consolidation -> sweep (6 candle(s) ago) -> CHoCH,smc-1.0,Binance
+2026-12-27 04:30,XRP,15m,FVG_RETRACE,bull,,0.8019,0.8027,,Asia,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-27 05:00,XRP,15m,FVG_FILLED,bull,,0.8019,0.8027,,Asia,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-27 04:30,ZEC,30m,SWEEP,bear,808.2,,,0.521,Asia,1h,COMPRESSION,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-27 04:15,ZEC,15m,SWEEP,bear,809.5,,,0.464,Asia,1h,COMPRESSION,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-27 04:15,ZEC,15m,FVG,bull,,805.0,806.2,0.319,Asia,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-27 04:30,ZEC,15m,FVG_RETRACE,bull,,805.0,806.2,,Asia,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-27 04:45,ZEC,15m,FVG_FILLED,bull,,805.0,806.2,,Asia,1h,COMPRESSION,,smc-1.0,Binance
