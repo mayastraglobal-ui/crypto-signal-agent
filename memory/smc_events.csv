@@ -59073,3 +59073,12 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-26 22:30,ZEC,15m,SWEEP,bull,794.7,,,0.181,,1h,COMPRESSION,sell-side liquidity swept (swing low),smc-1.0,Binance
 2026-12-26 23:15,ZEC,15m,FVG_FILLED,bear,,801.9,805.6,,,1h,COMPRESSION,,smc-1.0,Binance
 2026-12-26 23:30,ZEC,30m,FVG_FILLED,bear,,802.3,805.4,,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-27 00:15,BTC,15m,BOS,bull,49361.91,,,0.737,,1h,COMPRESSION,no displacement,smc-1.0,Binance
+2026-12-27 00:30,BTC,15m,FVG,bull,,49347.03,49395.85,0.399,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-27 00:45,BTC,15m,FVG_RETRACE,bull,,49347.03,49395.85,,,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-27 00:15,ETH,15m,WEAK_BREAK,bull,1580.94,,,0.139,,1h,COMPRESSION,no displacement,smc-1.0,Binance
+2026-12-27 00:15,ETH,15m,OB_INVALID,bear,,1578.0,1580.99,,,1h,COMPRESSION,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-27 00:30,ETH,15m,BREAKER_RETEST,bull,,1578.0,1580.99,,,1h,COMPRESSION,failed order block retested from the other side,smc-1.0,Binance
+2026-12-27 00:30,SOL,15m,SWEEP,bear,60.09,,,0.234,,1h,COMPRESSION,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-27 00:30,ZEC,15m,WEAK_BREAK,bull,806.1,,,0.33,,1h,COMPRESSION,no displacement,smc-1.0,Binance
+2026-12-27 00:30,ZEC,15m,OB_RETEST,bear,,806.7,808.7,,,1h,COMPRESSION,first return into the order block,smc-1.0,Binance
