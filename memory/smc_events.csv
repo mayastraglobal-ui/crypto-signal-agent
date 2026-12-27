@@ -59082,3 +59082,13 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-27 00:30,SOL,15m,SWEEP,bear,60.09,,,0.234,,1h,COMPRESSION,buy-side liquidity swept (swing high),smc-1.0,Binance
 2026-12-27 00:30,ZEC,15m,WEAK_BREAK,bull,806.1,,,0.33,,1h,COMPRESSION,no displacement,smc-1.0,Binance
 2026-12-27 00:30,ZEC,15m,OB_RETEST,bear,,806.7,808.7,,,1h,COMPRESSION,first return into the order block,smc-1.0,Binance
+2026-12-27 01:00,BTC,15m,FVG_RETRACE,bull,,49192.4,49241.3,,,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2026-12-27 01:00,BTC,15m,FVG_FILLED,bull,,49347.03,49395.85,,,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-27 01:15,BTC,15m,FVG_FILLED,bull,,49192.4,49241.3,,Asia,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-27 01:15,BTC,15m,FVG,bear,,49261.43,49349.57,0.729,Asia,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-27 01:15,ETH,15m,FVG,bear,,1578.37,1580.37,0.505,Asia,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-27 01:15,SOL,15m,SWEEP,bull,59.69,,,0.233,Asia,1h,COMPRESSION,sell-side liquidity swept (equal lows),smc-1.0,Binance
+2026-12-27 01:15,SOL,15m,FVG,bear,,59.79,59.93,0.826,Asia,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-27 01:00,XRP,1h,WEAK_BREAK,bear,0.8026,,,0.323,,4h,TRANSITION,no displacement,smc-1.0,Binance
+2026-12-27 01:15,XRP,15m,FVG,bear,,0.8013,0.8028,0.703,Asia,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-27 01:15,ZEC,15m,FVG,bear,,802.1,805.1,0.802,Asia,1h,COMPRESSION,,smc-1.0,Binance
