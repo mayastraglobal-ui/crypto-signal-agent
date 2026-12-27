@@ -59235,3 +59235,11 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-27 09:00,ZEC,15m,SWEEP,bear,817.5,,,0.377,London,1h,COMPRESSION,buy-side liquidity swept (swing high),smc-1.0,Binance
 2026-12-27 09:00,ZEC,15m,CHOCH,bull,815.7,,,0.027,London,1h,COMPRESSION,with displacement,smc-1.0,Binance
 2026-12-27 09:00,ZEC,15m,ORDER_BLOCK,bull,,807.9,812.0,,London,1h,COMPRESSION,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-27 09:30,BTC,30m,OB_RETEST,bear,,49944.42,50098.0,,London,1h,COMPRESSION,first return into the order block,smc-1.0,Binance
+2026-12-27 09:30,BTC,30m,FVG_FILLED,bear,,49621.32,49944.42,,London,1h,COMPRESSION,,smc-1.0,Binance
+2026-12-27 09:30,BTC,15m,SWEEP,bear,49897.99,,,0.353,London,1h,COMPRESSION,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-27 10:00,SOL,30m,BREAKER_RETEST,bull,,60.24,60.35,,London,1h,RANGE,failed order block retested from the other side,smc-1.0,Binance
+2026-12-27 09:15,SOL,15m,FVG_RETRACE,bull,,60.33,60.42,,London,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-27 09:30,SOL,15m,SWEEP,bear,60.6,,,0.116,London,1h,UNCLEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-27 10:00,SOL,15m,FVG_FILLED,bull,,60.33,60.42,,London,1h,RANGE,,smc-1.0,Binance
+2026-12-27 09:30,ZEC,15m,OB_RETEST,bull,,807.9,812.0,,London,1h,COMPRESSION,first return into the order block,smc-1.0,Binance
