@@ -1,22 +1,22 @@
 {
- "n": 50,
- "sent": 34,
- "done": 50,
+ "n": 45,
+ "sent": 29,
+ "done": 45,
  "kept": 17,
- "reversed": 33,
- "avg_after_4h": 0.11,
+ "reversed": 28,
+ "avg_after_4h": 0.31,
  "caught": 0,
  "by_coin": {
-  "BTC": 8,
-  "ETH": 10,
-  "SOL": 12,
-  "XRP": 8,
-  "ZEC": 12
+  "ZEC": 11,
+  "BTC": 7,
+  "ETH": 9,
+  "SOL": 11,
+  "XRP": 7
  },
  "by_kind": {
-  "move": 24,
-  "volume": 29,
-  "sweep_high": 7,
+  "sweep_high": 6,
+  "move": 19,
+  "volume": 24,
   "sweep_low": 7
  },
  "biggest": [
@@ -61,13 +61,13 @@
    "caught": false
   }
  ],
- "checked_utc": "2026-12-27 12:17",
+ "checked_utc": "2026-12-27 13:13",
  "lines": [
-  "50 shock(s) this week, 34 sent to Telegram (the rest: over the daily cap, paused or /shock off)",
-  "by kind: fast move 24, broke yesterday's high 7, broke yesterday's low 7, volume spike 29",
-  "by coin: SOL 12, ZEC 12, ETH 10, BTC 8, XRP 8",
-  "4 hours later: 17 kept going, 33 reversed (average +0.11% in the shock's direction)",
-  "followed by a strategy alert in the same direction within 4h: 0 of 50 - the strategies missed most shocks: material for the research (a reversal or sweep version)",
+  "45 shock(s) this week, 29 sent to Telegram (the rest: over the daily cap, paused or /shock off)",
+  "by kind: fast move 19, broke yesterday's high 6, broke yesterday's low 7, volume spike 24",
+  "by coin: ZEC 11, SOL 11, ETH 9, BTC 7, XRP 7",
+  "4 hours later: 17 kept going, 28 reversed (average +0.31% in the shock's direction)",
+  "followed by a strategy alert in the same direction within 4h: 0 of 45 - the strategies missed most shocks: material for the research (a reversal or sweep version)",
   "  2026-12-22 20:08 UTC ZEC UP +13.5% -> 4h later +12.6% (no strategy alert)",
   "  2026-12-22 19:54 UTC ZEC UP +6.5% -> 4h later +22.8% (no strategy alert)",
   "  2026-12-22 20:39 UTC ZEC UP +5.4% -> 4h later +6.7% (no strategy alert)",
