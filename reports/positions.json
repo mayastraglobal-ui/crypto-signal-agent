@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-28 12:14",
+ "generated_utc": "2026-12-28 13:12",
  "book": {
-  "utc": "2026-12-28 12:14",
-  "beijing": "2026-12-28 20:14",
+  "utc": "2026-12-28 13:12",
+  "beijing": "2026-12-28 21:12",
   "active": [],
   "awaiting": [],
   "paper": [],
@@ -20,7 +20,7 @@
   "empty": true
  },
  "text": [
-  "POSITION BOOK \u2014 2026-12-28 12:14 UTC / 2026-12-28 20:14 Beijing",
+  "POSITION BOOK \u2014 2026-12-28 13:12 UTC / 2026-12-28 21:12 Beijing",
   "No open or pending positions.",
   "Day: +0.00R (limit -3R) \u00b7 Week: +0.00R (limit -6R) \u00b7 Heat: 0/3",
   "Risk:      no halt \u00b7 risk per trade 0.5%"
@@ -474,7 +474,7 @@
    "stage": "VALIDATION",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "0/5",
+   "rules_true": "1/5",
    "missing": null
   },
   {
@@ -485,7 +485,7 @@
    "stage": "VALIDATION",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "0/4",
+   "rules_true": "1/4",
    "missing": null
   },
   {
