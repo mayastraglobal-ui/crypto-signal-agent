@@ -59755,3 +59755,11 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-28 07:30,ZEC,15m,FVG,bear,,772.9,776.1,0.523,London,1h,RANGE,,smc-1.0,Binance
 2026-12-28 07:45,ZEC,15m,FVG_RETRACE,bear,,772.9,776.1,,London,1h,RANGE,first retrace into the gap,smc-1.0,Binance
 2026-12-28 08:00,ZEC,15m,FVG_FILLED,bear,,772.9,776.1,,London,1h,RANGE,,smc-1.0,Binance
+2026-12-28 09:00,BTC,15m,OB_RETEST,bear,,48228.1,48425.89,,London,1h,EXPANSION,first return into the order block,smc-1.0,Binance
+2026-12-28 09:00,BTC,15m,FVG_FILLED,bear,,47993.11,48228.1,,London,1h,EXPANSION,,smc-1.0,Binance
+2026-12-28 09:00,BTC,15m,FVG,bull,,48111.11,48182.0,0.327,London,1h,EXPANSION,,smc-1.0,Binance
+2026-12-28 09:00,SOL,30m,BREAKER_RETEST,bear,,58.61,58.87,,London,1h,EXPANSION,failed order block retested from the other side,smc-1.0,Binance
+2026-12-28 09:00,SOL,30m,FVG_RETRACE,bear,,58.54,58.78,,London,1h,EXPANSION,first retrace into the gap,smc-1.0,Binance
+2026-12-28 09:00,SOL,30m,FVG_FILLED,bear,,58.54,58.78,,London,1h,EXPANSION,,smc-1.0,Binance
+2026-12-28 09:00,XRP,1h,FVG,bear,,0.7715,0.7761,0.676,London,4h,TRANSITION,,smc-1.0,Binance
+2026-12-28 09:00,XRP,30m,FVG_RETRACE,bear,,0.771,0.7761,,London,1h,EXPANSION,first retrace into the gap,smc-1.0,Binance
