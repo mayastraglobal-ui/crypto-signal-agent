@@ -59848,3 +59848,12 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-28 14:45,SOL,15m,FVG_RETRACE,bull,,58.65,58.75,,NY AM,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
 2026-12-28 15:00,XRP,30m,SWEEP,bull,0.7624,,,0.263,NY AM,1h,WEAK_BEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
 2026-12-28 14:45,XRP,15m,SWEEP,bull,0.7624,,,0.363,NY AM,1h,WEAK_BEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-28 16:00,BTC,4h,FVG_RETRACE,bear,,48604.3,48915.44,,,1d,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-28 16:00,BTC,4h,FVG_FILLED,bear,,48604.3,48915.44,,,1d,WEAK_BEAR,,smc-1.0,Binance
+2026-12-28 15:45,BTC,15m,SWEEP,bear,48935.0,,,0.102,Silver Bullet,1h,TRANSITION,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-28 16:00,ETH,4h,FVG_RETRACE,bear,,1543.24,1555.89,,,1d,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-28 15:30,SOL,30m,OB_INVALID,bear,,59.06,59.23,,Silver Bullet,1h,TRANSITION,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-28 16:00,SOL,30m,BREAKER_RETEST,bull,,59.06,59.23,,Silver Bullet,1h,TRANSITION,failed order block retested from the other side,smc-1.0,Binance
+2026-12-28 16:00,XRP,1h,WEAK_BREAK,bear,0.7637,,,0.505,Silver Bullet,4h,TRANSITION,no displacement,smc-1.0,Binance
+2026-12-28 16:00,XRP,30m,BOS,bear,0.7624,,,0.398,Silver Bullet,1h,WEAK_BEAR,no displacement,smc-1.0,Binance
+2026-12-28 15:45,XRP,15m,BOS,bear,0.7624,,,0.165,Silver Bullet,1h,WEAK_BEAR,no displacement,smc-1.0,Binance
