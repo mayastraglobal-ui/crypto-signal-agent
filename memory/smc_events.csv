@@ -59592,3 +59592,11 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-27 23:30,ZEC,15m,SWEEP,bull,789.4,,,0.143,,1h,RANGE,"sell-side liquidity swept (PDL, equal lows, swing low)",smc-1.0,Binance
 2026-12-27 23:30,ZEC,15m,BOS,bear,798.3,,,0.356,,1h,RANGE,no displacement,smc-1.0,Binance
 2026-12-27 23:45,ZEC,15m,SWEEP,bull,787.0,,,0.174,,1h,RANGE,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-28 01:00,BTC,1h,BOS,bear,49258.09,,,0.116,,4h,TRANSITION,no displacement,smc-1.0,Binance
+2026-12-28 01:15,BTC,15m,FVG_FILLED,bear,,49230.17,49382.91,,Asia,1h,RANGE,,smc-1.0,Binance
+2026-12-28 01:00,XRP,1h,FVG,bear,,0.7906,0.7934,0.43,,4h,TRANSITION,,smc-1.0,Binance
+2026-12-28 01:15,XRP,15m,FVG_RETRACE,bear,,0.7919,0.7937,,Asia,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-28 01:15,XRP,15m,FVG,bull,,0.7887,0.7897,0.264,Asia,1h,TRANSITION,,smc-1.0,Binance
+2026-12-28 01:00,ZEC,1h,WEAK_BREAK,bear,794.5,,,0.309,,4h,TRANSITION,no displacement,smc-1.0,Binance
+2026-12-28 00:30,ZEC,30m,WEAK_BREAK,bear,794.5,,,0.369,,1h,RANGE,no displacement,smc-1.0,Binance
+2026-12-28 00:30,ZEC,30m,OB_INVALID,bull,,794.5,805.9,,,1h,RANGE,closed through the order block - it becomes a breaker,smc-1.0,Binance
