@@ -2094,3 +2094,33 @@ Append-only count of every strategy version ever tested (AGENT_PROMPT.md section
   - result: 15m BACKTESTING, 3261 trades, mean +0.029R, held-out +0.103R, cost stress -0.018R / 1h BACKTESTING, 1740 trades, mean +0.147R, held-out +0.210R, cost stress +0.124R (vs parent, overall +0.108R, held-out +0.170R) / 30m BACKTESTING, 1857 trades, mean +0.075R, held-out +0.174R, cost stress +0.046R / 5m FAILED, 3479 trades, mean -0.019R, held-out +0.020R, cost stress -0.051R
   - teaches: 1h exceeded the parent on both averages. 15m nonpositive cost stress. 5m nonpositive mean and cost stress. Positive across all three historical checks on 1h, 30m. Historical comparisons only.
   - next: Test for positive net R on later signal days for 1h, 30m. Separate market regimes and count simultaneous signals once.
+
+| # | First tested (UTC) | Strategy | Family | Timeframes | Hypothesis |
+|---|---|---|---|---|---|
+| EXP-0181 | 2026-12-28 01:26 | P03-FIB-PULLBACK-V4-S4@1.0 | mtf_pullback | 4h | The rule 'close > open / close < open' adds nothing to P03-FIB-PULLBACK-V4@1.0: the simpler card without it should do at least as well on new data (fewer rules = less room for overfitting). |
+| EXP-0182 | 2026-12-28 01:26 | donchian_breakout-VEXIT-S4-FDISP-S3@1.0 | breakout | 4h, 1h, 30m | The rule 'volume > vol_sma(20) * 1.5 / volume > vol_sma(20) * 1.5' adds nothing to donchian_breakout-VEXIT-S4-FDISP@1.0: the simpler card without it should do at least as well on new data (fewer rules = less room for overfitting). |
+| EXP-0183 | 2026-12-28 01:26 | TRD-H4-BREAKOUT-S3-FRVOL@1.0 | breakout | 1h, 30m, 15m, 5m | TRD-H4-BREAKOUT-S3@1.0 loses on false_breakout (-0.23R a trade with it, +0.57R without). One change - volume at least 1.5x normal on the signal candle - should remove part of those losses and keep the rest. |
+
+### Feedback: P03-FIB-PULLBACK-V4-S4@1.0
+- timestamp: 2026-12-28 02:36 UTC · source: engine automatic review · evidence: BACKTEST_EVIDENCE: registry 2026-12-28 01:26 UTC, 1 timeframe(s) · confidence: descriptive · strategy: P03-FIB-PULLBACK-V4-S4@1.0 · asset: - · timeframe: 4h · regime: - · review: 2027-01-04
+  - parent: result: P03-FIB-PULLBACK-V4@1.0 4h
+  - hypothesis: The rule 'close > open / close < open' adds nothing to P03-FIB-PULLBACK-V4@1.0: the simpler card without it should do at least as well on new data (fewer rules = less room for overfitting).
+  - result: 4h FAILED, 372 trades, mean +0.047R, held-out -0.042R, cost stress +0.010R (vs parent, overall +0.012R, held-out -0.051R)
+  - teaches: 4h did not beat the parent on both averages. 4h nonpositive held-out. Historical comparisons only.
+  - next: stop this line
+
+### Feedback: TRD-H4-BREAKOUT-S3-FRVOL@1.0
+- timestamp: 2026-12-28 02:36 UTC · source: engine automatic review · evidence: BACKTEST_EVIDENCE: registry 2026-12-28 01:26 UTC, 4 timeframe(s) · confidence: descriptive · strategy: TRD-H4-BREAKOUT-S3-FRVOL@1.0 · asset: - · timeframe: 15m, 1h, 30m, 5m · regime: - · review: 2027-01-04
+  - parent: result: TRD-H4-BREAKOUT-S3@1.0 30m
+  - hypothesis: TRD-H4-BREAKOUT-S3@1.0 loses on false_breakout (-0.23R a trade with it, +0.57R without). One change - volume at least 1.5x normal on the signal candle - should remove part of those losses and keep the rest.
+  - result: 15m FAILED, 1073 trades, mean -0.001R, held-out +0.098R, cost stress -0.038R / 1h BACKTESTING, 870 trades, mean +0.130R, held-out +0.264R, cost stress +0.106R / 30m BACKTESTING, 615 trades, mean +0.086R, held-out +0.288R, cost stress +0.086R (vs parent, overall +0.078R, held-out +0.060R) / 5m FAILED, 1399 trades, mean -0.067R, held-out -0.063R, cost stress -0.159R
+  - teaches: 30m exceeded the parent on both averages. 15m nonpositive mean and cost stress. 5m nonpositive mean and held-out and cost stress. Positive across all three historical checks on 1h, 30m. Historical comparisons only.
+  - next: Test for positive net R on later signal days for 1h, 30m. Separate market regimes and count simultaneous signals once.
+
+### Feedback: donchian_breakout-VEXIT-S4-FDISP-S3@1.0
+- timestamp: 2026-12-28 02:36 UTC · source: engine automatic review · evidence: BACKTEST_EVIDENCE: registry 2026-12-28 01:26 UTC, 3 timeframe(s) · confidence: descriptive · strategy: donchian_breakout-VEXIT-S4-FDISP-S3@1.0 · asset: - · timeframe: 1h, 30m, 4h · regime: - · review: 2027-01-04
+  - parent: result: donchian_breakout-VEXIT-S4-FDISP@1.0 4h
+  - hypothesis: The rule 'volume > vol_sma(20) * 1.5 / volume > vol_sma(20) * 1.5' adds nothing to donchian_breakout-VEXIT-S4-FDISP@1.0: the simpler card without it should do at least as well on new data (fewer rules = less room for overfitting).
+  - result: 1h BACKTESTING, 1474 trades, mean +0.006R, held-out +0.011R, cost stress -0.034R / 30m BACKTESTING, 1004 trades, mean +0.029R, held-out +0.093R, cost stress -0.029R / 4h PAPER_TRADING, 540 trades, mean +0.265R, held-out +0.320R, cost stress +0.236R (vs parent, overall +0.016R, held-out -0.033R)
+  - teaches: 4h did not beat the parent on both averages. 1h nonpositive cost stress. 30m nonpositive cost stress. Positive across all three historical checks on 4h. Historical comparisons only.
+  - next: Test for positive net R on later signal days for 4h. Separate market regimes and count simultaneous signals once.

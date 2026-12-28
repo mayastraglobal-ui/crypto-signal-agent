@@ -2094,3 +2094,30 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
   - derived hypothesis (tested): TRD-H4-PULLBACK-S3-S2@1.0 makes money after fees in regimes STRONG_BULL, WEAK_BULL, STRONG_BEAR, WEAK_BEAR, EXPANSION, COMPRESSION, RANGE, TRANSITION on 1h, 30m, 15m, 5m
   - limitations: Only trades while a 4H breakout is active (a few windows a month per coin); on 5m most stops are too close for the fee cap; the limit misses pullbacks that turn at once.
   - test results: `memory/strategy_registry.csv` / report section 3
+
+### P03-FIB-PULLBACK-V4-S4@1.0 - After an up-leg, price retraces into the 50% - 61.8% Fibonacci zone and closes back up above 61.8% with a green candle, EMA20 above EMA50; stop below 78.6% (shorts mirrored).
+- timestamp: 2026-12-28 01:26 UTC · source: strategies_lab.yaml card P03-FIB-PULLBACK-V4-S4@1.0 · evidence: BACKTEST_EVIDENCE: not tested when recorded · confidence: untested idea · strategy: P03-FIB-PULLBACK-V4-S4 v1.0 · asset: research coins · timeframe: 4h · regime: STRONG_BULL, WEAK_BULL, STRONG_BEAR, WEAK_BEAR, EXPANSION · review: 2027-03-28
+  - title / source: engine rule-significance test: P03-FIB-PULLBACK-V4@1.0 without one entry rule
+  - URL: none recorded
+  - claim: The rule 'close > open / close < open' adds nothing to P03-FIB-PULLBACK-V4@1.0: the simpler card without it should do at least as well on new data (fewer rules = less room for overfitting).
+  - derived hypothesis (tested): P03-FIB-PULLBACK-V4-S4@1.0 makes money after fees in regimes STRONG_BULL, WEAK_BULL, STRONG_BEAR, WEAK_BEAR, EXPANSION on 4h
+  - limitations: The 'right' swing is ambiguous; in a real reversal the 61.8% breaks; first tested here (Fibonacci building blocks existed but were never used).
+  - test results: `memory/strategy_registry.csv` / report section 3
+
+### donchian_breakout-VEXIT-S4-FDISP-S3@1.0 - Turtle-style breakout: price closes above the highest high of the last 20 candles with strong volume.
+- timestamp: 2026-12-28 01:26 UTC · source: strategies_lab.yaml card donchian_breakout-VEXIT-S4-FDISP-S3@1.0 · evidence: BACKTEST_EVIDENCE: not tested when recorded · confidence: untested idea · strategy: donchian_breakout-VEXIT-S4-FDISP-S3 v1.0 · asset: research coins · timeframe: 4h, 1h, 30m · regime: STRONG_BULL, WEAK_BULL, STRONG_BEAR, WEAK_BEAR, EXPANSION, COMPRESSION · review: 2027-03-28
+  - title / source: engine rule-significance test: donchian_breakout-VEXIT-S4-FDISP@1.0 without one entry rule
+  - URL: https://www.nber.org/papers/w25882
+  - claim: The rule 'volume > vol_sma(20) * 1.5 / volume > vol_sma(20) * 1.5' adds nothing to donchian_breakout-VEXIT-S4-FDISP@1.0: the simpler card without it should do at least as well on new data (fewer rules = less room for overfitting).
+  - derived hypothesis (tested): donchian_breakout-VEXIT-S4-FDISP-S3@1.0 makes money after fees in regimes STRONG_BULL, WEAK_BULL, STRONG_BEAR, WEAK_BEAR, EXPANSION, COMPRESSION on 4h, 1h, 30m
+  - limitations: Many false breakouts in chop; wide stops; most of the profit comes from a few big trends.
+  - test results: `memory/strategy_registry.csv` / report section 3
+
+### TRD-H4-BREAKOUT-S3-FRVOL@1.0 - Inside the 4H Donchian trend window: a close above the previous 20-candle high with 1.5x volume (shorts mirrored); limit entry at the close.
+- timestamp: 2026-12-28 01:26 UTC · source: strategies_lab.yaml card TRD-H4-BREAKOUT-S3-FRVOL@1.0 · evidence: BACKTEST_EVIDENCE: not tested when recorded · confidence: untested idea · strategy: TRD-H4-BREAKOUT-S3-FRVOL v1.0 · asset: research coins · timeframe: 1h, 30m, 15m, 5m · regime: STRONG_BULL, WEAK_BULL, STRONG_BEAR, WEAK_BEAR, EXPANSION, COMPRESSION, RANGE, TRANSITION · review: 2027-03-28
+  - title / source: engine failure lab: a repair of TRD-H4-BREAKOUT-S3@1.0 for its loss tag false_breakout
+  - URL: none recorded
+  - claim: TRD-H4-BREAKOUT-S3@1.0 loses on false_breakout (-0.23R a trade with it, +0.57R without). One change - volume at least 1.5x normal on the signal candle - should remove part of those losses and keep the rest.
+  - derived hypothesis (tested): TRD-H4-BREAKOUT-S3-FRVOL@1.0 makes money after fees in regimes STRONG_BULL, WEAK_BULL, STRONG_BEAR, WEAK_BEAR, EXPANSION, COMPRESSION, RANGE, TRANSITION on 1h, 30m, 15m, 5m
+  - limitations: Buys strength after a move: late entries in an old 4H trend; the limit at the close misses breakouts that never look back.
+  - test results: `memory/strategy_registry.csv` / report section 3
