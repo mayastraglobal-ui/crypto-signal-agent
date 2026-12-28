@@ -1,12 +1,12 @@
 {
  "version": 1,
- "day_ms": 1798243200000,
- "day": "2026-12-26",
- "updated_utc": "2026-12-27 00:10",
+ "day_ms": 1798329600000,
+ "day": "2026-12-27",
+ "updated_utc": "2026-12-28 00:13",
  "started": "2026-10-28",
  "start_capital": 1000.0,
- "equity": 952.75,
- "invested_usd": 120.99,
+ "equity": 951.88,
+ "invested_usd": 120.88,
  "weights": {
   "BNB": 0.2222,
   "BTC": 0.1111,
@@ -22,8 +22,8 @@
    "n": 9,
    "weight": 0.2222,
    "yesterday": 0.2222,
-   "price": 467.2,
-   "usd": 30.25,
+   "price": 464.3,
+   "usd": 30.22,
    "change_usd": 0.0,
    "longest_on": 10
   },
@@ -32,8 +32,8 @@
    "n": 9,
    "weight": 0.1111,
    "yesterday": 0.1111,
-   "price": 49345.75,
-   "usd": 15.12,
+   "price": 49282.2,
+   "usd": 15.11,
    "change_usd": 0.0,
    "longest_on": 5
   },
@@ -42,8 +42,8 @@
    "n": 9,
    "weight": 0.2222,
    "yesterday": 0.2222,
-   "price": 1579.52,
-   "usd": 30.25,
+   "price": 1578.97,
+   "usd": 30.22,
    "change_usd": 0.0,
    "longest_on": 10
   },
@@ -52,8 +52,8 @@
    "n": 9,
    "weight": 0.1111,
    "yesterday": 0.1111,
-   "price": 59.98,
-   "usd": 15.12,
+   "price": 59.79,
+   "usd": 15.11,
    "change_usd": 0.0,
    "longest_on": 5
   },
@@ -62,7 +62,7 @@
    "n": 9,
    "weight": 0.0,
    "yesterday": 0.0,
-   "price": 0.5707,
+   "price": 0.5642,
    "usd": 0.0,
    "change_usd": 0.0,
    "longest_on": 0
@@ -72,8 +72,8 @@
    "n": 9,
    "weight": 0.2222,
    "yesterday": 0.2222,
-   "price": 0.8047,
-   "usd": 30.25,
+   "price": 0.7895,
+   "usd": 30.22,
    "change_usd": 0.0,
    "longest_on": 10
   },
@@ -82,7 +82,7 @@
    "n": 9,
    "weight": 0.0,
    "yesterday": 0.0,
-   "price": 804.6,
+   "price": 795.7,
    "usd": 0.0,
    "change_usd": 0.0,
    "longest_on": 0
@@ -928,6 +928,20 @@
     "XRP": 0.2222,
     "ZEC": 0.0
    }
+  },
+  {
+   "day": "2026-12-27",
+   "equity": 951.88,
+   "ret_pct": -0.092,
+   "weights": {
+    "BNB": 0.2222,
+    "BTC": 0.1111,
+    "ETH": 0.2222,
+    "SOL": 0.1111,
+    "SUI": 0.0,
+    "XRP": 0.2222,
+    "ZEC": 0.0
+   }
   }
  ],
  "lookbacks": [
@@ -942,7 +956,7 @@
   360
  ],
  "backtest": {
-  "since": "2024-04-02",
+  "since": "2024-04-03",
   "days": 999,
   "portfolio": {
    "cagr_pct": 24.5,
@@ -950,7 +964,7 @@
    "max_dd_pct": 17.2
   },
   "hold": {
-   "cagr_pct": 16.6,
+   "cagr_pct": 16.4,
    "sharpe": 0.56,
    "max_dd_pct": 55.6
   }

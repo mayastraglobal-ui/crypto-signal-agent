@@ -2,15 +2,15 @@
 
 What kind of day it is, from the hourly scan's own numbers (engine/weather.py). Explains the market only: it never creates a signal or changes a rule.
 
-- verdict (2026-12-27 23:11 UTC): **Choppy - stay out** - The timeframes disagree (for example 1D up, 1H down). Longs and shorts both get stopped out.
-- coins: BTC turning up (not confirmed), ETH choppy, SOL choppy, XRP turning down (not confirmed), ZEC choppy
+- verdict (2026-12-28 00:11 UTC): **Choppy - stay out** - The timeframes disagree (for example 1D up, 1H down). Longs and shorts both get stopped out.
+- coins: BTC choppy, ETH choppy, SOL choppy, XRP turning down (not confirmed), ZEC choppy
 - fits: waiting until 1D, 4H and 1H agree - no trade is the right trade · avoid: any trade; trading on feeling or headlines
-- BTC: daily price trend SIDEWAYS · -18.5% in 30 days; 1D WEAK_BEAR / 4H TRANSITION / 1H WEAK_BULL (timeframes disagree (1D WEAK_BEAR, 4H TRANSITION, 1H WEAK_BULL)); volatility high (higher than 83% of the last year); usual 24h move ±1.5%, 8 of 10 similar days within ±3.3%; crowding neutral (funding -0.0030%/8h, OI +1.7% 24h)
-- ETH: daily price trend SIDEWAYS · -6.5% in 30 days; 1D TRANSITION / 4H TRANSITION / 1H RANGE (timeframes disagree (1D TRANSITION, 4H TRANSITION, 1H RANGE)); volatility normal (higher than 75% of the last year); usual 24h move ±1.9%, 8 of 10 similar days within ±4.0%; crowding neutral (funding +0.0002%/8h, OI +1.8% 24h)
-- SOL: daily price trend SIDEWAYS · -15.6% in 30 days; 1D WEAK_BEAR / 4H UNCLEAR / 1H RANGE (timeframes disagree (1D WEAK_BEAR, 4H UNCLEAR, 1H RANGE)); volatility normal (higher than 61% of the last year); usual 24h move ±2.1%, 8 of 10 similar days within ±4.5%; crowding neutral (funding +0.0000%/8h, OI -1.5% 24h)
-- XRP: daily price trend SIDEWAYS · -14.7% in 30 days; 1D WEAK_BEAR / 4H TRANSITION / 1H UNCLEAR (timeframes disagree (1D WEAK_BEAR, 4H TRANSITION, 1H UNCLEAR)); volatility normal (higher than 52% of the last year); usual 24h move ±1.6%, 8 of 10 similar days within ±3.5%; crowding neutral (funding -0.0003%/8h, OI -3.0% 24h)
-- ZEC: daily price trend SIDEWAYS · +17.9% in 30 days; 1D WEAK_BEAR / 4H TRANSITION / 1H RANGE (timeframes disagree (1D WEAK_BEAR, 4H TRANSITION, 1H RANGE)); volatility normal (higher than 47% of the last year); usual 24h move ±3.3%, 8 of 10 similar days within ±7.3%; crowding leaning short (funding -0.0134%/8h, OI -4.5% 24h)
-- altcoins vs BTC (24h, median): -0.2%
-- BTC dominance (CoinGecko): 55.38%, 24h +0.09 pt, 7d +1.25 pt - BTC.D flat - no clear rotation between BTC and the altcoins
-- warning: BTC's daily range is high (top 17% of the year): stops need room - the alerts' size at your fixed % risk already gets smaller when the stop is wider.
+- BTC: daily price trend SIDEWAYS · -17.8% in 30 days; 1D WEAK_BEAR / 4H TRANSITION / 1H RANGE (timeframes disagree (1D WEAK_BEAR, 4H TRANSITION, 1H RANGE)); volatility high (higher than 84% of the last year); usual 24h move ±1.5%, 8 of 10 similar days within ±3.3%; crowding neutral (funding +0.0023%/8h, OI -0.3% 24h)
+- ETH: daily price trend SIDEWAYS · -5.0% in 30 days; 1D UNCLEAR / 4H TRANSITION / 1H RANGE (timeframes disagree (1D UNCLEAR, 4H TRANSITION, 1H RANGE)); volatility normal (higher than 76% of the last year); usual 24h move ±1.9%, 8 of 10 similar days within ±4.0%; crowding neutral (funding +0.0008%/8h, OI -69.5% 24h)
+- SOL: daily price trend SIDEWAYS · -16.6% in 30 days; 1D WEAK_BEAR / 4H UNCLEAR / 1H RANGE (timeframes disagree (1D WEAK_BEAR, 4H UNCLEAR, 1H RANGE)); volatility normal (higher than 63% of the last year); usual 24h move ±2.1%, 8 of 10 similar days within ±4.5%; crowding neutral (funding +0.0066%/8h, OI -2.0% 24h)
+- XRP: daily price trend SIDEWAYS · -16.8% in 30 days; 1D WEAK_BEAR / 4H TRANSITION / 1H UNCLEAR (timeframes disagree (1D WEAK_BEAR, 4H TRANSITION, 1H UNCLEAR)); volatility normal (higher than 55% of the last year); usual 24h move ±1.5%, 8 of 10 similar days within ±3.4%; crowding neutral (funding -0.0012%/8h, OI -5.3% 24h)
+- ZEC: daily price trend SIDEWAYS · +8.2% in 30 days; 1D WEAK_BEAR / 4H TRANSITION / 1H RANGE (timeframes disagree (1D WEAK_BEAR, 4H TRANSITION, 1H RANGE)); volatility normal (higher than 55% of the last year); usual 24h move ±3.6%, 8 of 10 similar days within ±7.5%; crowding neutral (funding +0.0005%/8h, OI -7.2% 24h)
+- altcoins vs BTC (24h, median): -0.7%
+- BTC dominance (CoinGecko): 55.33%, 24h +0.02 pt, 7d +1.18 pt - BTC.D flat - no clear rotation between BTC and the altcoins
+- warning: BTC's daily range is high (top 16% of the year): stops need room - the alerts' size at your fixed % risk already gets smaller when the stop is wider.
 - Explains the market. It never creates a signal and never changes a rule, a size or an approval.
