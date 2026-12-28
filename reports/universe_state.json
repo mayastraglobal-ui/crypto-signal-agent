@@ -8,8 +8,10 @@
  ],
  "in_streak": {},
  "out_streak": {},
- "suspended": {},
- "runs": 2090,
+ "suspended": {
+  "HOME": "2026-12-28"
+ },
+ "runs": 2091,
  "last_eligibility": {
   "BTC": [],
   "ETH": [],
@@ -219,7 +221,6 @@
   ],
   "HOME": [
    "big_move",
-   "spread",
    "thin_book",
    "volume_7d"
   ]
@@ -298,8 +299,6 @@
   ],
   "PREDICT": [],
   "AT": [],
-  "HOME": [
-   "data_degraded"
-  ]
+  "HOME": []
  }
 }
