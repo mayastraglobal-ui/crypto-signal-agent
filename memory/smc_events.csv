@@ -59921,3 +59921,18 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-28 20:30,ZEC,15m,FVG_RETRACE,bear,,818.7,820.3,,,1h,RANGE,first retrace into the gap,smc-1.0,Binance
 2026-12-28 20:30,ZEC,15m,FVG,bull,,797.4,807.4,1.614,,1h,RANGE,,smc-1.0,Binance
 2026-12-28 20:45,ZEC,15m,FVG_RETRACE,bull,,797.4,807.4,,,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-28 21:30,BTC,15m,WEAK_BREAK,bull,48796.0,,,0.057,,1h,UNCLEAR,no displacement,smc-1.0,Binance
+2026-12-28 22:00,ETH,1h,FVG_RETRACE,bear,,1567.71,1571.79,,,4h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-28 22:00,ETH,1h,FVG,bull,,1551.17,1554.27,0.25,,4h,UNCLEAR,,smc-1.0,Binance
+2026-12-28 21:15,ETH,15m,SWEEP,bear,1559.09,,,0.467,,1h,TRANSITION,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-28 21:15,ETH,15m,FVG_RETRACE,bear,,1560.16,1562.25,,,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-28 21:30,ETH,15m,SWEEP,bear,1566.57,,,0.27,,1h,TRANSITION,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-28 21:30,ETH,15m,OB_INVALID,bear,,1554.82,1557.87,,,1h,TRANSITION,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-28 21:30,ETH,15m,FVG_FILLED,bear,,1560.16,1562.25,,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-28 22:00,ETH,15m,BREAKER_RETEST,bull,,1554.82,1557.87,,,1h,TRANSITION,failed order block retested from the other side,smc-1.0,Binance
+2026-12-28 21:15,SOL,15m,FVG_RETRACE,bear,,59.31,59.43,,,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2026-12-28 21:15,SOL,15m,FVG_FILLED,bear,,59.31,59.43,,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-28 21:30,SOL,15m,SWEEP,bear,59.65,,,0.297,,1h,TRANSITION,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-28 21:30,XRP,15m,SWEEP,bear,0.768,,,0.53,,1h,STRONG_BEAR,buy-side liquidity swept (equal highs),smc-1.0,Binance
+2026-12-28 22:00,ZEC,1h,FVG,bull,,797.4,802.6,0.439,,4h,TRANSITION,,smc-1.0,Binance
+2026-12-28 22:00,ZEC,30m,FVG_RETRACE,bull,,797.4,806.6,,,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
