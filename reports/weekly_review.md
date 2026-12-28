@@ -1,13 +1,13 @@
 # Weekly review · 2026-W53
 
-Made 2026-12-28 02:38 UTC by the hourly scan (engine/weekly_review.py). Forward Test Program only. Weekly totals cover 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
+Made 2026-12-28 04:13 UTC by the hourly scan (engine/weekly_review.py). Forward Test Program only. Weekly totals cover 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
 
 ## System check
 
 - ✅ nightly research ran on 7 of the last 7 days (last 2026-12-28 01:26 UTC)
-- ✅ hourly scan: last run 2026-12-28 02:38 UTC
+- ✅ hourly scan: last run 2026-12-28 04:13 UTC
 - ✅ program rotation: 93 of 93 strategy / timeframe tests re-tested in the last 7 days
-- ✅ live watcher: last heartbeat 2026-12-28 00:55 UTC (23 min ago)
+- ✅ live watcher: last heartbeat 2026-12-28 02:01 UTC (38 min ago)
 - ✅ TEST setups closed this week (GitHub record): 13
 
 ## Totals
@@ -53,13 +53,13 @@ Alert eligibility combines TEST, PAPER and LIVE with overlapping versions counte
 
 ## Failure Lab (repairs for the loss causes)
 
-- new repair TRD-H4-BREAKOUT-S3-FRVOL: TRD-H4-BREAKOUT-S3@1.0 30m lost on false_breakout - testing RVOL
-- P01-BREAKOUT-V1-FRETEST@1.0 4h (RETEST for false_breakout): +0.23R vs parent +0.19R, unseen +0.12R vs +0.13R - passed
+- new repair TRD-H4-BREAKOUT-S3-FRVOL-FDISP: TRD-H4-BREAKOUT-S3-FRVOL@1.0 15m lost on false_breakout - testing DISP
+- P01-BREAKOUT-V1-FRETEST@1.0 4h (RETEST for false_breakout): +0.23R vs parent +0.19R, unseen +0.12R vs +0.12R - passed
 - P01-BREAKOUT-V2-FDISP-FNOTEXT@1.0 30m (NOTEXT for overextended_entry): +0.27R vs parent +0.05R, unseen +0.41R vs +0.19R - helped
 - P01-BREAKOUT-V2-FDISP-FRETEST@1.0 30m (RETEST for overextended_entry): +0.14R vs parent +0.05R, unseen +0.29R vs +0.19R - helped
 - P01-BREAKOUT-V2-FDISP@1.0 30m (DISP for false_breakout): +0.05R vs parent +0.01R, unseen +0.19R vs +0.12R - helped
 - P01-BREAKOUT-V2-FRETEST@1.0 30m (RETEST for false_breakout): +0.07R vs parent +0.01R, unseen +0.17R vs +0.12R - helped
-- repair record: RETEST helped 12 of 16, DISP helped 7 of 10, NOTEXT helped 6 of 6, HTF helped 0 of 1
+- repair record: RETEST helped 12 of 16, DISP helped 7 of 10, NOTEXT helped 6 of 6, HTF helped 0 of 1, RVOL helped 1 of 1
 
 ## ⚡ Shock alarm (sudden moves between candle closes, information only)
 
@@ -325,6 +325,13 @@ Net per close -0.261R · Mean across days -0.136R · Without best day -0.661R ·
 20 closes across 10 UTC days required
 
 Net per close unavailable · Mean across days unavailable · Without best day unavailable · Recent third unavailable · Extra 0.05R cost unavailable · Model 10th percentile unavailable · Unseen backtest +0.334R · Cost stress backtest +0.312R
+
+### PAPER · donchian_breakout-VEXIT-S4-FDISP-S3@1.0 / 4h
+
+**Collecting** · 0 closes across 0 UTC signal days.
+20 closes across 10 UTC days required
+
+Net per close unavailable · Mean across days unavailable · Without best day unavailable · Recent third unavailable · Extra 0.05R cost unavailable · Model 10th percentile unavailable · Unseen backtest +0.320R · Cost stress backtest +0.236R
 
 ### PAPER · donchian_breakout-VEXIT-S4-FRETEST-S3@1.0 / 4h
 
