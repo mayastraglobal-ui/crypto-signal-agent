@@ -1,6 +1,6 @@
 # 📈 Signal performance
 
-Updated 2026-12-29 01:13 UTC by the hourly scan.
+Updated 2026-12-29 02:21 UTC by the hourly scan.
 
 **Scanner models · all history**. LIVE counts approved signals at entry. These results do not establish account profit. See the journal for Telegram records and /fills on your PC.
 
@@ -371,7 +371,7 @@ Warning signs (no pause yet):
 | P04-MACD-SUPERTREND-V2 | 30m | SUI | 🔵 TEST | silent | 3 | 67 | +0.82R | +0.16R | +2.45R | 0.90R | ✅ |
 | P08-SESSION-BREAKOUT-V2 | 30m | SOL | 🔵 TEST | silent | 3 | 67 | +0.81R | +0.07R | +2.43R | 1.04R | ✅ |
 | P01-BREAKOUT-V2 | 15m | SUI | 🔵 TEST | silent | 2 | 0 | -1.12R | +0.00R | -2.24R | 2.24R | ✅ |
-| P01-BREAKOUT-V2 | 1h | SUI | 🔵 TEST | silent | 2 | 50 | +0.01R | +0.13R | +0.02R | 1.03R | ✅ |
+| P01-BREAKOUT-V2 | 1h | SUI | 🔵 TEST | silent | 2 | 50 | +0.01R | +0.12R | +0.02R | 1.03R | ✅ |
 | P04-MACD-SUPERTREND-V1 | 4h | ETH | 🔵 TEST | silent | 2 | 50 | +0.72R | +0.17R | +1.44R | 1.03R | ✅ |
 | P04-MACD-SUPERTREND-V1 | 4h | ZEC | 🔵 TEST | silent | 2 | 0 | -1.02R | +0.12R | -2.04R | 2.04R | ✅ |
 | P04-MACD-SUPERTREND-V2 | 1h | XRP | 🔵 TEST | silent | 2 | 0 | -0.86R | +0.06R | -1.73R | 1.73R | ✅ |
@@ -381,7 +381,7 @@ Warning signs (no pause yet):
 | P01-BREAKOUT-V2 | 15m | XRP | 🔵 TEST | silent | 1 | 0 | -1.19R | -0.02R | -1.19R | 1.19R | ✅ |
 | P01-BREAKOUT-V5 | 1h | BTC | 🔵 TEST | silent | 1 | 0 | -1.15R | +0.02R | -1.15R | 1.15R | ✅ |
 | P02-EMA-PULLBACK-V1 | 4h | ZEC | 🔵 TEST | silent | 1 | 0 | -0.46R | +0.04R | -0.46R | 0.46R | ✅ |
-| P03-FIB-PULLBACK-V2 | 1h | SUI | 🔵 TEST | silent | 1 | 100 | +2.48R | +0.04R | +2.48R | 0.00R | ✅ |
+| P03-FIB-PULLBACK-V2 | 1h | SUI | 🔵 TEST | silent | 1 | 100 | +2.48R | +0.03R | +2.48R | 0.00R | ✅ |
 | P04-MACD-SUPERTREND-V2 | 1h | BTC | 🔵 TEST | silent | 1 | 100 | +2.49R | +0.01R | +2.49R | 0.00R | ✅ |
 | P04-MACD-SUPERTREND-V3 | 4h | ETH | 🔵 TEST | silent | 1 | 0 | -1.03R | +0.27R | -1.03R | 1.03R | ✅ |
 | P04-MACD-SUPERTREND-V4 | 4h | ZEC | 🔵 TEST | silent | 1 | 0 | -1.02R | +0.22R | -1.02R | 1.02R | ✅ |
