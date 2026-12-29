@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-29 22:11",
+ "generated_utc": "2026-12-29 23:11",
  "book": {
-  "utc": "2026-12-29 22:11",
-  "beijing": "2026-12-30 06:11",
+  "utc": "2026-12-29 23:11",
+  "beijing": "2026-12-30 07:11",
   "active": [],
   "awaiting": [],
   "paper": [],
@@ -51,7 +51,7 @@
   "empty": false
  },
  "text": [
-  "POSITION BOOK \u2014 2026-12-29 22:11 UTC / 2026-12-30 06:11 Beijing",
+  "POSITION BOOK \u2014 2026-12-29 23:11 UTC / 2026-12-30 07:11 Beijing",
   "Active:    none",
   "Awaiting:  none",
   "Limit:     XRP \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-S4-FRETEST-S3 (PAPER_TRADING) \u00b7 limit 0.76161 \u00b7 2/5 candles waited | XRP \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-S4-FRETEST-S3 (PAPER_TRADING) \u00b7 limit 0.756052 \u00b7 1/5 candles waited",
@@ -1217,5 +1217,19 @@
    "missing": "close < 0"
   }
  ],
- "events_this_run": []
+ "events_this_run": [
+  {
+   "time_utc": "2026-12-29 23:11",
+   "id": "XRP-15m-P04-MACD-SUPERTREND-V2-2026-12-29 18:14",
+   "coin": "XRP",
+   "tf": "15m",
+   "strategy": "P04-MACD-SUPERTREND-V2",
+   "version": "1.0",
+   "stage": "TEST",
+   "from_state": "POSITION_ACTIVE",
+   "to_state": "CLOSED",
+   "price": null,
+   "note": "SL -1.18R"
+  }
+ ]
 }
