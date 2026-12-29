@@ -1,6 +1,6 @@
 # Scanner intelligence
 
-## Scanner intelligence · 7 days · report 2026-12-29 19:12 UTC
+## Scanner intelligence · 7 days · report 2026-12-29 20:12 UTC
 
 - Experimental net R and chance of positive R if filled. Ranked within a trigger minute.
 - Research only. These are scanner models and may have expired or closed.
@@ -16,6 +16,8 @@
 - 12-24 15:59 · ZEC LONG P12-LEADER-V2@1.0 4h · -0.56R · 38% · time
 - TEST · 172 training minutes / 52 days · training minimum met
 - Latest tree comparison · shadow
+- 12-29 19:59 · XRP SHORT P07-SQUEEZE-RETEST-V1@1.0 4h · +0.15R · 26% · OPEN
+- 12-29 19:59 · XRP SHORT P07-SQUEEZE-RETEST-V4@1.0 4h · -0.03R · 25% · OPEN
 - 12-29 18:14 · XRP SHORT P04-MACD-SUPERTREND-V2@1.0 15m · +0.92R · 49% · OPEN
 - 12-29 15:59 · XRP SHORT P07-SQUEEZE-RETEST-V1@1.0 4h · +0.27R · 20% · OPEN
 - 12-29 15:59 · XRP SHORT P07-SQUEEZE-RETEST-V4@1.0 4h · +0.09R · 19% · OPEN
@@ -24,12 +26,10 @@
 - 12-25 06:29 · XRP LONG P04-MACD-SUPERTREND-V5@1.0 30m · +0.47R · 53% · exit-rule
 - 12-25 01:59 · XRP LONG P04-MACD-SUPERTREND-V2@1.0 1h · +0.46R · 42% · exit-rule
 - 12-25 01:59 · XRP LONG P04-MACD-SUPERTREND-V2@1.0 30m · +0.02R · 33% · exit-rule
-- 12-25 01:59 · XRP LONG P04-MACD-SUPERTREND-V5@1.0 30m · -0.50R · 27% · exit-rule
-- 12-24 23:59 · ZEC LONG P12-LEADER-V1@1.0 4h · +1.78R · 61% · time
 - Small samples can mislead. No change to signals, orders or approvals.
 - /intelligence check · /intelligence replay
 
-## Forward check · report 2026-12-29 19:12 UTC
+## Forward check · report 2026-12-29 20:12 UTC
 
 - Lower errors are better. Calibration counts are filled models.
 - Linear = ridge and logistic. Tree and blend are research only.
@@ -57,7 +57,7 @@
 - Predicted → observed · 25% → 75% (4), 44% → 41% (8)
 - Small samples can mislead. No change to signals, orders or approvals.
 
-## Historical replay · frozen 2026-12-21 17:12 UTC · report 2026-12-29 19:12 UTC
+## Historical replay · frozen 2026-12-21 17:12 UTC · report 2026-12-29 20:12 UTC
 
 - Lower errors are better. Calibration counts are filled models.
 - Linear = ridge and logistic. Tree and blend are research only.

@@ -1,8 +1,8 @@
 # Research monitor
 
-- Research monitor · 2026-12-29 19:12 UTC
-- Scanner 2026-12-29 19:11 · research 2026-12-29 01:21 UTC
-- PC heartbeat 2026-12-29 18:31 UTC
+- Research monitor · 2026-12-29 20:12 UTC
+- Scanner 2026-12-29 20:11 · research 2026-12-29 01:21 UTC
+- PC heartbeat 2026-12-29 19:35 UTC
 - All checks current.
 - ChatGPT briefing · last handled 2026-12-29 00:25 · due 2026-12-29 00:20 UTC
 - ChatGPT daily · last handled 2026-12-29 15:28 · due 2026-12-29 15:30 UTC
