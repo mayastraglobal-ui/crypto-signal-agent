@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-29 12:11",
+ "generated_utc": "2026-12-29 13:16",
  "book": {
-  "utc": "2026-12-29 12:11",
-  "beijing": "2026-12-29 20:11",
+  "utc": "2026-12-29 13:16",
+  "beijing": "2026-12-29 21:16",
   "active": [],
   "awaiting": [],
   "paper": [],
@@ -36,7 +36,7 @@
   "empty": false
  },
  "text": [
-  "POSITION BOOK \u2014 2026-12-29 12:11 UTC / 2026-12-29 20:11 Beijing",
+  "POSITION BOOK \u2014 2026-12-29 13:16 UTC / 2026-12-29 21:16 Beijing",
   "Active:    none",
   "Awaiting:  none",
   "Limit:     XRP \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-S4-FRETEST-S3 (PAPER_TRADING) \u00b7 limit 0.76161 \u00b7 0/5 candles waited",
@@ -582,7 +582,7 @@
    "stage": "PAPER_TRADING",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "2/5",
+   "rules_true": "3/5",
    "missing": null
   },
   {
@@ -593,7 +593,7 @@
    "stage": "VALIDATION",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "2/5",
+   "rules_true": "1/5",
    "missing": null
   },
   {
@@ -604,7 +604,7 @@
    "stage": "VALIDATION",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "2/4",
+   "rules_true": "1/4",
    "missing": null
   },
   {
@@ -857,7 +857,7 @@
    "stage": "PAPER_TRADING",
    "direction": "LONG",
    "state": "WATCH",
-   "rules_true": "2/5",
+   "rules_true": "3/5",
    "missing": null
   },
   {
@@ -993,19 +993,5 @@
    "missing": "close < 0"
   }
  ],
- "events_this_run": [
-  {
-   "time_utc": "2026-12-29 12:11",
-   "id": "XRP-4h-donchian_breakout-VEXIT-S4-FRETEST-S3-2026-12-29 11:59",
-   "coin": "XRP",
-   "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT-S4-FRETEST-S3",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "from_state": "",
-   "to_state": "AWAITING_FILL",
-   "price": 0.7616102376755586,
-   "note": "4h signal closed - limit order placed"
-  }
- ]
+ "events_this_run": []
 }

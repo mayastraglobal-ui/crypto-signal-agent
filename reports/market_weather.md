@@ -2,15 +2,15 @@
 
 What kind of day it is, from the hourly scan's own numbers (engine/weather.py). Explains the market only: it never creates a signal or changes a rule.
 
-- verdict (2026-12-29 12:11 UTC): **Choppy - stay out** - The timeframes disagree (for example 1D up, 1H down). Longs and shorts both get stopped out.
+- verdict (2026-12-29 13:16 UTC): **Choppy - stay out** - The timeframes disagree (for example 1D up, 1H down). Longs and shorts both get stopped out.
 - coins: BTC choppy, ETH choppy, SOL choppy, XRP trend down, ZEC uptrend on the daily chart (not confirmed)
 - fits: waiting until 1D, 4H and 1H agree - no trade is the right trade · avoid: any trade; trading on feeling or headlines
-- BTC: daily price trend SIDEWAYS · -17.4% in 30 days; 1D WEAK_BEAR / 4H UNCLEAR / 1H UNCLEAR (timeframes disagree (1D WEAK_BEAR, 4H UNCLEAR, 1H UNCLEAR)); volatility high (higher than 82% of the last year); usual 24h move ±1.5%, 8 of 10 similar days within ±3.2%; crowding neutral (funding +0.0013%/8h, OI -1.4% 24h)
-- ETH: daily price trend SIDEWAYS · -4.4% in 30 days; 1D UNCLEAR / 4H WEAK_BEAR / 1H UNCLEAR (timeframes disagree (1D UNCLEAR, 4H WEAK_BEAR, 1H UNCLEAR)); volatility normal (higher than 72% of the last year); usual 24h move ±1.9%, 8 of 10 similar days within ±4.0%; crowding neutral (funding +0.0006%/8h, OI -0.4% 24h)
+- BTC: daily price trend SIDEWAYS · -17.4% in 30 days; 1D WEAK_BEAR / 4H UNCLEAR / 1H UNCLEAR (timeframes disagree (1D WEAK_BEAR, 4H UNCLEAR, 1H UNCLEAR)); volatility high (higher than 82% of the last year); usual 24h move ±1.5%, 8 of 10 similar days within ±3.2%; crowding neutral (funding +0.0013%/8h, OI -1.3% 24h)
+- ETH: daily price trend SIDEWAYS · -4.4% in 30 days; 1D UNCLEAR / 4H WEAK_BEAR / 1H UNCLEAR (timeframes disagree (1D UNCLEAR, 4H WEAK_BEAR, 1H UNCLEAR)); volatility normal (higher than 72% of the last year); usual 24h move ±1.9%, 8 of 10 similar days within ±4.0%; crowding neutral (funding +0.0006%/8h, OI +0.6% 24h)
 - SOL: daily price trend SIDEWAYS · -14.8% in 30 days; 1D WEAK_BEAR / 4H COMPRESSION / 1H UNCLEAR (timeframes disagree (1D WEAK_BEAR, 4H COMPRESSION, 1H UNCLEAR)); volatility normal (higher than 58% of the last year); usual 24h move ±2.0%, 8 of 10 similar days within ±4.5%; crowding neutral (funding +0.0100%/8h, OI +0.8% 24h)
-- XRP: daily price trend DOWN · -17.7% in 30 days; 1D UNCLEAR / 4H WEAK_BEAR / 1H WEAK_BEAR (4H/1H bearish, 1W STRONG_BEAR); volatility normal (higher than 54% of the last year); usual 24h move ±1.5%, 8 of 10 similar days within ±3.4%; crowding neutral (funding -0.0012%/8h, OI -3.0% 24h)
-- ZEC: daily price trend UP · +13.6% in 30 days; 1D WEAK_BEAR / 4H TRANSITION / 1H WEAK_BULL (timeframes disagree (1D WEAK_BEAR, 4H TRANSITION, 1H WEAK_BULL)); volatility normal (higher than 38% of the last year); usual 24h move ±3.3%, 8 of 10 similar days within ±7.1%; crowding neutral (funding +0.0100%/8h, OI +12.1% 24h)
+- XRP: daily price trend DOWN · -17.7% in 30 days; 1D UNCLEAR / 4H WEAK_BEAR / 1H WEAK_BEAR (4H/1H bearish, 1W STRONG_BEAR); volatility normal (higher than 54% of the last year); usual 24h move ±1.5%, 8 of 10 similar days within ±3.4%; crowding neutral (funding -0.0012%/8h, OI -2.4% 24h)
+- ZEC: daily price trend UP · +13.6% in 30 days; 1D WEAK_BEAR / 4H TRANSITION / 1H WEAK_BULL (timeframes disagree (1D WEAK_BEAR, 4H TRANSITION, 1H WEAK_BULL)); volatility normal (higher than 38% of the last year); usual 24h move ±3.3%, 8 of 10 similar days within ±7.1%; crowding neutral (funding +0.0100%/8h, OI +15.2% 24h)
 - altcoins vs BTC (24h, median): +1.0%
-- BTC dominance (CoinGecko): 55.12%, 24h -0.09 pt, 7d +0.95 pt - BTC.D flat - no clear rotation between BTC and the altcoins
+- BTC dominance (CoinGecko): 54.24%, 24h -1.01 pt, 7d +0.06 pt - BTC up + BTC.D down: money rotating into altcoins (alt longs favored)
 - warning: BTC's daily range is high (top 18% of the year): stops need room - the alerts' size at your fixed % risk already gets smaller when the stop is wider.
 - Explains the market. It never creates a signal and never changes a rule, a size or an approval.
