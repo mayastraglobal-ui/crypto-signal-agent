@@ -1,13 +1,14 @@
 # Scanner intelligence
 
-## Scanner intelligence · 7 days · report 2026-12-29 11:13 UTC
+## Scanner intelligence · 7 days · report 2026-12-29 12:12 UTC
 
 - Experimental net R and chance of positive R if filled. Ranked within a trigger minute.
 - Research only. These are scanner models and may have expired or closed.
 - LIVE · 2 training minutes / 2 days · learning
 - No new forecasts.
 - PAPER · 34 training minutes / 15 days · training minimum met
-- No new forecasts.
+- Latest tree comparison · learning
+- 12-29 11:59 · XRP SHORT donchian_breakout-VEXIT-S4-FRETEST-S3@1.0 4h · +1.04R · 59% · OPEN
 - VALIDATION · 22 training minutes / 15 days · training minimum met
 - Latest tree comparison · learning
 - 12-25 07:59 · ZEC LONG P12-LEADER-V2@1.0 4h · -0.20R · 46% · time
@@ -27,7 +28,7 @@
 - Small samples can mislead. No change to signals, orders or approvals.
 - /intelligence check · /intelligence replay
 
-## Forward check · report 2026-12-29 11:13 UTC
+## Forward check · report 2026-12-29 12:12 UTC
 
 - Lower errors are better. Calibration counts are filled models.
 - Linear = ridge and logistic. Tree and blend are research only.
@@ -55,7 +56,7 @@
 - Predicted → observed · 25% → 75% (4), 44% → 41% (8)
 - Small samples can mislead. No change to signals, orders or approvals.
 
-## Historical replay · frozen 2026-12-21 17:12 UTC · report 2026-12-29 11:13 UTC
+## Historical replay · frozen 2026-12-21 17:12 UTC · report 2026-12-29 12:12 UTC
 
 - Lower errors are better. Calibration counts are filled models.
 - Linear = ridge and logistic. Tree and blend are research only.

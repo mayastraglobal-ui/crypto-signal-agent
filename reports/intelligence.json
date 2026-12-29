@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-29 11:13",
+ "utc": "2026-12-29 12:12",
  "replay_utc": "2026-12-21 17:12",
  "stages": {
   "LIVE": {
@@ -29,7 +29,19 @@
     "ready": true,
     "tree": "learning"
    },
-   "recent": [],
+   "recent": [
+    {
+     "time": "2026-12-29 11:59",
+     "name": "XRP SHORT donchian_breakout-VEXIT-S4-FRETEST-S3@1.0 4h",
+     "status": "OPEN",
+     "score": [
+      1.03958,
+      0.5884
+     ],
+     "tree": "learning",
+     "minutes": 34
+    }
+   ],
    "check": {},
    "replay": {
     "cutoff": "2026-12-04 22:59",
