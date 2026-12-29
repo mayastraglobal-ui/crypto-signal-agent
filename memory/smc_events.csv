@@ -60138,3 +60138,17 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-29 08:15,ZEC,15m,SWEEP,bull,810.4,,,0.358,London,1h,TRANSITION,"sell-side liquidity swept (equal lows, swing low)",smc-1.0,Binance
 2026-12-29 08:15,ZEC,15m,FVG_FILLED,bull,,809.0,813.3,,London,1h,TRANSITION,,smc-1.0,Binance
 2026-12-29 08:45,ZEC,15m,FVG_FILLED,bear,,819.3,821.5,,London,1h,TRANSITION,,smc-1.0,Binance
+2026-12-29 11:00,BTC,30m,SWEEP,bull,48293.0,,,0.234,,1h,RANGE,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-29 11:00,BTC,15m,SWEEP,bull,48293.0,,,0.324,,1h,RANGE,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-29 11:00,BTC,15m,FVG,bear,,48394.66,48559.91,1.013,,1h,RANGE,,smc-1.0,Binance
+2026-12-29 11:00,ETH,30m,OB_INVALID,bull,,1554.27,1564.05,,,1h,UNCLEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-29 11:00,ETH,15m,FVG,bear,,1553.13,1556.25,0.554,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-29 11:00,SOL,30m,SWEEP,bull,59.38,,,0.1,,1h,UNCLEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-29 11:00,SOL,15m,SWEEP,bull,59.38,,,0.141,,1h,UNCLEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-29 11:00,SOL,15m,FVG,bear,,59.56,59.7,0.661,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-29 11:00,XRP,30m,BOS,bear,0.7564,,,0.572,,1h,TRANSITION,with displacement,smc-1.0,Binance
+2026-12-29 11:00,XRP,30m,ORDER_BLOCK,bear,,0.7613,0.7632,,,1h,TRANSITION,last bullish candle before the displacement,smc-1.0,Binance
+2026-12-29 11:00,XRP,15m,BOS,bear,0.7564,,,0.822,,1h,TRANSITION,with displacement,smc-1.0,Binance
+2026-12-29 11:00,XRP,15m,ORDER_BLOCK,bear,,0.7601,0.7617,,,1h,TRANSITION,last bullish candle before the displacement,smc-1.0,Binance
+2026-12-29 11:00,XRP,15m,FVG,bear,,0.757,0.7591,0.801,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-29 10:45,ZEC,15m,BOS,bear,815.2,,,0.069,,1h,TRANSITION,no displacement,smc-1.0,Binance
