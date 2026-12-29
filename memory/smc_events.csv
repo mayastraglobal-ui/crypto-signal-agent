@@ -60190,3 +60190,27 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-29 12:45,ZEC,15m,SWEEP,bear,819.3,,,0.61,NY AM,1h,WEAK_BULL,buy-side liquidity swept (swing high),smc-1.0,Binance
 2026-12-29 13:00,ZEC,15m,SWEEP,bear,822.0,,,0.336,NY AM,1h,WEAK_BULL,buy-side liquidity swept (swing high),smc-1.0,Binance
 2026-12-29 13:00,ZEC,15m,WEAK_BREAK,bull,819.3,,,0.426,NY AM,1h,WEAK_BULL,no displacement,smc-1.0,Binance
+2026-12-29 15:00,BTC,1h,FVG_RETRACE,bear,,48457.94,48634.01,,NY AM,4h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-29 14:00,BTC,30m,SWEEP,bull,48172.85,,,0.248,NY AM,1h,UNCLEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-29 15:00,BTC,30m,FVG_FILLED,bear,,48356.69,48559.91,,NY AM,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-29 13:45,BTC,15m,BOS,bear,48172.85,,,0.068,NY AM,1h,UNCLEAR,no displacement,smc-1.0,Binance
+2026-12-29 14:45,BTC,15m,SWEEP,bear,48457.94,,,1.103,NY AM,1h,UNCLEAR,buy-side liquidity swept (equal highs),smc-1.0,Binance
+2026-12-29 14:45,BTC,15m,FVG_FILLED,bear,,48394.66,48559.91,,NY AM,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-29 14:00,ETH,1h,SWEEP,bull,1544.62,,,0.193,NY AM,4h,WEAK_BEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-29 14:00,ETH,30m,SWEEP,bull,1544.62,,,0.314,NY AM,1h,UNCLEAR,sell-side liquidity swept (equal lows),smc-1.0,Binance
+2026-12-29 15:00,ETH,30m,BREAKER_RETEST,bear,,1554.27,1564.05,,NY AM,1h,UNCLEAR,failed order block retested from the other side,smc-1.0,Binance
+2026-12-29 15:00,ETH,30m,FVG_FILLED,bear,,1551.64,1556.0,,NY AM,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-29 13:45,ETH,15m,BOS,bear,1545.27,,,0.181,NY AM,1h,UNCLEAR,no displacement,smc-1.0,Binance
+2026-12-29 14:45,ETH,15m,SWEEP,bear,1554.16,,,1.457,NY AM,1h,UNCLEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-29 14:45,ETH,15m,FVG_FILLED,bear,,1553.13,1556.25,,NY AM,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-29 13:45,SOL,15m,SWEEP,bull,59.4,,,0.157,NY AM,1h,UNCLEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-29 14:30,SOL,15m,WEAK_BREAK,bull,59.64,,,0.307,NY AM,1h,UNCLEAR,no displacement,smc-1.0,Binance
+2026-12-29 13:30,XRP,30m,SWEEP,bull,0.7526,,,0.136,NY AM,1h,WEAK_BEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-29 14:00,XRP,30m,BOS,bear,0.7526,,,0.028,NY AM,1h,WEAK_BEAR,no displacement,smc-1.0,Binance
+2026-12-29 13:45,XRP,15m,BOS,bear,0.7527,,,0.484,NY AM,1h,WEAK_BEAR,no displacement,smc-1.0,Binance
+2026-12-29 15:00,ZEC,1h,SWEEP,bear,845.0,,,0.885,NY AM,4h,TRANSITION,"buy-side liquidity swept (PWH, equal highs, swing high)",smc-1.0,Binance
+2026-12-29 15:00,ZEC,1h,BOS,bull,832.4,,,0.657,NY AM,4h,TRANSITION,no displacement,smc-1.0,Binance
+2026-12-29 15:00,ZEC,30m,SWEEP,bear,851.29,,,0.389,NY AM,1h,WEAK_BULL,"buy-side liquidity swept (PWH, equal highs, swing high)",smc-1.0,Binance
+2026-12-29 15:00,ZEC,30m,BOS,bull,832.4,,,0.985,NY AM,1h,WEAK_BULL,no displacement,smc-1.0,Binance
+2026-12-29 14:45,ZEC,15m,SWEEP,bear,845.0,,,1.799,NY AM,1h,WEAK_BULL,"buy-side liquidity swept (PWH, equal highs, swing high)",smc-1.0,Binance
+2026-12-29 15:00,ZEC,15m,FVG,bull,,828.6,836.0,1.084,NY AM,1h,WEAK_BULL,,smc-1.0,Binance
