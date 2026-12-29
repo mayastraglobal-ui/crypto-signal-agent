@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-29 20:11",
+ "generated_utc": "2026-12-29 21:11",
  "book": {
-  "utc": "2026-12-29 20:11",
-  "beijing": "2026-12-30 04:11",
+  "utc": "2026-12-29 21:11",
+  "beijing": "2026-12-30 05:11",
   "active": [],
   "awaiting": [],
   "paper": [],
@@ -51,7 +51,7 @@
   "empty": false
  },
  "text": [
-  "POSITION BOOK \u2014 2026-12-29 20:11 UTC / 2026-12-30 04:11 Beijing",
+  "POSITION BOOK \u2014 2026-12-29 21:11 UTC / 2026-12-30 05:11 Beijing",
   "Active:    none",
   "Awaiting:  none",
   "Limit:     XRP \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-S4-FRETEST-S3 (PAPER_TRADING) \u00b7 limit 0.76161 \u00b7 2/5 candles waited | XRP \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-S4-FRETEST-S3 (PAPER_TRADING) \u00b7 limit 0.756052 \u00b7 1/5 candles waited",
@@ -107,17 +107,6 @@
   },
   {
    "coin": "ZEC",
-   "tf": "1h",
-   "strategy": "P03-FIB-PULLBACK-V5",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "LONG",
-   "state": "SETUP_FORMING",
-   "rules_true": "4/5",
-   "missing": "close > open"
-  },
-  {
-   "coin": "ZEC",
    "tf": "4h",
    "strategy": "P12-LEADER-V2",
    "version": "1.0",
@@ -146,7 +135,7 @@
    "stage": "VALIDATION",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "1/5",
+   "rules_true": "2/5",
    "missing": null
   },
   {
@@ -1217,32 +1206,5 @@
    "missing": "close < 0"
   }
  ],
- "events_this_run": [
-  {
-   "time_utc": "2026-12-29 20:11",
-   "id": "XRP-4h-P07-SQUEEZE-RETEST-V1-2026-12-29 19:59",
-   "coin": "XRP",
-   "tf": "4h",
-   "strategy": "P07-SQUEEZE-RETEST-V1",
-   "version": "1.0",
-   "stage": "TEST",
-   "from_state": "",
-   "to_state": "AWAITING_FILL",
-   "price": 0.7507957402223709,
-   "note": "4h signal closed - limit order placed"
-  },
-  {
-   "time_utc": "2026-12-29 20:11",
-   "id": "XRP-4h-P07-SQUEEZE-RETEST-V4-2026-12-29 19:59",
-   "coin": "XRP",
-   "tf": "4h",
-   "strategy": "P07-SQUEEZE-RETEST-V4",
-   "version": "1.0",
-   "stage": "TEST",
-   "from_state": "",
-   "to_state": "AWAITING_FILL",
-   "price": 0.7507957402223709,
-   "note": "4h signal closed - limit order placed"
-  }
- ]
+ "events_this_run": []
 }
