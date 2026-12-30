@@ -1,13 +1,13 @@
 # 📈 Signal performance
 
-Updated 2026-12-30 07:12 UTC by the hourly scan.
+Updated 2026-12-30 08:14 UTC by the hourly scan.
 
 **Scanner models · all history**. LIVE counts approved signals at entry. These results do not establish account profit. See the journal for Telegram records and /fills on your PC.
 
 | Stage | Logged | Open | Pending | Blocked | Unfilled | Unresolved | Closed | Win % | Avg R | Net R | Max DD |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | LIVE | 34 | 0 | 0 | 32 | 0 | 0 | 2 | 50.0% | +0.97R | +1.95R | 0.53R |
-| PAPER | 201 | 0 | 2 | 0 | 8 | 0 | 191 | 44.5% | +0.21R | +40.23R | 36.59R |
+| PAPER | 201 | 1 | 0 | 0 | 9 | 0 | 191 | 44.5% | +0.21R | +40.23R | 36.59R |
 | VALIDATION | 36 | 0 | 0 | 0 | 0 | 0 | 36 | 41.7% | +0.09R | +3.06R | 6.93R |
 | TEST | 397 | 4 | 0 | 0 | 27 | 0 | 366 | 36.3% | +0.09R | +31.12R | 47.91R |
 

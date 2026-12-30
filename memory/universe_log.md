@@ -2200,3 +2200,6 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 - **FLAG** BTC - possible wash volume: 24h volume is 1,200x the 1% order-book depth (flag only, not excluded)
 - **FLAG** ZEC - possible wash volume: 24h volume is 1,309x the 1% order-book depth (flag only, not excluded)
 - **EXCLUDED** HOME - 7-day average volume $24M < $50M; order book too thin: $34k within 1% (need $250k)
+
+## 2026-12-30 08:14 UTC
+- **EXCLUDED** HOME - 7-day average volume $24M < $50M; spread 0.131% > 0.1%; order book too thin: $36k within 1% (need $250k)
