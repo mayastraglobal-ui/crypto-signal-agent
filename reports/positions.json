@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-30 11:32",
+ "generated_utc": "2026-12-30 12:09",
  "book": {
-  "utc": "2026-12-30 11:32",
-  "beijing": "2026-12-30 19:32",
+  "utc": "2026-12-30 12:09",
+  "beijing": "2026-12-30 20:09",
   "active": [],
   "awaiting": [],
   "paper": [
@@ -20,7 +20,7 @@
     "tp1": 0.7052334551088694,
     "sim_tf": "4h",
     "since": "2026-12-30 04:00",
-    "open_r": -0.02,
+    "open_r": -0.01,
     "next_action": "HOLD"
    }
   ],
@@ -52,10 +52,10 @@
   "empty": false
  },
  "text": [
-  "POSITION BOOK \u2014 2026-12-30 11:32 UTC / 2026-12-30 19:32 Beijing",
+  "POSITION BOOK \u2014 2026-12-30 12:09 UTC / 2026-12-30 20:09 Beijing",
   "Active:    none",
   "Awaiting:  none",
-  "Paper:     XRP \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-S4-FRETEST-S3 v1.0 \u00b7 entry 0.756052 \u00b7 stop 0.781462 \u00b7 open -0.02R \u00b7 HOLD (PAPER_TRADING)",
+  "Paper:     XRP \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-S4-FRETEST-S3 v1.0 \u00b7 entry 0.756052 \u00b7 stop 0.781462 \u00b7 open -0.01R \u00b7 HOLD (PAPER_TRADING)",
   "Closed:    XRP SHORT 4h donchian_breakout-VEXIT-S4-FRETEST-S3 EXPIRED (paper)",
   "Day: +0.00R (limit -3R) \u00b7 Week: +0.00R (limit -6R) \u00b7 Heat: 0/3",
   "Risk:      no halt \u00b7 risk per trade 0.5%"

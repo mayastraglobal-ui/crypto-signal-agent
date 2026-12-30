@@ -60524,3 +60524,11 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-30 10:45,SOL,15m,FVG_FILLED,bull,,60.15,60.26,,,1h,UNCLEAR,,smc-1.0,Binance
 2026-12-30 10:45,XRP,15m,SWEEP,bull,0.7548,,,0.403,,1h,TRANSITION,sell-side liquidity swept (swing low),smc-1.0,Binance
 2026-12-30 10:30,ZEC,15m,FVG_FILLED,bear,,938.0,944.0,,,1h,EXPANSION,,smc-1.0,Binance
+2026-12-30 12:00,ETH,4h,SWEEP,bear,1587.85,,,0.102,,1d,UNCLEAR,"buy-side liquidity swept (PDH, swing high)",smc-1.0,Binance
+2026-12-30 12:00,ETH,4h,FVG,bull,,1551.39,1570.22,0.705,,1d,UNCLEAR,,smc-1.0,Binance
+2026-12-30 12:00,ETH,1h,SWEEP,bear,1587.85,,,0.219,,4h,RANGE,"buy-side liquidity swept (PDH, swing high)",smc-1.0,Binance
+2026-12-30 12:00,ETH,30m,BREAKER_RETEST,bull,,1577.38,1583.79,,,1h,TRANSITION,failed order block retested from the other side,smc-1.0,Binance
+2026-12-30 12:00,SOL,4h,SWEEP,bear,60.47,,,0.451,,1d,WEAK_BEAR,"buy-side liquidity swept (PDH, swing high)",smc-1.0,Binance
+2026-12-30 12:00,SOL,4h,FVG_FILLED,bear,,60.12,60.51,,,1d,WEAK_BEAR,,smc-1.0,Binance
+2026-12-30 12:00,SOL,4h,FVG,bull,,59.68,59.96,0.281,,1d,WEAK_BEAR,,smc-1.0,Binance
+2026-12-30 12:00,ZEC,4h,FVG,bull,,884.3,925.5,1.269,,1d,UNCLEAR,,smc-1.0,Binance
