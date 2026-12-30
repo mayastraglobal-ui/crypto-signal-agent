@@ -1,6 +1,6 @@
 {
  "version": 1,
- "utc": "2026-12-30 08:15",
+ "utc": "2026-12-30 09:13",
  "cases": {},
  "started": "2026-12-22 09:13",
  "tasks": {
@@ -21,7 +21,12 @@
   }
  },
  "briefing_risk": "no veto",
- "issues": {},
+ "issues": {
+  "Telegram": {
+   "note": "check watcher connection",
+   "since": "2026-12-30 09:13"
+  }
+ },
  "events": [
   {
    "utc": "2026-12-22 09:13",
@@ -152,6 +157,11 @@
    "utc": "2026-12-30 02:21",
    "component": "Telegram",
    "note": "recovered"
+  },
+  {
+   "utc": "2026-12-30 09:13",
+   "component": "Telegram",
+   "note": "check watcher connection"
   }
  ],
  "trials": [
@@ -177,9 +187,9 @@
    "status": "waiting"
   }
  ],
- "scan": "2026-12-30 08:14",
+ "scan": "2026-12-30 09:12",
  "research": "2026-12-30 01:15",
- "watcher": "2026-12-30 07:32",
+ "watcher": "2026-12-30 08:58",
  "records": 118,
  "pending": 0,
  "days": 68,

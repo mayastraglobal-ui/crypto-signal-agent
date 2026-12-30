@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-30 08:14",
+ "generated_utc": "2026-12-30 09:12",
  "book": {
-  "utc": "2026-12-30 08:14",
-  "beijing": "2026-12-30 16:14",
+  "utc": "2026-12-30 09:12",
+  "beijing": "2026-12-30 17:12",
   "active": [],
   "awaiting": [],
   "paper": [
@@ -52,7 +52,7 @@
   "empty": false
  },
  "text": [
-  "POSITION BOOK \u2014 2026-12-30 08:14 UTC / 2026-12-30 16:14 Beijing",
+  "POSITION BOOK \u2014 2026-12-30 09:12 UTC / 2026-12-30 17:12 Beijing",
   "Active:    none",
   "Awaiting:  none",
   "Paper:     XRP \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-S4-FRETEST-S3 v1.0 \u00b7 entry 0.756052 \u00b7 stop 0.781462 \u00b7 open -0.02R \u00b7 HOLD (PAPER_TRADING)",
@@ -766,45 +766,5 @@
    "missing": "close < 0"
   }
  ],
- "events_this_run": [
-  {
-   "time_utc": "2026-12-30 08:14",
-   "id": "XRP-4h-donchian_breakout-VEXIT-S4-FRETEST-S3-2026-12-29 11:59",
-   "coin": "XRP",
-   "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT-S4-FRETEST-S3",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "from_state": "AWAITING_FILL",
-   "to_state": "EXPIRED",
-   "price": null,
-   "note": "limit 0.76161 not filled within 5 4h candles - no trade"
-  },
-  {
-   "time_utc": "2026-12-30 08:14",
-   "id": "XRP-4h-donchian_breakout-VEXIT-S4-FRETEST-S3-2026-12-29 15:59",
-   "coin": "XRP",
-   "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT-S4-FRETEST-S3",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "from_state": "AWAITING_FILL",
-   "to_state": "ENTRY_TRIGGERED",
-   "price": 0.7560523635558759,
-   "note": "limit 0.756052 filled in the 2026-12-30 04:00 UTC candle"
-  },
-  {
-   "time_utc": "2026-12-30 08:14",
-   "id": "XRP-4h-donchian_breakout-VEXIT-S4-FRETEST-S3-2026-12-29 15:59",
-   "coin": "XRP",
-   "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT-S4-FRETEST-S3",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "from_state": "ENTRY_TRIGGERED",
-   "to_state": "POSITION_ACTIVE",
-   "price": 0.7560523635558759,
-   "note": "entry at 2026-12-30 04:00 UTC (limit)"
-  }
- ]
+ "events_this_run": []
 }
