@@ -1,10 +1,10 @@
 # Research monitor
 
-- Research monitor · 2026-12-30 00:17 UTC
-- Scanner 2026-12-30 00:16 · research 2026-12-29 01:21 UTC
-- PC heartbeat 2026-12-29 23:55 UTC
-- All checks current.
-- ChatGPT briefing · last handled 2026-12-29 00:25 · due 2026-12-29 00:20 UTC
+- Research monitor · 2026-12-30 01:12 UTC
+- Scanner 2026-12-30 01:11 · research 2026-12-29 01:21 UTC
+- PC heartbeat 2026-12-30 01:02 UTC
+- Telegram · check watcher connection since 2026-12-30 01:12
+- ChatGPT briefing · last handled 2026-12-30 00:20 · due 2026-12-29 00:20 UTC
 - ChatGPT daily · last handled 2026-12-29 15:28 · due 2026-12-29 15:30 UTC
 - ChatGPT weekly · last handled 2026-12-27 02:00 · due 2026-12-27 02:00 UTC
 - Check ChatGPT tasks for missing submissions and Brain runs for pending work.
@@ -17,6 +17,7 @@
 ## Recent changes
 
 - Recent changes since 2026-12-22 09:13 UTC (up to 90 days)
+- 2026-12-30 01:12 · Telegram · check watcher connection
 - 2026-12-28 10:01 · Telegram · recovered
 - 2026-12-28 09:13 · Telegram · check watcher connection
 - 2026-12-27 15:15 · Telegram · recovered
