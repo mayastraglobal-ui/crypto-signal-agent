@@ -8,8 +8,10 @@
  ],
  "in_streak": {},
  "out_streak": {},
- "suspended": {},
- "runs": 2138,
+ "suspended": {
+  "STRK": "2026-12-30"
+ },
+ "runs": 2139,
  "last_eligibility": {
   "BTC": [],
   "ETH": [],
@@ -119,7 +121,9 @@
    "volume_7d"
   ],
   "STRK": [
-   "thin_book"
+   "big_move",
+   "thin_book",
+   "volume_7d"
   ],
   "MAGIC": [
    "big_move",
@@ -224,11 +228,11 @@
   ]
  },
  "last_flags": {
-  "BTC": [
+  "BTC": [],
+  "ETH": [],
+  "ZEC": [
    "wash_volume"
   ],
-  "ETH": [],
-  "ZEC": [],
   "XRP": [],
   "SOL": [],
   "PROVE": [

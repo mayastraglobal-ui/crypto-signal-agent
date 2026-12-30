@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-30 19:11",
+ "generated_utc": "2026-12-30 20:26",
  "book": {
-  "utc": "2026-12-30 19:11",
-  "beijing": "2026-12-31 03:11",
+  "utc": "2026-12-30 20:26",
+  "beijing": "2026-12-31 04:26",
   "active": [],
   "awaiting": [],
   "paper": [
@@ -20,7 +20,7 @@
     "tp1": 0.7052334551088694,
     "sim_tf": "4h",
     "since": "2026-12-30 04:00",
-    "open_r": 0.25,
+    "open_r": 0.43,
     "next_action": "HOLD"
    }
   ],
@@ -52,10 +52,10 @@
   "empty": false
  },
  "text": [
-  "POSITION BOOK \u2014 2026-12-30 19:11 UTC / 2026-12-31 03:11 Beijing",
+  "POSITION BOOK \u2014 2026-12-30 20:26 UTC / 2026-12-31 04:26 Beijing",
   "Active:    none",
   "Awaiting:  none",
-  "Paper:     XRP \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-S4-FRETEST-S3 v1.0 \u00b7 entry 0.756052 \u00b7 stop 0.781462 \u00b7 open +0.25R \u00b7 HOLD (PAPER_TRADING)",
+  "Paper:     XRP \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-S4-FRETEST-S3 v1.0 \u00b7 entry 0.756052 \u00b7 stop 0.781462 \u00b7 open +0.43R \u00b7 HOLD (PAPER_TRADING)",
   "Closed:    XRP SHORT 4h donchian_breakout-VEXIT-S4-FRETEST-S3 EXPIRED (paper)",
   "Day: +0.00R (limit -3R) \u00b7 Week: +0.00R (limit -6R) \u00b7 Heat: 0/3",
   "Risk:      no halt \u00b7 risk per trade 0.5%"
@@ -94,17 +94,6 @@
   }
  },
  "watching": [
-  {
-   "coin": "ZEC",
-   "tf": "1h",
-   "strategy": "P03-FIB-PULLBACK-V5",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "LONG",
-   "state": "SETUP_FORMING",
-   "rules_true": "4/5",
-   "missing": "close > fib_618"
-  },
   {
    "coin": "ZEC",
    "tf": "4h",
@@ -234,7 +223,7 @@
    "stage": "VALIDATION",
    "direction": "LONG",
    "state": "WATCH",
-   "rules_true": "1/4",
+   "rules_true": "0/4",
    "missing": null
   },
   {
