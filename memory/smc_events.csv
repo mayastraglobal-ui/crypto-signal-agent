@@ -60616,3 +60616,13 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-30 15:45,ZEC,15m,ORDER_BLOCK,bear,,958.3,967.7,,Silver Bullet,1h,STRONG_BULL,last bullish candle before the displacement,smc-1.0,Binance
 2026-12-30 15:45,ZEC,15m,FVG_FILLED,bull,,949.3,952.5,,Silver Bullet,1h,STRONG_BULL,,smc-1.0,Binance
 2026-12-30 16:00,ZEC,15m,FVG,bear,,949.3,957.1,0.747,Silver Bullet,1h,STRONG_BULL,,smc-1.0,Binance
+2026-12-30 17:00,BTC,15m,SWEEP,bull,48660.74,,,0.162,,1h,TRANSITION,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-30 17:00,ETH,30m,WEAK_BREAK,bear,1571.76,,,0.07,,1h,TRANSITION,no displacement,smc-1.0,Binance
+2026-12-30 17:00,SOL,1h,OB_RETEST,bull,,59.04,59.59,,,4h,RANGE,first return into the order block,smc-1.0,Binance
+2026-12-30 17:00,XRP,1h,OB_INVALID,bull,,0.7475,0.7527,,,4h,WEAK_BEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-30 17:00,XRP,1h,FVG,bear,,0.7503,0.7517,0.262,,4h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-30 17:00,XRP,30m,OB_INVALID,bull,,0.7475,0.7516,,,1h,UNCLEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-30 16:15,XRP,15m,OB_INVALID,bull,,0.7475,0.7487,,,1h,TRANSITION,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-30 16:30,XRP,15m,BREAKER_RETEST,bear,,0.7475,0.7487,,,1h,TRANSITION,failed order block retested from the other side,smc-1.0,Binance
+2026-12-30 16:30,ZEC,30m,FVG,bear,,950.5,957.1,0.455,,1h,STRONG_BULL,,smc-1.0,Binance
+2026-12-30 16:15,ZEC,15m,FVG_RETRACE,bear,,949.3,957.1,,,1h,STRONG_BULL,first retrace into the gap,smc-1.0,Binance
