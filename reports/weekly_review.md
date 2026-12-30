@@ -1,13 +1,13 @@
 # Weekly review · 2026-W53
 
-Made 2026-12-30 02:19 UTC by the hourly scan (engine/weekly_review.py). Forward Test Program only. Weekly totals cover 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
+Made 2026-12-30 03:12 UTC by the hourly scan (engine/weekly_review.py). Forward Test Program only. Weekly totals cover 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
 
 ## System check
 
 - ✅ nightly research ran on 7 of the last 7 days (last 2026-12-30 01:15 UTC)
-- ✅ hourly scan: last run 2026-12-30 02:19 UTC
+- ✅ hourly scan: last run 2026-12-30 03:12 UTC
 - ✅ program rotation: 93 of 93 strategy / timeframe tests re-tested in the last 7 days
-- ✅ live watcher: last heartbeat 2026-12-30 01:02 UTC (10 min ago)
+- ✅ live watcher: last heartbeat 2026-12-30 02:06 UTC (14 min ago)
 - ✅ TEST setups closed this week (GitHub record): 12
 
 ## Totals
@@ -53,13 +53,12 @@ Alert eligibility combines TEST, PAPER and LIVE with overlapping versions counte
 
 ## Failure Lab (repairs for the loss causes)
 
-- new repair TRD-H4-BREAKOUT-S3-FDISP-FRVOL: TRD-H4-BREAKOUT-S3-FDISP@1.0 30m lost on false_breakout - testing RVOL
 - P01-BREAKOUT-V1-FRETEST@1.0 4h (RETEST for false_breakout): +0.23R vs parent +0.19R, unseen +0.12R vs +0.12R - passed
 - P01-BREAKOUT-V2-FDISP-FNOTEXT@1.0 30m (NOTEXT for overextended_entry): +0.27R vs parent +0.05R, unseen +0.41R vs +0.19R - helped
 - P01-BREAKOUT-V2-FDISP-FRETEST@1.0 30m (RETEST for overextended_entry): +0.14R vs parent +0.05R, unseen +0.29R vs +0.19R - helped
 - P01-BREAKOUT-V2-FDISP@1.0 30m (DISP for false_breakout): +0.05R vs parent +0.01R, unseen +0.19R vs +0.12R - helped
 - P01-BREAKOUT-V2-FRETEST@1.0 30m (RETEST for false_breakout): +0.07R vs parent +0.01R, unseen +0.17R vs +0.12R - helped
-- repair record: RETEST helped 12 of 16, DISP helped 8 of 11, NOTEXT helped 6 of 6, HTF helped 0 of 1, RVOL helped 1 of 1
+- repair record: RETEST helped 12 of 16, DISP helped 8 of 11, NOTEXT helped 6 of 6, RVOL helped 1 of 2, HTF helped 0 of 1
 
 ## ⚡ Shock alarm (sudden moves between candle closes, information only)
 
@@ -150,7 +149,7 @@ Alert eligibility combines TEST, PAPER and LIVE with overlapping versions counte
 | P08-SESSION-BREAKOUT-V2 | 30m | SUI | TEST | silent | 2 | 50 | +0.71R | +0.74R | 0 (+0.0R) | +0.10R | +0.71R over 2 trades: too early to say anything |
 | P12-LEADER-V1 | 4h | SUI | TEST | silent | 2 | 50 | -0.45R | -0.43R | 0 (+0.0R) | +0.01R | -0.45R over 2 trades: too early to say anything |
 | P12-LEADER-V3 | 1h | XRP | TEST | silent | 2 | 100 | +1.96R | +2.00R | 0 (+0.0R) | +0.07R | +1.96R over 2 trades: too early to say anything |
-| P01-BREAKOUT-V2 | 15m | XRP | TEST | silent | 1 | 0 | -1.19R | -1.06R | 0 (+0.0R) | -0.02R | -1.19R over 1 trade: too early to say anything |
+| P01-BREAKOUT-V2 | 15m | XRP | TEST | silent | 1 | 0 | -1.19R | -1.06R | 0 (+0.0R) | -0.03R | -1.19R over 1 trade: too early to say anything |
 | P01-BREAKOUT-V5 | 1h | BTC | TEST | silent | 1 | 0 | -1.15R | -1.05R | 0 (+0.0R) | +0.02R | -1.15R over 1 trade: too early to say anything |
 | P02-EMA-PULLBACK-V1 | 4h | ZEC | TEST | silent | 1 | 0 | -0.46R | -0.44R | 0 (+0.0R) | +0.04R | -0.46R over 1 trade: too early to say anything |
 | P03-FIB-PULLBACK-V2 | 1h | SUI | TEST | silent | 1 | 100 | +2.48R | +2.50R | 0 (+0.0R) | +0.03R | +2.48R over 1 trade: too early to say anything |

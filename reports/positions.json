@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-30 02:19",
+ "generated_utc": "2026-12-30 03:12",
  "book": {
-  "utc": "2026-12-30 02:19",
-  "beijing": "2026-12-30 10:19",
+  "utc": "2026-12-30 03:12",
+  "beijing": "2026-12-30 11:12",
   "active": [],
   "awaiting": [],
   "paper": [],
@@ -51,7 +51,7 @@
   "empty": false
  },
  "text": [
-  "POSITION BOOK \u2014 2026-12-30 02:19 UTC / 2026-12-30 10:19 Beijing",
+  "POSITION BOOK \u2014 2026-12-30 03:12 UTC / 2026-12-30 11:12 Beijing",
   "Active:    none",
   "Awaiting:  none",
   "Limit:     XRP \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-S4-FRETEST-S3 (PAPER_TRADING) \u00b7 limit 0.76161 \u00b7 3/5 candles waited | XRP \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-S4-FRETEST-S3 (PAPER_TRADING) \u00b7 limit 0.756052 \u00b7 2/5 candles waited",
@@ -960,7 +960,7 @@
    "stage": "PAPER_TRADING",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "3/5",
+   "rules_true": "2/5",
    "missing": null
   },
   {
