@@ -9,7 +9,7 @@
  "in_streak": {},
  "out_streak": {},
  "suspended": {},
- "runs": 2124,
+ "runs": 2125,
  "last_eligibility": {
   "BTC": [],
   "ETH": [],
@@ -218,15 +218,18 @@
    "volume_7d"
   ],
   "HOME": [
-   "big_move",
    "thin_book",
    "volume_7d"
   ]
  },
  "last_flags": {
-  "BTC": [],
+  "BTC": [
+   "wash_volume"
+  ],
   "ETH": [],
-  "ZEC": [],
+  "ZEC": [
+   "wash_volume"
+  ],
   "XRP": [],
   "SOL": [],
   "PROVE": [

@@ -2898,3 +2898,19 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
   - at entry: session outside killzones, conditions: no_displacement, wrong_session
   - what happened: false_breakout
   - root cause / fix: (review)
+
+### XRP SHORT 15m P04-MACD-SUPERTREND-V2 v1.0 - exit-rule -0.97R
+- timestamp: 2026-12-30 06:11 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: TEST result -0.97R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P04-MACD-SUPERTREND-V2 v1.0 · asset: XRP · timeframe: 15m · regime: WEAK_BEAR · review: 2027-01-06
+  - signal 2026-12-29 15:44 UTC, closed 2026-12-30 05:14 UTC, stage TEST
+  - MAE -0.90R / MFE +0.76R
+  - at entry: session Silver Bullet, conditions: -
+  - what happened: -
+  - root cause / fix: (review)
+
+### SOL SHORT 30m P04-MACD-SUPERTREND-V2 v1.0 - SL -1.13R
+- timestamp: 2026-12-30 06:11 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: TEST result -1.13R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P04-MACD-SUPERTREND-V2 v1.0 · asset: SOL · timeframe: 30m · regime: WEAK_BEAR · review: 2027-01-06
+  - signal 2026-12-30 04:29 UTC, closed 2026-12-30 05:29 UTC, stage TEST
+  - MAE -1.75R / MFE +0.13R
+  - at entry: session Asia, conditions: range_market, no_displacement, wrong_session
+  - what happened: volatility_spike, indicator_lag
+  - root cause / fix: (review)

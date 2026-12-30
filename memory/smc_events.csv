@@ -60374,3 +60374,74 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-30 04:30,XRP,15m,FVG_RETRACE,bear,,0.7484,0.7493,,Asia,1h,STRONG_BEAR,first retrace into the gap,smc-1.0,Binance
 2026-12-30 04:30,XRP,15m,FVG_FILLED,bear,,0.7484,0.7493,,Asia,1h,STRONG_BEAR,,smc-1.0,Binance
 2026-12-30 04:15,ZEC,15m,SWEEP,bull,867.5,,,0.163,Asia,1h,WEAK_BULL,sell-side liquidity swept (swing low),smc-1.0,Binance
+2026-12-30 06:00,BTC,1h,CHOCH,bull,48631.18,,,0.139,,4h,WEAK_BEAR,with displacement,smc-1.0,Binance
+2026-12-30 06:00,BTC,1h,ORDER_BLOCK,bull,,47864.64,48373.6,,,4h,WEAK_BEAR,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-30 06:00,BTC,1h,FVG_FILLED,bear,,48457.94,48634.01,,,4h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-30 05:30,BTC,30m,CHOCH,bull,48451.93,,,1.061,,1h,UNCLEAR,with displacement,smc-1.0,Binance
+2026-12-30 05:30,BTC,30m,ORDER_BLOCK,bull,,47895.04,48000.0,,,1h,UNCLEAR,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-30 05:30,BTC,30m,AMD,bull,,,,,,1h,UNCLEAR,consolidation -> sweep (2 candle(s) ago) -> CHoCH,smc-1.0,Binance
+2026-12-30 05:30,BTC,30m,OB_RETEST,bear,,48678.99,48830.03,,,1h,UNCLEAR,first return into the order block,smc-1.0,Binance
+2026-12-30 05:30,BTC,30m,FVG_RETRACE,bear,,48108.29,48195.12,,,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-30 05:30,BTC,30m,FVG_FILLED,bear,,48108.29,48195.12,,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-30 06:00,BTC,30m,FVG,bull,,48000.0,48518.19,1.807,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-30 05:15,BTC,15m,FVG_RETRACE,bear,,48163.68,48219.88,,,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-30 05:15,BTC,15m,FVG_FILLED,bear,,48163.68,48219.88,,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-30 05:30,BTC,15m,CHOCH,bull,48451.93,,,1.275,,1h,UNCLEAR,with displacement,smc-1.0,Binance
+2026-12-30 05:30,BTC,15m,ORDER_BLOCK,bull,,47895.04,47977.96,,,1h,UNCLEAR,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-30 05:30,BTC,15m,AMD,bull,,,,,,1h,UNCLEAR,consolidation -> sweep (5 candle(s) ago) -> CHoCH,smc-1.0,Binance
+2026-12-30 05:30,BTC,15m,FVG,bull,,47977.96,48398.7,1.922,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-30 05:45,BTC,15m,FVG,bull,,48450.0,48518.19,0.31,,1h,UNCLEAR,,smc-1.0,Binance
+2026-12-30 06:00,ETH,1h,BOS,bull,1562.24,,,1.137,,4h,WEAK_BEAR,with displacement,smc-1.0,Binance
+2026-12-30 06:00,ETH,1h,ORDER_BLOCK,bull,,1538.04,1551.39,,,4h,WEAK_BEAR,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-30 06:00,ETH,1h,FVG_RETRACE,bear,,1566.37,1570.48,,,4h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-30 06:00,ETH,1h,FVG_FILLED,bear,,1566.37,1570.48,,,4h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-30 05:30,ETH,30m,CHOCH,bull,1551.39,,,3.148,,1h,RANGE,with displacement,smc-1.0,Binance
+2026-12-30 05:30,ETH,30m,ORDER_BLOCK,bull,,1538.04,1547.52,,,1h,RANGE,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-30 05:30,ETH,30m,OB_RETEST,bear,,1577.38,1583.79,,,1h,RANGE,first return into the order block,smc-1.0,Binance
+2026-12-30 05:30,ETH,30m,FVG_FILLED,bear,,1559.86,1568.47,,,1h,RANGE,,smc-1.0,Binance
+2026-12-30 06:00,ETH,30m,FVG,bull,,1544.64,1568.43,2.406,,1h,RANGE,,smc-1.0,Binance
+2026-12-30 05:15,ETH,15m,CHOCH,bull,1551.39,,,1.403,,1h,RANGE,with displacement,smc-1.0,Binance
+2026-12-30 05:15,ETH,15m,ORDER_BLOCK,bull,,1538.04,1545.48,,,1h,RANGE,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-30 05:15,ETH,15m,AMD,bull,,,,,,1h,RANGE,consolidation -> sweep (4 candle(s) ago) -> CHoCH,smc-1.0,Binance
+2026-12-30 05:30,ETH,15m,FVG_FILLED,bear,,1562.44,1568.47,,,1h,RANGE,,smc-1.0,Binance
+2026-12-30 05:30,ETH,15m,FVG,bull,,1544.64,1559.06,1.992,,1h,RANGE,,smc-1.0,Binance
+2026-12-30 05:45,ETH,15m,FVG_RETRACE,bear,,1578.59,1582.31,,,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-30 05:45,ETH,15m,FVG,bull,,1560.98,1568.43,0.996,,1h,RANGE,,smc-1.0,Binance
+2026-12-30 06:00,SOL,1h,CHOCH,bull,59.69,,,0.994,,4h,WEAK_BEAR,with displacement,smc-1.0,Binance
+2026-12-30 06:00,SOL,1h,ORDER_BLOCK,bull,,59.04,59.59,,,4h,WEAK_BEAR,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-30 05:30,SOL,30m,CHOCH,bull,59.68,,,1.645,,1h,WEAK_BEAR,with displacement,smc-1.0,Binance
+2026-12-30 05:30,SOL,30m,ORDER_BLOCK,bull,,59.02,59.15,,,1h,WEAK_BEAR,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-30 06:00,SOL,30m,FVG,bull,,59.15,60.03,2.283,,1h,RANGE,,smc-1.0,Binance
+2026-12-30 05:15,SOL,15m,CHOCH,bull,59.68,,,0.362,,1h,WEAK_BEAR,with displacement,smc-1.0,Binance
+2026-12-30 05:15,SOL,15m,ORDER_BLOCK,bull,,59.02,59.14,,,1h,WEAK_BEAR,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-30 05:15,SOL,15m,AMD,bull,,,,,,1h,WEAK_BEAR,consolidation -> sweep (9 candle(s) ago) -> CHoCH,smc-1.0,Binance
+2026-12-30 05:30,SOL,15m,FVG,bull,,59.15,59.75,2.163,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-30 05:45,SOL,15m,FVG,bull,,59.8,60.03,0.831,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-30 06:00,XRP,1h,BOS,bull,0.7537,,,0.572,,4h,WEAK_BEAR,with displacement,smc-1.0,Binance
+2026-12-30 06:00,XRP,1h,ORDER_BLOCK,bull,,0.7475,0.7527,,,4h,WEAK_BEAR,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-30 06:00,XRP,1h,FVG_RETRACE,bear,,0.7582,0.76,,,4h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-30 06:00,XRP,1h,FVG_FILLED,bear,,0.7582,0.76,,,4h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-30 05:30,XRP,30m,CHOCH,bull,0.7536,,,1.941,,1h,STRONG_BEAR,with displacement,smc-1.0,Binance
+2026-12-30 05:30,XRP,30m,ORDER_BLOCK,bull,,0.7475,0.7516,,,1h,STRONG_BEAR,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-30 05:30,XRP,30m,FVG_FILLED,bear,,0.7562,0.7591,,,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-30 06:00,XRP,30m,FVG,bull,,0.7493,0.7561,1.618,,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-30 05:15,XRP,15m,CHOCH,bull,0.7536,,,0.282,,1h,STRONG_BEAR,with displacement,smc-1.0,Binance
+2026-12-30 05:15,XRP,15m,ORDER_BLOCK,bull,,0.7475,0.7487,,,1h,STRONG_BEAR,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-30 05:15,XRP,15m,AMD,bull,,,,,,1h,STRONG_BEAR,consolidation -> sweep (9 candle(s) ago) -> CHoCH,smc-1.0,Binance
+2026-12-30 05:30,XRP,15m,OB_RETEST,bear,,0.7601,0.7617,,,1h,STRONG_BEAR,first return into the order block,smc-1.0,Binance
+2026-12-30 05:30,XRP,15m,OB_INVALID,bear,,0.7516,0.7579,,,1h,STRONG_BEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2026-12-30 05:30,XRP,15m,FVG_FILLED,bear,,0.757,0.7591,,,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-30 05:30,XRP,15m,FVG,bull,,0.7493,0.7542,1.616,,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-30 05:45,XRP,15m,BREAKER_RETEST,bull,,0.7516,0.7579,,,1h,STRONG_BEAR,failed order block retested from the other side,smc-1.0,Binance
+2026-12-30 05:45,XRP,15m,FVG,bull,,0.7551,0.7572,0.683,,1h,STRONG_BEAR,,smc-1.0,Binance
+2026-12-30 06:00,XRP,15m,FVG_RETRACE,bull,,0.7551,0.7572,,,1h,STRONG_BEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-30 06:00,ZEC,1h,BOS,bull,885.6,,,3.264,,4h,TRANSITION,with displacement,smc-1.0,Binance
+2026-12-30 06:00,ZEC,1h,ORDER_BLOCK,bull,,869.4,884.3,,,4h,TRANSITION,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-30 05:30,ZEC,30m,BOS,bull,884.3,,,3.959,,1h,WEAK_BULL,with displacement,smc-1.0,Binance
+2026-12-30 05:30,ZEC,30m,ORDER_BLOCK,bull,,869.4,878.0,,,1h,WEAK_BULL,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-30 06:00,ZEC,30m,FVG,bull,,878.7,924.5,2.981,,1h,EXPANSION,,smc-1.0,Binance
+2026-12-30 05:15,ZEC,15m,BOS,bull,884.3,,,3.369,,1h,WEAK_BULL,with displacement,smc-1.0,Binance
+2026-12-30 05:15,ZEC,15m,ORDER_BLOCK,bull,,875.9,878.7,,,1h,WEAK_BULL,last bearish candle before the displacement,smc-1.0,Binance
+2026-12-30 05:15,ZEC,15m,FVG_FILLED,bear,,877.4,880.1,,,1h,WEAK_BULL,,smc-1.0,Binance
+2026-12-30 05:30,ZEC,15m,FVG,bull,,878.7,907.8,2.71,,1h,WEAK_BULL,,smc-1.0,Binance
+2026-12-30 05:45,ZEC,15m,FVG,bull,,914.3,924.5,0.894,,1h,WEAK_BULL,,smc-1.0,Binance

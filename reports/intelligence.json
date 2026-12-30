@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-30 05:12",
+ "utc": "2026-12-30 06:12",
  "replay_utc": "2026-12-21 17:12",
  "stages": {
   "LIVE": {
@@ -179,8 +179,8 @@
   },
   "TEST": {
    "training": {
-    "minutes": 173,
-    "days": 53,
+    "minutes": 175,
+    "days": 54,
     "ready": true,
     "tree": "eligible"
    },
@@ -188,7 +188,7 @@
     {
      "time": "2026-12-30 04:29",
      "name": "SOL SHORT P04-MACD-SUPERTREND-V2@1.0 30m",
-     "status": "OPEN",
+     "status": "SL",
      "score": [
       0.26508,
       0.41114
@@ -254,7 +254,7 @@
     {
      "time": "2026-12-29 15:44",
      "name": "XRP SHORT P04-MACD-SUPERTREND-V2@1.0 15m",
-     "status": "OPEN",
+     "status": "exit-rule",
      "score": [
       1.23526,
       0.44492
@@ -298,12 +298,12 @@
    ],
    "check": {
     "linear": {
-     "n": 13,
-     "minutes": 11,
+     "n": 15,
+     "minutes": 13,
      "reference": "average",
      "model": {
-      "mae": 1.625,
-      "brier": 0.3013,
+      "mae": 1.6518,
+      "brier": 0.2832,
       "calibration": [
        {
         "n": 3,
@@ -311,22 +311,22 @@
         "observed": 0.8571
        },
        {
-        "n": 10,
-        "predicted": 0.4708,
-        "observed": 0.3462
+        "n": 12,
+        "predicted": 0.4628,
+        "observed": 0.2812
        }
       ],
       "ranked_minutes": 1,
       "ordering": 0.0
      },
      "baseline": {
-      "mae": 1.1872,
-      "brier": 0.2554,
+      "mae": 1.1866,
+      "brier": 0.2385,
       "calibration": [
        {
-        "n": 13,
-        "predicted": 0.3776,
-        "observed": 0.4545
+        "n": 15,
+        "predicted": 0.3781,
+        "observed": 0.3846
        }
       ],
       "ranked_minutes": 0,
@@ -334,12 +334,12 @@
      }
     },
     "tree": {
-     "n": 13,
-     "minutes": 11,
+     "n": 15,
+     "minutes": 13,
      "reference": "linear",
      "model": {
-      "mae": 1.2461,
-      "brier": 0.2936,
+      "mae": 1.2357,
+      "brier": 0.2714,
       "calibration": [
        {
         "n": 5,
@@ -347,17 +347,17 @@
         "observed": 0.5455
        },
        {
-        "n": 8,
-        "predicted": 0.4154,
-        "observed": 0.4091
+        "n": 10,
+        "predicted": 0.4087,
+        "observed": 0.3214
        }
       ],
       "ranked_minutes": 1,
       "ordering": 0.0
      },
      "baseline": {
-      "mae": 1.625,
-      "brier": 0.3013,
+      "mae": 1.6518,
+      "brier": 0.2832,
       "calibration": [
        {
         "n": 3,
@@ -365,9 +365,9 @@
         "observed": 0.8571
        },
        {
-        "n": 10,
-        "predicted": 0.4708,
-        "observed": 0.3462
+        "n": 12,
+        "predicted": 0.4628,
+        "observed": 0.2812
        }
       ],
       "ranked_minutes": 1,
@@ -375,12 +375,12 @@
      }
     },
     "blend": {
-     "n": 13,
-     "minutes": 11,
+     "n": 15,
+     "minutes": 13,
      "reference": "linear",
      "model": {
-      "mae": 1.396,
-      "brier": 0.2943,
+      "mae": 1.4103,
+      "brier": 0.2746,
       "calibration": [
        {
         "n": 4,
@@ -388,17 +388,17 @@
         "observed": 0.75
        },
        {
-        "n": 9,
-        "predicted": 0.4404,
-        "observed": 0.36
+        "n": 11,
+        "predicted": 0.4338,
+        "observed": 0.2903
        }
       ],
       "ranked_minutes": 1,
       "ordering": 0.0
      },
      "baseline": {
-      "mae": 1.625,
-      "brier": 0.3013,
+      "mae": 1.6518,
+      "brier": 0.2832,
       "calibration": [
        {
         "n": 3,
@@ -406,9 +406,9 @@
         "observed": 0.8571
        },
        {
-        "n": 10,
-        "predicted": 0.4708,
-        "observed": 0.3462
+        "n": 12,
+        "predicted": 0.4628,
+        "observed": 0.2812
        }
       ],
       "ranked_minutes": 1,
