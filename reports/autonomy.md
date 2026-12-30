@@ -1,13 +1,12 @@
 # Research monitor
 
-- Research monitor · 2026-12-30 12:11 UTC
-- Scanner 2026-12-30 12:09 · research 2026-12-30 01:15 UTC
-- PC heartbeat 2026-12-30 11:30 UTC
-- Telegram · check watcher connection since 2026-12-30 09:13
+- Research monitor · 2026-12-30 13:12 UTC
+- Scanner 2026-12-30 13:11 · research 2026-12-30 01:15 UTC
+- PC heartbeat 2026-12-30 12:33 UTC
+- All checks current.
 - ChatGPT briefing · last handled 2026-12-30 00:20 · due 2026-12-30 00:20 UTC
 - ChatGPT daily · last handled 2026-12-29 15:28 · due 2026-12-29 15:30 UTC
 - ChatGPT weekly · last handled 2026-12-27 02:00 · due 2026-12-27 02:00 UTC
-- Telegram · Verify the private watcher connection locally.
 - Check ChatGPT tasks for missing submissions and Brain runs for pending work.
 - Last 90 days · 68 research dates · 64 new cards
 - Learning memory · 118 reviews · 0 pending
@@ -18,6 +17,7 @@
 ## Recent changes
 
 - Recent changes since 2026-12-22 09:13 UTC (up to 90 days)
+- 2026-12-30 13:12 · Telegram · recovered
 - 2026-12-30 09:13 · Telegram · check watcher connection
 - 2026-12-30 02:21 · Telegram · recovered
 - 2026-12-30 01:12 · Telegram · check watcher connection
@@ -42,4 +42,3 @@
 - 2026-12-22 15:12 · ChatGPT briefing · branch missing
 - 2026-12-22 09:13 · forward · verify daily coverage with /forward
 - 2026-12-22 09:13 · PC · update or restart watcher, then wait for heartbeat
-- 2026-12-22 09:13 · Claude weekly · no current report submitted

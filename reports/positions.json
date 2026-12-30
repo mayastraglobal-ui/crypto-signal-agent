@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-30 12:09",
+ "generated_utc": "2026-12-30 13:11",
  "book": {
-  "utc": "2026-12-30 12:09",
-  "beijing": "2026-12-30 20:09",
+  "utc": "2026-12-30 13:11",
+  "beijing": "2026-12-30 21:11",
   "active": [],
   "awaiting": [],
   "paper": [
@@ -52,7 +52,7 @@
   "empty": false
  },
  "text": [
-  "POSITION BOOK \u2014 2026-12-30 12:09 UTC / 2026-12-30 20:09 Beijing",
+  "POSITION BOOK \u2014 2026-12-30 13:11 UTC / 2026-12-30 21:11 Beijing",
   "Active:    none",
   "Awaiting:  none",
   "Paper:     XRP \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-S4-FRETEST-S3 v1.0 \u00b7 entry 0.756052 \u00b7 stop 0.781462 \u00b7 open -0.01R \u00b7 HOLD (PAPER_TRADING)",
@@ -94,6 +94,17 @@
   }
  },
  "watching": [
+  {
+   "coin": "ZEC",
+   "tf": "1h",
+   "strategy": "P03-FIB-PULLBACK-V5",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "LONG",
+   "state": "SETUP_FORMING",
+   "rules_true": "4/5",
+   "missing": "fib_dir > 0"
+  },
   {
    "coin": "ZEC",
    "tf": "4h",
@@ -390,6 +401,17 @@
    "state": "WATCH",
    "rules_true": "0/1",
    "missing": "close < 0"
+  },
+  {
+   "coin": "SOL",
+   "tf": "1h",
+   "strategy": "P03-FIB-PULLBACK-V5",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "LONG",
+   "state": "WATCH",
+   "rules_true": "3/5",
+   "missing": null
   },
   {
    "coin": "SOL",

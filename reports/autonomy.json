@@ -1,9 +1,7 @@
 {
  "version": 1,
- "utc": "2026-12-30 12:11",
- "cases": {
-  "Telegram": "Verify the private watcher connection locally."
- },
+ "utc": "2026-12-30 13:12",
+ "cases": {},
  "started": "2026-12-22 09:13",
  "tasks": {
   "briefing": {
@@ -23,12 +21,7 @@
   }
  },
  "briefing_risk": "no veto",
- "issues": {
-  "Telegram": {
-   "note": "check watcher connection",
-   "since": "2026-12-30 09:13"
-  }
- },
+ "issues": {},
  "events": [
   {
    "utc": "2026-12-22 09:13",
@@ -164,6 +157,11 @@
    "utc": "2026-12-30 09:13",
    "component": "Telegram",
    "note": "check watcher connection"
+  },
+  {
+   "utc": "2026-12-30 13:12",
+   "component": "Telegram",
+   "note": "recovered"
   }
  ],
  "trials": [
@@ -189,9 +187,9 @@
    "status": "waiting"
   }
  ],
- "scan": "2026-12-30 12:09",
+ "scan": "2026-12-30 13:11",
  "research": "2026-12-30 01:15",
- "watcher": "2026-12-30 11:30",
+ "watcher": "2026-12-30 12:33",
  "records": 118,
  "pending": 0,
  "days": 68,
