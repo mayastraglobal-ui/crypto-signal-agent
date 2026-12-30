@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-30 04:12",
+ "utc": "2026-12-30 05:12",
  "replay_utc": "2026-12-21 17:12",
  "stages": {
   "LIVE": {
@@ -186,6 +186,17 @@
    },
    "recent": [
     {
+     "time": "2026-12-30 04:29",
+     "name": "SOL SHORT P04-MACD-SUPERTREND-V2@1.0 30m",
+     "status": "OPEN",
+     "score": [
+      0.26508,
+      0.41114
+     ],
+     "tree": "shadow",
+     "minutes": 173
+    },
+    {
      "time": "2026-12-29 19:59",
      "name": "XRP SHORT P07-SQUEEZE-RETEST-V1@1.0 4h",
      "status": "OPEN",
@@ -280,17 +291,6 @@
      "score": [
       0.45935,
       0.42276
-     ],
-     "tree": "shadow",
-     "minutes": 166
-    },
-    {
-     "time": "2026-12-25 01:59",
-     "name": "XRP LONG P04-MACD-SUPERTREND-V2@1.0 30m",
-     "status": "exit-rule",
-     "score": [
-      0.02411,
-      0.33386
      ],
      "tree": "shadow",
      "minutes": 166
