@@ -1,9 +1,20 @@
 {
- "utc": "2026-12-29 02:19",
- "registry_utc": "2026-12-29 01:21",
+ "utc": "2026-12-30 02:17",
+ "registry_utc": "2026-12-30 01:15",
  "pending": [],
- "records": 117,
+ "records": 118,
  "items": [
+  {
+   "timestamp": "2026-12-30 02:17",
+   "parent": "result: TRD-H4-BREAKOUT-S3-FDISP@1.0 30m",
+   "hypothesis": "TRD-H4-BREAKOUT-S3-FDISP@1.0 loses on false_breakout (-0.07R a trade with it, +0.70R without). One change - volume at least 1.5x normal on the signal candle - should remove part of those losses and keep the rest.",
+   "result": "15m BACKTESTING, 746 trades, mean +0.020R, held-out +0.151R, cost stress -0.018R / 1h BACKTESTING, 668 trades, mean +0.150R, held-out +0.265R, cost stress +0.128R / 30m BACKTESTING, 423 trades, mean +0.218R, held-out +0.494R, cost stress +0.221R (vs parent, overall +0.001R, held-out -0.001R) / 5m FAILED, 977 trades, mean -0.175R, held-out -0.170R, cost stress -0.230R",
+   "teaches": "30m did not beat the parent on both averages. 15m nonpositive cost stress. 5m nonpositive mean and held-out and cost stress. Positive across all three historical checks on 1h, 30m. Historical comparisons only.",
+   "next": "Test for positive net R on later signal days for 1h, 30m. Separate market regimes and count simultaneous signals once.",
+   "key": "TRD-H4-BREAKOUT-S3-FDISP-FRVOL@1.0",
+   "reviews": 1,
+   "forward": []
+  },
   {
    "timestamp": "2026-12-29 02:19",
    "parent": "result: TRD-H4-BREAKOUT-S3-FRVOL@1.0 15m",

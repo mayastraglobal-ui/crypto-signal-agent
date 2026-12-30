@@ -2130,3 +2130,12 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
   - derived hypothesis (tested): TRD-H4-BREAKOUT-S3-FRVOL-FDISP@1.0 makes money after fees in regimes STRONG_BULL, WEAK_BULL, STRONG_BEAR, WEAK_BEAR, EXPANSION, COMPRESSION, RANGE, TRANSITION on 1h, 30m, 15m, 5m
   - limitations: Buys strength after a move: late entries in an old 4H trend; the limit at the close misses breakouts that never look back.
   - test results: `memory/strategy_registry.csv` / report section 3
+
+### TRD-H4-BREAKOUT-S3-FDISP-FRVOL@1.0 - Inside the 4H Donchian trend window: a close above the previous 20-candle high with 1.5x volume (shorts mirrored); limit entry at the close.
+- timestamp: 2026-12-30 01:15 UTC · source: strategies_lab.yaml card TRD-H4-BREAKOUT-S3-FDISP-FRVOL@1.0 · evidence: BACKTEST_EVIDENCE: not tested when recorded · confidence: untested idea · strategy: TRD-H4-BREAKOUT-S3-FDISP-FRVOL v1.0 · asset: research coins · timeframe: 1h, 30m, 15m, 5m · regime: STRONG_BULL, WEAK_BULL, STRONG_BEAR, WEAK_BEAR, EXPANSION, COMPRESSION, RANGE, TRANSITION · review: 2027-03-30
+  - title / source: engine failure lab: a repair of TRD-H4-BREAKOUT-S3-FDISP@1.0 for its loss tag false_breakout
+  - URL: none recorded
+  - claim: TRD-H4-BREAKOUT-S3-FDISP@1.0 loses on false_breakout (-0.07R a trade with it, +0.70R without). One change - volume at least 1.5x normal on the signal candle - should remove part of those losses and keep the rest.
+  - derived hypothesis (tested): TRD-H4-BREAKOUT-S3-FDISP-FRVOL@1.0 makes money after fees in regimes STRONG_BULL, WEAK_BULL, STRONG_BEAR, WEAK_BEAR, EXPANSION, COMPRESSION, RANGE, TRANSITION on 1h, 30m, 15m, 5m
+  - limitations: Buys strength after a move: late entries in an old 4H trend; the limit at the close misses breakouts that never look back.
+  - test results: `memory/strategy_registry.csv` / report section 3

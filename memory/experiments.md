@@ -2144,3 +2144,15 @@ Append-only count of every strategy version ever tested (AGENT_PROMPT.md section
   - result: 1h BACKTESTING, 1871 trades, mean +0.029R, held-out +0.033R, cost stress -0.016R (vs parent, overall +0.021R, held-out +0.041R) / 30m FAILED, 1245 trades, mean -0.000R, held-out +0.120R, cost stress -0.065R / 4h BACKTESTING, 891 trades, mean +0.237R, held-out +0.208R, cost stress +0.205R / Scanner after 2026-12-20 16:11 UTC, net mean per minute: no eligible closes
   - teaches: 1h exceeded the parent on both averages. 1h nonpositive cost stress. 30m nonpositive mean and cost stress. Positive across all three historical checks on 4h. Historical comparisons only.
   - next: Test for positive net R on later signal days for 4h. Separate market regimes and count simultaneous signals once.
+
+| # | First tested (UTC) | Strategy | Family | Timeframes | Hypothesis |
+|---|---|---|---|---|---|
+| EXP-0185 | 2026-12-30 01:15 | TRD-H4-BREAKOUT-S3-FDISP-FRVOL@1.0 | breakout | 1h, 30m, 15m, 5m | TRD-H4-BREAKOUT-S3-FDISP@1.0 loses on false_breakout (-0.07R a trade with it, +0.70R without). One change - volume at least 1.5x normal on the signal candle - should remove part of those losses and keep the rest. |
+
+### Feedback: TRD-H4-BREAKOUT-S3-FDISP-FRVOL@1.0
+- timestamp: 2026-12-30 02:17 UTC · source: engine automatic review · evidence: BACKTEST_EVIDENCE: registry 2026-12-30 01:15 UTC, 4 timeframe(s) · confidence: descriptive · strategy: TRD-H4-BREAKOUT-S3-FDISP-FRVOL@1.0 · asset: - · timeframe: 15m, 1h, 30m, 5m · regime: - · review: 2027-01-06
+  - parent: result: TRD-H4-BREAKOUT-S3-FDISP@1.0 30m
+  - hypothesis: TRD-H4-BREAKOUT-S3-FDISP@1.0 loses on false_breakout (-0.07R a trade with it, +0.70R without). One change - volume at least 1.5x normal on the signal candle - should remove part of those losses and keep the rest.
+  - result: 15m BACKTESTING, 746 trades, mean +0.020R, held-out +0.151R, cost stress -0.018R / 1h BACKTESTING, 668 trades, mean +0.150R, held-out +0.265R, cost stress +0.128R / 30m BACKTESTING, 423 trades, mean +0.218R, held-out +0.494R, cost stress +0.221R (vs parent, overall +0.001R, held-out -0.001R) / 5m FAILED, 977 trades, mean -0.175R, held-out -0.170R, cost stress -0.230R
+  - teaches: 30m did not beat the parent on both averages. 15m nonpositive cost stress. 5m nonpositive mean and held-out and cost stress. Positive across all three historical checks on 1h, 30m. Historical comparisons only.
+  - next: Test for positive net R on later signal days for 1h, 30m. Separate market regimes and count simultaneous signals once.
