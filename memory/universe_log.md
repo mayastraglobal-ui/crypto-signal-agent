@@ -2231,3 +2231,6 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 
 ## 2026-12-31 12:11 UTC
 - **EXCLUDED** SUI - 7-day average volume $29M < $50M
+
+## 2026-12-31 23:11 UTC
+- **EXCLUDED** SUI - 24h volume $48M < $50M; 7-day average volume $29M < $50M
