@@ -1,6 +1,6 @@
 # 📈 Signal performance
 
-Updated 2026-12-31 04:25 UTC by the hourly scan.
+Updated 2026-12-31 05:11 UTC by the hourly scan.
 
 **Scanner models · all history**. LIVE counts approved signals at entry. These results do not establish account profit. See the journal for Telegram records and /fills on your PC.
 
@@ -9,9 +9,9 @@ Updated 2026-12-31 04:25 UTC by the hourly scan.
 | LIVE | 34 | 0 | 0 | 32 | 0 | 0 | 2 | 50.0% | +0.97R | +1.95R | 0.53R |
 | PAPER | 201 | 0 | 0 | 0 | 9 | 0 | 192 | 44.3% | +0.21R | +39.64R | 37.17R |
 | VALIDATION | 37 | 1 | 0 | 0 | 0 | 0 | 36 | 41.7% | +0.09R | +3.06R | 6.93R |
-| TEST | 399 | 2 | 0 | 0 | 27 | 0 | 370 | 35.9% | +0.07R | +26.86R | 47.91R |
+| TEST | 399 | 1 | 0 | 0 | 27 | 0 | 371 | 36.1% | +0.08R | +28.85R | 47.91R |
 
-671 raw rows · 600 closed across stages · 0 duplicate rows · 0 conflicting rows · 0 unknown stage rows. The last three groups are excluded.
+671 raw rows · 601 closed across stages · 0 duplicate rows · 0 conflicting rows · 0 unknown stage rows. The last three groups are excluded.
 Only closed results count. Net R includes modeled costs. Drawdown uses close order within each stage.
 
 ## Learning from losses
@@ -41,11 +41,7 @@ Closed scanner models after costs. TEST includes silent research.
 - Checks · 0 repeated · 0 not repeated · 0 awaiting more data
 - No entry condition meets the review criteria yet.
 
-- TEST · 237 losses in 370 closed models across 177 signal times
-- Current run · 7 losses from 5 signal times
-- 2 share 2026-12-29 19:59 UTC · XRP
-- Known at entry · no displacement (6), overextended entry (4), late entry (2)
-- Observed afterward · indicator lag (1), volatility spike (1), false breakout (1)
+- TEST · 237 losses in 371 closed models across 178 signal times
 - Checks · 0 repeated · 1 not repeated · 5 awaiting more data
 - P04-MACD-SUPERTREND-V5 v1.0 30m SHORT · wrong session · not repeated
 - Through 2026-11-06 09:29 UTC · -0.74R (5) vs -0.41R (5)
@@ -88,7 +84,7 @@ Net scanner results, never actual fills. All-coins stress assumes a shared move.
 
 ### TEST
 
-- TEST · 370 eligible closed models · 14 with saved groups
+- TEST · 371 eligible closed models · 15 with saved groups
 - Same coin · 212 models in 82 batches · all +8.34R · split +9.90R · pick +11.13R (2 ranked)
 - Realized drawdown · all 26.68R · split 9.80R · pick 9.10R
 - Lowest total · 2026-11-21 03:59 UTC · SHORT SUI · 9 models · -9.18R
@@ -227,10 +223,10 @@ A baseline freezes after at least 10 distinct signal minutes over 5 UTC days and
 | TEST | P12-LEADER-V1@1.0 4h | transition | +0.49R (4) | — | — | collecting |
 | TEST | P12-LEADER-V3@1.0 1h | compression | -1.04R (1) | — | — | collecting |
 | TEST | P12-LEADER-V3@1.0 1h | expansion | +1.99R (1) | — | — | collecting |
-| TEST | P12-LEADER-V3@1.0 1h | high volatility | +1.99R (2) | — | — | collecting |
+| TEST | P12-LEADER-V3@1.0 1h | high volatility | +1.99R (3) | — | — | collecting |
 | TEST | P12-LEADER-V3@1.0 1h | liquidity shock proxy | +1.99R (1) | — | — | collecting |
 | TEST | P12-LEADER-V3@1.0 1h | range | -1.04R (1) | — | — | collecting |
-| TEST | P12-LEADER-V3@1.0 1h | uptrend | -0.03R (3) | — | — | collecting |
+| TEST | P12-LEADER-V3@1.0 1h | uptrend | +0.47R (4) | — | — | collecting |
 | TEST | TRD-H4-BREAKOUT-S3@1.0 1h | downtrend | +0.94R (27) | 2026-12-21 16:11 | — | checking |
 | TEST | TRD-H4-BREAKOUT-S3@1.0 1h | expansion | +0.17R (14) | — | — | collecting |
 | TEST | TRD-H4-BREAKOUT-S3@1.0 1h | range | -1.08R (2) | — | — | collecting |
@@ -243,8 +239,8 @@ The drift monitor covers TEST, PAPER and LIVE. VALIDATION is tracked separately.
 | Scope | Closed | Win % | Average | Total | Worst drawdown | Longest losing run |
 |---|---:|---:|---:|---:|---:|---:|
 | **Your alerts** (could reach your Telegram) | 80 | 51 | +0.36R | +29.16R | 10.48R | 11 |
-| Silent research records (never sent to you) | 311 | 34 | -0.00R | -0.34R | 43.10R | 17 |
-| Monitor universe (excludes VALIDATION) | 564 | 39 | +0.12R | +68.45R | 59.47R | 30 |
+| Silent research records (never sent to you) | 312 | 34 | +0.01R | +1.64R | 43.10R | 17 |
+| Monitor universe (excludes VALIDATION) | 565 | 39 | +0.12R | +70.44R | 59.47R | 30 |
 
 ## 🚨 Drift monitor
 
@@ -367,9 +363,9 @@ Warning signs (no pause yet):
 | P04-MACD-SUPERTREND-V2 | 15m | ETH | 🔵 TEST | silent | 10 | 40 | +0.18R | +0.04R | +1.78R | 4.43R | ✅ |
 | TRD-H4-BREAKOUT-S3 | 1h | SOL | 🔵 TEST | silent | 9 | 33 | -0.04R | +0.19R | -0.32R | 2.15R | ✅ |
 | P01-BREAKOUT-V1 | 4h | ETH | 🔵 TEST | silent | 8 | 25 | -0.35R | +0.23R | -2.77R | 4.18R | ✅ |
+| P12-LEADER-V3 | 1h | ZEC | 🔵 TEST | silent | 8 | 38 | +0.09R | +0.28R | +0.74R | 5.22R | ✅ |
 | P01-BREAKOUT-V5 | 1h | SUI | 🔵 TEST | silent | 7 | 14 | -0.57R | +0.06R | -4.01R | 5.05R | ✅ |
 | P03-FIB-PULLBACK-V5 | 1h | SUI | 🔵 TEST | silent | 7 | 43 | +0.23R | +0.03R | +1.57R | 4.31R | ✅ |
-| P12-LEADER-V3 | 1h | ZEC | 🔵 TEST | silent | 7 | 29 | -0.18R | +0.28R | -1.25R | 5.22R | ✅ |
 | P04-MACD-SUPERTREND-V2 | 30m | XRP | 🔵 TEST | silent | 6 | 67 | +0.89R | +0.17R | +5.34R | 1.04R | ✅ |
 | P04-MACD-SUPERTREND-V5 | 30m | SUI | 🔵 TEST | silent | 5 | 60 | +0.73R | +0.00R | +3.65R | 2.16R | ✅ |
 | P08-SESSION-BREAKOUT-V1 | 1h | BTC | 🔵 TEST | silent | 5 | 20 | -0.32R | +0.04R | -1.60R | 2.08R | ✅ |
@@ -433,4 +429,4 @@ Warning signs (no pause yet):
 | 2026-12-17 11:59 | +78.58R |
 | 2026-12-25 15:29 | +78.75R |
 | 2026-12-30 05:29 | +73.30R |
-| 2026-12-31 03:59 | +68.45R |
+| 2026-12-31 04:59 | +70.44R |
