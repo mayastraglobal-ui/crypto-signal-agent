@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-31 07:12",
+ "utc": "2026-12-31 08:13",
  "replay_utc": "2026-12-21 17:12",
  "stages": {
   "LIVE": {
@@ -222,7 +222,7 @@
   },
   "TEST": {
    "training": {
-    "minutes": 178,
+    "minutes": 179,
     "days": 54,
     "ready": true,
     "tree": "eligible"
@@ -231,7 +231,7 @@
     {
      "time": "2026-12-30 23:59",
      "name": "ZEC LONG P12-LEADER-V1@1.0 4h",
-     "status": "OPEN",
+     "status": "TP1",
      "score": [
       0.01642,
       0.52953
@@ -341,12 +341,12 @@
    ],
    "check": {
     "linear": {
-     "n": 20,
-     "minutes": 16,
+     "n": 21,
+     "minutes": 17,
      "reference": "average",
      "model": {
-      "mae": 1.6601,
-      "brier": 0.2793,
+      "mae": 1.6785,
+      "brier": 0.2759,
       "calibration": [
        {
         "n": 8,
@@ -354,22 +354,22 @@
         "observed": 0.5625
        },
        {
-        "n": 12,
-        "predicted": 0.4628,
-        "observed": 0.2812
+        "n": 13,
+        "predicted": 0.4685,
+        "observed": 0.3429
        }
       ],
       "ranked_minutes": 1,
       "ordering": 0.0
      },
      "baseline": {
-      "mae": 1.2314,
-      "brier": 0.2364,
+      "mae": 1.2691,
+      "brier": 0.2454,
       "calibration": [
        {
-        "n": 20,
-        "predicted": 0.3785,
-        "observed": 0.375
+        "n": 21,
+        "predicted": 0.3783,
+        "observed": 0.4118
        }
       ],
       "ranked_minutes": 0,
@@ -377,12 +377,12 @@
      }
     },
     "tree": {
-     "n": 20,
-     "minutes": 16,
+     "n": 21,
+     "minutes": 17,
      "reference": "linear",
      "model": {
-      "mae": 1.3105,
-      "brier": 0.2634,
+      "mae": 1.348,
+      "brier": 0.2674,
       "calibration": [
        {
         "n": 5,
@@ -390,17 +390,17 @@
         "observed": 0.5455
        },
        {
-        "n": 15,
-        "predicted": 0.4009,
-        "observed": 0.3243
+        "n": 16,
+        "predicted": 0.4026,
+        "observed": 0.375
        }
       ],
       "ranked_minutes": 1,
       "ordering": 0.0
      },
      "baseline": {
-      "mae": 1.6601,
-      "brier": 0.2793,
+      "mae": 1.6785,
+      "brier": 0.2759,
       "calibration": [
        {
         "n": 8,
@@ -408,9 +408,9 @@
         "observed": 0.5625
        },
        {
-        "n": 12,
-        "predicted": 0.4628,
-        "observed": 0.2812
+        "n": 13,
+        "predicted": 0.4685,
+        "observed": 0.3429
        }
       ],
       "ranked_minutes": 1,
@@ -418,12 +418,12 @@
      }
     },
     "blend": {
-     "n": 20,
-     "minutes": 16,
+     "n": 21,
+     "minutes": 17,
      "reference": "linear",
      "model": {
-      "mae": 1.4581,
-      "brier": 0.2677,
+      "mae": 1.4877,
+      "brier": 0.2681,
       "calibration": [
        {
         "n": 9,
@@ -431,17 +431,17 @@
         "observed": 0.5294
        },
        {
-        "n": 11,
-        "predicted": 0.4338,
-        "observed": 0.2903
+        "n": 12,
+        "predicted": 0.4376,
+        "observed": 0.3529
        }
       ],
       "ranked_minutes": 1,
       "ordering": 0.0
      },
      "baseline": {
-      "mae": 1.6601,
-      "brier": 0.2793,
+      "mae": 1.6785,
+      "brier": 0.2759,
       "calibration": [
        {
         "n": 8,
@@ -449,9 +449,9 @@
         "observed": 0.5625
        },
        {
-        "n": 12,
-        "predicted": 0.4628,
-        "observed": 0.2812
+        "n": 13,
+        "predicted": 0.4685,
+        "observed": 0.3429
        }
       ],
       "ranked_minutes": 1,
