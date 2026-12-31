@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-30 23:22",
+ "generated_utc": "2026-12-31 00:59",
  "book": {
-  "utc": "2026-12-30 23:22",
-  "beijing": "2026-12-31 07:22",
+  "utc": "2026-12-31 00:59",
+  "beijing": "2026-12-31 08:59",
   "active": [],
   "awaiting": [],
   "paper": [
@@ -20,25 +20,11 @@
     "tp1": 0.7052334551088694,
     "sim_tf": "4h",
     "since": "2026-12-30 04:00",
-    "open_r": 0.43,
+    "open_r": -0.04,
     "next_action": "HOLD"
    }
   ],
-  "closed_today": [
-   {
-    "id": "XRP-4h-donchian_breakout-VEXIT-S4-FRETEST-S3-2026-12-29 11:59",
-    "coin": "XRP",
-    "direction": "SHORT",
-    "tf": "4h",
-    "strategy": "donchian_breakout-VEXIT-S4-FRETEST-S3",
-    "version": "1.0",
-    "stage": "PAPER_TRADING",
-    "state": "EXPIRED",
-    "reason": "EXPIRED",
-    "result_r": null,
-    "live": false
-   }
-  ],
+  "closed_today": [],
   "limit_orders": [],
   "day_r": 0.0,
   "week_r": 0.0,
@@ -52,11 +38,11 @@
   "empty": false
  },
  "text": [
-  "POSITION BOOK \u2014 2026-12-30 23:22 UTC / 2026-12-31 07:22 Beijing",
+  "POSITION BOOK \u2014 2026-12-31 00:59 UTC / 2026-12-31 08:59 Beijing",
   "Active:    none",
   "Awaiting:  none",
-  "Paper:     XRP \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-S4-FRETEST-S3 v1.0 \u00b7 entry 0.756052 \u00b7 stop 0.781462 \u00b7 open +0.43R \u00b7 HOLD (PAPER_TRADING)",
-  "Closed:    XRP SHORT 4h donchian_breakout-VEXIT-S4-FRETEST-S3 EXPIRED (paper)",
+  "Paper:     XRP \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-S4-FRETEST-S3 v1.0 \u00b7 entry 0.756052 \u00b7 stop 0.781462 \u00b7 open -0.04R \u00b7 HOLD (PAPER_TRADING)",
+  "Closed:    none",
   "Day: +0.00R (limit -3R) \u00b7 Week: +0.00R (limit -6R) \u00b7 Heat: 0/3",
   "Risk:      no halt \u00b7 risk per trade 0.5%"
  ],
@@ -94,17 +80,6 @@
   }
  },
  "watching": [
-  {
-   "coin": "ETH",
-   "tf": "1h",
-   "strategy": "P03-FIB-PULLBACK-V5",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "LONG",
-   "state": "SETUP_FORMING",
-   "rules_true": "4/5",
-   "missing": "fib_dir > 0"
-  },
   {
    "coin": "ZEC",
    "tf": "4h",
@@ -157,7 +132,7 @@
    "stage": "VALIDATION",
    "direction": "LONG",
    "state": "WATCH",
-   "rules_true": "0/3",
+   "rules_true": "1/3",
    "missing": null
   },
   {
@@ -245,7 +220,7 @@
    "stage": "VALIDATION",
    "direction": "LONG",
    "state": "WATCH",
-   "rules_true": "0/4",
+   "rules_true": "2/4",
    "missing": null
   },
   {
@@ -280,6 +255,17 @@
    "state": "WATCH",
    "rules_true": "0/1",
    "missing": "close < 0"
+  },
+  {
+   "coin": "ETH",
+   "tf": "1h",
+   "strategy": "P03-FIB-PULLBACK-V5",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "LONG",
+   "state": "WATCH",
+   "rules_true": "3/5",
+   "missing": null
   },
   {
    "coin": "ETH",
@@ -377,7 +363,7 @@
    "stage": "VALIDATION",
    "direction": "LONG",
    "state": "WATCH",
-   "rules_true": "0/4",
+   "rules_true": "1/4",
    "missing": null
   },
   {
@@ -509,7 +495,7 @@
    "stage": "VALIDATION",
    "direction": "LONG",
    "state": "WATCH",
-   "rules_true": "0/4",
+   "rules_true": "1/4",
    "missing": null
   },
   {
@@ -641,7 +627,7 @@
    "stage": "VALIDATION",
    "direction": "LONG",
    "state": "WATCH",
-   "rules_true": "0/4",
+   "rules_true": "1/4",
    "missing": null
   },
   {
@@ -685,7 +671,7 @@
    "stage": "PAPER_TRADING",
    "direction": "LONG",
    "state": "WATCH",
-   "rules_true": "3/5",
+   "rules_true": "2/5",
    "missing": null
   },
   {
@@ -790,17 +776,17 @@
  ],
  "events_this_run": [
   {
-   "time_utc": "2026-12-30 23:22",
-   "id": "ZEC-1h-P12-LEADER-V3-2026-12-30 22:59",
+   "time_utc": "2026-12-31 00:59",
+   "id": "ZEC-4h-P12-LEADER-V1-2026-12-30 23:59",
    "coin": "ZEC",
-   "tf": "1h",
-   "strategy": "P12-LEADER-V3",
+   "tf": "4h",
+   "strategy": "P12-LEADER-V1",
    "version": "1.0",
    "stage": "TEST",
    "from_state": "",
    "to_state": "AWAITING_FILL",
-   "price": 970.7320014463279,
-   "note": "1h signal closed - limit order placed"
+   "price": 965.6049832225374,
+   "note": "4h signal closed - limit order placed"
   }
  ]
 }

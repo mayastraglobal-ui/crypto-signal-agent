@@ -1315,3 +1315,16 @@ BTC context: 1W WEAK_BEAR (moderate) · 1D WEAK_BEAR (weak) · 4H WEAK_BEAR (wea
 | ZEC | UNCLEAR (weak) | UNCLEAR (weak) | TRANSITION (weak) | WEAK_BULL (weak) | NO TRADE |
 | BNB | WEAK_BEAR (moderate) | TRANSITION (strong) | WEAK_BEAR (weak) | RANGE (weak) | NO TRADE |
 | SUI | WEAK_BEAR (weak) | WEAK_BEAR (weak) | WEAK_BEAR (weak) | UNCLEAR (weak) | SHORT allowed |
+
+## 2026-12-31 (logged 00:59 UTC · source Binance)
+BTC context: 1W WEAK_BEAR (moderate) · 1D WEAK_BEAR (weak) · 4H RANGE (strong) · 1H WEAK_BULL (weak) → NO TRADE
+
+| Coin | 1W | 1D | 4H | 1H | Permission |
+|---|---|---|---|---|---|
+| BTC | WEAK_BEAR (moderate) | WEAK_BEAR (weak) | RANGE (strong) | WEAK_BULL (weak) | NO TRADE |
+| ETH | WEAK_BEAR (moderate) | RANGE (weak) | RANGE (strong) | WEAK_BULL (weak) | NO TRADE |
+| SOL | WEAK_BEAR (moderate) | WEAK_BEAR (weak) | RANGE (moderate) | UNCLEAR (weak) | NO TRADE |
+| XRP | STRONG_BEAR (moderate) | UNCLEAR (weak) | WEAK_BEAR (moderate) | UNCLEAR (weak) | NO TRADE |
+| ZEC | UNCLEAR (weak) | UNCLEAR (weak) | TRANSITION (strong) | STRONG_BULL (moderate) | NO TRADE |
+| BNB | WEAK_BEAR (moderate) | TRANSITION (strong) | COMPRESSION (strong) | WEAK_BULL (weak) | NO TRADE |
+| SUI | WEAK_BEAR (weak) | WEAK_BEAR (weak) | RANGE (moderate) | EXPANSION up (weak) | NO TRADE |

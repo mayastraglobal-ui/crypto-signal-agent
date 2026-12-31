@@ -9,9 +9,9 @@
  "in_streak": {},
  "out_streak": {},
  "suspended": {
-  "STRK": "2026-12-30"
+  "STRK": "2026-12-31"
  },
- "runs": 2142,
+ "runs": 2143,
  "last_eligibility": {
   "BTC": [],
   "ETH": [],
@@ -228,7 +228,9 @@
   ]
  },
  "last_flags": {
-  "BTC": [],
+  "BTC": [
+   "wash_volume"
+  ],
   "ETH": [],
   "ZEC": [
    "wash_volume"
