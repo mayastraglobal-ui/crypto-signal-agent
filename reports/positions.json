@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-31 08:12",
+ "generated_utc": "2026-12-31 09:11",
  "book": {
-  "utc": "2026-12-31 08:12",
-  "beijing": "2026-12-31 16:12",
+  "utc": "2026-12-31 09:11",
+  "beijing": "2026-12-31 17:11",
   "active": [],
   "awaiting": [],
   "paper": [
@@ -52,7 +52,7 @@
   "empty": false
  },
  "text": [
-  "POSITION BOOK \u2014 2026-12-31 08:12 UTC / 2026-12-31 16:12 Beijing",
+  "POSITION BOOK \u2014 2026-12-31 09:11 UTC / 2026-12-31 17:11 Beijing",
   "Active:    none",
   "Awaiting:  none",
   "Paper:     ZEC \u00b7 LONG \u00b7 4h \u00b7 P12-LEADER-V2 v1.0 \u00b7 entry 1,001.50 \u00b7 stop 948.0420 \u00b7 open +0.98R \u00b7 HOLD (VALIDATION)",
@@ -94,28 +94,6 @@
   }
  },
  "watching": [
-  {
-   "coin": "BTC",
-   "tf": "1h",
-   "strategy": "P03-FIB-PULLBACK-V5",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "LONG",
-   "state": "SETUP_FORMING",
-   "rules_true": "4/5",
-   "missing": "low <= fib_500"
-  },
-  {
-   "coin": "ETH",
-   "tf": "1h",
-   "strategy": "P03-FIB-PULLBACK-V5",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "LONG",
-   "state": "SETUP_FORMING",
-   "rules_true": "4/5",
-   "missing": "low <= fib_500"
-  },
   {
    "coin": "ZEC",
    "tf": "4h",
@@ -316,6 +294,17 @@
   },
   {
    "coin": "BTC",
+   "tf": "1h",
+   "strategy": "P03-FIB-PULLBACK-V5",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "LONG",
+   "state": "WATCH",
+   "rules_true": "3/5",
+   "missing": null
+  },
+  {
+   "coin": "BTC",
    "tf": "4h",
    "strategy": "P13-TURTLE-V3-S2",
    "version": "1.0",
@@ -445,6 +434,17 @@
    "state": "WATCH",
    "rules_true": "0/1",
    "missing": "close < 0"
+  },
+  {
+   "coin": "ETH",
+   "tf": "1h",
+   "strategy": "P03-FIB-PULLBACK-V5",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "LONG",
+   "state": "WATCH",
+   "rules_true": "3/5",
+   "missing": null
   },
   {
    "coin": "ETH",
@@ -861,7 +861,7 @@
    "stage": "PAPER_TRADING",
    "direction": "LONG",
    "state": "WATCH",
-   "rules_true": "3/5",
+   "rules_true": "2/5",
    "missing": null
   },
   {
@@ -872,7 +872,7 @@
    "stage": "VALIDATION",
    "direction": "LONG",
    "state": "WATCH",
-   "rules_true": "0/5",
+   "rules_true": "1/5",
    "missing": null
   },
   {
@@ -883,7 +883,7 @@
    "stage": "VALIDATION",
    "direction": "LONG",
    "state": "WATCH",
-   "rules_true": "0/4",
+   "rules_true": "1/4",
    "missing": null
   },
   {
@@ -997,32 +997,5 @@
    "missing": "close < 0"
   }
  ],
- "events_this_run": [
-  {
-   "time_utc": "2026-12-31 08:12",
-   "id": "ZEC-4h-P12-LEADER-V1-2026-12-30 23:59",
-   "coin": "ZEC",
-   "tf": "4h",
-   "strategy": "P12-LEADER-V1",
-   "version": "1.0",
-   "stage": "TEST",
-   "from_state": "POSITION_ACTIVE",
-   "to_state": "TP1_HIT",
-   "price": null,
-   "note": "TP1 reached - stop moved to breakeven"
-  },
-  {
-   "time_utc": "2026-12-31 08:12",
-   "id": "ZEC-4h-P12-LEADER-V1-2026-12-30 23:59",
-   "coin": "ZEC",
-   "tf": "4h",
-   "strategy": "P12-LEADER-V1",
-   "version": "1.0",
-   "stage": "TEST",
-   "from_state": "TP1_HIT",
-   "to_state": "CLOSED",
-   "price": null,
-   "note": "TP1 +1.99R"
-  }
- ]
+ "events_this_run": []
 }

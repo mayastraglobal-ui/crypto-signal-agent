@@ -1,6 +1,6 @@
 {
  "version": 1,
- "utc": "2026-12-31 08:13",
+ "utc": "2026-12-31 09:12",
  "cases": {
   "ChatGPT daily": "Inspect scheduled task history, environment and repository connection. Recheck the task branch."
  },
@@ -27,6 +27,10 @@
   "ChatGPT daily": {
    "note": "no current report submitted",
    "since": "2026-12-30 17:12"
+  },
+  "Telegram": {
+   "note": "check watcher connection",
+   "since": "2026-12-31 09:12"
   }
  },
  "events": [
@@ -184,6 +188,11 @@
    "utc": "2026-12-31 05:12",
    "component": "Telegram",
    "note": "recovered"
+  },
+  {
+   "utc": "2026-12-31 09:12",
+   "component": "Telegram",
+   "note": "check watcher connection"
   }
  ],
  "trials": [
@@ -230,9 +239,9 @@
    "status": "waiting"
   }
  ],
- "scan": "2026-12-31 08:12",
+ "scan": "2026-12-31 09:11",
  "research": "2026-12-31 01:16",
- "watcher": "2026-12-31 07:25",
+ "watcher": "2026-12-31 08:25",
  "records": 118,
  "pending": 0,
  "days": 69,
