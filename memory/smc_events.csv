@@ -61243,3 +61243,20 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2026-12-31 18:45,XRP,15m,FVG_FILLED,bull,,0.7376,0.7389,,,1h,TRANSITION,,smc-1.0,Binance
 2026-12-31 19:00,XRP,15m,FVG_RETRACE,bull,,0.7358,0.7369,,,1h,EXPANSION,first retrace into the gap,smc-1.0,Binance
 2026-12-31 19:00,ZEC,15m,SWEEP,bear,1028.4,,,0.62,,1h,STRONG_BULL,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-31 20:00,BTC,4h,OB_RETEST,bull,,48198.09,48962.51,,,1d,WEAK_BEAR,first return into the order block,smc-1.0,Binance
+2026-12-31 20:00,BTC,4h,FVG_FILLED,bull,,48962.51,49952.13,,,1d,WEAK_BEAR,,smc-1.0,Binance
+2026-12-31 20:00,BTC,4h,FVG,bear,,49783.06,50680.44,0.991,,1d,WEAK_BEAR,,smc-1.0,Binance
+2026-12-31 20:00,BTC,1h,FVG_RETRACE,bear,,49309.39,49645.02,,,4h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2026-12-31 20:00,ETH,4h,FVG_RETRACE,bull,,1579.49,1596.07,,,1d,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-31 20:00,ETH,4h,FVG_FILLED,bull,,1579.49,1596.07,,,1d,RANGE,,smc-1.0,Binance
+2026-12-31 20:00,ETH,4h,FVG_FILLED,bull,,1603.3,1638.56,,,1d,RANGE,,smc-1.0,Binance
+2026-12-31 20:00,ETH,4h,FVG,bear,,1614.33,1628.22,0.45,,1d,RANGE,,smc-1.0,Binance
+2026-12-31 20:00,ETH,1h,FVG_RETRACE,bear,,1589.0,1609.6,,,4h,RANGE,first retrace into the gap,smc-1.0,Binance
+2026-12-31 20:00,ETH,15m,FVG,bull,,1585.22,1587.37,0.29,,1h,TRANSITION,,smc-1.0,Binance
+2026-12-31 20:00,SOL,4h,FVG,bear,,59.97,60.33,0.288,,1d,WEAK_BEAR,,smc-1.0,Binance
+2026-12-31 20:00,XRP,4h,SWEEP,bull,0.7355,,,0.243,,1d,UNCLEAR,"sell-side liquidity swept (PDL, PWL, swing low)",smc-1.0,Binance
+2026-12-31 20:00,XRP,4h,FVG,bear,,0.7456,0.7545,0.674,,1d,UNCLEAR,,smc-1.0,Binance
+2026-12-31 19:15,XRP,15m,FVG_FILLED,bull,,0.7358,0.7369,,,1h,EXPANSION,,smc-1.0,Binance
+2026-12-31 20:00,XRP,15m,SWEEP,bear,0.7409,,,0.138,,1h,WEAK_BEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
+2026-12-31 20:00,XRP,15m,FVG,bull,,0.7386,0.7396,0.286,,1h,WEAK_BEAR,,smc-1.0,Binance
+2026-12-31 19:30,ZEC,15m,BOS,bull,1028.4,,,0.36,,1h,STRONG_BULL,no displacement,smc-1.0,Binance
