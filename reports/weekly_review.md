@@ -1,13 +1,13 @@
 # Weekly review · 2026-W53
 
-Made 2026-12-31 00:59 UTC by the hourly scan (engine/weekly_review.py). Forward Test Program only. Weekly totals cover 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
+Made 2026-12-31 02:59 UTC by the hourly scan (engine/weekly_review.py). Forward Test Program only. Weekly totals cover 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
 
 ## System check
 
-- ⚪ nightly research ran on 6 of the last 7 days (last 2026-12-30 01:15 UTC) · today pending
-- ✅ hourly scan: last run 2026-12-31 00:59 UTC
+- ✅ nightly research ran on 7 of the last 7 days (last 2026-12-31 01:16 UTC)
+- ✅ hourly scan: last run 2026-12-31 02:59 UTC
 - ✅ program rotation: 93 of 93 strategy / timeframe tests re-tested in the last 7 days
-- ✅ live watcher: last heartbeat 2026-12-30 22:16 UTC (67 min ago)
+- ✅ live watcher: last heartbeat 2026-12-31 00:26 UTC (34 min ago)
 - ✅ TEST setups closed this week (GitHub record): 14
 
 ## Totals
@@ -155,7 +155,7 @@ Alert eligibility combines TEST, PAPER and LIVE with overlapping versions counte
 | P02-EMA-PULLBACK-V1 | 4h | ZEC | TEST | silent | 1 | 0 | -0.46R | -0.44R | 0 (+0.0R) | +0.04R | -0.46R over 1 trade: too early to say anything |
 | P03-FIB-PULLBACK-V2 | 1h | SUI | TEST | silent | 1 | 100 | +2.48R | +2.50R | 0 (+0.0R) | +0.03R | +2.48R over 1 trade: too early to say anything |
 | P04-MACD-SUPERTREND-V2 | 1h | BTC | TEST | silent | 1 | 100 | +2.49R | +2.50R | 0 (+0.0R) | +0.01R | +2.49R over 1 trade: too early to say anything |
-| P04-MACD-SUPERTREND-V2 | 30m | SOL | TEST | silent | 1 | 0 | -1.13R | -1.04R | 1 (-1.1R) | +0.00R | -1.13R over 1 trade: too early to say anything |
+| P04-MACD-SUPERTREND-V2 | 30m | SOL | TEST | silent | 1 | 0 | -1.13R | -1.04R | 1 (-1.1R) | -0.00R | -1.13R over 1 trade: too early to say anything |
 | P04-MACD-SUPERTREND-V3 | 4h | ETH | TEST | silent | 1 | 0 | -1.03R | -1.01R | 0 (+0.0R) | +0.27R | -1.03R over 1 trade: too early to say anything |
 | P04-MACD-SUPERTREND-V4 | 4h | ZEC | TEST | silent | 1 | 0 | -1.02R | -1.01R | 0 (+0.0R) | +0.22R | -1.02R over 1 trade: too early to say anything |
 | P07-SQUEEZE-RETEST-V1 | 4h | ETH | TEST | silent | 1 | 100 | +2.48R | +2.50R | 0 (+0.0R) | +0.09R | +2.48R over 1 trade: too early to say anything |
@@ -192,7 +192,7 @@ Net per close -0.149R · Mean across days -0.460R · Without best day -0.734R ·
 **Challenge** · 12 closes across 8 UTC signal days.
 Net per close at or below zero · Without best day at or below zero · Recent third at or below zero · Extra 0.05R cost at or below zero · Model 10th percentile at or below zero
 
-Net per close -0.184R · Mean across days +0.017R · Without best day -0.332R · Recent third -0.371R · Extra 0.05R cost -0.033R · Model 10th percentile -0.548R · Unseen backtest +0.056R
+Net per close -0.184R · Mean across days +0.017R · Without best day -0.332R · Recent third -0.371R · Extra 0.05R cost -0.033R · Model 10th percentile -0.548R · Unseen backtest +0.066R
 
 ### TEST · P01-BREAKOUT-V2@1.0 / 30m BTC
 
@@ -276,7 +276,7 @@ Net per close -1.029R · Mean across days -1.029R · Without best day unavailabl
 **Challenge** · 0 closes across 0 UTC signal days.
 Unseen backtest at or below zero · Cost stress backtest at or below zero · 20 closes across 10 UTC days required
 
-Net per close unavailable · Mean across days unavailable · Without best day unavailable · Recent third unavailable · Extra 0.05R cost unavailable · Model 10th percentile unavailable · Unseen backtest -0.109R · Cost stress backtest -0.179R
+Net per close unavailable · Mean across days unavailable · Without best day unavailable · Recent third unavailable · Extra 0.05R cost unavailable · Model 10th percentile unavailable · Unseen backtest -0.107R · Cost stress backtest -0.178R
 
 ### PAPER · P13-TURTLE-C@1.0 / 4h
 

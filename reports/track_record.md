@@ -1,6 +1,6 @@
 # 📈 Signal performance
 
-Updated 2026-12-31 00:59 UTC by the hourly scan.
+Updated 2026-12-31 02:59 UTC by the hourly scan.
 
 **Scanner models · all history**. LIVE counts approved signals at entry. These results do not establish account profit. See the journal for Telegram records and /fills on your PC.
 
@@ -9,7 +9,7 @@ Updated 2026-12-31 00:59 UTC by the hourly scan.
 | LIVE | 34 | 0 | 0 | 32 | 0 | 0 | 2 | 50.0% | +0.97R | +1.95R | 0.53R |
 | PAPER | 201 | 1 | 0 | 0 | 9 | 0 | 191 | 44.5% | +0.21R | +40.23R | 36.59R |
 | VALIDATION | 36 | 0 | 0 | 0 | 0 | 0 | 36 | 41.7% | +0.09R | +3.06R | 6.93R |
-| TEST | 399 | 4 | 2 | 0 | 27 | 0 | 366 | 36.3% | +0.09R | +31.12R | 47.91R |
+| TEST | 399 | 5 | 1 | 0 | 27 | 0 | 366 | 36.3% | +0.09R | +31.12R | 47.91R |
 
 670 raw rows · 595 closed across stages · 0 duplicate rows · 0 conflicting rows · 0 unknown stage rows. The last three groups are excluded.
 Only closed results count. Net R includes modeled costs. Drawdown uses close order within each stage.
@@ -389,7 +389,7 @@ Warning signs (no pause yet):
 | P02-EMA-PULLBACK-V1 | 4h | ZEC | 🔵 TEST | silent | 1 | 0 | -0.46R | +0.04R | -0.46R | 0.46R | ✅ |
 | P03-FIB-PULLBACK-V2 | 1h | SUI | 🔵 TEST | silent | 1 | 100 | +2.48R | +0.03R | +2.48R | 0.00R | ✅ |
 | P04-MACD-SUPERTREND-V2 | 1h | BTC | 🔵 TEST | silent | 1 | 100 | +2.49R | +0.01R | +2.49R | 0.00R | ✅ |
-| P04-MACD-SUPERTREND-V2 | 30m | SOL | 🔵 TEST | silent | 1 | 0 | -1.13R | +0.00R | -1.13R | 1.13R | ✅ |
+| P04-MACD-SUPERTREND-V2 | 30m | SOL | 🔵 TEST | silent | 1 | 0 | -1.13R | -0.00R | -1.13R | 1.13R | ✅ |
 | P04-MACD-SUPERTREND-V3 | 4h | ETH | 🔵 TEST | silent | 1 | 0 | -1.03R | +0.27R | -1.03R | 1.03R | ✅ |
 | P04-MACD-SUPERTREND-V4 | 4h | ZEC | 🔵 TEST | silent | 1 | 0 | -1.02R | +0.22R | -1.02R | 1.02R | ✅ |
 | P07-SQUEEZE-RETEST-V1 | 4h | ETH | 🔵 TEST | silent | 1 | 100 | +2.48R | +0.09R | +2.48R | 0.00R | ✅ |
