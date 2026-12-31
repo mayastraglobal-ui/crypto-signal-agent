@@ -1,6 +1,6 @@
 # Champion and challenger tests
 
-Updated 2026-12-31 02:59 UTC. Research only. LIVE simulations include blocked plans. Forward comparisons use matched triggers. No replacement or trade is authorized.
+Updated 2026-12-31 04:25 UTC. Research only. LIVE simulations include blocked plans. Forward comparisons use matched triggers. No replacement or trade is authorized.
 
 LIVE · donchian_breakout@1.0|4h has no direct PAPER challenger.
 
@@ -62,7 +62,7 @@ LIVE · donchian_breakout@1.0|4h has no direct PAPER challenger.
 - Held out · +0.214R → +0.217R
 - Cost stress · +0.224R → +0.216R
 - Max drawdown (loss) · 19.10R → 20.50R
-- All costed challenger PAPER fills · — average (0)
+- All costed challenger PAPER fills · -0.586R average (1)
 - Parallel simulation after 2026-12-21 16:11 UTC
 - 0 settled minutes across 0 days · 0 unresolved minutes
 - Unmatched triggers excluded · 0 → 2

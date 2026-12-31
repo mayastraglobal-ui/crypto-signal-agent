@@ -2914,3 +2914,43 @@ Every entry is a record: a `###` title, one line `- timestamp: … · source: �
   - at entry: session Asia, conditions: range_market, no_displacement, wrong_session
   - what happened: volatility_spike, indicator_lag
   - root cause / fix: (review)
+
+### XRP SHORT 4h donchian_breakout-VEXIT-S4-FRETEST-S3 v1.0 - exit-rule -0.59R
+- timestamp: 2026-12-31 04:25 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: PAPER_TRADING result -0.59R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: donchian_breakout-VEXIT-S4-FRETEST-S3 v1.0 · asset: XRP · timeframe: 4h · regime: WEAK_BEAR · review: 2027-01-07
+  - signal 2026-12-29 15:59 UTC, closed 2026-12-31 03:59 UTC, stage PAPER_TRADING
+  - MAE -0.84R / MFE +0.65R
+  - at entry: session -, conditions: overextended_entry, late_entry, no_displacement
+  - what happened: -
+  - root cause / fix: (review)
+
+### XRP SHORT 4h P07-SQUEEZE-RETEST-V1 v1.0 - SL -1.06R
+- timestamp: 2026-12-31 04:25 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: TEST result -1.06R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P07-SQUEEZE-RETEST-V1 v1.0 · asset: XRP · timeframe: 4h · regime: WEAK_BEAR · review: 2027-01-07
+  - signal 2026-12-29 15:59 UTC, closed 2026-12-31 03:59 UTC, stage TEST
+  - MAE -1.29R / MFE +0.70R
+  - at entry: session -, conditions: overextended_entry, late_entry, no_displacement
+  - what happened: -
+  - root cause / fix: (review)
+
+### XRP SHORT 4h P07-SQUEEZE-RETEST-V4 v1.0 - SL -1.06R
+- timestamp: 2026-12-31 04:25 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: TEST result -1.06R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P07-SQUEEZE-RETEST-V4 v1.0 · asset: XRP · timeframe: 4h · regime: WEAK_BEAR · review: 2027-01-07
+  - signal 2026-12-29 15:59 UTC, closed 2026-12-31 03:59 UTC, stage TEST
+  - MAE -1.29R / MFE +0.70R
+  - at entry: session -, conditions: overextended_entry, late_entry, no_displacement
+  - what happened: -
+  - root cause / fix: (review)
+
+### XRP SHORT 4h P07-SQUEEZE-RETEST-V1 v1.0 - SL -1.07R
+- timestamp: 2026-12-31 04:25 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: TEST result -1.07R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P07-SQUEEZE-RETEST-V1 v1.0 · asset: XRP · timeframe: 4h · regime: WEAK_BEAR · review: 2027-01-07
+  - signal 2026-12-29 19:59 UTC, closed 2026-12-31 03:59 UTC, stage TEST
+  - MAE -1.44R / MFE +0.60R
+  - at entry: session -, conditions: overextended_entry, no_displacement
+  - what happened: -
+  - root cause / fix: (review)
+
+### XRP SHORT 4h P07-SQUEEZE-RETEST-V4 v1.0 - SL -1.07R
+- timestamp: 2026-12-31 04:25 UTC · source: engine: hourly scan (reports/signals_log.csv) · evidence: FACT: TEST result -1.07R after costs; tags by fixed rules · confidence: one trade - an example, not a pattern · strategy: P07-SQUEEZE-RETEST-V4 v1.0 · asset: XRP · timeframe: 4h · regime: WEAK_BEAR · review: 2027-01-07
+  - signal 2026-12-29 19:59 UTC, closed 2026-12-31 03:59 UTC, stage TEST
+  - MAE -1.44R / MFE +0.60R
+  - at entry: session -, conditions: overextended_entry, no_displacement
+  - what happened: -
+  - root cause / fix: (review)

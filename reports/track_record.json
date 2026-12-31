@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-31 02:59",
+ "utc": "2026-12-31 04:25",
  "performance": {
   "by_stage": {
    "APPROVED": {
@@ -28,27 +28,27 @@
     "blocked": 0,
     "unfilled": 9,
     "pending": 0,
-    "open": 1,
+    "open": 0,
     "unresolved": 0,
-    "n": 191,
+    "n": 192,
     "wins": 85,
-    "win_rate": 44.5,
-    "avg_r": 0.211,
-    "total_r": 40.23,
-    "max_dd_r": 36.59,
-    "cur_loss_run": 19,
-    "max_loss_run": 19,
-    "sd": 1.412,
-    "fees_known": 191,
-    "fees_r": 6.242
+    "win_rate": 44.3,
+    "avg_r": 0.206,
+    "total_r": 39.64,
+    "max_dd_r": 37.17,
+    "cur_loss_run": 20,
+    "max_loss_run": 20,
+    "sd": 1.409,
+    "fees_known": 192,
+    "fees_r": 6.272
    },
    "VALIDATION": {
     "label": "VALIDATION",
-    "logged": 36,
+    "logged": 37,
     "blocked": 0,
     "unfilled": 0,
     "pending": 0,
-    "open": 0,
+    "open": 1,
     "unresolved": 0,
     "n": 36,
     "wins": 15,
@@ -67,20 +67,20 @@
     "logged": 399,
     "blocked": 0,
     "unfilled": 27,
-    "pending": 1,
-    "open": 5,
+    "pending": 0,
+    "open": 2,
     "unresolved": 0,
-    "n": 366,
+    "n": 370,
     "wins": 133,
-    "win_rate": 36.3,
-    "avg_r": 0.085,
-    "total_r": 31.12,
+    "win_rate": 35.9,
+    "avg_r": 0.073,
+    "total_r": 26.86,
     "max_dd_r": 47.91,
-    "cur_loss_run": 3,
+    "cur_loss_run": 7,
     "max_loss_run": 20,
-    "sd": 1.484,
-    "fees_known": 366,
-    "fees_r": 17.465
+    "sd": 1.48,
+    "fees_known": 370,
+    "fees_r": 17.643
    }
   },
   "approved_cells": {
@@ -93,11 +93,11 @@
     "avg_r": 2.481
    }
   },
-  "rows": 670,
+  "rows": 671,
   "duplicates": 0,
   "conflicts": 0,
   "unknown": 0,
-  "closed": 595
+  "closed": 600
  },
  "loss_review": {
   "excluded_times": 0,
@@ -122,11 +122,11 @@
     "patterns": []
    },
    "PAPER": {
-    "closed": 191,
-    "losses": 106,
-    "times": 34,
-    "streak": 19,
-    "streak_times": 2,
+    "closed": 192,
+    "losses": 107,
+    "times": 35,
+    "streak": 20,
+    "streak_times": 3,
     "largest_utc": "2026-12-16 15:59",
     "largest_count": 18,
     "coins": [
@@ -135,9 +135,9 @@
      "XRP"
     ],
     "entry": {
-     "overextended_entry": 19,
-     "no_displacement": 6,
-     "late_entry": 2
+     "overextended_entry": 20,
+     "no_displacement": 7,
+     "late_entry": 3
     },
     "outcomes": {
      "false_breakout": 19
@@ -164,20 +164,20 @@
     "patterns": []
    },
    "TEST": {
-    "closed": 366,
-    "losses": 233,
-    "times": 175,
-    "streak": 3,
-    "streak_times": 3,
-    "largest_utc": "2026-12-30 04:29",
-    "largest_count": 1,
+    "closed": 370,
+    "losses": 237,
+    "times": 177,
+    "streak": 7,
+    "streak_times": 5,
+    "largest_utc": "2026-12-29 19:59",
+    "largest_count": 2,
     "coins": [
-     "SOL"
+     "XRP"
     ],
     "entry": {
-     "no_displacement": 2,
-     "wrong_session": 2,
-     "range_market": 1
+     "no_displacement": 6,
+     "overextended_entry": 4,
+     "late_entry": 2
     },
     "outcomes": {
      "indicator_lag": 1,
@@ -337,7 +337,7 @@
    }
   },
   "PAPER": {
-   "eligible": 191,
+   "eligible": 192,
    "repeated": {
     "pair": [
      "donchian_breakout-VEXIT v1.0 4h",
@@ -345,7 +345,7 @@
     ],
     "batches": 30
    },
-   "recorded": 0,
+   "recorded": 1,
    "coin": {
     "batches": 47,
     "models": 170,
@@ -445,7 +445,7 @@
    }
   },
   "TEST": {
-   "eligible": 366,
+   "eligible": 370,
    "repeated": {
     "pair": [
      "P01-BREAKOUT-V1 v1.0 4h",
@@ -453,17 +453,17 @@
     ],
     "batches": 14
    },
-   "recorded": 10,
+   "recorded": 14,
    "coin": {
-    "batches": 80,
-    "models": 208,
+    "batches": 82,
+    "models": 212,
     "ranked": 2,
-    "all_dd": 22.418,
-    "split_dd": 8.229,
-    "pick_dd": 8.229,
-    "all_r": 12.597,
-    "split_r": 12.033,
-    "pick_r": 13.263,
+    "all_dd": 26.678,
+    "split_dd": 9.805,
+    "pick_dd": 9.102,
+    "all_r": 8.337,
+    "split_r": 9.903,
+    "pick_r": 11.133,
     "worst_r": -9.179,
     "worst_utc": "2026-11-21 03:59",
     "side": "SHORT",
@@ -473,15 +473,15 @@
     "count": 9
    },
    "market": {
-    "batches": 64,
-    "models": 255,
+    "batches": 66,
+    "models": 259,
     "ranked": 5,
     "all_dd": 29.418,
     "split_dd": 10.683,
     "pick_dd": 10.683,
-    "all_r": 33.419,
-    "split_r": 23.046,
-    "pick_r": 24.259,
+    "all_r": 29.159,
+    "split_r": 20.916,
+    "pick_r": 22.129,
     "worst_r": -19.577,
     "worst_utc": "2026-11-21 03:59",
     "side": "SHORT",
@@ -493,22 +493,22 @@
     "count": 19
    },
    "observed": {
-    "batches": 1,
-    "models": 3,
+    "batches": 3,
+    "models": 7,
     "ranked": 0,
-    "all_dd": 1.912,
-    "split_dd": 0.637,
-    "pick_dd": 0.637,
-    "all_r": -1.912,
-    "split_r": -0.637,
-    "pick_r": -0.637,
-    "worst_r": -1.912,
-    "worst_utc": "2026-12-25 01:59",
-    "side": "LONG",
+    "all_dd": 6.172,
+    "split_dd": 2.767,
+    "pick_dd": 2.767,
+    "all_r": -6.172,
+    "split_r": -2.767,
+    "pick_r": -2.767,
+    "worst_r": -2.132,
+    "worst_utc": "2026-12-29 19:59",
+    "side": "SHORT",
     "coins": [
      "XRP"
     ],
-    "count": 3
+    "count": 2
    }
   }
  },
@@ -885,6 +885,48 @@
       "sign": 0,
       "recent_r": 1.0408,
       "last_utc": "2026-12-05 15:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    }
+   },
+   "donchian_breakout-VEXIT-S4-FRETEST-S3@1.0|4h": {
+    "downtrend": {
+     "base": {
+      "n": 1,
+      "days": 1,
+      "avg_r": -0.586,
+      "sign": 0,
+      "recent_r": -0.586,
+      "last_utc": "2026-12-29 15:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    },
+    "normal volatility": {
+     "base": {
+      "n": 1,
+      "days": 1,
+      "avg_r": -0.586,
+      "sign": 0,
+      "recent_r": -0.586,
+      "last_utc": "2026-12-29 15:59"
      },
      "frozen_utc": null,
      "forward": {
@@ -2265,12 +2307,32 @@
    "P07-SQUEEZE-RETEST-V1@1.0|4h": {
     "downtrend": {
      "base": {
-      "n": 4,
-      "days": 4,
-      "avg_r": 1.5928,
+      "n": 6,
+      "days": 5,
+      "avg_r": 0.7068,
       "sign": 0,
-      "recent_r": 1.5928,
-      "last_utc": "2026-11-20 07:59"
+      "recent_r": 1.0578,
+      "last_utc": "2026-12-29 19:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    },
+    "normal volatility": {
+     "base": {
+      "n": 2,
+      "days": 1,
+      "avg_r": -1.065,
+      "sign": 0,
+      "recent_r": -1.065,
+      "last_utc": "2026-12-29 19:59"
      },
      "frozen_utc": null,
      "forward": {
@@ -2391,6 +2453,26 @@
     }
    },
    "P07-SQUEEZE-RETEST-V4@1.0|4h": {
+    "downtrend": {
+     "base": {
+      "n": 2,
+      "days": 1,
+      "avg_r": -1.065,
+      "sign": 0,
+      "recent_r": -1.065,
+      "last_utc": "2026-12-29 19:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    },
     "expansion": {
      "base": {
       "n": 1,
@@ -2399,6 +2481,26 @@
       "sign": 0,
       "recent_r": 2.072,
       "last_utc": "2026-11-14 23:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    },
+    "normal volatility": {
+     "base": {
+      "n": 2,
+      "days": 1,
+      "avg_r": -1.065,
+      "sign": 0,
+      "recent_r": -1.065,
+      "last_utc": "2026-12-29 19:59"
      },
      "frozen_utc": null,
      "forward": {
@@ -2862,63 +2964,63 @@
   "curve_points": 60
  },
  "total": {
-  "n": 559,
+  "n": 564,
   "wins": 219,
-  "win_rate": 39.2,
-  "avg_r": 0.131,
-  "total_r": 73.3,
+  "win_rate": 38.8,
+  "avg_r": 0.121,
+  "total_r": 68.45,
   "max_dd_r": 59.47,
-  "cur_loss_run": 3,
+  "cur_loss_run": 8,
   "max_loss_run": 30,
-  "sd": 1.46
+  "sd": 1.458
  },
  "yours": {
-  "n": 79,
+  "n": 80,
   "wins": 41,
-  "win_rate": 51.9,
-  "avg_r": 0.376,
-  "total_r": 29.74,
+  "win_rate": 51.2,
+  "avg_r": 0.364,
+  "total_r": 29.16,
   "max_dd_r": 10.48,
-  "cur_loss_run": 0,
+  "cur_loss_run": 1,
   "max_loss_run": 11,
-  "sd": 1.423
+  "sd": 1.418
  },
  "silent": {
-  "n": 307,
+  "n": 311,
   "wins": 106,
-  "win_rate": 34.5,
-  "avg_r": 0.013,
-  "total_r": 3.92,
+  "win_rate": 34.1,
+  "avg_r": -0.001,
+  "total_r": -0.34,
   "max_dd_r": 43.1,
-  "cur_loss_run": 8,
+  "cur_loss_run": 12,
   "max_loss_run": 17,
-  "sd": 1.466
+  "sd": 1.462
  },
  "alerts_known": true,
  "by_stage": {
   "TEST": {
    "label": "\ud83d\udd35 TEST",
-   "n": 366,
+   "n": 370,
    "wins": 133,
-   "win_rate": 36.3,
-   "avg_r": 0.085,
-   "total_r": 31.12,
+   "win_rate": 35.9,
+   "avg_r": 0.073,
+   "total_r": 26.86,
    "max_dd_r": 47.91,
-   "cur_loss_run": 3,
+   "cur_loss_run": 7,
    "max_loss_run": 20,
-   "sd": 1.484
+   "sd": 1.48
   },
   "PAPER_TRADING": {
    "label": "\ud83d\udfe1 PAPER",
-   "n": 191,
+   "n": 192,
    "wins": 85,
-   "win_rate": 44.5,
-   "avg_r": 0.211,
-   "total_r": 40.23,
-   "max_dd_r": 36.59,
-   "cur_loss_run": 19,
-   "max_loss_run": 19,
-   "sd": 1.412
+   "win_rate": 44.3,
+   "avg_r": 0.206,
+   "total_r": 39.64,
+   "max_dd_r": 37.17,
+   "cur_loss_run": 20,
+   "max_loss_run": 20,
+   "sd": 1.409
   },
   "APPROVED": {
    "label": "\ud83d\udfe2 LIVE",
@@ -4983,6 +5085,32 @@
    "sent": false
   },
   {
+   "key": "P07-SQUEEZE-RETEST-V1@1.0|4h",
+   "coin": "XRP",
+   "stage": "TEST",
+   "label": "\ud83d\udd35 TEST",
+   "live": {
+    "n": 2,
+    "wins": 0,
+    "win_rate": 0.0,
+    "avg_r": -1.065,
+    "total_r": -2.13,
+    "max_dd_r": 2.13,
+    "cur_loss_run": 2,
+    "max_loss_run": 2,
+    "sd": 0.001
+   },
+   "backtest": {
+    "n": 108,
+    "avg_r": 0.042,
+    "win_rate": 36.1
+   },
+   "verdict": "ok",
+   "why": [],
+   "last_utc": "2026-12-31 03:59",
+   "sent": false
+  },
+  {
    "key": "P07-SQUEEZE-RETEST-V3@1.0|4h",
    "coin": "BTC",
    "stage": "TEST",
@@ -5007,6 +5135,32 @@
    "why": [],
    "last_utc": "2026-11-21 03:59",
    "sent": true
+  },
+  {
+   "key": "P07-SQUEEZE-RETEST-V4@1.0|4h",
+   "coin": "XRP",
+   "stage": "TEST",
+   "label": "\ud83d\udd35 TEST",
+   "live": {
+    "n": 2,
+    "wins": 0,
+    "win_rate": 0.0,
+    "avg_r": -1.065,
+    "total_r": -2.13,
+    "max_dd_r": 2.13,
+    "cur_loss_run": 2,
+    "max_loss_run": 2,
+    "sd": 0.001
+   },
+   "backtest": {
+    "n": 100,
+    "avg_r": 0.08,
+    "win_rate": 34.0
+   },
+   "verdict": "ok",
+   "why": [],
+   "last_utc": "2026-12-31 03:59",
+   "sent": false
   },
   {
    "key": "P08-SESSION-BREAKOUT-V2@1.0|30m",
@@ -6127,6 +6281,32 @@
    "sent": true
   },
   {
+   "key": "donchian_breakout-VEXIT-S4-FRETEST-S3@1.0|4h",
+   "coin": "XRP",
+   "stage": "PAPER_TRADING",
+   "label": "\ud83d\udfe1 PAPER",
+   "live": {
+    "n": 1,
+    "wins": 0,
+    "win_rate": 0.0,
+    "avg_r": -0.586,
+    "total_r": -0.59,
+    "max_dd_r": 0.59,
+    "cur_loss_run": 1,
+    "max_loss_run": 1,
+    "sd": null
+   },
+   "backtest": {
+    "n": 130,
+    "avg_r": 0.178,
+    "win_rate": 34.6
+   },
+   "verdict": "ok",
+   "why": [],
+   "last_utc": "2026-12-31 03:59",
+   "sent": true
+  },
+  {
    "key": "donchian_breakout-VEXIT-S4-FRETEST-S4@1.0|4h",
    "coin": "BTC",
    "stage": "PAPER_TRADING",
@@ -6563,6 +6743,10 @@
   {
    "t": "2026-12-30 05:29",
    "r": 73.3
+  },
+  {
+   "t": "2026-12-31 03:59",
+   "r": 68.45
   }
  ],
  "note": "The drift monitor covers TEST, PAPER and LIVE. VALIDATION is tracked separately. 'Your alerts' = the setups that could reach your Telegram (versions of one setup counted once); the silent research records are the other positive program pairs GitHub keeps for the research. The alerts actually sent and your \u2705 / \u274c are in the journal review."

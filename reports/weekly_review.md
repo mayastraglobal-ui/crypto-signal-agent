@@ -1,20 +1,20 @@
 # Weekly review · 2026-W53
 
-Made 2026-12-31 02:59 UTC by the hourly scan (engine/weekly_review.py). Forward Test Program only. Weekly totals cover 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
+Made 2026-12-31 04:25 UTC by the hourly scan (engine/weekly_review.py). Forward Test Program only. Weekly totals cover 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
 
 ## System check
 
 - ✅ nightly research ran on 7 of the last 7 days (last 2026-12-31 01:16 UTC)
-- ✅ hourly scan: last run 2026-12-31 02:59 UTC
+- ✅ hourly scan: last run 2026-12-31 04:25 UTC
 - ✅ program rotation: 93 of 93 strategy / timeframe tests re-tested in the last 7 days
-- ✅ live watcher: last heartbeat 2026-12-31 00:26 UTC (34 min ago)
-- ✅ TEST setups closed this week (GitHub record): 14
+- ✅ live watcher: last heartbeat 2026-12-31 02:58 UTC (2 min ago)
+- ✅ TEST setups closed this week (GitHub record): 18
 
 ## Totals
 
 - **Your alerts** (setups that could reach your Telegram): 74 closed since the start, +0.42R a trade; this week 4 (+2.13R)
-- Silent research records (strategies NOT sent to you, kept to check the research): 307 closed, +0.01R a trade; this week 10 (-6.20R)
-- TEST: 366 closed setups since the start, +0.09R a trade; this week 14 (-4.07R) (both groups)
+- Silent research records (strategies NOT sent to you, kept to check the research): 311 closed, -0.00R a trade; this week 14 (-10.46R)
+- TEST: 370 closed setups since the start, +0.07R a trade; this week 18 (-8.33R) (both groups)
 - PAPER: 15 closed signals, +0.24R a trade; this week 0 (+0.00R)
 
 ## Promote to 🟡 PAPER (your tap)
@@ -29,21 +29,21 @@ None this week (each needs 10+ closed live TEST setups, positive after fees, and
 ## With vs without the 5m check (before fees)
 
 - watcher alerts (5m-confirmed): 0 plan results, - a trade
-- every TEST setup (GitHub, no 5m check - your alerts and the silent records): 366, +0.13R a trade
+- every TEST setup (GitHub, no 5m check - your alerts and the silent records): 370, +0.12R a trade
 - the same setups side by side (live watcher twins, `confirm_5m.compare_tfs`):
   - none yet (each 4H setup that waits for its 5m candle adds one)
 
 ## 📈 Scanner models and drift monitor
 
 - LIVE · all history · 2 closed · +0.97R average · +1.95R net after modeled costs
-- PAPER · all history · 191 closed · +0.21R average · +40.23R net after modeled costs
+- PAPER · all history · 192 closed · +0.21R average · +39.64R net after modeled costs
 - VALIDATION · all history · 36 closed · +0.09R average · +3.06R net after modeled costs
-- TEST · all history · 366 closed · +0.09R average · +31.12R net after modeled costs
+- TEST · all history · 370 closed · +0.07R average · +26.86R net after modeled costs
 
 Alert eligibility combines TEST, PAPER and LIVE with overlapping versions counted once.
 
-- **your alerts**: 79 closed, +0.38R a trade, +29.74R, worst drawdown 10.48R (after fees)
-- silent research records: 307 closed, +0.01R a trade
+- **your alerts**: 80 closed, +0.36R a trade, +29.16R, worst drawdown 10.48R (after fees)
+- silent research records: 311 closed, -0.00R a trade
 - paused by the drift monitor: nothing
 - the full table: reports/track_record.md
 
@@ -77,7 +77,7 @@ Alert eligibility combines TEST, PAPER and LIVE with overlapping versions counte
 
 - at a zone or edge that fits the direction: 9 setup(s), +0.39R a trade after fees, 4 won
 - middle of the 4H range: 10 setup(s), -0.02R a trade after fees, 4 won
-- at a zone or edge against the direction: 197 setup(s), +0.26R a trade after fees, 90 won
+- at a zone or edge against the direction: 202 setup(s), +0.23R a trade after fees, 90 won
 - outside the 4H range (breakout): 338 setup(s), +0.06R a trade after fees, 120 won
 - a difference counts only with 30+ setups in a group; then it is tested on 5 years before any rule
 
@@ -147,6 +147,8 @@ Alert eligibility combines TEST, PAPER and LIVE with overlapping versions counte
 | P04-MACD-SUPERTREND-V1 | 4h | ZEC | TEST | silent | 2 | 0 | -1.02R | -1.01R | 0 (+0.0R) | +0.12R | -1.02R over 2 trades: too early to say anything |
 | P04-MACD-SUPERTREND-V2 | 15m | XRP | TEST | silent | 2 | 0 | -1.07R | -0.94R | 2 (-2.1R) | +0.01R | -1.07R over 2 trades: too early to say anything |
 | P04-MACD-SUPERTREND-V2 | 1h | XRP | TEST | silent | 2 | 0 | -0.86R | -0.82R | 1 (-0.7R) | +0.06R | -0.86R over 2 trades: too early to say anything |
+| P07-SQUEEZE-RETEST-V1 | 4h | XRP | TEST | silent | 2 | 0 | -1.06R | -1.02R | 2 (-2.1R) | +0.04R | -1.06R over 2 trades: too early to say anything |
+| P07-SQUEEZE-RETEST-V4 | 4h | XRP | TEST | silent | 2 | 0 | -1.06R | -1.02R | 2 (-2.1R) | +0.08R | -1.06R over 2 trades: too early to say anything |
 | P08-SESSION-BREAKOUT-V2 | 30m | SUI | TEST | silent | 2 | 50 | +0.71R | +0.74R | 0 (+0.0R) | +0.10R | +0.71R over 2 trades: too early to say anything |
 | P12-LEADER-V1 | 4h | SUI | TEST | silent | 2 | 50 | -0.45R | -0.43R | 0 (+0.0R) | +0.01R | -0.45R over 2 trades: too early to say anything |
 | P12-LEADER-V3 | 1h | XRP | TEST | silent | 2 | 100 | +1.96R | +2.00R | 0 (+0.0R) | +0.07R | +1.96R over 2 trades: too early to say anything |
@@ -336,10 +338,10 @@ Net per close unavailable · Mean across days unavailable · Without best day un
 
 ### PAPER · donchian_breakout-VEXIT-S4-FRETEST-S3@1.0 / 4h
 
-**Collecting** · 0 closes across 0 UTC signal days.
+**Collecting** · 1 close across 1 UTC signal day.
 20 closes across 10 UTC days required
 
-Net per close unavailable · Mean across days unavailable · Without best day unavailable · Recent third unavailable · Extra 0.05R cost unavailable · Model 10th percentile unavailable · Unseen backtest +0.217R · Cost stress backtest +0.216R
+Net per close -0.586R · Mean across days -0.586R · Without best day unavailable · Recent third unavailable · Extra 0.05R cost -0.636R · Model 10th percentile unavailable · Unseen backtest +0.217R · Cost stress backtest +0.216R
 
 ### PAPER · donchian_breakout-VEXIT-S4-FRETEST-S4@1.0 / 4h
 

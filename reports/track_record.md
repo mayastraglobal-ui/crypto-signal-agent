@@ -1,17 +1,17 @@
 # 📈 Signal performance
 
-Updated 2026-12-31 02:59 UTC by the hourly scan.
+Updated 2026-12-31 04:25 UTC by the hourly scan.
 
 **Scanner models · all history**. LIVE counts approved signals at entry. These results do not establish account profit. See the journal for Telegram records and /fills on your PC.
 
 | Stage | Logged | Open | Pending | Blocked | Unfilled | Unresolved | Closed | Win % | Avg R | Net R | Max DD |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | LIVE | 34 | 0 | 0 | 32 | 0 | 0 | 2 | 50.0% | +0.97R | +1.95R | 0.53R |
-| PAPER | 201 | 1 | 0 | 0 | 9 | 0 | 191 | 44.5% | +0.21R | +40.23R | 36.59R |
-| VALIDATION | 36 | 0 | 0 | 0 | 0 | 0 | 36 | 41.7% | +0.09R | +3.06R | 6.93R |
-| TEST | 399 | 5 | 1 | 0 | 27 | 0 | 366 | 36.3% | +0.09R | +31.12R | 47.91R |
+| PAPER | 201 | 0 | 0 | 0 | 9 | 0 | 192 | 44.3% | +0.21R | +39.64R | 37.17R |
+| VALIDATION | 37 | 1 | 0 | 0 | 0 | 0 | 36 | 41.7% | +0.09R | +3.06R | 6.93R |
+| TEST | 399 | 2 | 0 | 0 | 27 | 0 | 370 | 35.9% | +0.07R | +26.86R | 47.91R |
 
-670 raw rows · 595 closed across stages · 0 duplicate rows · 0 conflicting rows · 0 unknown stage rows. The last three groups are excluded.
+671 raw rows · 600 closed across stages · 0 duplicate rows · 0 conflicting rows · 0 unknown stage rows. The last three groups are excluded.
 Only closed results count. Net R includes modeled costs. Drawdown uses close order within each stage.
 
 ## Learning from losses
@@ -25,10 +25,10 @@ Closed scanner models after costs. TEST includes silent research.
 - Checks · 0 repeated · 0 not repeated · 0 awaiting more data
 - No entry condition meets the review criteria yet.
 
-- PAPER · 106 losses in 191 closed models across 34 signal times
-- Current run · 19 losses from 2 signal times
+- PAPER · 107 losses in 192 closed models across 35 signal times
+- Current run · 20 losses from 3 signal times
 - 18 share 2026-12-16 15:59 UTC · BTC, ETH, XRP
-- Known at entry · overextended entry (19), no displacement (6), late entry (2)
+- Known at entry · overextended entry (20), no displacement (7), late entry (3)
 - Observed afterward · false breakout (19)
 - Checks · 0 repeated · 0 not repeated · 0 awaiting more data
 - Review shared exposure before treating these as separate mistakes.
@@ -41,9 +41,10 @@ Closed scanner models after costs. TEST includes silent research.
 - Checks · 0 repeated · 0 not repeated · 0 awaiting more data
 - No entry condition meets the review criteria yet.
 
-- TEST · 233 losses in 366 closed models across 175 signal times
-- Current run · 3 losses from 3 signal times
-- Known at entry · no displacement (2), wrong session (2), range market (1)
+- TEST · 237 losses in 370 closed models across 177 signal times
+- Current run · 7 losses from 5 signal times
+- 2 share 2026-12-29 19:59 UTC · XRP
+- Known at entry · no displacement (6), overextended entry (4), late entry (2)
 - Observed afterward · indicator lag (1), volatility spike (1), false breakout (1)
 - Checks · 0 repeated · 1 not repeated · 5 awaiting more data
 - P04-MACD-SUPERTREND-V5 v1.0 30m SHORT · wrong session · not repeated
@@ -75,7 +76,7 @@ Net scanner results, never actual fills. All-coins stress assumes a shared move.
 
 ### PAPER
 
-- PAPER · 191 eligible closed models · 0 with saved groups
+- PAPER · 192 eligible closed models · 1 with saved groups
 - Same coin · 170 models in 47 batches · all +41.37R · split +21.36R · pick +21.36R (0 ranked)
 - Realized drawdown · all 32.32R · split 5.88R · pick 5.88R
 - Lowest total · 2026-11-21 03:59 UTC · SHORT BTC · 7 models · -7.25R
@@ -87,16 +88,16 @@ Net scanner results, never actual fills. All-coins stress assumes a shared move.
 
 ### TEST
 
-- TEST · 366 eligible closed models · 10 with saved groups
-- Same coin · 208 models in 80 batches · all +12.60R · split +12.03R · pick +13.26R (2 ranked)
-- Realized drawdown · all 22.42R · split 8.23R · pick 8.23R
+- TEST · 370 eligible closed models · 14 with saved groups
+- Same coin · 212 models in 82 batches · all +8.34R · split +9.90R · pick +11.13R (2 ranked)
+- Realized drawdown · all 26.68R · split 9.80R · pick 9.10R
 - Lowest total · 2026-11-21 03:59 UTC · SHORT SUI · 9 models · -9.18R
-- All coins (stress) · 255 models in 64 batches · all +33.42R · split +23.05R · pick +24.26R (5 ranked)
+- All coins (stress) · 259 models in 66 batches · all +29.16R · split +20.92R · pick +22.13R (5 ranked)
 - Realized drawdown · all 29.42R · split 10.68R · pick 10.68R
 - Lowest total · 2026-11-21 03:59 UTC · SHORT BTC, ETH, SUI · 19 models · -19.58R
-- Recorded group · 3 models in 1 batches · all -1.91R · split -0.64R · pick -0.64R (0 ranked)
-- Realized drawdown · all 1.91R · split 0.64R · pick 0.64R
-- Lowest total · 2026-12-25 01:59 UTC · LONG XRP · 3 models · -1.91R
+- Recorded group · 7 models in 3 batches · all -6.17R · split -2.77R · pick -2.77R (0 ranked)
+- Realized drawdown · all 6.17R · split 2.77R · pick 2.77R
+- Lowest total · 2026-12-29 19:59 UTC · SHORT XRP · 2 models · -2.13R
 - Frequent same-coin pair · P01-BREAKOUT-V1 v1.0 4h + P01-BREAKOUT-V4 v1.0 4h · 14 batches
 
 ### VALIDATION
@@ -136,6 +137,8 @@ A baseline freezes after at least 10 distinct signal minutes over 5 UTC days and
 | PAPER | donchian_breakout-VEXIT-FDISP@1.0 4h | uptrend | -1.08R (1) | — | — | collecting |
 | PAPER | donchian_breakout-VEXIT-FRETEST@1.0 4h | downtrend | -0.82R (3) | — | — | collecting |
 | PAPER | donchian_breakout-VEXIT-FRETEST@1.0 4h | expansion | +0.70R (6) | — | — | collecting |
+| PAPER | donchian_breakout-VEXIT-S4-FRETEST-S3@1.0 4h | downtrend | -0.59R (1) | — | — | collecting |
+| PAPER | donchian_breakout-VEXIT-S4-FRETEST-S3@1.0 4h | normal volatility | -0.59R (1) | — | — | collecting |
 | PAPER | donchian_breakout-VEXIT-S4-FRETEST-S4@1.0 4h | downtrend | -1.03R (1) | — | — | collecting |
 | PAPER | donchian_breakout-VEXIT-S4@1.0 4h | downtrend | +0.21R (6) | — | — | collecting |
 | PAPER | donchian_breakout-VEXIT-S4@1.0 4h | expansion | +0.18R (6) | — | — | collecting |
@@ -201,13 +204,16 @@ A baseline freezes after at least 10 distinct signal minutes over 5 UTC days and
 | TEST | P04-MACD-SUPERTREND-V5@1.0 30m | normal volatility | -1.06R (3) | — | — | collecting |
 | TEST | P04-MACD-SUPERTREND-V5@1.0 30m | uptrend | -0.90R (4) | — | — | collecting |
 | TEST | P05-RANGE-REVERSAL-V4@1.0 4h | range | -1.06R (1) | — | — | collecting |
-| TEST | P07-SQUEEZE-RETEST-V1@1.0 4h | downtrend | +1.59R (4) | — | — | collecting |
+| TEST | P07-SQUEEZE-RETEST-V1@1.0 4h | downtrend | +0.71R (6) | — | — | collecting |
+| TEST | P07-SQUEEZE-RETEST-V1@1.0 4h | normal volatility | -1.06R (2) | — | — | collecting |
 | TEST | P07-SQUEEZE-RETEST-V1@1.0 4h | uptrend | -1.11R (1) | — | — | collecting |
 | TEST | P07-SQUEEZE-RETEST-V2@1.0 1h | expansion | -1.05R (2) | — | — | collecting |
 | TEST | P07-SQUEEZE-RETEST-V2@1.0 30m | downtrend | -1.04R (6) | — | — | collecting |
 | TEST | P07-SQUEEZE-RETEST-V2@1.0 30m | expansion | -0.28R (2) | — | — | collecting |
 | TEST | P07-SQUEEZE-RETEST-V3@1.0 4h | downtrend | +2.47R (3) | — | — | collecting |
+| TEST | P07-SQUEEZE-RETEST-V4@1.0 4h | downtrend | -1.06R (2) | — | — | collecting |
 | TEST | P07-SQUEEZE-RETEST-V4@1.0 4h | expansion | +2.07R (1) | — | — | collecting |
+| TEST | P07-SQUEEZE-RETEST-V4@1.0 4h | normal volatility | -1.06R (2) | — | — | collecting |
 | TEST | P07-SQUEEZE-RETEST-V4@1.0 4h | uptrend | -1.11R (1) | — | — | collecting |
 | TEST | P07-SQUEEZE-RETEST-V5@1.0 1h | expansion | -0.49R (1) | — | — | collecting |
 | TEST | P08-SESSION-BREAKOUT-V1@1.0 1h | downtrend | -0.14R (4) | — | — | collecting |
@@ -236,9 +242,9 @@ The drift monitor covers TEST, PAPER and LIVE. VALIDATION is tracked separately.
 
 | Scope | Closed | Win % | Average | Total | Worst drawdown | Longest losing run |
 |---|---:|---:|---:|---:|---:|---:|
-| **Your alerts** (could reach your Telegram) | 79 | 52 | +0.38R | +29.74R | 10.48R | 11 |
-| Silent research records (never sent to you) | 307 | 34 | +0.01R | +3.92R | 43.10R | 17 |
-| Monitor universe (excludes VALIDATION) | 559 | 39 | +0.13R | +73.30R | 59.47R | 30 |
+| **Your alerts** (could reach your Telegram) | 80 | 51 | +0.36R | +29.16R | 10.48R | 11 |
+| Silent research records (never sent to you) | 311 | 34 | -0.00R | -0.34R | 43.10R | 17 |
+| Monitor universe (excludes VALIDATION) | 564 | 39 | +0.12R | +68.45R | 59.47R | 30 |
 
 ## 🚨 Drift monitor
 
@@ -337,6 +343,7 @@ Warning signs (no pause yet):
 | donchian_breakout-VEXIT-FDISP-S1 | 4h | ETH | 🟡 PAPER | ✅ yes | 1 | 0 | -1.03R | +0.28R | -1.03R | 1.03R | ✅ |
 | donchian_breakout-VEXIT-FDISP | 4h | BNB | 🟡 PAPER | ✅ yes | 1 | 100 | +0.93R | +0.15R | +0.93R | 0.00R | ✅ |
 | donchian_breakout-VEXIT-FRETEST | 4h | BNB | 🟡 PAPER | ✅ yes | 1 | 100 | +0.12R | +0.21R | +0.12R | 0.00R | ✅ |
+| donchian_breakout-VEXIT-S4-FRETEST-S3 | 4h | XRP | 🟡 PAPER | ✅ yes | 1 | 0 | -0.59R | +0.18R | -0.59R | 0.59R | ✅ |
 | donchian_breakout-VEXIT-S4-FRETEST-S4 | 4h | BTC | 🟡 PAPER | ✅ yes | 1 | 0 | -1.03R | +0.48R | -1.03R | 1.03R | ✅ |
 | donchian_breakout-VEXIT-S4-FRETEST-S4 | 4h | ETH | 🟡 PAPER | ✅ yes | 1 | 0 | -1.03R | +0.45R | -1.03R | 1.03R | ✅ |
 | donchian_breakout-VEXIT-S4-FRETEST-S4 | 4h | XRP | 🟡 PAPER | ✅ yes | 1 | 0 | -1.04R | +0.15R | -1.04R | 1.04R | ✅ |
@@ -381,6 +388,8 @@ Warning signs (no pause yet):
 | P04-MACD-SUPERTREND-V1 | 4h | ZEC | 🔵 TEST | silent | 2 | 0 | -1.02R | +0.12R | -2.04R | 2.04R | ✅ |
 | P04-MACD-SUPERTREND-V2 | 15m | XRP | 🔵 TEST | silent | 2 | 0 | -1.07R | +0.01R | -2.15R | 2.15R | ✅ |
 | P04-MACD-SUPERTREND-V2 | 1h | XRP | 🔵 TEST | silent | 2 | 0 | -0.86R | +0.06R | -1.73R | 1.73R | ✅ |
+| P07-SQUEEZE-RETEST-V1 | 4h | XRP | 🔵 TEST | silent | 2 | 0 | -1.06R | +0.04R | -2.13R | 2.13R | ✅ |
+| P07-SQUEEZE-RETEST-V4 | 4h | XRP | 🔵 TEST | silent | 2 | 0 | -1.06R | +0.08R | -2.13R | 2.13R | ✅ |
 | P08-SESSION-BREAKOUT-V2 | 30m | SUI | 🔵 TEST | silent | 2 | 50 | +0.71R | +0.10R | +1.42R | 1.04R | ✅ |
 | P12-LEADER-V1 | 4h | SUI | 🔵 TEST | silent | 2 | 50 | -0.45R | +0.01R | -0.90R | 1.03R | ✅ |
 | P12-LEADER-V3 | 1h | XRP | 🔵 TEST | silent | 2 | 100 | +1.96R | +0.07R | +3.92R | 0.00R | ✅ |
@@ -405,7 +414,6 @@ Warning signs (no pause yet):
 
 | Closed | Running total |
 |---|---:|
-| 2026-11-23 11:59 | +59.33R |
 | 2026-11-23 15:59 | +61.30R |
 | 2026-12-01 03:59 | +61.09R |
 | 2026-12-03 14:59 | +55.13R |
@@ -425,3 +433,4 @@ Warning signs (no pause yet):
 | 2026-12-17 11:59 | +78.58R |
 | 2026-12-25 15:29 | +78.75R |
 | 2026-12-30 05:29 | +73.30R |
+| 2026-12-31 03:59 | +68.45R |
