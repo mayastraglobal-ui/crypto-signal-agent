@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-31 16:11",
+ "generated_utc": "2026-12-31 17:11",
  "book": {
-  "utc": "2026-12-31 16:11",
-  "beijing": "2027-01-01 00:11",
+  "utc": "2026-12-31 17:11",
+  "beijing": "2027-01-01 01:11",
   "active": [],
   "awaiting": [],
   "paper": [
@@ -52,7 +52,7 @@
   "empty": false
  },
  "text": [
-  "POSITION BOOK \u2014 2026-12-31 16:11 UTC / 2027-01-01 00:11 Beijing",
+  "POSITION BOOK \u2014 2026-12-31 17:11 UTC / 2027-01-01 01:11 Beijing",
   "Active:    none",
   "Awaiting:  none",
   "Paper:     ZEC \u00b7 LONG \u00b7 4h \u00b7 P12-LEADER-V2 v1.0 \u00b7 entry 1,001.50 \u00b7 stop 948.0420 \u00b7 open +0.50R \u00b7 HOLD (VALIDATION)",
@@ -94,6 +94,17 @@
   }
  },
  "watching": [
+  {
+   "coin": "ZEC",
+   "tf": "1h",
+   "strategy": "P03-FIB-PULLBACK-V5",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "LONG",
+   "state": "SETUP_FORMING",
+   "rules_true": "4/5",
+   "missing": "close > open"
+  },
   {
    "coin": "ZEC",
    "tf": "30m",
@@ -261,17 +272,6 @@
   },
   {
    "coin": "ETH",
-   "tf": "1h",
-   "strategy": "P03-FIB-PULLBACK-V5",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "LONG",
-   "state": "WATCH",
-   "rules_true": "2/5",
-   "missing": null
-  },
-  {
-   "coin": "ETH",
    "tf": "4h",
    "strategy": "P13-TURTLE-V3-S2",
    "version": "1.0",
@@ -401,39 +401,6 @@
    "state": "WATCH",
    "rules_true": "0/1",
    "missing": "close < 0"
-  },
-  {
-   "coin": "SOL",
-   "tf": "1h",
-   "strategy": "TRD-H4-BREAKOUT-S3",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "0/2",
-   "missing": null
-  },
-  {
-   "coin": "SOL",
-   "tf": "30m",
-   "strategy": "TRD-H4-BREAKOUT-FDISP-FNOTEXT",
-   "version": "1.0",
-   "stage": "VALIDATION",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "2/5",
-   "missing": null
-  },
-  {
-   "coin": "SOL",
-   "tf": "30m",
-   "strategy": "TRD-H4-BREAKOUT-S3-FDISP-FNOTEXT",
-   "version": "1.0",
-   "stage": "VALIDATION",
-   "direction": "SHORT",
-   "state": "WATCH",
-   "rules_true": "2/4",
-   "missing": null
   },
   {
    "coin": "SOL",
@@ -708,17 +675,6 @@
    "direction": "LONG",
    "state": "WATCH",
    "rules_true": "0/2",
-   "missing": null
-  },
-  {
-   "coin": "ZEC",
-   "tf": "1h",
-   "strategy": "P03-FIB-PULLBACK-V5",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "LONG",
-   "state": "WATCH",
-   "rules_true": "3/5",
    "missing": null
   },
   {

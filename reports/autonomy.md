@@ -1,11 +1,11 @@
 # Research monitor
 
-- Research monitor · 2026-12-31 16:12 UTC
-- Scanner 2026-12-31 16:11 · research 2026-12-31 01:16 UTC
-- PC heartbeat 2026-12-31 16:00 UTC
+- Research monitor · 2026-12-31 17:12 UTC
+- Scanner 2026-12-31 17:11 · research 2026-12-31 01:16 UTC
+- PC heartbeat 2026-12-31 17:05 UTC
 - All checks current.
 - ChatGPT briefing · last handled 2026-12-31 00:20 · due 2026-12-31 00:20 UTC
-- ChatGPT daily · last handled 2026-12-31 15:33 · due 2026-12-30 15:30 UTC
+- ChatGPT daily · last handled 2026-12-31 15:33 · due 2026-12-31 15:30 UTC
 - ChatGPT weekly · last handled 2026-12-27 02:00 · due 2026-12-27 02:00 UTC
 - Check ChatGPT tasks for missing submissions and Brain runs for pending work.
 - Last 90 days · 69 research dates · 64 new cards
