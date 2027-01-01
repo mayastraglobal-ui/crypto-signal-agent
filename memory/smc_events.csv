@@ -61508,3 +61508,20 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2027-01-01 10:30,XRP,30m,FVG,bull,,0.7461,0.7474,0.488,,1h,UNCLEAR,,smc-1.0,Binance
 2027-01-01 10:45,ZEC,15m,SWEEP,bear,1031.4,,,0.528,,1h,TRANSITION,buy-side liquidity swept (swing high),smc-1.0,Binance
 2027-01-01 11:00,ZEC,15m,BOS,bull,1031.4,,,0.199,,1h,TRANSITION,no displacement,smc-1.0,Binance
+2027-01-01 11:15,BTC,15m,WEAK_BREAK,bull,49610.97,,,0.309,,1h,COMPRESSION,no displacement,smc-1.0,Binance
+2027-01-01 11:15,BTC,15m,FVG,bull,,49545.33,49581.46,0.379,,1h,COMPRESSION,,smc-1.0,Binance
+2027-01-01 11:30,BTC,15m,FVG_RETRACE,bull,,49545.33,49581.46,,,1h,COMPRESSION,first retrace into the gap,smc-1.0,Binance
+2027-01-01 11:45,BTC,15m,FVG_FILLED,bull,,49545.33,49581.46,,,1h,COMPRESSION,,smc-1.0,Binance
+2027-01-01 12:00,ETH,4h,FVG_RETRACE,bear,,1614.33,1628.22,,,1d,RANGE,first retrace into the gap,smc-1.0,Binance
+2027-01-01 11:15,SOL,15m,FVG,bull,,60.86,60.94,0.428,,1h,RANGE,,smc-1.0,Binance
+2027-01-01 11:30,SOL,15m,FVG_RETRACE,bull,,60.86,60.94,,,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2027-01-01 11:30,SOL,15m,FVG_FILLED,bull,,60.86,60.94,,,1h,RANGE,,smc-1.0,Binance
+2027-01-01 11:45,SOL,15m,FVG,bear,,60.83,60.94,0.58,,1h,RANGE,,smc-1.0,Binance
+2027-01-01 12:15,SOL,15m,FVG_RETRACE,bear,,60.83,60.94,,NY AM,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2027-01-01 12:00,XRP,4h,FVG_RETRACE,bear,,0.7456,0.7545,,,1d,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2027-01-01 11:15,XRP,15m,FVG,bull,,0.7496,0.7508,0.752,,1h,UNCLEAR,,smc-1.0,Binance
+2027-01-01 11:30,XRP,15m,FVG_RETRACE,bull,,0.7496,0.7508,,,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2027-01-01 11:45,XRP,15m,FVG_FILLED,bull,,0.7496,0.7508,,,1h,UNCLEAR,,smc-1.0,Binance
+2027-01-01 11:45,ZEC,15m,FVG,bear,,1026.0,1029.3,0.596,,1h,TRANSITION,,smc-1.0,Binance
+2027-01-01 12:00,ZEC,15m,FVG_RETRACE,bear,,1026.0,1029.3,,,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2027-01-01 12:15,ZEC,15m,FVG_FILLED,bear,,1026.0,1029.3,,NY AM,1h,UNCLEAR,,smc-1.0,Binance
