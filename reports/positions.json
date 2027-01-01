@@ -1,8 +1,8 @@
 {
- "generated_utc": "2027-01-01 13:11",
+ "generated_utc": "2027-01-01 14:11",
  "book": {
-  "utc": "2027-01-01 13:11",
-  "beijing": "2027-01-01 21:11",
+  "utc": "2027-01-01 14:11",
+  "beijing": "2027-01-01 22:11",
   "active": [],
   "awaiting": [],
   "paper": [
@@ -38,13 +38,13 @@
   "empty": false
  },
  "text": [
-  "POSITION BOOK \u2014 2027-01-01 13:11 UTC / 2027-01-01 21:11 Beijing",
+  "POSITION BOOK \u2014 2027-01-01 14:11 UTC / 2027-01-01 22:11 Beijing",
   "Active:    none",
   "Awaiting:  none",
   "Paper:     ZEC \u00b7 LONG \u00b7 4h \u00b7 P12-LEADER-V2 v1.0 \u00b7 entry 1,001.50 \u00b7 stop 948.0420 \u00b7 open +0.48R \u00b7 HOLD \u00b7 watch: regime changed EXPANSION -> WEAK_BULL (VALIDATION)",
   "Closed:    none",
   "Day: +0.00R (limit -3R) \u00b7 Week: +0.00R (limit -6R) \u00b7 Heat: 0/3",
-  "Risk:      no halt \u00b7 risk per trade 0.5%"
+  "Risk:      no halt \u00b7 risk per trade 0.5% \u00b7 NEXT EVENT US jobs report / Employment Situation (Dec data) 2027-01-08 13:30 UTC"
  ],
  "risk": {
   "day_r": 0.0,
@@ -62,8 +62,15 @@
    "BTC+ETH+SOL+XRP"
   ],
   "blackout_now": [],
-  "upcoming_events": [],
-  "next_event": null,
+  "upcoming_events": [
+   {
+    "start_utc": "2027-01-08 13:30",
+    "end_utc": "2027-01-08 13:30",
+    "type": "NFP",
+    "name": "US jobs report / Employment Situation (Dec data)"
+   }
+  ],
+  "next_event": "US jobs report / Employment Situation (Dec data) 2027-01-08 13:30 UTC",
   "calendar_warning": null,
   "transitions": [],
   "no_trade": [],
