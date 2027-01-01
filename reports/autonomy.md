@@ -1,9 +1,9 @@
 # Research monitor
 
-- Research monitor · 2027-01-01 07:12 UTC
-- Scanner 2027-01-01 07:11 · research 2027-01-01 01:16 UTC
-- PC heartbeat 2027-01-01 06:50 UTC
-- Telegram · check watcher connection since 2027-01-01 07:12
+- Research monitor · 2027-01-01 08:12 UTC
+- Scanner 2027-01-01 08:11 · research 2027-01-01 01:16 UTC
+- PC heartbeat 2027-01-01 07:55 UTC
+- All checks current.
 - ChatGPT briefing · last handled 2027-01-01 00:23 · due 2027-01-01 00:20 UTC
 - ChatGPT daily · last handled 2026-12-31 15:33 · due 2026-12-31 15:30 UTC
 - ChatGPT weekly · last handled 2026-12-27 02:00 · due 2026-12-27 02:00 UTC
@@ -18,6 +18,7 @@
 ## Recent changes
 
 - Recent changes since 2026-12-22 09:13 UTC (up to 90 days)
+- 2027-01-01 08:12 · Telegram · recovered
 - 2027-01-01 07:12 · Telegram · check watcher connection
 - 2026-12-31 16:12 · ChatGPT daily · recovered
 - 2026-12-31 10:12 · Telegram · recovered
@@ -42,4 +43,3 @@
 - 2026-12-23 01:13 · ChatGPT briefing · submission refused
 - 2026-12-22 16:12 · ChatGPT daily · submission refused
 - 2026-12-22 15:12 · PC · recovered
-- 2026-12-22 15:12 · Claude weekly · provider retired
