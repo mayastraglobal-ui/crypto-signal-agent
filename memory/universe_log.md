@@ -2234,3 +2234,6 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 
 ## 2026-12-31 23:11 UTC
 - **EXCLUDED** SUI - 24h volume $48M < $50M; 7-day average volume $29M < $50M
+
+## 2027-01-01 00:16 UTC
+- **EXCLUDED** STRK - 7-day average volume $29M < $50M; order book too thin: $70k within 1% (need $250k)
