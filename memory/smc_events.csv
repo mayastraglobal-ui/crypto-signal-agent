@@ -61392,3 +61392,21 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2027-01-01 01:30,ZEC,15m,SWEEP,bull,983.8,,,0.441,Asia,1h,TRANSITION,sell-side liquidity swept (swing low),smc-1.0,Binance
 2027-01-01 01:30,ZEC,15m,OB_INVALID,bull,,993.8,1003.9,,Asia,1h,TRANSITION,closed through the order block - it becomes a breaker,smc-1.0,Binance
 2027-01-01 01:30,ZEC,15m,FVG,bear,,999.3,1002.9,0.306,Asia,1h,TRANSITION,,smc-1.0,Binance
+2027-01-01 03:15,BTC,15m,SWEEP,bear,49350.76,,,0.419,Asia,1h,TRANSITION,buy-side liquidity swept (swing high),smc-1.0,Binance
+2027-01-01 03:15,BTC,15m,FVG_FILLED,bear,,49289.57,49366.19,,Asia,1h,TRANSITION,,smc-1.0,Binance
+2027-01-01 03:30,ETH,30m,FVG_RETRACE,bear,,1596.03,1599.53,,Asia,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2027-01-01 02:30,SOL,30m,FVG_RETRACE,bear,,59.68,59.85,,Asia,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2027-01-01 02:30,SOL,30m,FVG_FILLED,bear,,59.68,59.85,,Asia,1h,RANGE,,smc-1.0,Binance
+2027-01-01 03:30,SOL,30m,FVG,bull,,59.86,60.0,0.361,Asia,1h,RANGE,,smc-1.0,Binance
+2027-01-01 03:00,SOL,15m,WEAK_BREAK,bull,60.07,,,0.371,Asia,1h,RANGE,no displacement,smc-1.0,Binance
+2027-01-01 03:00,SOL,15m,FVG,bull,,59.86,59.96,0.416,Asia,1h,RANGE,,smc-1.0,Binance
+2027-01-01 03:15,XRP,15m,SWEEP,bear,0.7425,,,0.559,Asia,1h,STRONG_BEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
+2027-01-01 03:00,ZEC,30m,BREAKER_RETEST,bear,,993.8,1003.9,,Asia,1h,TRANSITION,failed order block retested from the other side,smc-1.0,Binance
+2027-01-01 03:00,ZEC,30m,FVG_RETRACE,bear,,992.3,1001.8,,Asia,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2027-01-01 03:00,ZEC,30m,FVG_FILLED,bear,,992.3,1001.8,,Asia,1h,TRANSITION,,smc-1.0,Binance
+2027-01-01 03:30,ZEC,30m,FVG,bull,,989.4,1003.3,0.879,Asia,1h,TRANSITION,,smc-1.0,Binance
+2027-01-01 02:45,ZEC,15m,BREAKER_RETEST,bear,,993.8,1003.9,,Asia,1h,TRANSITION,failed order block retested from the other side,smc-1.0,Binance
+2027-01-01 03:00,ZEC,15m,FVG_RETRACE,bear,,999.3,1002.9,,Asia,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2027-01-01 03:00,ZEC,15m,FVG_FILLED,bear,,999.3,1002.9,,Asia,1h,TRANSITION,,smc-1.0,Binance
+2027-01-01 03:00,ZEC,15m,FVG,bull,,989.4,994.4,0.463,Asia,1h,TRANSITION,,smc-1.0,Binance
+2027-01-01 03:15,ZEC,15m,FVG,bull,,998.9,1003.3,0.411,Asia,1h,TRANSITION,,smc-1.0,Binance

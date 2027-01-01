@@ -119,7 +119,7 @@
   "paused": []
  },
  "week": "2026-W53",
- "utc": "2027-01-01 02:29",
+ "utc": "2027-01-01 03:43",
  "final": false,
  "rows": [
   {
@@ -1399,9 +1399,9 @@
     }
    },
    "backtest": {
-    "n": 713,
-    "avg_r": 0.02,
-    "win_rate": 34.8
+    "n": 714,
+    "avg_r": 0.021,
+    "win_rate": 34.9
    },
    "confidence": "-1.15R over 1 trade: too early to say anything",
    "sent": false
@@ -1452,9 +1452,9 @@
     }
    },
    "backtest": {
-    "n": 734,
-    "avg_r": 0.01,
-    "win_rate": 33.4
+    "n": 735,
+    "avg_r": 0.009,
+    "win_rate": 33.3
    },
    "confidence": "-0.92R over 5 trades: too early to say anything",
    "sent": false
@@ -2764,9 +2764,9 @@
     }
    },
    "backtest": {
-    "n": 108,
-    "avg_r": 0.042,
-    "win_rate": 36.1
+    "n": 109,
+    "avg_r": 0.031,
+    "win_rate": 35.8
    },
    "confidence": "-1.06R over 2 trades: too early to say anything",
    "sent": false
@@ -3132,9 +3132,9 @@
     }
    },
    "backtest": {
-    "n": 100,
-    "avg_r": 0.08,
-    "win_rate": 34.0
+    "n": 101,
+    "avg_r": 0.069,
+    "win_rate": 33.7
    },
    "confidence": "-1.06R over 2 trades: too early to say anything",
    "sent": false
@@ -3638,9 +3638,9 @@
     }
    },
    "backtest": {
-    "n": 119,
-    "avg_r": 0.388,
-    "win_rate": 50.4
+    "n": 120,
+    "avg_r": 0.401,
+    "win_rate": 50.8
    },
    "confidence": "+0.49R over 6 trades: too early to say anything",
    "sent": true
@@ -3737,9 +3737,9 @@
     }
    },
    "backtest": {
-    "n": 182,
-    "avg_r": 0.283,
-    "win_rate": 45.6
+    "n": 183,
+    "avg_r": 0.293,
+    "win_rate": 45.9
    },
    "confidence": "+0.09R over 8 trades: too early to say anything",
    "sent": false
@@ -4111,7 +4111,7 @@
   },
   {
    "ok": true,
-   "text": "hourly scan: last run 2027-01-01 02:29 UTC"
+   "text": "hourly scan: last run 2027-01-01 03:43 UTC"
   },
   {
    "ok": true,
@@ -4119,7 +4119,7 @@
   },
   {
    "ok": true,
-   "text": "live watcher: last heartbeat 2027-01-01 00:30 UTC (42 min ago)"
+   "text": "live watcher: last heartbeat 2027-01-01 01:35 UTC (55 min ago)"
   },
   {
    "ok": true,
@@ -4166,9 +4166,9 @@
   "retired": [],
   "lines": [
    "P01-BREAKOUT-V1-FRETEST@1.0 4h (RETEST for false_breakout): +0.23R vs parent +0.19R, unseen +0.12R vs +0.12R - passed",
-   "P01-BREAKOUT-V2-FDISP-FNOTEXT@1.0 30m (NOTEXT for overextended_entry): +0.27R vs parent +0.05R, unseen +0.41R vs +0.19R - helped",
-   "P01-BREAKOUT-V2-FDISP-FRETEST@1.0 30m (RETEST for overextended_entry): +0.14R vs parent +0.05R, unseen +0.29R vs +0.19R - helped",
-   "P01-BREAKOUT-V2-FDISP@1.0 30m (DISP for false_breakout): +0.05R vs parent +0.01R, unseen +0.19R vs +0.12R - helped",
+   "P01-BREAKOUT-V2-FDISP-FNOTEXT@1.0 30m (NOTEXT for overextended_entry): +0.28R vs parent +0.05R, unseen +0.41R vs +0.18R - helped",
+   "P01-BREAKOUT-V2-FDISP-FRETEST@1.0 30m (RETEST for overextended_entry): +0.14R vs parent +0.05R, unseen +0.29R vs +0.18R - helped",
+   "P01-BREAKOUT-V2-FDISP@1.0 30m (DISP for false_breakout): +0.05R vs parent +0.01R, unseen +0.18R vs +0.12R - helped",
    "P01-BREAKOUT-V2-FRETEST@1.0 30m (RETEST for false_breakout): +0.07R vs parent +0.01R, unseen +0.17R vs +0.12R - helped",
    "repair record: RETEST helped 12 of 16, DISP helped 8 of 11, NOTEXT helped 6 of 6, RVOL helped 1 of 2, HTF helped 0 of 1"
   ]
@@ -4236,7 +4236,7 @@
     "caught": false
    }
   ],
-  "checked_utc": "2027-01-01 01:12",
+  "checked_utc": "2027-01-01 02:30",
   "lines": [
    "47 shock(s) this week, 40 sent to Telegram (the rest: over the daily cap, paused or /shock off)",
    "by kind: fast move 11, broke yesterday's high 10, broke yesterday's low 7, volume spike 27",
@@ -4362,7 +4362,7 @@
      "Recent third": -0.37133333333333335,
      "Extra 0.05R cost": -0.033375,
      "Model 10th percentile": -0.5480823060438619,
-     "Unseen backtest": 0.066
+     "Unseen backtest": 0.064
     }
    },
    {
@@ -4622,8 +4622,8 @@
      "Recent third": null,
      "Extra 0.05R cost": -1.079,
      "Model 10th percentile": null,
-     "Unseen backtest": 0.121,
-     "Cost stress backtest": -0.057
+     "Unseen backtest": 0.119,
+     "Cost stress backtest": -0.056
     }
    },
    {
@@ -4646,7 +4646,7 @@
      "Recent third": null,
      "Extra 0.05R cost": null,
      "Model 10th percentile": null,
-     "Unseen backtest": -0.107,
+     "Unseen backtest": -0.105,
      "Cost stress backtest": -0.178
     }
    },
@@ -4690,7 +4690,7 @@
      "Recent third": -0.06608333333333334,
      "Extra 0.05R cost": 0.11489285714285723,
      "Model 10th percentile": null,
-     "Unseen backtest": 0.29,
+     "Unseen backtest": 0.294,
      "Cost stress backtest": 0.14
     }
    },
@@ -4736,6 +4736,50 @@
      "Model 10th percentile": null,
      "Unseen backtest": 0.226,
      "Cost stress backtest": 0.308
+    }
+   },
+   {
+    "stage": "PAPER",
+    "key": "donchian_breakout-VEXIT-FDISP-S1-S1@1.0|4h",
+    "coin": "",
+    "proposal": null,
+    "n": 0,
+    "days": 0,
+    "verdict": "Collecting",
+    "reasons": [
+     "20 closes across 10 UTC days required"
+    ],
+    "checks": {
+     "Net per close": null,
+     "Mean across days": null,
+     "Without best day": null,
+     "Recent third": null,
+     "Extra 0.05R cost": null,
+     "Model 10th percentile": null,
+     "Unseen backtest": 0.149,
+     "Cost stress backtest": 0.198
+    }
+   },
+   {
+    "stage": "PAPER",
+    "key": "donchian_breakout-VEXIT-FDISP-S2@1.0|4h",
+    "coin": "",
+    "proposal": null,
+    "n": 14,
+    "days": 6,
+    "verdict": "Collecting",
+    "reasons": [
+     "20 closes across 10 UTC days required"
+    ],
+    "checks": {
+     "Net per close": -0.17985714285714285,
+     "Mean across days": -0.21766666666666665,
+     "Without best day": -0.7574,
+     "Recent third": -1.02625,
+     "Extra 0.05R cost": -0.26766666666666666,
+     "Model 10th percentile": null,
+     "Unseen backtest": 0.182,
+     "Cost stress backtest": 0.222
     }
    },
    {
@@ -4800,8 +4844,8 @@
      "Recent third": null,
      "Extra 0.05R cost": null,
      "Model 10th percentile": null,
-     "Unseen backtest": 0.334,
-     "Cost stress backtest": 0.312
+     "Unseen backtest": 0.324,
+     "Cost stress backtest": 0.309
     }
    },
    {
@@ -4822,8 +4866,8 @@
      "Recent third": null,
      "Extra 0.05R cost": null,
      "Model 10th percentile": null,
-     "Unseen backtest": 0.32,
-     "Cost stress backtest": 0.236
+     "Unseen backtest": 0.313,
+     "Cost stress backtest": 0.234
     }
    },
    {
@@ -4844,8 +4888,8 @@
      "Recent third": null,
      "Extra 0.05R cost": -0.636,
      "Model 10th percentile": null,
-     "Unseen backtest": 0.217,
-     "Cost stress backtest": 0.216
+     "Unseen backtest": 0.208,
+     "Cost stress backtest": 0.214
     }
    },
    {
@@ -4866,8 +4910,8 @@
      "Recent third": null,
      "Extra 0.05R cost": -1.0806666666666667,
      "Model 10th percentile": null,
-     "Unseen backtest": 0.159,
-     "Cost stress backtest": 0.23
+     "Unseen backtest": 0.154,
+     "Cost stress backtest": 0.229
     }
    },
    {
@@ -4888,8 +4932,8 @@
      "Recent third": null,
      "Extra 0.05R cost": null,
      "Model 10th percentile": null,
-     "Unseen backtest": 0.214,
-     "Cost stress backtest": 0.224
+     "Unseen backtest": 0.207,
+     "Cost stress backtest": 0.222
     }
    },
    {
@@ -4910,8 +4954,8 @@
      "Recent third": 0.8683333333333333,
      "Extra 0.05R cost": 1.0917777777777777,
      "Model 10th percentile": null,
-     "Unseen backtest": 0.247,
-     "Cost stress backtest": 0.211
+     "Unseen backtest": 0.241,
+     "Cost stress backtest": 0.209
     }
    },
    {

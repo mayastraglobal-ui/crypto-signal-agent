@@ -1,13 +1,13 @@
 # Weekly review · 2026-W53
 
-Made 2027-01-01 02:29 UTC by the hourly scan (engine/weekly_review.py). Forward Test Program only. Weekly totals cover 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
+Made 2027-01-01 03:43 UTC by the hourly scan (engine/weekly_review.py). Forward Test Program only. Weekly totals cover 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
 
 ## System check
 
 - ✅ nightly research ran on 7 of the last 7 days (last 2027-01-01 01:16 UTC)
-- ✅ hourly scan: last run 2027-01-01 02:29 UTC
+- ✅ hourly scan: last run 2027-01-01 03:43 UTC
 - ✅ program rotation: 93 of 93 strategy / timeframe tests re-tested in the last 7 days
-- ✅ live watcher: last heartbeat 2027-01-01 00:30 UTC (42 min ago)
+- ✅ live watcher: last heartbeat 2027-01-01 01:35 UTC (55 min ago)
 - ✅ TEST setups closed this week (GitHub record): 18
 
 ## Totals
@@ -54,9 +54,9 @@ Alert eligibility combines TEST, PAPER and LIVE with overlapping versions counte
 ## Failure Lab (repairs for the loss causes)
 
 - P01-BREAKOUT-V1-FRETEST@1.0 4h (RETEST for false_breakout): +0.23R vs parent +0.19R, unseen +0.12R vs +0.12R - passed
-- P01-BREAKOUT-V2-FDISP-FNOTEXT@1.0 30m (NOTEXT for overextended_entry): +0.27R vs parent +0.05R, unseen +0.41R vs +0.19R - helped
-- P01-BREAKOUT-V2-FDISP-FRETEST@1.0 30m (RETEST for overextended_entry): +0.14R vs parent +0.05R, unseen +0.29R vs +0.19R - helped
-- P01-BREAKOUT-V2-FDISP@1.0 30m (DISP for false_breakout): +0.05R vs parent +0.01R, unseen +0.19R vs +0.12R - helped
+- P01-BREAKOUT-V2-FDISP-FNOTEXT@1.0 30m (NOTEXT for overextended_entry): +0.28R vs parent +0.05R, unseen +0.41R vs +0.18R - helped
+- P01-BREAKOUT-V2-FDISP-FRETEST@1.0 30m (RETEST for overextended_entry): +0.14R vs parent +0.05R, unseen +0.29R vs +0.18R - helped
+- P01-BREAKOUT-V2-FDISP@1.0 30m (DISP for false_breakout): +0.05R vs parent +0.01R, unseen +0.18R vs +0.12R - helped
 - P01-BREAKOUT-V2-FRETEST@1.0 30m (RETEST for false_breakout): +0.07R vs parent +0.01R, unseen +0.17R vs +0.12R - helped
 - repair record: RETEST helped 12 of 16, DISP helped 8 of 11, NOTEXT helped 6 of 6, RVOL helped 1 of 2, HTF helped 0 of 1
 
@@ -90,7 +90,7 @@ Alert eligibility combines TEST, PAPER and LIVE with overlapping versions counte
 | P01-BREAKOUT-V2 | 30m | BTC | PAPER | ✅ yes | 1 | 0 | -1.03R | -1.01R | 0 (+0.0R) | +0.10R | -1.03R over 1 trade: too early to say anything |
 | P01-BREAKOUT-V1 | 4h | BTC | TEST | ✅ yes | 12 | 50 | +0.69R | +0.73R | 0 (+0.0R) | +0.38R | +0.69R over 12 trades: promising, not proven |
 | P01-BREAKOUT-V3 | 4h | XRP | TEST | ✅ yes | 8 | 62 | +1.17R | +1.21R | 0 (+0.0R) | +0.25R | +1.17R over 8 trades: too early to say anything |
-| P12-LEADER-V1 | 4h | ZEC | TEST | ✅ yes | 6 | 67 | +0.49R | +0.50R | 4 (+5.0R) | +0.39R | +0.49R over 6 trades: too early to say anything |
+| P12-LEADER-V1 | 4h | ZEC | TEST | ✅ yes | 6 | 67 | +0.49R | +0.50R | 4 (+5.0R) | +0.40R | +0.49R over 6 trades: too early to say anything |
 | P01-BREAKOUT-V1 | 4h | SUI | TEST | ✅ yes | 5 | 20 | -0.31R | -0.29R | 0 (+0.0R) | +0.18R | -0.31R over 5 trades: too early to say anything |
 | P01-BREAKOUT-V3 | 4h | SUI | TEST | ✅ yes | 4 | 25 | -0.20R | -0.17R | 0 (+0.0R) | +0.30R | -0.20R over 4 trades: too early to say anything |
 | P01-BREAKOUT-V4 | 4h | SUI | TEST | ✅ yes | 4 | 25 | -0.40R | -0.37R | 0 (+0.0R) | +0.23R | -0.40R over 4 trades: too early to say anything |
@@ -122,7 +122,7 @@ Alert eligibility combines TEST, PAPER and LIVE with overlapping versions counte
 | P01-BREAKOUT-V1 | 4h | ETH | TEST | silent | 8 | 25 | -0.35R | -0.32R | 0 (+0.0R) | +0.23R | -0.35R over 8 trades: too early to say anything |
 | P01-BREAKOUT-V5 | 30m | SUI | TEST | silent | 8 | 0 | -0.98R | -0.93R | 0 (+0.0R) | +0.01R | -0.98R over 8 trades: too early to say anything |
 | P07-SQUEEZE-RETEST-V2 | 30m | ETH | TEST | silent | 8 | 12 | -0.85R | -0.78R | 0 (+0.0R) | +0.03R | -0.85R over 8 trades: too early to say anything |
-| P12-LEADER-V3 | 1h | ZEC | TEST | silent | 8 | 38 | +0.09R | +0.12R | 1 (+2.0R) | +0.28R | +0.09R over 8 trades: too early to say anything |
+| P12-LEADER-V3 | 1h | ZEC | TEST | silent | 8 | 38 | +0.09R | +0.12R | 1 (+2.0R) | +0.29R | +0.09R over 8 trades: too early to say anything |
 | P01-BREAKOUT-V5 | 1h | SUI | TEST | silent | 7 | 14 | -0.57R | -0.55R | 0 (+0.0R) | +0.06R | -0.57R over 7 trades: too early to say anything |
 | P03-FIB-PULLBACK-V5 | 1h | SUI | TEST | silent | 7 | 43 | +0.23R | +0.27R | 0 (+0.0R) | +0.03R | +0.23R over 7 trades: too early to say anything |
 | P04-MACD-SUPERTREND-V2 | 30m | XRP | TEST | silent | 6 | 67 | +0.89R | +0.95R | 1 (-0.6R) | +0.17R | +0.89R over 6 trades: too early to say anything |
@@ -147,8 +147,8 @@ Alert eligibility combines TEST, PAPER and LIVE with overlapping versions counte
 | P04-MACD-SUPERTREND-V1 | 4h | ZEC | TEST | silent | 2 | 0 | -1.02R | -1.01R | 0 (+0.0R) | +0.12R | -1.02R over 2 trades: too early to say anything |
 | P04-MACD-SUPERTREND-V2 | 15m | XRP | TEST | silent | 2 | 0 | -1.07R | -0.94R | 2 (-2.1R) | +0.01R | -1.07R over 2 trades: too early to say anything |
 | P04-MACD-SUPERTREND-V2 | 1h | XRP | TEST | silent | 2 | 0 | -0.86R | -0.82R | 1 (-0.7R) | +0.06R | -0.86R over 2 trades: too early to say anything |
-| P07-SQUEEZE-RETEST-V1 | 4h | XRP | TEST | silent | 2 | 0 | -1.06R | -1.02R | 2 (-2.1R) | +0.04R | -1.06R over 2 trades: too early to say anything |
-| P07-SQUEEZE-RETEST-V4 | 4h | XRP | TEST | silent | 2 | 0 | -1.06R | -1.02R | 2 (-2.1R) | +0.08R | -1.06R over 2 trades: too early to say anything |
+| P07-SQUEEZE-RETEST-V1 | 4h | XRP | TEST | silent | 2 | 0 | -1.06R | -1.02R | 2 (-2.1R) | +0.03R | -1.06R over 2 trades: too early to say anything |
+| P07-SQUEEZE-RETEST-V4 | 4h | XRP | TEST | silent | 2 | 0 | -1.06R | -1.02R | 2 (-2.1R) | +0.07R | -1.06R over 2 trades: too early to say anything |
 | P08-SESSION-BREAKOUT-V2 | 30m | SUI | TEST | silent | 2 | 50 | +0.71R | +0.74R | 0 (+0.0R) | +0.10R | +0.71R over 2 trades: too early to say anything |
 | P12-LEADER-V1 | 4h | SUI | TEST | silent | 2 | 50 | -0.45R | -0.43R | 0 (+0.0R) | +0.01R | -0.45R over 2 trades: too early to say anything |
 | P12-LEADER-V3 | 1h | XRP | TEST | silent | 2 | 100 | +1.96R | +2.00R | 0 (+0.0R) | +0.07R | +1.96R over 2 trades: too early to say anything |
@@ -194,7 +194,7 @@ Net per close -0.149R · Mean across days -0.460R · Without best day -0.734R ·
 **Challenge** · 12 closes across 8 UTC signal days.
 Net per close at or below zero · Without best day at or below zero · Recent third at or below zero · Extra 0.05R cost at or below zero · Model 10th percentile at or below zero
 
-Net per close -0.184R · Mean across days +0.017R · Without best day -0.332R · Recent third -0.371R · Extra 0.05R cost -0.033R · Model 10th percentile -0.548R · Unseen backtest +0.066R
+Net per close -0.184R · Mean across days +0.017R · Without best day -0.332R · Recent third -0.371R · Extra 0.05R cost -0.033R · Model 10th percentile -0.548R · Unseen backtest +0.064R
 
 ### TEST · P01-BREAKOUT-V2@1.0 / 30m BTC
 
@@ -271,14 +271,14 @@ Net per close -1.031R · Mean across days -1.031R · Without best day unavailabl
 **Challenge** · 1 close across 1 UTC signal day.
 Cost stress backtest at or below zero · 20 closes across 10 UTC days required
 
-Net per close -1.029R · Mean across days -1.029R · Without best day unavailable · Recent third unavailable · Extra 0.05R cost -1.079R · Model 10th percentile unavailable · Unseen backtest +0.121R · Cost stress backtest -0.057R
+Net per close -1.029R · Mean across days -1.029R · Without best day unavailable · Recent third unavailable · Extra 0.05R cost -1.079R · Model 10th percentile unavailable · Unseen backtest +0.119R · Cost stress backtest -0.056R
 
 ### PAPER · P03-FIB-PULLBACK-V5@1.0 / 1h
 
 **Challenge** · 0 closes across 0 UTC signal days.
 Unseen backtest at or below zero · Cost stress backtest at or below zero · 20 closes across 10 UTC days required
 
-Net per close unavailable · Mean across days unavailable · Without best day unavailable · Recent third unavailable · Extra 0.05R cost unavailable · Model 10th percentile unavailable · Unseen backtest -0.107R · Cost stress backtest -0.178R
+Net per close unavailable · Mean across days unavailable · Without best day unavailable · Recent third unavailable · Extra 0.05R cost unavailable · Model 10th percentile unavailable · Unseen backtest -0.105R · Cost stress backtest -0.178R
 
 ### PAPER · P13-TURTLE-C@1.0 / 4h
 
@@ -292,7 +292,7 @@ Net per close unavailable · Mean across days unavailable · Without best day un
 **Collecting** · 14 closes across 7 UTC signal days.
 20 closes across 10 UTC days required
 
-Net per close +0.328R · Mean across days +0.165R · Without best day -0.219R · Recent third -0.066R · Extra 0.05R cost +0.115R · Model 10th percentile unavailable · Unseen backtest +0.290R · Cost stress backtest +0.140R
+Net per close +0.328R · Mean across days +0.165R · Without best day -0.219R · Recent third -0.066R · Extra 0.05R cost +0.115R · Model 10th percentile unavailable · Unseen backtest +0.294R · Cost stress backtest +0.140R
 
 ### PAPER · donchian_breakout-VEXIT-FDISP-FRETEST@1.0 / 4h
 
@@ -307,6 +307,20 @@ Net per close +0.337R · Mean across days +0.141R · Without best day -0.641R ·
 20 closes across 10 UTC days required
 
 Net per close -1.028R · Mean across days -1.028R · Without best day unavailable · Recent third unavailable · Extra 0.05R cost -1.078R · Model 10th percentile unavailable · Unseen backtest +0.226R · Cost stress backtest +0.308R
+
+### PAPER · donchian_breakout-VEXIT-FDISP-S1-S1@1.0 / 4h
+
+**Collecting** · 0 closes across 0 UTC signal days.
+20 closes across 10 UTC days required
+
+Net per close unavailable · Mean across days unavailable · Without best day unavailable · Recent third unavailable · Extra 0.05R cost unavailable · Model 10th percentile unavailable · Unseen backtest +0.149R · Cost stress backtest +0.198R
+
+### PAPER · donchian_breakout-VEXIT-FDISP-S2@1.0 / 4h
+
+**Collecting** · 14 closes across 6 UTC signal days.
+20 closes across 10 UTC days required
+
+Net per close -0.180R · Mean across days -0.218R · Without best day -0.757R · Recent third -1.026R · Extra 0.05R cost -0.268R · Model 10th percentile unavailable · Unseen backtest +0.182R · Cost stress backtest +0.222R
 
 ### LIVE · donchian_breakout-VEXIT-FDISP@1.0 / 4h
 
@@ -327,42 +341,42 @@ Net per close -0.261R · Mean across days -0.136R · Without best day -0.661R ·
 **Collecting** · 0 closes across 0 UTC signal days.
 20 closes across 10 UTC days required
 
-Net per close unavailable · Mean across days unavailable · Without best day unavailable · Recent third unavailable · Extra 0.05R cost unavailable · Model 10th percentile unavailable · Unseen backtest +0.334R · Cost stress backtest +0.312R
+Net per close unavailable · Mean across days unavailable · Without best day unavailable · Recent third unavailable · Extra 0.05R cost unavailable · Model 10th percentile unavailable · Unseen backtest +0.324R · Cost stress backtest +0.309R
 
 ### PAPER · donchian_breakout-VEXIT-S4-FDISP-S3@1.0 / 4h
 
 **Collecting** · 0 closes across 0 UTC signal days.
 20 closes across 10 UTC days required
 
-Net per close unavailable · Mean across days unavailable · Without best day unavailable · Recent third unavailable · Extra 0.05R cost unavailable · Model 10th percentile unavailable · Unseen backtest +0.320R · Cost stress backtest +0.236R
+Net per close unavailable · Mean across days unavailable · Without best day unavailable · Recent third unavailable · Extra 0.05R cost unavailable · Model 10th percentile unavailable · Unseen backtest +0.313R · Cost stress backtest +0.234R
 
 ### PAPER · donchian_breakout-VEXIT-S4-FRETEST-S3@1.0 / 4h
 
 **Collecting** · 1 close across 1 UTC signal day.
 20 closes across 10 UTC days required
 
-Net per close -0.586R · Mean across days -0.586R · Without best day unavailable · Recent third unavailable · Extra 0.05R cost -0.636R · Model 10th percentile unavailable · Unseen backtest +0.217R · Cost stress backtest +0.216R
+Net per close -0.586R · Mean across days -0.586R · Without best day unavailable · Recent third unavailable · Extra 0.05R cost -0.636R · Model 10th percentile unavailable · Unseen backtest +0.208R · Cost stress backtest +0.214R
 
 ### PAPER · donchian_breakout-VEXIT-S4-FRETEST-S4@1.0 / 4h
 
 **Collecting** · 3 closes across 1 UTC signal day.
 20 closes across 10 UTC days required
 
-Net per close -1.031R · Mean across days -1.031R · Without best day unavailable · Recent third unavailable · Extra 0.05R cost -1.081R · Model 10th percentile unavailable · Unseen backtest +0.159R · Cost stress backtest +0.230R
+Net per close -1.031R · Mean across days -1.031R · Without best day unavailable · Recent third unavailable · Extra 0.05R cost -1.081R · Model 10th percentile unavailable · Unseen backtest +0.154R · Cost stress backtest +0.229R
 
 ### PAPER · donchian_breakout-VEXIT-S4-FRETEST@1.0 / 4h
 
 **Collecting** · 0 closes across 0 UTC signal days.
 20 closes across 10 UTC days required
 
-Net per close unavailable · Mean across days unavailable · Without best day unavailable · Recent third unavailable · Extra 0.05R cost unavailable · Model 10th percentile unavailable · Unseen backtest +0.214R · Cost stress backtest +0.224R
+Net per close unavailable · Mean across days unavailable · Without best day unavailable · Recent third unavailable · Extra 0.05R cost unavailable · Model 10th percentile unavailable · Unseen backtest +0.207R · Cost stress backtest +0.222R
 
 ### PAPER · donchian_breakout-VEXIT-S4@1.1 / 4h
 
 **Collecting** · 8 closes across 3 UTC signal days.
 20 closes across 10 UTC days required
 
-Net per close +0.739R · Mean across days +1.142R · Without best day +1.001R · Recent third +0.868R · Extra 0.05R cost +1.092R · Model 10th percentile unavailable · Unseen backtest +0.247R · Cost stress backtest +0.211R
+Net per close +0.739R · Mean across days +1.142R · Without best day +1.001R · Recent third +0.868R · Extra 0.05R cost +1.092R · Model 10th percentile unavailable · Unseen backtest +0.241R · Cost stress backtest +0.209R
 
 ### LIVE · donchian_breakout-VEXIT@1.0 / 4h
 
