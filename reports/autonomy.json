@@ -1,6 +1,6 @@
 {
  "version": 1,
- "utc": "2027-01-01 06:12",
+ "utc": "2027-01-01 07:12",
  "cases": {},
  "started": "2026-12-22 09:13",
  "tasks": {
@@ -21,7 +21,12 @@
   }
  },
  "briefing_risk": "no veto",
- "issues": {},
+ "issues": {
+  "Telegram": {
+   "note": "check watcher connection",
+   "since": "2027-01-01 07:12"
+  }
+ },
  "events": [
   {
    "utc": "2026-12-22 09:13",
@@ -192,6 +197,11 @@
    "utc": "2026-12-31 16:12",
    "component": "ChatGPT daily",
    "note": "recovered"
+  },
+  {
+   "utc": "2027-01-01 07:12",
+   "component": "Telegram",
+   "note": "check watcher connection"
   }
  ],
  "trials": [
@@ -238,9 +248,9 @@
    "status": "waiting"
   }
  ],
- "scan": "2027-01-01 06:11",
+ "scan": "2027-01-01 07:11",
  "research": "2027-01-01 01:16",
- "watcher": "2027-01-01 05:45",
+ "watcher": "2027-01-01 06:50",
  "records": 122,
  "pending": 0,
  "days": 70,

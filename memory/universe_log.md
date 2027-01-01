@@ -2237,3 +2237,6 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 
 ## 2027-01-01 00:16 UTC
 - **EXCLUDED** STRK - 7-day average volume $29M < $50M; order book too thin: $70k within 1% (need $250k)
+
+## 2027-01-01 07:11 UTC
+- **FLAG** ZEC - possible wash volume: 24h volume is 1,097x the 1% order-book depth (flag only, not excluded)

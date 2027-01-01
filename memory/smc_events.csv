@@ -61421,3 +61421,29 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2027-01-01 05:00,SOL,30m,FVG_FILLED,bull,,59.86,60.0,,Asia,1h,RANGE,,smc-1.0,Binance
 2027-01-01 04:45,SOL,15m,FVG_FILLED,bull,,59.86,59.96,,Asia,1h,RANGE,,smc-1.0,Binance
 2027-01-01 05:30,ETH,15m,FVG,bull,,1590.79,1591.91,0.267,,1h,UNCLEAR,,smc-1.0,Binance
+2027-01-01 07:00,BTC,30m,SWEEP,bear,49414.48,,,0.207,,1h,UNCLEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
+2027-01-01 07:00,BTC,30m,FVG,bull,,49188.0,49341.8,0.809,,1h,UNCLEAR,,smc-1.0,Binance
+2027-01-01 06:45,BTC,15m,SWEEP,bear,49414.48,,,0.375,,1h,TRANSITION,buy-side liquidity swept (swing high),smc-1.0,Binance
+2027-01-01 06:45,BTC,15m,FVG,bull,,49236.13,49341.8,0.974,,1h,TRANSITION,,smc-1.0,Binance
+2027-01-01 06:30,ETH,30m,WEAK_BREAK,bull,1597.26,,,0.568,,1h,RANGE,no displacement,smc-1.0,Binance
+2027-01-01 06:30,ETH,30m,FVG_FILLED,bear,,1596.03,1599.53,,,1h,RANGE,,smc-1.0,Binance
+2027-01-01 07:00,ETH,30m,FVG,bull,,1595.17,1601.11,0.835,,1h,RANGE,,smc-1.0,Binance
+2027-01-01 06:30,ETH,15m,BOS,bull,1597.26,,,1.023,,1h,RANGE,with displacement,smc-1.0,Binance
+2027-01-01 06:30,ETH,15m,ORDER_BLOCK,bull,,1593.07,1595.17,,,1h,RANGE,last bearish candle before the displacement,smc-1.0,Binance
+2027-01-01 06:30,ETH,15m,FVG_RETRACE,bear,,1598.33,1600.0,,,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2027-01-01 06:30,ETH,15m,FVG_FILLED,bear,,1598.33,1600.0,,,1h,RANGE,,smc-1.0,Binance
+2027-01-01 06:45,ETH,15m,SWEEP,bear,1604.25,,,0.31,,1h,RANGE,buy-side liquidity swept (swing high),smc-1.0,Binance
+2027-01-01 06:45,ETH,15m,FVG,bull,,1597.01,1601.11,0.968,,1h,RANGE,,smc-1.0,Binance
+2027-01-01 06:30,SOL,15m,SWEEP,bear,60.07,,,0.442,,1h,RANGE,buy-side liquidity swept (swing high),smc-1.0,Binance
+2027-01-01 06:45,SOL,15m,WEAK_BREAK,bull,60.07,,,0.162,,1h,RANGE,no displacement,smc-1.0,Binance
+2027-01-01 07:00,XRP,30m,SWEEP,bear,0.7437,,,0.203,,1h,TRANSITION,buy-side liquidity swept (swing high),smc-1.0,Binance
+2027-01-01 07:00,XRP,30m,FVG,bull,,0.7412,0.7423,0.381,,1h,TRANSITION,,smc-1.0,Binance
+2027-01-01 06:30,XRP,15m,FVG,bull,,0.7406,0.7416,0.626,,1h,TRANSITION,,smc-1.0,Binance
+2027-01-01 06:45,XRP,15m,SWEEP,bear,0.7437,,,0.251,,1h,TRANSITION,buy-side liquidity swept (swing high),smc-1.0,Binance
+2027-01-01 06:30,ZEC,30m,WEAK_BREAK,bull,1012.8,,,0.401,,1h,TRANSITION,no displacement,smc-1.0,Binance
+2027-01-01 07:00,ZEC,30m,FVG,bull,,1011.7,1016.9,0.414,,1h,TRANSITION,,smc-1.0,Binance
+2027-01-01 06:15,ZEC,15m,SWEEP,bear,1012.8,,,0.231,,1h,TRANSITION,buy-side liquidity swept (equal highs),smc-1.0,Binance
+2027-01-01 06:30,ZEC,15m,BOS,bull,1012.3,,,0.773,,1h,TRANSITION,no displacement,smc-1.0,Binance
+2027-01-01 06:45,ZEC,15m,SWEEP,bear,1022.3,,,0.602,,1h,TRANSITION,buy-side liquidity swept (swing high),smc-1.0,Binance
+2027-01-01 06:45,ZEC,15m,FVG,bull,,1014.5,1017.8,0.435,,1h,TRANSITION,,smc-1.0,Binance
+2027-01-01 07:00,ZEC,15m,FVG_RETRACE,bull,,1014.5,1017.8,,,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
