@@ -61782,3 +61782,83 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2027-01-01 20:45,XRP,15m,BREAKER_RETEST,bear,,0.7488,0.7512,,,1h,RANGE,failed order block retested from the other side,smc-1.0,Binance
 2027-01-01 20:45,XRP,15m,FVG,bear,,0.749,0.7501,0.499,,1h,RANGE,,smc-1.0,Binance
 2027-01-01 21:00,XRP,15m,FVG_RETRACE,bear,,0.749,0.7501,,,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2027-01-01 22:00,BTC,1h,SWEEP,bull,47676.34,,,0.643,,4h,RANGE,"sell-side liquidity swept (equal lows, swing low)",smc-1.0,Binance
+2027-01-01 22:00,BTC,1h,BOS,bear,48611.0,,,2.421,,4h,RANGE,with displacement,smc-1.0,Binance
+2027-01-01 22:00,BTC,1h,ORDER_BLOCK,bear,,48950.01,49169.66,,,4h,RANGE,last bullish candle before the displacement,smc-1.0,Binance
+2027-01-01 22:00,BTC,1h,OB_INVALID,bull,,47864.64,48373.6,,,4h,RANGE,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2027-01-01 22:00,BTC,1h,OB_INVALID,bull,,48270.04,48480.0,,,4h,RANGE,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2027-01-01 22:00,BTC,1h,FVG_RETRACE,bull,,47296.92,47546.5,,,4h,RANGE,first retrace into the gap,smc-1.0,Binance
+2027-01-01 22:00,BTC,1h,FVG_FILLED,bull,,48108.29,48550.0,,,4h,RANGE,,smc-1.0,Binance
+2027-01-01 22:00,BTC,1h,FVG_FILLED,bull,,48480.0,48805.05,,,4h,RANGE,,smc-1.0,Binance
+2027-01-01 21:30,BTC,30m,BOS,bear,48611.0,,,3.355,,1h,UNCLEAR,with displacement,smc-1.0,Binance
+2027-01-01 21:30,BTC,30m,ORDER_BLOCK,bear,,48950.01,49117.21,,,1h,UNCLEAR,last bullish candle before the displacement,smc-1.0,Binance
+2027-01-01 21:30,BTC,30m,OB_RETEST,bull,,47895.04,48000.0,,,1h,UNCLEAR,first return into the order block,smc-1.0,Binance
+2027-01-01 21:30,BTC,30m,FVG_FILLED,bull,,48000.0,48518.19,,,1h,UNCLEAR,,smc-1.0,Binance
+2027-01-01 21:30,BTC,30m,FVG_FILLED,bull,,48409.49,48690.13,,,1h,UNCLEAR,,smc-1.0,Binance
+2027-01-01 22:00,BTC,30m,SWEEP,bull,47676.34,,,0.744,,1h,UNCLEAR,sell-side liquidity swept (equal lows),smc-1.0,Binance
+2027-01-01 22:00,BTC,30m,OB_INVALID,bull,,47895.04,48000.0,,,1h,UNCLEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2027-01-01 22:00,BTC,30m,FVG_FILLED,bull,,47488.5,47604.82,,,1h,UNCLEAR,,smc-1.0,Binance
+2027-01-01 22:00,BTC,30m,FVG,bear,,48119.55,48698.54,1.937,,1h,UNCLEAR,,smc-1.0,Binance
+2027-01-01 21:15,BTC,15m,OB_RETEST,bull,,48270.04,48344.61,,,1h,UNCLEAR,first return into the order block,smc-1.0,Binance
+2027-01-01 21:15,BTC,15m,FVG_FILLED,bull,,48459.45,48713.3,,,1h,UNCLEAR,,smc-1.0,Binance
+2027-01-01 21:30,BTC,15m,OB_RETEST,bull,,47895.04,47977.96,,,1h,UNCLEAR,first return into the order block,smc-1.0,Binance
+2027-01-01 21:30,BTC,15m,OB_INVALID,bull,,48270.04,48344.61,,,1h,UNCLEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2027-01-01 21:30,BTC,15m,FVG_FILLED,bull,,47977.96,48398.7,,,1h,UNCLEAR,,smc-1.0,Binance
+2027-01-01 21:30,BTC,15m,FVG,bear,,48480.83,48698.54,1.046,,1h,UNCLEAR,,smc-1.0,Binance
+2027-01-01 21:45,BTC,15m,SWEEP,bull,47546.5,,,0.35,,1h,UNCLEAR,"sell-side liquidity swept (equal lows, swing low)",smc-1.0,Binance
+2027-01-01 21:45,BTC,15m,OB_INVALID,bull,,47895.04,47977.96,,,1h,UNCLEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2027-01-01 21:45,BTC,15m,FVG,bear,,48119.55,48335.7,0.903,,1h,UNCLEAR,,smc-1.0,Binance
+2027-01-01 22:00,ETH,1h,BOS,bear,1598.0,,,2.221,,4h,RANGE,with displacement,smc-1.0,Binance
+2027-01-01 22:00,ETH,1h,ORDER_BLOCK,bear,,1615.41,1629.6,,,4h,RANGE,last bullish candle before the displacement,smc-1.0,Binance
+2027-01-01 22:00,ETH,1h,OB_RETEST,bull,,1557.8,1567.3,,,4h,RANGE,first return into the order block,smc-1.0,Binance
+2027-01-01 22:00,ETH,1h,FVG,bear,,1605.54,1610.0,0.318,,4h,RANGE,,smc-1.0,Binance
+2027-01-01 21:30,ETH,30m,BOS,bear,1598.0,,,3.522,,1h,WEAK_BULL,with displacement,smc-1.0,Binance
+2027-01-01 21:30,ETH,30m,ORDER_BLOCK,bear,,1615.41,1629.6,,,1h,WEAK_BULL,last bullish candle before the displacement,smc-1.0,Binance
+2027-01-01 21:30,ETH,30m,OB_INVALID,bull,,1579.32,1590.96,,,1h,WEAK_BULL,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2027-01-01 21:30,ETH,30m,FVG_FILLED,bull,,1595.17,1601.11,,,1h,WEAK_BULL,,smc-1.0,Binance
+2027-01-01 22:00,ETH,30m,FVG,bear,,1578.15,1600.58,2.087,,1h,UNCLEAR,,smc-1.0,Binance
+2027-01-01 21:15,ETH,15m,SWEEP,bull,1586.08,,,0.302,,1h,WEAK_BULL,sell-side liquidity swept (equal lows),smc-1.0,Binance
+2027-01-01 21:15,ETH,15m,OB_INVALID,bull,,1593.07,1595.17,,,1h,WEAK_BULL,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2027-01-01 21:15,ETH,15m,FVG_RETRACE,bull,,1590.79,1591.91,,,1h,WEAK_BULL,first retrace into the gap,smc-1.0,Binance
+2027-01-01 21:15,ETH,15m,FVG_FILLED,bull,,1590.79,1591.91,,,1h,WEAK_BULL,,smc-1.0,Binance
+2027-01-01 21:30,ETH,15m,OB_RETEST,bull,,1557.8,1562.89,,,1h,WEAK_BULL,first return into the order block,smc-1.0,Binance
+2027-01-01 21:30,ETH,15m,FVG_FILLED,bull,,1576.93,1584.76,,,1h,WEAK_BULL,,smc-1.0,Binance
+2027-01-01 21:30,ETH,15m,FVG,bear,,1589.57,1600.58,1.391,,1h,WEAK_BULL,,smc-1.0,Binance
+2027-01-01 21:45,ETH,15m,FVG_FILLED,bull,,1562.13,1565.56,,,1h,WEAK_BULL,,smc-1.0,Binance
+2027-01-01 21:45,ETH,15m,FVG,bear,,1578.15,1584.47,0.736,,1h,WEAK_BULL,,smc-1.0,Binance
+2027-01-01 22:00,SOL,1h,BOS,bear,60.05,,,1.127,,4h,RANGE,with displacement,smc-1.0,Binance
+2027-01-01 22:00,SOL,1h,ORDER_BLOCK,bear,,60.55,60.97,,,4h,RANGE,last bullish candle before the displacement,smc-1.0,Binance
+2027-01-01 22:00,SOL,1h,OB_RETEST,bull,,58.69,59.04,,,4h,RANGE,first return into the order block,smc-1.0,Binance
+2027-01-01 21:30,SOL,30m,BOS,bear,60.05,,,2.141,,1h,WEAK_BULL,with displacement,smc-1.0,Binance
+2027-01-01 21:30,SOL,30m,ORDER_BLOCK,bear,,60.74,60.97,,,1h,WEAK_BULL,last bullish candle before the displacement,smc-1.0,Binance
+2027-01-01 22:00,SOL,30m,SWEEP,bull,59.05,,,0.121,,1h,RANGE,"sell-side liquidity swept (PDL, equal lows)",smc-1.0,Binance
+2027-01-01 22:00,SOL,30m,FVG,bear,,59.61,60.26,1.517,,1h,RANGE,,smc-1.0,Binance
+2027-01-01 21:15,SOL,15m,SWEEP,bull,59.79,,,0.343,,1h,WEAK_BULL,"sell-side liquidity swept (equal lows, swing low)",smc-1.0,Binance
+2027-01-01 21:30,SOL,15m,SWEEP,bull,59.25,,,0.584,,1h,WEAK_BULL,sell-side liquidity swept (swing low),smc-1.0,Binance
+2027-01-01 21:30,SOL,15m,FVG,bear,,59.9,60.26,1.152,,1h,WEAK_BULL,,smc-1.0,Binance
+2027-01-01 21:45,SOL,15m,SWEEP,bull,59.05,,,0.16,,1h,WEAK_BULL,"sell-side liquidity swept (PDL, equal lows)",smc-1.0,Binance
+2027-01-01 21:45,SOL,15m,FVG,bear,,59.61,59.71,0.3,,1h,WEAK_BULL,,smc-1.0,Binance
+2027-01-01 22:00,XRP,1h,SWEEP,bull,0.7376,,,0.679,,4h,UNCLEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2027-01-01 22:00,XRP,1h,BOS,bear,0.7406,,,0.288,,4h,UNCLEAR,with displacement,smc-1.0,Binance
+2027-01-01 22:00,XRP,1h,ORDER_BLOCK,bear,,0.75,0.7536,,,4h,UNCLEAR,last bullish candle before the displacement,smc-1.0,Binance
+2027-01-01 22:00,XRP,1h,FVG,bear,,0.7479,0.75,0.383,,4h,UNCLEAR,,smc-1.0,Binance
+2027-01-01 21:30,XRP,30m,SWEEP,bull,0.7376,,,0.557,,1h,RANGE,"sell-side liquidity swept (equal lows, swing low)",smc-1.0,Binance
+2027-01-01 21:30,XRP,30m,CHOCH,bear,0.7406,,,0.681,,1h,RANGE,with displacement,smc-1.0,Binance
+2027-01-01 21:30,XRP,30m,ORDER_BLOCK,bear,,0.7511,0.7536,,,1h,RANGE,last bullish candle before the displacement,smc-1.0,Binance
+2027-01-01 22:00,XRP,30m,FVG,bear,,0.7405,0.7454,1.215,,1h,RANGE,,smc-1.0,Binance
+2027-01-01 21:15,XRP,15m,FVG_FILLED,bull,,0.7449,0.7458,,,1h,RANGE,,smc-1.0,Binance
+2027-01-01 21:30,XRP,15m,SWEEP,bull,0.7376,,,0.686,,1h,RANGE,sell-side liquidity swept (swing low),smc-1.0,Binance
+2027-01-01 21:30,XRP,15m,FVG,bear,,0.7435,0.7454,0.636,,1h,RANGE,,smc-1.0,Binance
+2027-01-01 21:45,XRP,15m,SWEEP,bull,0.7352,,,0.301,,1h,RANGE,sell-side liquidity swept (swing low),smc-1.0,Binance
+2027-01-01 21:45,XRP,15m,FVG,bear,,0.7405,0.7416,0.342,,1h,RANGE,,smc-1.0,Binance
+2027-01-01 22:00,ZEC,1h,SWEEP,bull,1005.0,,,0.484,,4h,STRONG_BULL,sell-side liquidity swept (swing low),smc-1.0,Binance
+2027-01-01 21:30,ZEC,30m,SWEEP,bull,1005.0,,,0.739,,1h,WEAK_BULL,sell-side liquidity swept (swing low),smc-1.0,Binance
+2027-01-01 21:30,ZEC,30m,CHOCH,bear,1015.8,,,0.791,,1h,WEAK_BULL,with displacement,smc-1.0,Binance
+2027-01-01 21:30,ZEC,30m,ORDER_BLOCK,bear,,1027.2,1036.0,,,1h,WEAK_BULL,last bullish candle before the displacement,smc-1.0,Binance
+2027-01-01 22:00,ZEC,30m,FVG,bear,,1014.3,1018.6,0.334,,1h,WEAK_BULL,,smc-1.0,Binance
+2027-01-01 21:15,ZEC,15m,CHOCH,bear,1015.8,,,0.084,,1h,WEAK_BULL,with displacement,smc-1.0,Binance
+2027-01-01 21:15,ZEC,15m,ORDER_BLOCK,bear,,1022.2,1026.2,,,1h,WEAK_BULL,last bullish candle before the displacement,smc-1.0,Binance
+2027-01-01 21:30,ZEC,15m,SWEEP,bull,1005.0,,,0.983,,1h,WEAK_BULL,sell-side liquidity swept (swing low),smc-1.0,Binance
+2027-01-01 21:30,ZEC,15m,FVG_FILLED,bull,,998.9,1003.3,,,1h,WEAK_BULL,,smc-1.0,Binance
+2027-01-01 21:45,ZEC,15m,OB_INVALID,bull,,1005.0,1018.8,,,1h,WEAK_BULL,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2027-01-01 22:00,ZEC,15m,BREAKER_RETEST,bear,,1005.0,1018.8,,,1h,WEAK_BULL,failed order block retested from the other side,smc-1.0,Binance
