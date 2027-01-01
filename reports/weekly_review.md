@@ -1,20 +1,20 @@
 # Weekly review · 2026-W53
 
-Made 2027-01-01 03:43 UTC by the hourly scan (engine/weekly_review.py). Forward Test Program only. Weekly totals cover 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
+Made 2027-01-01 04:12 UTC by the hourly scan (engine/weekly_review.py). Forward Test Program only. Weekly totals cover 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
 
 ## System check
 
 - ✅ nightly research ran on 7 of the last 7 days (last 2027-01-01 01:16 UTC)
-- ✅ hourly scan: last run 2027-01-01 03:43 UTC
+- ✅ hourly scan: last run 2027-01-01 04:12 UTC
 - ✅ program rotation: 93 of 93 strategy / timeframe tests re-tested in the last 7 days
-- ✅ live watcher: last heartbeat 2027-01-01 01:35 UTC (55 min ago)
-- ✅ TEST setups closed this week (GitHub record): 18
+- ✅ live watcher: last heartbeat 2027-01-01 03:40 UTC (4 min ago)
+- ✅ TEST setups closed this week (GitHub record): 16
 
 ## Totals
 
-- **Your alerts** (setups that could reach your Telegram): 75 closed since the start, +0.44R a trade; this week 5 (+4.12R)
+- **Your alerts** (setups that could reach your Telegram): 75 closed since the start, +0.44R a trade; this week 3 (+2.98R)
 - Silent research records (strategies NOT sent to you, kept to check the research): 312 closed, +0.01R a trade; this week 13 (-9.34R)
-- TEST: 372 closed setups since the start, +0.08R a trade; this week 18 (-5.22R) (both groups)
+- TEST: 372 closed setups since the start, +0.08R a trade; this week 16 (-6.36R) (both groups)
 - PAPER: 15 closed signals, +0.24R a trade; this week 0 (+0.00R)
 
 ## Promote to 🟡 PAPER (your tap)
@@ -90,14 +90,14 @@ Alert eligibility combines TEST, PAPER and LIVE with overlapping versions counte
 | P01-BREAKOUT-V2 | 30m | BTC | PAPER | ✅ yes | 1 | 0 | -1.03R | -1.01R | 0 (+0.0R) | +0.10R | -1.03R over 1 trade: too early to say anything |
 | P01-BREAKOUT-V1 | 4h | BTC | TEST | ✅ yes | 12 | 50 | +0.69R | +0.73R | 0 (+0.0R) | +0.38R | +0.69R over 12 trades: promising, not proven |
 | P01-BREAKOUT-V3 | 4h | XRP | TEST | ✅ yes | 8 | 62 | +1.17R | +1.21R | 0 (+0.0R) | +0.25R | +1.17R over 8 trades: too early to say anything |
-| P12-LEADER-V1 | 4h | ZEC | TEST | ✅ yes | 6 | 67 | +0.49R | +0.50R | 4 (+5.0R) | +0.40R | +0.49R over 6 trades: too early to say anything |
+| P12-LEADER-V1 | 4h | ZEC | TEST | ✅ yes | 6 | 67 | +0.49R | +0.50R | 3 (+3.0R) | +0.40R | +0.49R over 6 trades: too early to say anything |
 | P01-BREAKOUT-V1 | 4h | SUI | TEST | ✅ yes | 5 | 20 | -0.31R | -0.29R | 0 (+0.0R) | +0.18R | -0.31R over 5 trades: too early to say anything |
 | P01-BREAKOUT-V3 | 4h | SUI | TEST | ✅ yes | 4 | 25 | -0.20R | -0.17R | 0 (+0.0R) | +0.30R | -0.20R over 4 trades: too early to say anything |
 | P01-BREAKOUT-V4 | 4h | SUI | TEST | ✅ yes | 4 | 25 | -0.40R | -0.37R | 0 (+0.0R) | +0.23R | -0.40R over 4 trades: too early to say anything |
 | P01-BREAKOUT-V3 | 4h | BTC | TEST | ✅ yes | 3 | 0 | -0.84R | -0.81R | 0 (+0.0R) | +0.54R | -0.84R over 3 trades: too early to say anything |
 | P07-SQUEEZE-RETEST-V1 | 4h | BTC | TEST | ✅ yes | 3 | 67 | +1.28R | +1.32R | 0 (+0.0R) | +0.26R | +1.28R over 3 trades: too early to say anything |
 | P01-BREAKOUT-V1 | 4h | SOL | TEST | ✅ yes | 2 | 50 | -0.09R | -0.06R | 0 (+0.0R) | +0.32R | -0.09R over 2 trades: too early to say anything |
-| P01-BREAKOUT-V4 | 4h | BNB | TEST | ✅ yes | 2 | 50 | +0.48R | +0.54R | 1 (-0.8R) | +0.19R | +0.48R over 2 trades: too early to say anything |
+| P01-BREAKOUT-V4 | 4h | BNB | TEST | ✅ yes | 2 | 50 | +0.48R | +0.54R | 0 (+0.0R) | +0.19R | +0.48R over 2 trades: too early to say anything |
 | P01-BREAKOUT-V4 | 4h | SOL | TEST | ✅ yes | 2 | 50 | +0.23R | +0.27R | 0 (+0.0R) | +0.33R | +0.23R over 2 trades: too early to say anything |
 | P07-SQUEEZE-RETEST-V3 | 4h | BTC | TEST | ✅ yes | 2 | 100 | +2.47R | +2.50R | 0 (+0.0R) | +0.46R | +2.47R over 2 trades: too early to say anything |
 | P01-BREAKOUT-V1 | 4h | BNB | TEST | ✅ yes | 1 | 0 | -0.00R | +0.04R | 0 (+0.0R) | +0.16R | -0.00R over 1 trade: too early to say anything |
