@@ -1,6 +1,6 @@
 # Scanner intelligence
 
-## Scanner intelligence · 7 days · report 2027-01-01 08:12 UTC
+## Scanner intelligence · 7 days · report 2027-01-01 09:12 UTC
 
 - Experimental net R and chance of positive R if filled. Ranked within a trigger minute.
 - Research only. These are scanner models and may have expired or closed.
@@ -13,7 +13,6 @@
 - VALIDATION · 22 training minutes / 15 days · training minimum met
 - Latest tree comparison · learning
 - 12-31 03:59 · ZEC LONG P12-LEADER-V2@1.0 4h · +0.84R · 66% · OPEN
-- 12-25 07:59 · ZEC LONG P12-LEADER-V2@1.0 4h · -0.20R · 46% · time
 - TEST · 179 training minutes / 54 days · training minimum met
 - Latest tree comparison · shadow
 - 12-30 23:59 · ZEC LONG P12-LEADER-V1@1.0 4h · +0.02R · 53% · TP1
@@ -25,11 +24,10 @@
 - 12-29 15:59 · XRP SHORT P07-SQUEEZE-RETEST-V1@1.0 4h · +0.27R · 20% · SL
 - 12-29 15:59 · XRP SHORT P07-SQUEEZE-RETEST-V4@1.0 4h · +0.09R · 19% · SL
 - 12-29 15:44 · XRP SHORT P04-MACD-SUPERTREND-V2@1.0 15m · +1.24R · 44% · exit-rule
-- 12-25 07:59 · XRP LONG P04-MACD-SUPERTREND-V5@1.0 30m · -0.24R · 41% · exit-rule
 - Small samples can mislead. No change to signals, orders or approvals.
 - /intelligence check · /intelligence replay
 
-## Forward check · report 2027-01-01 08:12 UTC
+## Forward check · report 2027-01-01 09:12 UTC
 
 - Lower errors are better. Calibration counts are filled models.
 - Linear = ridge and logistic. Tree and blend are research only.
@@ -60,7 +58,7 @@
 - Predicted → observed · 27% → 53% (9), 44% → 35% (12)
 - Small samples can mislead. No change to signals, orders or approvals.
 
-## Historical replay · frozen 2026-12-21 17:12 UTC · report 2027-01-01 08:12 UTC
+## Historical replay · frozen 2026-12-21 17:12 UTC · report 2027-01-01 09:12 UTC
 
 - Lower errors are better. Calibration counts are filled models.
 - Linear = ridge and logistic. Tree and blend are research only.
