@@ -1,41 +1,41 @@
 {
- "utc": "2027-01-01 20:09",
+ "utc": "2027-01-01 21:11",
  "verdict": {
-  "code": "RANGE",
-  "icon": "\ud83c\udf25",
-  "title": "Range day",
-  "meaning": "No trend: price moves sideways between levels on 4H and 1H.",
+  "code": "CHOPPY",
+  "icon": "\ud83c\udf2b",
+  "title": "Choppy - stay out",
+  "meaning": "The timeframes disagree (for example 1D up, 1H down). Longs and shorts both get stopped out.",
   "fits": [
-   "waiting - the trend strategies don't trade a range"
+   "waiting until 1D, 4H and 1H agree - no trade is the right trade"
   ],
   "avoid": [
-   "breakout trades without a retest",
-   "trend trades"
+   "any trade",
+   "trading on feeling or headlines"
   ]
  },
  "breadth": {
-  "UP": 0,
+  "UP": 1,
   "DOWN": 0,
-  "RANGE": 1,
+  "RANGE": 0,
   "CHOPPY": 4
  },
  "coins": [
   {
    "coin": "BTC",
-   "verdict": "RANGE",
+   "verdict": "CHOPPY",
    "permission": "NO TRADE",
-   "turning": null,
-   "why": "timeframes disagree (1D WEAK_BEAR, 4H RANGE, 1H RANGE)",
+   "turning": "down",
+   "why": "timeframes disagree (1D WEAK_BEAR, 4H RANGE, 1H UNCLEAR)",
    "labels": {
     "1w": "WEAK_BEAR",
     "1d": "WEAK_BEAR",
     "4h": "RANGE",
-    "1h": "RANGE"
+    "1h": "UNCLEAR"
    },
    "adx": {
     "1d": 24.0,
     "4h": 15.0,
-    "1h": 20.0
+    "1h": 21.0
    },
    "vol": {
     "atr_pct": 4.49,
@@ -64,10 +64,10 @@
    },
    "crowd": {
     "funding_pct": 0.0023,
-    "oi_24h_pct": 1.0,
+    "oi_24h_pct": 0.4,
     "label": "neutral"
    },
-   "change_24h": -0.32
+   "change_24h": -1.64
   },
   {
    "coin": "ETH",
@@ -84,7 +84,7 @@
    "adx": {
     "1d": 19.0,
     "4h": 16.0,
-    "1h": 21.0
+    "1h": 19.0
    },
    "vol": {
     "atr_pct": 4.83,
@@ -113,10 +113,10 @@
    },
    "crowd": {
     "funding_pct": 0.0,
-    "oi_24h_pct": 4.0,
+    "oi_24h_pct": 4.2,
     "label": "neutral"
    },
-   "change_24h": 1.53
+   "change_24h": 0.04
   },
   {
    "coin": "SOL",
@@ -133,7 +133,7 @@
    "adx": {
     "1d": 20.0,
     "4h": 19.0,
-    "1h": 13.0
+    "1h": 12.0
    },
    "vol": {
     "atr_pct": 5.01,
@@ -162,10 +162,10 @@
    },
    "crowd": {
     "funding_pct": -0.0006,
-    "oi_24h_pct": 1.6,
+    "oi_24h_pct": 1.4,
     "label": "neutral"
    },
-   "change_24h": 2.37
+   "change_24h": 0.45
   },
   {
    "coin": "XRP",
@@ -182,7 +182,7 @@
    "adx": {
     "1d": 22.0,
     "4h": 23.0,
-    "1h": 16.0
+    "1h": 15.0
    },
    "vol": {
     "atr_pct": 4.73,
@@ -211,27 +211,27 @@
    },
    "crowd": {
     "funding_pct": -0.001,
-    "oi_24h_pct": 3.0,
+    "oi_24h_pct": 1.8,
     "label": "neutral"
    },
-   "change_24h": 1.43
+   "change_24h": 0.38
   },
   {
    "coin": "ZEC",
-   "verdict": "CHOPPY",
-   "permission": "NO TRADE",
+   "verdict": "UP",
+   "permission": "LONG allowed",
    "turning": null,
-   "why": "timeframes disagree (1D UNCLEAR, 4H STRONG_BULL, 1H RANGE)",
+   "why": "4H/1H bullish, 1W UNCLEAR",
    "labels": {
     "1w": "UNCLEAR",
     "1d": "UNCLEAR",
     "4h": "STRONG_BULL",
-    "1h": "RANGE"
+    "1h": "WEAK_BULL"
    },
    "adx": {
     "1d": 24.0,
     "4h": 53.0,
-    "1h": 19.0
+    "1h": 18.0
    },
    "vol": {
     "atr_pct": 8.46,
@@ -260,30 +260,30 @@
    },
    "crowd": {
     "funding_pct": 0.01,
-    "oi_24h_pct": 6.1,
+    "oi_24h_pct": 4.8,
     "label": "neutral"
    },
-   "change_24h": 0.13
+   "change_24h": -1.86
   }
  ],
- "alts_vs_btc_24h": 1.8,
+ "alts_vs_btc_24h": 1.85,
  "fear_greed": {
   "value": 19,
   "label": "Extreme Fear",
   "yesterday": 19
  },
  "btc_dominance": {
-  "pct": 54.151,
-  "utc": "2027-01-01 20:09",
-  "ch24": -0.33,
-  "ch7": -0.28,
+  "pct": 54.004,
+  "utc": "2027-01-01 21:11",
+  "ch24": -0.47,
+  "ch7": -0.44,
   "read": "BTC down + BTC.D down: altcoins falling less than BTC"
  },
  "events": [
   {
    "start_utc": "2027-01-08 13:30",
    "name": "US jobs report / Employment Situation (Dec data)",
-   "hours": 161.3
+   "hours": 160.3
   }
  ],
  "blackout_now": [],
@@ -298,5 +298,5 @@
   "min_similar": 30
  },
  "note": "Explains the market. It never creates a signal and never changes a rule, a size or an approval.",
- "telegram": "\ud83c\udf25 <b>Market weather \u00b7 01-02 04:09 Beijing</b>\nVerdict: <b>Range day</b>\nNo trend: price moves sideways between levels on 4H and 1H.\n\nBTC price trend (daily chart): <b>SIDEWAYS \u00b7 -17.3% in 30 days</b>\nStrategy alerts (need 4H and 1H to agree): 1D WEAK_BEAR \u00b7 4H RANGE \u00b7 1H RANGE\nVolatility: high (daily range 4.5%, higher than 80% of the last year)\nUsual range: BTC usually moves \u00b11.4% in 24h; on 8 of 10 similar days it closed within \u00b13.0% (47,900 \u2013 50,865) - measured from the past, not a forecast\nCrowding: neutral (funding +0.0023%/8h, open interest +1.0% in 24h)\nAltcoins vs BTC (24h): +1.8%\nBTC dominance: 54.2% \u00b7 24h -0.33 pt \u00b7 7d -0.28 pt\n   BTC down + BTC.D down: altcoins falling less than BTC\nMood (Fear & Greed): Extreme Fear 19\n\n<b>Coins</b>\n\ud83d\udfe1 BTC: range\n\u2197\ufe0f ETH: turning up (not confirmed)\n\u2197\ufe0f SOL: turning up (not confirmed)\n\u2198\ufe0f XRP: downtrend on the daily chart (not confirmed)\n\u2197\ufe0f ZEC: uptrend on the daily chart (not confirmed)\n\n<b>Events</b>\n\u2022 US jobs report / Employment Situation (Dec data) 01-08 21:30 Beijing\n\n\u26a0\ufe0f BTC&#x27;s daily range is high (top 20% of the year): stops need room - the alerts&#x27; size at your fixed % risk already gets smaller when the stop is wider.\n\nFits today: waiting - the trend strategies don't trade a range\nAvoid: breakout trades without a retest; trend trades\n\n<i>Explains the market only - it never creates a signal or changes your risk rules.</i>"
+ "telegram": "\ud83c\udf2b <b>Market weather \u00b7 01-02 05:11 Beijing</b>\nVerdict: <b>Choppy - stay out</b>\nThe timeframes disagree (for example 1D up, 1H down). Longs and shorts both get stopped out.\n\nBTC price trend (daily chart): <b>SIDEWAYS \u00b7 -17.3% in 30 days</b>\nStrategy alerts (need 4H and 1H to agree): 1D WEAK_BEAR \u00b7 4H RANGE \u00b7 1H UNCLEAR\nVolatility: high (daily range 4.5%, higher than 80% of the last year)\nUsual range: BTC usually moves \u00b11.4% in 24h; on 8 of 10 similar days it closed within \u00b13.0% (47,900 \u2013 50,865) - measured from the past, not a forecast\nCrowding: neutral (funding +0.0023%/8h, open interest +0.4% in 24h)\nAltcoins vs BTC (24h): +1.9%\nBTC dominance: 54.0% \u00b7 24h -0.47 pt \u00b7 7d -0.44 pt\n   BTC down + BTC.D down: altcoins falling less than BTC\nMood (Fear & Greed): Extreme Fear 19\n\n<b>Coins</b>\n\u2198\ufe0f BTC: turning down (not confirmed)\n\u2197\ufe0f ETH: turning up (not confirmed)\n\u2197\ufe0f SOL: turning up (not confirmed)\n\u2198\ufe0f XRP: downtrend on the daily chart (not confirmed)\n\ud83d\udfe2 ZEC: trend up\n\n<b>Events</b>\n\u2022 US jobs report / Employment Situation (Dec data) 01-08 21:30 Beijing\n\n\u26a0\ufe0f BTC&#x27;s daily range is high (top 20% of the year): stops need room - the alerts&#x27; size at your fixed % risk already gets smaller when the stop is wider.\n\nFits today: waiting until 1D, 4H and 1H agree - no trade is the right trade\nAvoid: any trade; trading on feeling or headlines\n\n<i>Explains the market only - it never creates a signal or changes your risk rules.</i>"
 }
