@@ -1,9 +1,53 @@
 {
- "utc": "2026-12-31 01:58",
- "registry_utc": "2026-12-31 01:16",
+ "utc": "2027-01-01 02:27",
+ "registry_utc": "2027-01-01 01:16",
  "pending": [],
- "records": 118,
+ "records": 122,
  "items": [
+  {
+   "timestamp": "2027-01-01 02:27",
+   "parent": "result: donchian_breakout-VEXIT-FDISP-S1@1.0 1h",
+   "hypothesis": "The rule 'close > prev(highest(high,20)) / close < prev(lowest(low,20))' adds nothing to donchian_breakout-VEXIT-FDISP-S1@1.0: the simpler card without it should do at least as well on new data (fewer rules = less room for overfitting).",
+   "result": "1h BACKTESTING, 2531 trades, mean +0.050R, held-out +0.026R, cost stress +0.006R (vs parent, overall +0.021R, held-out -0.007R) / 30m FAILED, 1801 trades, mean -0.011R, held-out +0.075R, cost stress -0.071R / 4h PAPER_TRADING, 1147 trades, mean +0.228R, held-out +0.149R, cost stress +0.198R / Scanner after 2026-12-20 16:11 UTC, net mean per minute: no eligible closes",
+   "teaches": "1h did not beat the parent on both averages. 30m nonpositive mean and cost stress. Positive across all three historical checks on 1h, 4h. Historical comparisons only.",
+   "next": "Test for positive net R on later signal days for 1h, 4h. Separate market regimes and count simultaneous signals once.",
+   "key": "donchian_breakout-VEXIT-FDISP-S1-S1@1.0",
+   "reviews": 2,
+   "forward": []
+  },
+  {
+   "timestamp": "2027-01-01 02:27",
+   "parent": "result: donchian_breakout-VEXIT-FDISP@1.0 1h",
+   "hypothesis": "The rule 'htf_up / htf_down' adds nothing to donchian_breakout-VEXIT-FDISP@1.0: the simpler card without it should do at least as well on new data (fewer rules = less room for overfitting).",
+   "result": "1h BACKTESTING, 1871 trades, mean +0.029R, held-out +0.033R, cost stress -0.016R (vs parent, overall +0.021R, held-out +0.041R) / 30m BACKTESTING, 1246 trades, mean +0.000R, held-out +0.117R, cost stress -0.064R / 4h BACKTESTING, 891 trades, mean +0.237R, held-out +0.208R, cost stress +0.205R / Scanner after 2026-12-29 02:19 UTC, net mean per minute: no eligible closes",
+   "teaches": "1h exceeded the parent on both averages. 1h nonpositive cost stress. 30m nonpositive mean and cost stress. Positive across all three historical checks on 4h. Historical comparisons only.",
+   "next": "Test for positive net R on later signal days for 4h. Separate market regimes and count simultaneous signals once.",
+   "key": "donchian_breakout-VEXIT-FDISP-S1@1.0",
+   "reviews": 3,
+   "forward": []
+  },
+  {
+   "timestamp": "2027-01-01 02:27",
+   "parent": "result: donchian_breakout-VEXIT-FDISP@1.0 1h",
+   "hypothesis": "The rule 'close > prev(highest(high,20)) / close < prev(lowest(low,20))' adds nothing to donchian_breakout-VEXIT-FDISP@1.0: the simpler card without it should do at least as well on new data (fewer rules = less room for overfitting).",
+   "result": "1h FAILED, 2303 trades, mean +0.038R, held-out -0.009R, cost stress -0.006R (vs parent, overall +0.030R, held-out -0.001R) / 30m FAILED, 1687 trades, mean -0.018R, held-out +0.068R, cost stress -0.078R / 4h PAPER_TRADING, 822 trades, mean +0.255R, held-out +0.182R, cost stress +0.222R / Scanner after 2026-12-20 16:11 UTC, net mean per minute: no eligible closes",
+   "teaches": "1h did not beat the parent on both averages. 1h nonpositive held-out and cost stress. 30m nonpositive mean and cost stress. Positive across all three historical checks on 4h. Historical comparisons only.",
+   "next": "Test for positive net R on later signal days for 4h. Separate market regimes and count simultaneous signals once.",
+   "key": "donchian_breakout-VEXIT-FDISP-S2@1.0",
+   "reviews": 2,
+   "forward": []
+  },
+  {
+   "timestamp": "2027-01-01 02:27",
+   "parent": "result: donchian_breakout-VEXIT@1.0 30m",
+   "hypothesis": "donchian_breakout-VEXIT@1.0 loses on false_breakout (-0.36R a trade with it, +0.43R without). One change - a strong candle (displacement) in the trade direction within the last 3 candles - should remove part of those losses and keep the rest.",
+   "result": "1h FAILED, 1737 trades, mean +0.008R, held-out -0.008R, cost stress -0.036R / 30m BACKTESTING, 1166 trades, mean +0.001R, held-out +0.113R, cost stress -0.065R (vs parent, overall +0.043R, held-out +0.064R) / 4h APPROVED, 646 trades, mean +0.267R, held-out +0.226R, cost stress +0.231R / Scanner after 2026-12-23 02:16 UTC, net mean per minute: no eligible closes",
+   "teaches": "30m exceeded the parent on both averages. 1h nonpositive held-out and cost stress. 30m nonpositive cost stress. Positive across all three historical checks on 4h. Historical comparisons only.",
+   "next": "Test for positive net R on later signal days for 4h. Separate market regimes and count simultaneous signals once.",
+   "key": "donchian_breakout-VEXIT-FDISP@1.0",
+   "reviews": 4,
+   "forward": []
+  },
   {
    "timestamp": "2026-12-30 02:17",
    "parent": "result: TRD-H4-BREAKOUT-S3-FDISP@1.0 30m",
@@ -24,17 +68,6 @@
    "next": "Test for positive net R on later signal days for 1h, 30m. Separate market regimes and count simultaneous signals once.",
    "key": "TRD-H4-BREAKOUT-S3-FRVOL-FDISP@1.0",
    "reviews": 1,
-   "forward": []
-  },
-  {
-   "timestamp": "2026-12-29 02:19",
-   "parent": "result: donchian_breakout-VEXIT-FDISP@1.0 1h",
-   "hypothesis": "The rule 'htf_up / htf_down' adds nothing to donchian_breakout-VEXIT-FDISP@1.0: the simpler card without it should do at least as well on new data (fewer rules = less room for overfitting).",
-   "result": "1h BACKTESTING, 1871 trades, mean +0.029R, held-out +0.033R, cost stress -0.016R (vs parent, overall +0.021R, held-out +0.041R) / 30m FAILED, 1245 trades, mean -0.000R, held-out +0.120R, cost stress -0.065R / 4h BACKTESTING, 891 trades, mean +0.237R, held-out +0.208R, cost stress +0.205R / Scanner after 2026-12-20 16:11 UTC, net mean per minute: no eligible closes",
-   "teaches": "1h exceeded the parent on both averages. 1h nonpositive cost stress. 30m nonpositive mean and cost stress. Positive across all three historical checks on 4h. Historical comparisons only.",
-   "next": "Test for positive net R on later signal days for 4h. Separate market regimes and count simultaneous signals once.",
-   "key": "donchian_breakout-VEXIT-FDISP-S1@1.0",
-   "reviews": 2,
    "forward": []
   },
   {
@@ -90,17 +123,6 @@
    "next": "Test for positive net R on later signal days for 4h. Separate market regimes and count simultaneous signals once.",
    "key": "P01-BREAKOUT-V3-FDISP@1.0",
    "reviews": 1,
-   "forward": []
-  },
-  {
-   "timestamp": "2026-12-23 02:16",
-   "parent": "result: donchian_breakout-VEXIT@1.0 30m",
-   "hypothesis": "donchian_breakout-VEXIT@1.0 loses on false_breakout (-0.36R a trade with it, +0.43R without). One change - a strong candle (displacement) in the trade direction within the last 3 candles - should remove part of those losses and keep the rest.",
-   "result": "1h FAILED, 1737 trades, mean +0.008R, held-out -0.012R, cost stress -0.036R / 30m FAILED, 1166 trades, mean -0.000R, held-out +0.124R, cost stress -0.066R (vs parent, overall +0.043R, held-out +0.066R) / 4h APPROVED, 646 trades, mean +0.267R, held-out +0.226R, cost stress +0.231R / Scanner after 2026-12-20 16:11 UTC, net mean per minute: no eligible closes",
-   "teaches": "30m exceeded the parent on both averages. 1h nonpositive held-out and cost stress. 30m nonpositive mean and cost stress. Positive across all three historical checks on 4h. Historical comparisons only.",
-   "next": "Test for positive net R on later signal days for 4h. Separate market regimes and count simultaneous signals once.",
-   "key": "donchian_breakout-VEXIT-FDISP@1.0",
-   "reviews": 3,
    "forward": []
   },
   {
@@ -424,28 +446,6 @@
   },
   {
    "timestamp": "2026-12-20 16:11",
-   "parent": "result: donchian_breakout-VEXIT-FDISP-S1@1.0 1h",
-   "hypothesis": "The rule 'close > prev(highest(high,20)) / close < prev(lowest(low,20))' adds nothing to donchian_breakout-VEXIT-FDISP-S1@1.0: the simpler card without it should do at least as well on new data (fewer rules = less room for overfitting).",
-   "result": "1h BACKTESTING, 2528 trades, mean +0.051R, held-out +0.029R, cost stress +0.006R (vs parent, overall +0.021R, held-out -0.006R) / 30m FAILED, 1793 trades, mean -0.009R, held-out +0.081R, cost stress -0.068R / 4h BACKTESTING, 1146 trades, mean +0.229R, held-out +0.156R, cost stress +0.199R",
-   "teaches": "1h did not beat the parent on both averages. 30m nonpositive mean and cost stress. Positive across all three historical checks on 1h, 4h. Historical comparisons only.",
-   "next": "Test for positive net R on later signal days for 1h, 4h. Separate market regimes and count simultaneous signals once.",
-   "key": "donchian_breakout-VEXIT-FDISP-S1-S1@1.0",
-   "reviews": 1,
-   "forward": []
-  },
-  {
-   "timestamp": "2026-12-20 16:11",
-   "parent": "result: donchian_breakout-VEXIT-FDISP@1.0 1h",
-   "hypothesis": "The rule 'close > prev(highest(high,20)) / close < prev(lowest(low,20))' adds nothing to donchian_breakout-VEXIT-FDISP@1.0: the simpler card without it should do at least as well on new data (fewer rules = less room for overfitting).",
-   "result": "1h FAILED, 2302 trades, mean +0.038R, held-out -0.006R, cost stress -0.006R (vs parent, overall +0.029R, held-out +0.001R) / 30m FAILED, 1684 trades, mean -0.018R, held-out +0.070R, cost stress -0.078R / 4h BACKTESTING, 821 trades, mean +0.257R, held-out +0.192R, cost stress +0.223R",
-   "teaches": "1h exceeded the parent on both averages. 1h nonpositive held-out and cost stress. 30m nonpositive mean and cost stress. Positive across all three historical checks on 4h. Historical comparisons only.",
-   "next": "Test for positive net R on later signal days for 4h. Separate market regimes and count simultaneous signals once.",
-   "key": "donchian_breakout-VEXIT-FDISP-S2@1.0",
-   "reviews": 1,
-   "forward": []
-  },
-  {
-   "timestamp": "2026-12-20 16:11",
    "parent": "result: donchian_breakout-VEXIT@1.0 30m",
    "hypothesis": "donchian_breakout-VEXIT@1.0 loses on false_breakout (-0.36R a trade with it, +0.44R without). One change - wait for a retest: limit order 0.5 ATR back from the signal close, valid 5 candles - should remove part of those losses and keep the rest.",
    "result": "1h BACKTESTING, 2128 trades, mean +0.066R, held-out +0.037R, cost stress +0.041R / 30m BACKTESTING, 1483 trades, mean +0.030R, held-out +0.068R, cost stress -0.005R (vs parent, overall +0.072R, held-out +0.015R) / 4h PAPER_TRADING, 758 trades, mean +0.268R, held-out +0.192R, cost stress +0.251R",
@@ -497,7 +497,16 @@
    "next": "Test for positive net R on later signal days for 1h, 30m, 4h. Separate market regimes and count simultaneous signals once.",
    "key": "donchian_breakout-VEXIT-S4-FRETEST-S3@1.0",
    "reviews": 1,
-   "forward": []
+   "forward": [
+    {
+     "stage": "PAPER",
+     "tf": "4h",
+     "closes": 1,
+     "minutes": 1,
+     "days": 1,
+     "mean_r": -0.586
+    }
+   ]
   },
   {
    "timestamp": "2026-12-20 16:11",
