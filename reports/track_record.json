@@ -1,5 +1,5 @@
 {
- "utc": "2027-01-01 01:11",
+ "utc": "2027-01-01 02:29",
  "performance": {
   "by_stage": {
    "APPROVED": {
@@ -3379,9 +3379,9 @@
     "sd": 0.299
    },
    "backtest": {
-    "n": 734,
-    "avg_r": 0.01,
-    "win_rate": 33.4
+    "n": 735,
+    "avg_r": 0.009,
+    "win_rate": 33.3
    },
    "verdict": "watch",
    "why": [
@@ -3407,13 +3407,13 @@
     "sd": 0.936
    },
    "backtest": {
-    "n": 59,
-    "avg_r": 0.167,
-    "win_rate": 37.3
+    "n": 60,
+    "avg_r": 0.146,
+    "win_rate": 36.7
    },
    "verdict": "watch",
    "why": [
-    "3 losses in a row - in its backtest (37% won) a run that long shows up in 57% of 5-trade periods"
+    "3 losses in a row - in its backtest (37% won) a run that long shows up in 58% of 5-trade periods"
    ],
    "last_utc": "2026-12-09 15:59",
    "sent": true
@@ -3631,13 +3631,13 @@
     "sd": 0.283
    },
    "backtest": {
-    "n": 51,
-    "avg_r": 0.129,
-    "win_rate": 37.3
+    "n": 52,
+    "avg_r": 0.106,
+    "win_rate": 36.5
    },
    "verdict": "watch",
    "why": [
-    "3 losses in a row - in its backtest (37% won) a run that long shows up in 25% of 3-trade periods"
+    "3 losses in a row - in its backtest (36% won) a run that long shows up in 26% of 3-trade periods"
    ],
    "last_utc": "2026-11-23 11:59",
    "sent": true
@@ -3973,9 +3973,9 @@
     "sd": 1.568
    },
    "backtest": {
-    "n": 182,
-    "avg_r": 0.283,
-    "win_rate": 45.6
+    "n": 183,
+    "avg_r": 0.293,
+    "win_rate": 45.9
    },
    "verdict": "ok",
    "why": [],
@@ -4259,9 +4259,9 @@
     "sd": 1.364
    },
    "backtest": {
-    "n": 119,
-    "avg_r": 0.388,
-    "win_rate": 50.4
+    "n": 120,
+    "avg_r": 0.401,
+    "win_rate": 50.8
    },
    "verdict": "ok",
    "why": [],
@@ -5091,9 +5091,9 @@
     "sd": 0.001
    },
    "backtest": {
-    "n": 108,
-    "avg_r": 0.042,
-    "win_rate": 36.1
+    "n": 109,
+    "avg_r": 0.031,
+    "win_rate": 35.8
    },
    "verdict": "ok",
    "why": [],
@@ -5143,9 +5143,9 @@
     "sd": 0.001
    },
    "backtest": {
-    "n": 100,
-    "avg_r": 0.08,
-    "win_rate": 34.0
+    "n": 101,
+    "avg_r": 0.069,
+    "win_rate": 33.7
    },
    "verdict": "ok",
    "why": [],
@@ -5533,9 +5533,9 @@
     "sd": null
    },
    "backtest": {
-    "n": 713,
-    "avg_r": 0.02,
-    "win_rate": 34.8
+    "n": 714,
+    "avg_r": 0.021,
+    "win_rate": 34.9
    },
    "verdict": "ok",
    "why": [],
@@ -6287,9 +6287,9 @@
     "sd": null
    },
    "backtest": {
-    "n": 130,
-    "avg_r": 0.178,
-    "win_rate": 34.6
+    "n": 131,
+    "avg_r": 0.173,
+    "win_rate": 34.4
    },
    "verdict": "ok",
    "why": [],
