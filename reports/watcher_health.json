@@ -1,8 +1,8 @@
 {
  "state": "OK",
- "checked_utc": "2027-01-01 17:14",
+ "checked_utc": "2027-01-01 18:13",
  "last_utc": "2027-01-01 17:11",
- "age_min": 3,
+ "age_min": 62,
  "heartbeat": {
   "utc": "2027-01-01 17:11",
   "maintenance_version": 1,
@@ -29,5 +29,5 @@
   "shock_on": true,
   "commands": "read 1 min ago"
  },
- "text": "live watcher: last heartbeat 2027-01-01 17:11 UTC (3 min ago)"
+ "text": "live watcher: last heartbeat 2027-01-01 17:11 UTC (62 min ago)"
 }
