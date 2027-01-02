@@ -1,6 +1,6 @@
 # Champion and challenger tests
 
-Updated 2027-01-02 13:11 UTC. Research only. LIVE simulations include blocked plans. Forward comparisons use matched triggers. No replacement or trade is authorized.
+Updated 2027-01-02 14:52 UTC. Research only. LIVE simulations include blocked plans. Forward comparisons use matched triggers. No replacement or trade is authorized.
 
 LIVE · donchian_breakout@1.0|4h has no direct PAPER challenger.
 
