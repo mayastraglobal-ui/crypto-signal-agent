@@ -1,13 +1,13 @@
 # Weekly review · 2026-W53
 
-Made 2027-01-02 02:30 UTC by the hourly scan (engine/weekly_review.py). Forward Test Program only. Weekly totals cover 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
+Made 2027-01-02 02:41 UTC by the hourly scan (engine/weekly_review.py). Forward Test Program only. Weekly totals cover 🔵 TEST setups (the GitHub record, no 5m check) and 🟡 PAPER signals, closed, after fees unless it says before fees. Promotion to PAPER needs the operator's tap; LIVE still needs the full pass bar and the approval line.
 
 ## System check
 
 - ✅ nightly research ran on 7 of the last 7 days (last 2027-01-02 01:16 UTC)
-- ✅ hourly scan: last run 2027-01-02 02:30 UTC
+- ✅ hourly scan: last run 2027-01-02 02:41 UTC
 - ✅ program rotation: 93 of 93 strategy / timeframe tests re-tested in the last 7 days
-- ✅ live watcher: last heartbeat 2027-01-02 00:46 UTC (26 min ago)
+- ✅ live watcher: last heartbeat 2027-01-02 01:51 UTC (40 min ago)
 - ✅ TEST setups closed this week (GitHub record): 12
 
 ## Totals
@@ -62,11 +62,11 @@ Alert eligibility combines TEST, PAPER and LIVE with overlapping versions counte
 
 ## ⚡ Shock alarm (sudden moves between candle closes, information only)
 
-- 46 shock(s) this week, 40 sent to Telegram (the rest: over the daily cap, paused or /shock off)
-- by kind: fast move 14, broke yesterday's high 8, broke yesterday's low 7, volume spike 28
-- by coin: SOL 11, BTC 10, XRP 9, ZEC 9, ETH 7
-- 4 hours later: 22 kept going, 24 reversed (average +0.20% in the shock's direction)
-- followed by a strategy alert in the same direction within 4h: 1 of 46 - the strategies missed most shocks: material for the research (a reversal or sweep version)
+- 53 shock(s) this week, 43 sent to Telegram (the rest: over the daily cap, paused or /shock off)
+- by kind: fast move 15, broke yesterday's high 8, broke yesterday's low 9, volume spike 34
+- by coin: SOL 13, BTC 12, XRP 10, ETH 9, ZEC 9
+- 4 hours later: 29 kept going, 24 reversed (average +0.48% in the shock's direction)
+- followed by a strategy alert in the same direction within 4h: 1 of 53 - the strategies missed most shocks: material for the research (a reversal or sweep version)
 -   2026-12-30 05:16 UTC ZEC UP +6.0% -> 4h later +2.0% (no strategy alert)
 -   2026-12-31 05:00 UTC ZEC UP +3.8% -> 4h later +0.6% (a strategy alerted)
 -   2026-12-30 05:10 UTC ZEC UP +3.0% -> 4h later +5.8% (no strategy alert)
@@ -278,7 +278,7 @@ Net per close -1.029R · Mean across days -1.029R · Without best day unavailabl
 **Challenge** · 0 closes across 0 UTC signal days.
 Unseen backtest at or below zero · Cost stress backtest at or below zero · 20 closes across 10 UTC days required
 
-Net per close unavailable · Mean across days unavailable · Without best day unavailable · Recent third unavailable · Extra 0.05R cost unavailable · Model 10th percentile unavailable · Unseen backtest -0.105R · Cost stress backtest -0.178R
+Net per close unavailable · Mean across days unavailable · Without best day unavailable · Recent third unavailable · Extra 0.05R cost unavailable · Model 10th percentile unavailable · Unseen backtest -0.106R · Cost stress backtest -0.178R
 
 ### PAPER · P13-TURTLE-C@1.0 / 4h
 
