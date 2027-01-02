@@ -1,8 +1,8 @@
 {
- "generated_utc": "2027-01-02 08:04",
+ "generated_utc": "2027-01-02 09:00",
  "book": {
-  "utc": "2027-01-02 08:04",
-  "beijing": "2027-01-02 16:04",
+  "utc": "2027-01-02 09:00",
+  "beijing": "2027-01-02 17:00",
   "active": [],
   "awaiting": [],
   "paper": [
@@ -68,7 +68,7 @@
   "empty": false
  },
  "text": [
-  "POSITION BOOK \u2014 2027-01-02 08:04 UTC / 2027-01-02 16:04 Beijing",
+  "POSITION BOOK \u2014 2027-01-02 09:00 UTC / 2027-01-02 17:00 Beijing",
   "Active:    none",
   "Awaiting:  none",
   "Limit:     XRP \u00b7 SHORT \u00b7 4h \u00b7 donchian_breakout-VEXIT-S4-FRETEST-S3 (PAPER_TRADING) \u00b7 limit 0.721935 \u00b7 0/5 candles waited",
@@ -118,28 +118,6 @@
   }
  },
  "watching": [
-  {
-   "coin": "SOL",
-   "tf": "1h",
-   "strategy": "P03-FIB-PULLBACK-V5",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "SHORT",
-   "state": "SETUP_FORMING",
-   "rules_true": "4/5",
-   "missing": "high >= fib_500"
-  },
-  {
-   "coin": "XRP",
-   "tf": "1h",
-   "strategy": "P03-FIB-PULLBACK-V5",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "direction": "SHORT",
-   "state": "SETUP_FORMING",
-   "rules_true": "4/5",
-   "missing": "high >= fib_500"
-  },
   {
    "coin": "XRP",
    "tf": "4h",
@@ -604,6 +582,17 @@
   },
   {
    "coin": "SOL",
+   "tf": "1h",
+   "strategy": "P03-FIB-PULLBACK-V5",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "3/5",
+   "missing": null
+  },
+  {
+   "coin": "SOL",
    "tf": "4h",
    "strategy": "P13-TURTLE-V3-S2",
    "version": "1.0",
@@ -747,13 +736,24 @@
   },
   {
    "coin": "XRP",
+   "tf": "1h",
+   "strategy": "P03-FIB-PULLBACK-V5",
+   "version": "1.0",
+   "stage": "PAPER_TRADING",
+   "direction": "SHORT",
+   "state": "WATCH",
+   "rules_true": "3/5",
+   "missing": null
+  },
+  {
+   "coin": "XRP",
    "tf": "30m",
    "strategy": "TRD-H4-BREAKOUT-FDISP-FNOTEXT",
    "version": "1.0",
    "stage": "VALIDATION",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "0/5",
+   "rules_true": "1/5",
    "missing": null
   },
   {
@@ -764,7 +764,7 @@
    "stage": "VALIDATION",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "0/4",
+   "rules_true": "1/4",
    "missing": null
   },
   {
@@ -1076,45 +1076,5 @@
    "missing": "close < 0"
   }
  ],
- "events_this_run": [
-  {
-   "time_utc": "2027-01-02 08:04",
-   "id": "XRP-4h-donchian_breakout-VEXIT-S4-FRETEST-S3-2027-01-02 07:59",
-   "coin": "XRP",
-   "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT-S4-FRETEST-S3",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "from_state": "",
-   "to_state": "AWAITING_FILL",
-   "price": 0.7219354323656831,
-   "note": "4h signal closed - limit order placed"
-  },
-  {
-   "time_utc": "2027-01-02 08:04",
-   "id": "XRP-4h-donchian_breakout-VEXIT-S4-FDISP-S3-2027-01-02 07:59",
-   "coin": "XRP",
-   "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT-S4-FDISP-S3",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "from_state": "",
-   "to_state": "ENTRY_TRIGGERED",
-   "price": 0.7157,
-   "note": "4h signal candle closed"
-  },
-  {
-   "time_utc": "2027-01-02 08:04",
-   "id": "XRP-4h-donchian_breakout-VEXIT-S4-FDISP-S3-2027-01-02 07:59",
-   "coin": "XRP",
-   "tf": "4h",
-   "strategy": "donchian_breakout-VEXIT-S4-FDISP-S3",
-   "version": "1.0",
-   "stage": "PAPER_TRADING",
-   "from_state": "ENTRY_TRIGGERED",
-   "to_state": "POSITION_ACTIVE",
-   "price": 0.7157,
-   "note": ""
-  }
- ]
+ "events_this_run": []
 }
