@@ -1,5 +1,5 @@
 {
- "utc": "2027-01-02 03:16",
+ "utc": "2027-01-02 04:11",
  "performance": {
   "by_stage": {
    "APPROVED": {
@@ -48,19 +48,19 @@
     "blocked": 0,
     "unfilled": 0,
     "pending": 0,
-    "open": 1,
+    "open": 0,
     "unresolved": 0,
-    "n": 36,
+    "n": 37,
     "wins": 15,
-    "win_rate": 41.7,
-    "avg_r": 0.085,
-    "total_r": 3.06,
-    "max_dd_r": 6.93,
-    "cur_loss_run": 1,
+    "win_rate": 40.5,
+    "avg_r": 0.055,
+    "total_r": 2.02,
+    "max_dd_r": 7.41,
+    "cur_loss_run": 2,
     "max_loss_run": 7,
-    "sd": 1.309,
-    "fees_known": 36,
-    "fees_r": 1.111
+    "sd": 1.304,
+    "fees_known": 37,
+    "fees_r": 1.14
    },
    "TEST": {
     "label": "TEST",
@@ -97,7 +97,7 @@
   "duplicates": 0,
   "conflicts": 0,
   "unknown": 0,
-  "closed": 602
+  "closed": 603
  },
  "loss_review": {
   "excluded_times": 0,
@@ -145,20 +145,20 @@
     "patterns": []
    },
    "VALIDATION": {
-    "closed": 36,
-    "losses": 21,
-    "times": 22,
-    "streak": 1,
-    "streak_times": 1,
-    "largest_utc": "2026-12-25 07:59",
+    "closed": 37,
+    "losses": 22,
+    "times": 23,
+    "streak": 2,
+    "streak_times": 2,
+    "largest_utc": "2026-12-31 03:59",
     "largest_count": 1,
     "coins": [
      "ZEC"
     ],
     "entry": {
-     "late_entry": 1,
-     "low_relative_volume": 1,
-     "no_displacement": 1
+     "late_entry": 2,
+     "no_displacement": 2,
+     "overextended_entry": 2
     },
     "outcomes": {},
     "patterns": []
@@ -382,7 +382,7 @@
    }
   },
   "VALIDATION": {
-   "eligible": 36,
+   "eligible": 37,
    "repeated": {
     "pair": [
      "TRD-H4-BREAKOUT-FDISP-FNOTEXT v1.0 30m",
@@ -390,7 +390,7 @@
     ],
     "batches": 3
    },
-   "recorded": 2,
+   "recorded": 3,
    "coin": {
     "batches": 3,
     "models": 6,
@@ -1205,14 +1205,34 @@
      },
      "status": "collecting"
     },
+    "expansion": {
+     "base": {
+      "n": 1,
+      "days": 1,
+      "avg_r": -1.038,
+      "sign": 0,
+      "recent_r": -1.038,
+      "last_utc": "2026-12-31 03:59"
+     },
+     "frozen_utc": null,
+     "forward": {
+      "n": 0,
+      "days": 0,
+      "avg_r": null,
+      "sign": 0,
+      "recent_r": null,
+      "last_utc": null
+     },
+     "status": "collecting"
+    },
     "high volatility": {
      "base": {
-      "n": 2,
-      "days": 2,
-      "avg_r": 0.2785,
+      "n": 3,
+      "days": 3,
+      "avg_r": -0.1603,
       "sign": 0,
-      "recent_r": 0.2785,
-      "last_utc": "2026-12-25 07:59"
+      "recent_r": -0.1603,
+      "last_utc": "2026-12-31 03:59"
      },
      "frozen_utc": null,
      "forward": {

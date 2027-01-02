@@ -1,6 +1,6 @@
 # 📈 Signal performance
 
-Updated 2027-01-02 03:16 UTC by the hourly scan.
+Updated 2027-01-02 04:11 UTC by the hourly scan.
 
 **Scanner models · all history**. LIVE counts approved signals at entry. These results do not establish account profit. See the journal for Telegram records and /fills on your PC.
 
@@ -8,10 +8,10 @@ Updated 2027-01-02 03:16 UTC by the hourly scan.
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | LIVE | 34 | 0 | 0 | 32 | 0 | 0 | 2 | 50.0% | +0.97R | +1.95R | 0.53R |
 | PAPER | 201 | 0 | 0 | 0 | 9 | 0 | 192 | 44.3% | +0.21R | +39.64R | 37.17R |
-| VALIDATION | 37 | 1 | 0 | 0 | 0 | 0 | 36 | 41.7% | +0.09R | +3.06R | 6.93R |
+| VALIDATION | 37 | 0 | 0 | 0 | 0 | 0 | 37 | 40.5% | +0.06R | +2.02R | 7.41R |
 | TEST | 399 | 0 | 0 | 0 | 27 | 0 | 372 | 36.3% | +0.08R | +30.84R | 47.91R |
 
-671 raw rows · 602 closed across stages · 0 duplicate rows · 0 conflicting rows · 0 unknown stage rows. The last three groups are excluded.
+671 raw rows · 603 closed across stages · 0 duplicate rows · 0 conflicting rows · 0 unknown stage rows. The last three groups are excluded.
 Only closed results count. Net R includes modeled costs. Drawdown uses close order within each stage.
 
 ## Learning from losses
@@ -34,9 +34,9 @@ Closed scanner models after costs. TEST includes silent research.
 - Review shared exposure before treating these as separate mistakes.
 - No entry condition meets the review criteria yet.
 
-- VALIDATION · 21 losses in 36 closed models across 22 signal times
-- Current run · 1 loss from 1 signal time
-- Known at entry · late entry (1), low relative volume (1), no displacement (1)
+- VALIDATION · 22 losses in 37 closed models across 23 signal times
+- Current run · 2 losses from 2 signal times
+- Known at entry · late entry (2), no displacement (2), overextended entry (2)
 - Observed afterward · no tags recorded
 - Checks · 0 repeated · 0 not repeated · 0 awaiting more data
 - No entry condition meets the review criteria yet.
@@ -98,7 +98,7 @@ Net scanner results, never actual fills. All-coins stress assumes a shared move.
 
 ### VALIDATION
 
-- VALIDATION · 36 eligible closed models · 2 with saved groups
+- VALIDATION · 37 eligible closed models · 3 with saved groups
 - Same coin · 6 models in 3 batches · all +0.61R · split +0.30R · pick +0.30R (0 ranked)
 - Realized drawdown · all 4.29R · split 2.15R · pick 2.15R
 - Lowest total · 2026-11-16 12:29 UTC · SHORT ETH · 2 models · -2.18R
@@ -148,7 +148,8 @@ A baseline freezes after at least 10 distinct signal minutes over 5 UTC days and
 | VALIDATION | P01-BREAKOUT-V3@1.0 4h | downtrend | -0.29R (3) | — | — | collecting |
 | VALIDATION | P01-BREAKOUT-V3@1.0 4h | expansion | +0.96R (5) | — | — | collecting |
 | VALIDATION | P12-LEADER-V2@1.0 4h | downtrend | -0.32R (3) | — | — | collecting |
-| VALIDATION | P12-LEADER-V2@1.0 4h | high volatility | +0.28R (2) | — | — | collecting |
+| VALIDATION | P12-LEADER-V2@1.0 4h | expansion | -1.04R (1) | — | — | collecting |
+| VALIDATION | P12-LEADER-V2@1.0 4h | high volatility | -0.16R (3) | — | — | collecting |
 | VALIDATION | P12-LEADER-V2@1.0 4h | range | -1.03R (2) | — | — | collecting |
 | VALIDATION | P12-LEADER-V2@1.0 4h | transition | -0.16R (3) | — | — | collecting |
 | VALIDATION | TRD-H4-BREAKOUT-FDISP-FNOTEXT@1.0 30m | range | +0.10R (3) | — | — | collecting |

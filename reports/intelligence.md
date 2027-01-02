@@ -1,6 +1,6 @@
 # Scanner intelligence
 
-## Scanner intelligence · 7 days · report 2027-01-02 03:17 UTC
+## Scanner intelligence · 7 days · report 2027-01-02 04:12 UTC
 
 - Experimental net R and chance of positive R if filled. Ranked within a trigger minute.
 - Research only. These are scanner models and may have expired or closed.
@@ -10,9 +10,9 @@
 - Latest tree comparison · learning
 - 12-29 15:59 · XRP SHORT donchian_breakout-VEXIT-S4-FRETEST-S3@1.0 4h · +0.98R · 59% · exit-rule
 - 12-29 11:59 · XRP SHORT donchian_breakout-VEXIT-S4-FRETEST-S3@1.0 4h · +1.04R · 59% · EXPIRED
-- VALIDATION · 22 training minutes / 15 days · training minimum met
+- VALIDATION · 23 training minutes / 16 days · training minimum met
 - Latest tree comparison · learning
-- 12-31 03:59 · ZEC LONG P12-LEADER-V2@1.0 4h · +0.84R · 66% · OPEN
+- 12-31 03:59 · ZEC LONG P12-LEADER-V2@1.0 4h · +0.84R · 66% · SL
 - TEST · 179 training minutes / 54 days · training minimum met
 - Latest tree comparison · shadow
 - 12-30 23:59 · ZEC LONG P12-LEADER-V1@1.0 4h · +0.02R · 53% · TP1
@@ -27,7 +27,7 @@
 - Small samples can mislead. No change to signals, orders or approvals.
 - /intelligence check · /intelligence replay
 
-## Forward check · report 2027-01-02 03:17 UTC
+## Forward check · report 2027-01-02 04:12 UTC
 
 - Lower errors are better. Calibration counts are filled models.
 - Linear = ridge and logistic. Tree and blend are research only.
@@ -38,11 +38,11 @@
 - MAE 1.566 vs 1.174R · Brier 0.343 vs 0.301
 - Ordering · no comparable pairs
 - Predicted → observed · 59% → 0% (1)
-- VALIDATION · 22 training minutes / 15 days · training minimum met
-- linear vs average · 2 models / 2 minutes
-- MAE 0.657 vs 0.380R · Brier 0.296 vs 0.250
+- VALIDATION · 23 training minutes / 16 days · training minimum met
+- linear vs average · 3 models / 3 minutes
+- MAE 1.065 vs 0.662R · Brier 0.343 vs 0.245
 - Ordering · no comparable pairs
-- Predicted → observed · 42% → 50% (2)
+- Predicted → observed · 50% → 33% (3)
 - TEST · 179 training minutes / 54 days · training minimum met
 - linear vs average · 21 models / 17 minutes
 - MAE 1.679 vs 1.269R · Brier 0.276 vs 0.245
@@ -58,7 +58,7 @@
 - Predicted → observed · 27% → 53% (9), 44% → 35% (12)
 - Small samples can mislead. No change to signals, orders or approvals.
 
-## Historical replay · frozen 2026-12-21 17:12 UTC · report 2027-01-02 03:17 UTC
+## Historical replay · frozen 2026-12-21 17:12 UTC · report 2027-01-02 04:12 UTC
 
 - Lower errors are better. Calibration counts are filled models.
 - Linear = ridge and logistic. Tree and blend are research only.
@@ -71,7 +71,7 @@
 - MAE 1.019 vs 1.323R · Brier 0.269 vs 0.283
 - Ordering · 9% over 4 minutes
 - Predicted → observed · 49% → 20% (37), 67% → 0% (1)
-- VALIDATION · 22 training minutes / 15 days · training minimum met
+- VALIDATION · 23 training minutes / 16 days · training minimum met
 - Holdout from 2026-12-06 11:59 UTC · tree learning
 - No scored outcomes yet.
 - TEST · 179 training minutes / 54 days · training minimum met

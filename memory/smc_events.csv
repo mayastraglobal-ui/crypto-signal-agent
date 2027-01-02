@@ -62003,3 +62003,12 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2027-01-02 03:00,ZEC,30m,FVG,bear,,970.1,979.6,0.603,Asia,1h,UNCLEAR,,smc-1.0,Binance
 2027-01-02 02:45,ZEC,15m,FVG,bear,,970.1,981.9,0.998,Asia,1h,UNCLEAR,,smc-1.0,Binance
 2027-01-02 03:00,ZEC,15m,FVG_FILLED,bull,,957.8,962.2,,Asia,1h,UNCLEAR,,smc-1.0,Binance
+2027-01-02 04:00,BTC,4h,FVG,bear,,47405.62,48950.01,1.771,,1d,WEAK_BEAR,,smc-1.0,Binance
+2027-01-02 04:00,ETH,4h,FVG,bear,,1553.37,1610.0,1.842,,1d,RANGE,,smc-1.0,Binance
+2027-01-02 04:00,SOL,4h,SWEEP,bull,57.95,,,0.606,,1d,RANGE,sell-side liquidity swept (swing low),smc-1.0,Binance
+2027-01-02 04:00,SOL,4h,OB_INVALID,bull,,58.47,60.01,,,1d,RANGE,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2027-01-02 04:00,SOL,4h,FVG,bear,,58.63,60.53,1.538,,1d,RANGE,,smc-1.0,Binance
+2027-01-02 04:00,XRP,4h,FVG,bear,,0.7301,0.7476,1.376,,1d,UNCLEAR,,smc-1.0,Binance
+2027-01-02 04:00,ZEC,4h,WEAK_BREAK,bear,978.9,,,0.433,,1d,EXPANSION,no displacement,smc-1.0,Binance
+2027-01-02 04:00,ZEC,4h,FVG,bear,,998.9,1015.8,0.434,,1d,EXPANSION,,smc-1.0,Binance
+2027-01-02 04:00,ZEC,1h,FVG,bear,,963.6,971.2,0.373,Asia,4h,STRONG_BULL,,smc-1.0,Binance
