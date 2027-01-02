@@ -61936,3 +61936,37 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2027-01-01 23:30,XRP,30m,FVG,bear,,0.7318,0.7357,0.801,,1h,RANGE,,smc-1.0,Binance
 2027-01-02 00:00,XRP,30m,BREAKER_RETEST,bear,,0.7289,0.7344,,,1h,UNCLEAR,failed order block retested from the other side,smc-1.0,Binance
 2027-01-01 23:30,ZEC,30m,BREAKER_RETEST,bear,,1005.0,1018.8,,,1h,RANGE,failed order block retested from the other side,smc-1.0,Binance
+2027-01-02 01:00,BTC,1h,OB_INVALID,bull,,47000.47,47205.41,,,4h,RANGE,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2027-01-02 01:00,BTC,30m,FVG,bear,,46942.74,47070.71,0.329,,1h,TRANSITION,,smc-1.0,Binance
+2027-01-02 00:15,BTC,15m,SWEEP,bull,46833.9,,,0.431,,1h,TRANSITION,sell-side liquidity swept (swing low),smc-1.0,Binance
+2027-01-02 00:30,BTC,15m,FVG_RETRACE,bull,,46440.0,46646.12,,,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
+2027-01-02 00:30,BTC,15m,FVG_FILLED,bull,,46440.0,46646.12,,,1h,TRANSITION,,smc-1.0,Binance
+2027-01-02 00:30,BTC,15m,FVG,bear,,46987.95,47256.63,0.818,,1h,TRANSITION,,smc-1.0,Binance
+2027-01-02 01:00,ETH,1h,SWEEP,bull,1533.89,,,0.545,,4h,RANGE,sell-side liquidity swept (swing low),smc-1.0,Binance
+2027-01-02 01:00,ETH,1h,OB_INVALID,bull,,1538.04,1551.39,,,4h,RANGE,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2027-01-02 00:30,ETH,30m,SWEEP,bull,1533.17,,,0.635,,1h,UNCLEAR,sell-side liquidity swept (equal lows),smc-1.0,Binance
+2027-01-02 00:30,ETH,30m,OB_INVALID,bull,,1538.04,1547.52,,,1h,UNCLEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2027-01-02 01:00,ETH,30m,BREAKER_RETEST,bear,,1538.04,1547.52,,,1h,TRANSITION,failed order block retested from the other side,smc-1.0,Binance
+2027-01-02 00:15,ETH,15m,SWEEP,bull,1533.17,,,0.534,,1h,UNCLEAR,sell-side liquidity swept (equal lows),smc-1.0,Binance
+2027-01-02 00:15,ETH,15m,OB_INVALID,bull,,1538.04,1545.48,,,1h,UNCLEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2027-01-02 00:30,ETH,15m,BREAKER_RETEST,bear,,1538.04,1545.48,,,1h,UNCLEAR,failed order block retested from the other side,smc-1.0,Binance
+2027-01-02 00:30,ETH,15m,FVG,bear,,1540.98,1546.04,0.463,,1h,UNCLEAR,,smc-1.0,Binance
+2027-01-02 01:00,SOL,1h,OB_RETEST,bull,,56.82,57.48,,,4h,RANGE,first return into the order block,smc-1.0,Binance
+2027-01-02 01:00,SOL,1h,FVG_RETRACE,bull,,57.52,57.88,,,4h,RANGE,first retrace into the gap,smc-1.0,Binance
+2027-01-02 01:00,SOL,1h,FVG_FILLED,bull,,57.52,57.88,,,4h,RANGE,,smc-1.0,Binance
+2027-01-02 00:30,SOL,30m,FVG_RETRACE,bull,,57.58,57.88,,,1h,RANGE,first retrace into the gap,smc-1.0,Binance
+2027-01-02 00:30,SOL,30m,FVG_FILLED,bull,,57.58,57.88,,,1h,RANGE,,smc-1.0,Binance
+2027-01-02 01:00,SOL,30m,FVG,bear,,57.72,58.35,1.206,,1h,RANGE,,smc-1.0,Binance
+2027-01-02 00:15,SOL,15m,FVG_FILLED,bull,,57.73,57.93,,,1h,RANGE,,smc-1.0,Binance
+2027-01-02 00:30,SOL,15m,FVG,bear,,58.06,58.46,0.89,,1h,RANGE,,smc-1.0,Binance
+2027-01-02 00:30,XRP,30m,FVG_FILLED,bull,,0.7197,0.7284,,,1h,UNCLEAR,,smc-1.0,Binance
+2027-01-02 01:00,XRP,30m,FVG,bear,,0.7227,0.7263,0.669,,1h,UNCLEAR,,smc-1.0,Binance
+2027-01-02 00:15,XRP,15m,SWEEP,bull,0.7233,,,0.771,,1h,UNCLEAR,sell-side liquidity swept (swing low),smc-1.0,Binance
+2027-01-02 00:15,XRP,15m,FVG_RETRACE,bull,,0.7197,0.7227,,,1h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2027-01-02 00:15,XRP,15m,FVG_FILLED,bull,,0.7228,0.7286,,,1h,UNCLEAR,,smc-1.0,Binance
+2027-01-02 00:30,XRP,15m,CHOCH,bear,0.7233,,,0.27,,1h,UNCLEAR,with displacement,smc-1.0,Binance
+2027-01-02 00:30,XRP,15m,ORDER_BLOCK,bear,,0.728,0.7309,,,1h,UNCLEAR,last bullish candle before the displacement,smc-1.0,Binance
+2027-01-02 00:30,XRP,15m,FVG_FILLED,bull,,0.7197,0.7227,,,1h,UNCLEAR,,smc-1.0,Binance
+2027-01-02 00:30,XRP,15m,FVG,bear,,0.7252,0.728,0.6,,1h,UNCLEAR,,smc-1.0,Binance
+2027-01-02 00:15,ZEC,15m,SWEEP,bull,985.9,,,0.501,,1h,RANGE,sell-side liquidity swept (swing low),smc-1.0,Binance
+2027-01-02 00:45,ZEC,15m,BOS,bear,985.9,,,0.299,,1h,RANGE,no displacement,smc-1.0,Binance
