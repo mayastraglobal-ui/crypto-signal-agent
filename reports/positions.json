@@ -1,8 +1,8 @@
 {
- "generated_utc": "2027-01-02 05:16",
+ "generated_utc": "2027-01-02 06:12",
  "book": {
-  "utc": "2027-01-02 05:16",
-  "beijing": "2027-01-02 13:16",
+  "utc": "2027-01-02 06:12",
+  "beijing": "2027-01-02 14:12",
   "active": [],
   "awaiting": [],
   "paper": [],
@@ -34,7 +34,7 @@
   "empty": false
  },
  "text": [
-  "POSITION BOOK \u2014 2027-01-02 05:16 UTC / 2027-01-02 13:16 Beijing",
+  "POSITION BOOK \u2014 2027-01-02 06:12 UTC / 2027-01-02 14:12 Beijing",
   "Active:    none",
   "Awaiting:  none",
   "Paper:     none",
@@ -124,7 +124,7 @@
    "stage": "VALIDATION",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "0/5",
+   "rules_true": "1/5",
    "missing": null
   },
   {
@@ -135,7 +135,7 @@
    "stage": "VALIDATION",
    "direction": "SHORT",
    "state": "WATCH",
-   "rules_true": "0/4",
+   "rules_true": "1/4",
    "missing": null
   },
   {
@@ -685,7 +685,7 @@
    "stage": "VALIDATION",
    "direction": "LONG",
    "state": "WATCH",
-   "rules_true": "1/5",
+   "rules_true": "2/5",
    "missing": null
   },
   {
