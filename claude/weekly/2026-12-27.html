@@ -1,0 +1,33 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ChatGPT weekly</title><style>
+:root{--bg:#F4F1EA;--card:#FFFFFF;--line:#E3DED3;--text:#1B1F24;--muted:#5B6470;--teal:#0F5E63;--tile:#F6F4EF}
+@media (prefers-color-scheme: dark){:root{--bg:#15181B;--card:#1E2226;--line:#2E3338;--text:#E8E6E1;--muted:#9AA3AD;
+--teal:#5FB3B8;--tile:#262B30}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 -apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+main{max-width:760px;margin:0 auto;padding:16px}
+article{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;overflow-wrap:anywhere}
+nav{font-size:13px;margin:4px 2px 12px;color:var(--muted)} nav a{color:var(--teal)}
+h1{font-size:24px;line-height:1.25;margin:0 0 12px} h2{font-size:18px;margin:26px 0 8px;color:var(--teal)}
+h3{font-size:16px;margin:18px 0 6px} a{color:var(--teal)}
+code{font-family:'SFMono-Regular',Menlo,Consolas,monospace;font-size:13px;background:var(--tile);padding:1px 4px;
+border-radius:4px} pre{background:var(--tile);padding:12px;border-radius:8px;overflow-x:auto} pre code{padding:0}
+table{border-collapse:collapse;width:100%;font-size:14px;display:block;overflow-x:auto}
+td,th{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+ul,ol{padding-left:22px} li{margin:3px 0} footer{color:var(--muted);font-size:12px;margin:14px 4px}
+</style></head><body><main><nav><a href="../../index.html">← Dashboard</a> · research from the engine's numbers</nav><article><h1>ChatGPT weekly</h1>
+<p>Scan UTC: 2026-12-27 01:16</p>
+<h2>Week 52 so far</h2>
+<p>The weekly review matches this scan and is unfinished. Six TEST entries contributed 12 closed results totaling -0.08R. The three PAPER entries in that review had no closes this week. Weekly totals do not show how many independent events occurred. All seven coins passed data checks, but weekly histories range from 190 to 488 candles.</p>
+<h2>Cumulative signal record</h2>
+<p>R is a unit of risk. Figures show closed rows, total return and maximum drawdown. These are engine records. Actual execution and financial outcomes are unknown.</p>
+<ul><li>TEST 362, +34.24R, 47.91R</li><li>PAPER 191, +40.23R, 36.59R</li><li>VALIDATION 35, +3.16R, 6.93R</li><li>LIVE 2, +1.95R, 0.53R</li></ul>
+<p>The weekly file’s displayed TEST entries sum to +34.26R. Its PAPER subset covers 15 cumulative closes.</p>
+<h2>Repeated PAPER signals</h2>
+<p>Grouping the same minute and direction across coins gives 180 model results in 23 repeated batches. Grouping within each coin gives 170 in 47. These views overlap.</p>
+<ul><li>Market batches had +34.49R return and 38.31R drawdown at full risk per model. Sharing one risk unit per batch gave +14.24R and 3.00R.</li><li>Within coins, full risk gave +41.37R and 32.32R drawdown. Shared risk gave +21.36R and 5.88R.</li></ul>
+<p>Shared risk had lower exposure, smaller historical drawdowns and lower returns. This does not establish better predictions.</p>
+<h2>Research</h2>
+<p>TEST, PAPER and VALIDATION meet training requirements. Only TEST qualifies for tree training. In 11 checks across nine minutes, tree mean absolute error was 1.34R versus 1.30R for the average baseline. LIVE is unready with two minutes on two days. December 26 learning memory shows forward results for only two of 79 entries.</p>
+<p>TEST-only proposal for January 2027 UTC. Freeze the tree and historical average before January. Compare errors on untouched future returns after identical fees and slippage. Average absolute errors within each minute and direction, then equally across batches. Require 30 batches or call it inconclusive. Reject if tree error equals or exceeds baseline error.</p>
+<h2>Email summary</h2>
+<ul><li>headline: Repeated signals limit weekly conclusions</li><li>sub: Twelve TEST closes totaled minus 0.08R in an unfinished week.</li><li>next: Compare the frozen TEST tree with the historical average on untouched January batches.</li><li>improvement: Report grouped results alongside exposure so smaller drawdowns can be interpreted fairly.</li></ul></article><footer>Source: reports/claude/weekly/2026-12-27.md · Research signal. Not financial advice.</footer></main></body></html>
