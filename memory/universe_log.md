@@ -2253,3 +2253,6 @@ JOIN / LEAVE = signal list (top 7) · EXCLUDED / ELIGIBLE = rule results · FLAG
 ## 2027-01-01 23:11 UTC
 - **FLAG** BTC - possible wash volume: 24h volume is 1,132x the 1% order-book depth (flag only, not excluded)
 - **FLAG** ZEC - possible wash volume: 24h volume is 1,185x the 1% order-book depth (flag only, not excluded)
+
+## 2027-01-02 02:30 UTC
+- **FLAG** BTC - possible wash volume: 24h volume is 1,059x the 1% order-book depth (flag only, not excluded)

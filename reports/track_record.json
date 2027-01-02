@@ -1,5 +1,5 @@
 {
- "utc": "2027-01-02 01:11",
+ "utc": "2027-01-02 02:30",
  "performance": {
   "by_stage": {
    "APPROVED": {
@@ -5169,9 +5169,9 @@
     "sd": 2.471
    },
    "backtest": {
-    "n": 88,
-    "avg_r": 0.101,
-    "win_rate": 45.5
+    "n": 89,
+    "avg_r": 0.099,
+    "win_rate": 44.9
    },
    "verdict": "ok",
    "why": [],
@@ -5975,9 +5975,9 @@
     "sd": null
    },
    "backtest": {
-    "n": 114,
-    "avg_r": 0.062,
-    "win_rate": 40.4
+    "n": 115,
+    "avg_r": 0.059,
+    "win_rate": 40.0
    },
    "verdict": "ok",
    "why": [],

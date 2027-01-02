@@ -1,10 +1,10 @@
 # Research monitor
 
-- Research monitor · 2027-01-02 01:12 UTC
-- Scanner 2027-01-02 01:11 · research 2027-01-01 01:16 UTC
-- PC heartbeat 2027-01-02 00:46 UTC
+- Research monitor · 2027-01-02 02:32 UTC
+- Scanner 2027-01-02 02:30 · research 2027-01-01 01:16 UTC
+- PC heartbeat 2027-01-02 01:51 UTC
 - All checks current.
-- ChatGPT briefing · last handled 2027-01-02 00:23 · due 2027-01-01 00:20 UTC
+- ChatGPT briefing · last handled 2027-01-02 00:23 · due 2027-01-02 00:20 UTC
 - ChatGPT daily · last handled 2027-01-01 15:35 · due 2027-01-01 15:30 UTC
 - ChatGPT weekly · last handled 2026-12-27 02:00 · due 2026-12-27 02:00 UTC
 - Check ChatGPT tasks for missing submissions and Brain runs for pending work.
