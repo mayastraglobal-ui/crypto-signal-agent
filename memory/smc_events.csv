@@ -62115,3 +62115,8 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2027-01-02 11:00,XRP,15m,FVG_RETRACE,bull,,0.719,0.7202,,,1h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
 2027-01-02 10:30,ZEC,30m,OB_INVALID,bear,,902.2,909.8,,,1h,TRANSITION,closed through the order block - it becomes a breaker,smc-1.0,Binance
 2027-01-02 11:00,ZEC,30m,BREAKER_RETEST,bull,,902.2,909.8,,,1h,TRANSITION,failed order block retested from the other side,smc-1.0,Binance
+2027-01-02 12:30,BTC,15m,OB_RETEST,bull,,46916.16,47047.16,,NY AM,1h,WEAK_BEAR,first return into the order block,smc-1.0,Binance
+2027-01-02 12:00,ETH,1h,FVG_RETRACE,bear,,1534.51,1539.95,,,4h,RANGE,first retrace into the gap,smc-1.0,Binance
+2027-01-02 11:30,ETH,15m,BOS,bull,1531.35,,,0.262,,1h,TRANSITION,no displacement,smc-1.0,Binance
+2027-01-02 12:15,XRP,15m,SWEEP,bear,0.7223,,,0.184,NY AM,1h,WEAK_BEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
+2027-01-02 12:00,ZEC,4h,FVG,bear,,919.4,946.3,0.643,,1d,EXPANSION,,smc-1.0,Binance
