@@ -1,0 +1,26 @@
+{
+ "utc": "2027-01-02 17:55",
+ "maintenance_version": 1,
+ "started_utc": "2026-12-28 11:04",
+ "feed": "OKX USDT perpetuals",
+ "coins": [
+  "BTC",
+  "ETH",
+  "SOL",
+  "XRP",
+  "ZEC"
+ ],
+ "last_check_utc": "2027-01-02 17:55",
+ "last_check_ok": true,
+ "fails": 0,
+ "watching": {
+  "LIVE": 3,
+  "PAPER": 15,
+  "TEST": 14
+ },
+ "paused": false,
+ "tests_on": true,
+ "code_old": false,
+ "shock_on": true,
+ "commands": "failing: ConnectTimeout"
+}
