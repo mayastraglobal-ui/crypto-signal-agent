@@ -1,5 +1,5 @@
 {
- "utc": "2027-01-02 15:15",
+ "utc": "2027-01-02 16:09",
  "replay_utc": "2026-12-21 17:12",
  "stages": {
   "LIVE": {
@@ -229,6 +229,39 @@
    },
    "recent": [
     {
+     "time": "2027-01-02 15:59",
+     "name": "XRP SHORT P07-SQUEEZE-RETEST-V1@1.0 4h",
+     "status": "OPEN",
+     "score": [
+      0.8645,
+      0.52045
+     ],
+     "tree": "shadow",
+     "minutes": 179
+    },
+    {
+     "time": "2027-01-02 15:59",
+     "name": "XRP SHORT P07-SQUEEZE-RETEST-V4@1.0 4h",
+     "status": "OPEN",
+     "score": [
+      0.6866,
+      0.5019
+     ],
+     "tree": "shadow",
+     "minutes": 179
+    },
+    {
+     "time": "2027-01-02 15:59",
+     "name": "XRP SHORT P08-SESSION-BREAKOUT-V4@1.0 1h",
+     "status": "OPEN",
+     "score": [
+      0.11956,
+      0.31706
+     ],
+     "tree": "shadow",
+     "minutes": 179
+    },
+    {
      "time": "2027-01-02 11:59",
      "name": "SOL LONG P05-RANGE-REVERSAL-V4@1.0 4h",
      "status": "OPEN",
@@ -301,39 +334,6 @@
      "score": [
       0.91921,
       0.49401
-     ],
-     "tree": "shadow",
-     "minutes": 172
-    },
-    {
-     "time": "2026-12-29 15:59",
-     "name": "XRP SHORT P07-SQUEEZE-RETEST-V1@1.0 4h",
-     "status": "SL",
-     "score": [
-      0.2726,
-      0.19752
-     ],
-     "tree": "shadow",
-     "minutes": 172
-    },
-    {
-     "time": "2026-12-29 15:59",
-     "name": "XRP SHORT P07-SQUEEZE-RETEST-V4@1.0 4h",
-     "status": "SL",
-     "score": [
-      0.0875,
-      0.18614
-     ],
-     "tree": "shadow",
-     "minutes": 172
-    },
-    {
-     "time": "2026-12-29 15:44",
-     "name": "XRP SHORT P04-MACD-SUPERTREND-V2@1.0 15m",
-     "status": "exit-rule",
-     "score": [
-      1.23526,
-      0.44492
      ],
      "tree": "shadow",
      "minutes": 172

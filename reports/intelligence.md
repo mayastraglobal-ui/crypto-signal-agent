@@ -1,6 +1,6 @@
 # Scanner intelligence
 
-## Scanner intelligence · 7 days · report 2027-01-02 15:15 UTC
+## Scanner intelligence · 7 days · report 2027-01-02 16:09 UTC
 
 - Experimental net R and chance of positive R if filled. Ranked within a trigger minute.
 - Research only. These are scanner models and may have expired or closed.
@@ -17,6 +17,9 @@
 - 12-31 03:59 · ZEC LONG P12-LEADER-V2@1.0 4h · +0.84R · 66% · SL
 - TEST · 179 training minutes / 54 days · training minimum met
 - Latest tree comparison · shadow
+- 01-02 15:59 · XRP SHORT P07-SQUEEZE-RETEST-V1@1.0 4h · +0.86R · 52% · OPEN
+- 01-02 15:59 · XRP SHORT P07-SQUEEZE-RETEST-V4@1.0 4h · +0.69R · 50% · OPEN
+- 01-02 15:59 · XRP SHORT P08-SESSION-BREAKOUT-V4@1.0 1h · +0.12R · 32% · OPEN
 - 01-02 11:59 · SOL LONG P05-RANGE-REVERSAL-V4@1.0 4h · -3.00R · 2% · OPEN
 - 12-30 23:59 · ZEC LONG P12-LEADER-V1@1.0 4h · +0.02R · 53% · TP1
 - 12-30 22:59 · ZEC LONG P12-LEADER-V3@1.0 1h · -0.73R · 17% · TP1
@@ -24,13 +27,10 @@
 - 12-29 19:59 · XRP SHORT P07-SQUEEZE-RETEST-V1@1.0 4h · +0.15R · 26% · SL
 - 12-29 19:59 · XRP SHORT P07-SQUEEZE-RETEST-V4@1.0 4h · -0.03R · 25% · SL
 - 12-29 18:14 · XRP SHORT P04-MACD-SUPERTREND-V2@1.0 15m · +0.92R · 49% · SL
-- 12-29 15:59 · XRP SHORT P07-SQUEEZE-RETEST-V1@1.0 4h · +0.27R · 20% · SL
-- 12-29 15:59 · XRP SHORT P07-SQUEEZE-RETEST-V4@1.0 4h · +0.09R · 19% · SL
-- 12-29 15:44 · XRP SHORT P04-MACD-SUPERTREND-V2@1.0 15m · +1.24R · 44% · exit-rule
 - Small samples can mislead. No change to signals, orders or approvals.
 - /intelligence check · /intelligence replay
 
-## Forward check · report 2027-01-02 15:15 UTC
+## Forward check · report 2027-01-02 16:09 UTC
 
 - Lower errors are better. Calibration counts are filled models.
 - Linear = ridge and logistic. Tree and blend are research only.
@@ -61,7 +61,7 @@
 - Predicted → observed · 27% → 53% (9), 44% → 35% (12)
 - Small samples can mislead. No change to signals, orders or approvals.
 
-## Historical replay · frozen 2026-12-21 17:12 UTC · report 2027-01-02 15:15 UTC
+## Historical replay · frozen 2026-12-21 17:12 UTC · report 2027-01-02 16:09 UTC
 
 - Lower errors are better. Calibration counts are filled models.
 - Linear = ridge and logistic. Tree and blend are research only.
