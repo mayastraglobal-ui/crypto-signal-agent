@@ -62250,3 +62250,31 @@ known_utc,coin,tf,event,direction,level,zone_low,zone_high,size_atr,killzone_ny,
 2027-01-02 17:15,ZEC,15m,FVG_RETRACE,bear,,905.5,908.5,,,1h,TRANSITION,first retrace into the gap,smc-1.0,Binance
 2027-01-02 17:30,ZEC,15m,FVG_FILLED,bear,,905.5,908.5,,,1h,TRANSITION,,smc-1.0,Binance
 2027-01-02 17:45,ZEC,15m,FVG,bull,,905.8,911.5,0.597,,1h,TRANSITION,,smc-1.0,Binance
+2027-01-02 18:00,BTC,1h,SWEEP,bear,47405.62,,,0.445,,4h,UNCLEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
+2027-01-02 18:00,BTC,30m,SWEEP,bear,47405.62,,,0.571,,1h,WEAK_BEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
+2027-01-02 18:00,BTC,15m,SWEEP,bear,47405.62,,,0.772,,1h,WEAK_BEAR,buy-side liquidity swept (swing high),smc-1.0,Binance
+2027-01-02 18:00,ETH,1h,FVG_RETRACE,bear,,1508.01,1522.33,,,4h,UNCLEAR,first retrace into the gap,smc-1.0,Binance
+2027-01-02 18:00,ETH,30m,FVG_RETRACE,bear,,1515.48,1522.33,,,1h,STRONG_BEAR,first retrace into the gap,smc-1.0,Binance
+2027-01-02 18:00,ETH,15m,BREAKER_RETEST,bear,,1515.87,1519.84,,,1h,STRONG_BEAR,failed order block retested from the other side,smc-1.0,Binance
+2027-01-02 18:00,SOL,1h,BREAKER_RETEST,bear,,56.82,57.48,,,4h,RANGE,failed order block retested from the other side,smc-1.0,Binance
+2027-01-02 18:00,SOL,30m,FVG_FILLED,bear,,57.27,57.42,,,1h,STRONG_BEAR,,smc-1.0,Binance
+2027-01-02 18:00,SOL,30m,FVG,bull,,56.98,57.18,0.442,,1h,STRONG_BEAR,,smc-1.0,Binance
+2027-01-02 18:00,SOL,15m,WEAK_BREAK,bull,57.37,,,0.342,,1h,STRONG_BEAR,no displacement,smc-1.0,Binance
+2027-01-02 18:00,SOL,15m,OB_RETEST,bear,,57.5,57.73,,,1h,STRONG_BEAR,first return into the order block,smc-1.0,Binance
+2027-01-02 18:00,XRP,1h,OB_RETEST,bear,,0.7197,0.7239,,,4h,WEAK_BEAR,first return into the order block,smc-1.0,Binance
+2027-01-02 18:00,XRP,1h,FVG_RETRACE,bear,,0.7173,0.7197,,,4h,WEAK_BEAR,first retrace into the gap,smc-1.0,Binance
+2027-01-02 18:00,XRP,1h,FVG_FILLED,bear,,0.7173,0.7197,,,4h,WEAK_BEAR,,smc-1.0,Binance
+2027-01-02 18:00,XRP,30m,OB_RETEST,bear,,0.7197,0.7232,,,1h,STRONG_BEAR,first return into the order block,smc-1.0,Binance
+2027-01-02 18:00,XRP,30m,FVG_RETRACE,bear,,0.7182,0.7203,,,1h,STRONG_BEAR,first retrace into the gap,smc-1.0,Binance
+2027-01-02 18:00,XRP,30m,FVG_FILLED,bear,,0.7182,0.7203,,,1h,STRONG_BEAR,,smc-1.0,Binance
+2027-01-02 18:00,XRP,15m,WEAK_BREAK,bull,0.7173,,,0.027,,1h,STRONG_BEAR,no displacement,smc-1.0,Binance
+2027-01-02 18:00,XRP,15m,OB_INVALID,bear,,0.7144,0.7172,,,1h,STRONG_BEAR,closed through the order block - it becomes a breaker,smc-1.0,Binance
+2027-01-02 18:00,XRP,15m,FVG_RETRACE,bear,,0.7208,0.7218,,,1h,STRONG_BEAR,first retrace into the gap,smc-1.0,Binance
+2027-01-02 18:00,XRP,15m,FVG_FILLED,bear,,0.7172,0.7203,,,1h,STRONG_BEAR,,smc-1.0,Binance
+2027-01-02 18:00,ZEC,1h,WEAK_BREAK,bull,922.6,,,0.246,,4h,TRANSITION,no displacement,smc-1.0,Binance
+2027-01-02 18:00,ZEC,1h,FVG_FILLED,bear,,911.6,933.4,,,4h,TRANSITION,,smc-1.0,Binance
+2027-01-02 18:00,ZEC,30m,WEAK_BREAK,bull,922.6,,,0.339,,1h,TRANSITION,no displacement,smc-1.0,Binance
+2027-01-02 18:00,ZEC,30m,FVG_FILLED,bear,,920.0,933.4,,,1h,TRANSITION,,smc-1.0,Binance
+2027-01-02 18:00,ZEC,15m,CHOCH,bull,920.4,,,0.744,,1h,TRANSITION,with displacement,smc-1.0,Binance
+2027-01-02 18:00,ZEC,15m,ORDER_BLOCK,bull,,911.5,917.2,,,1h,TRANSITION,last bearish candle before the displacement,smc-1.0,Binance
+2027-01-02 18:00,ZEC,15m,FVG_FILLED,bear,,920.0,929.1,,,1h,TRANSITION,,smc-1.0,Binance
